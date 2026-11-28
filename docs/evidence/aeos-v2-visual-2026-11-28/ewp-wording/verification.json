@@ -1,0 +1,14 @@
+{
+  "scope": "prototype EWP input wording only",
+  "source_sha256": {
+    "index.html": "4cdc7ca7ee82aa6e367e53609749842eb63de0ad83178defb089068b108e9526",
+    "script.js": "d03f8ce804febf4e21c05265e49116791a600ac67832bbb10bf96b727667bf7a"
+  },
+  "exact_declared_delta": true,
+  "tests_passed": 8,
+  "published_v2_unchanged": true,
+  "phone_width": 320,
+  "visual_check": "longer label fits without clipping/overlap",
+  "commit": "not created",
+  "publication": "not attempted"
+}

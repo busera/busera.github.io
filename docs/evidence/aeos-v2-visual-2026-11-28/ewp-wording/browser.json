@@ -1,0 +1,7 @@
+{
+  "input": "Use the available Engagement Work Program, the applicable criteria and a clear task boundary. Let the agent interpret varied inputs without forcing every engagement into one schema.",
+  "node": "Available Engagement Work Program",
+  "caption": "The available Engagement Work Program provides the starting context. It does not establish the answer.",
+  "scroll": 320,
+  "width": 320
+}

@@ -1,0 +1,17 @@
+{
+  "reduced_motion": {
+    "mode": "off",
+    "scroll": "auto",
+    "disabled": true,
+    "animations": 0,
+    "transition": "0s"
+  },
+  "no_js": {
+    "enhanced": false,
+    "visiblePanels": 4,
+    "controlDisplay": "none",
+    "details": 9
+  },
+  "normal_load_errors": [],
+  "harness_limit": "Media change event is asynchronous; checked after short foreground event settle."
+}

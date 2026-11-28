@@ -1,0 +1,45 @@
+{
+  "baseline": "588efd7dcf722c683ac4050a4a7f0fc22d5d5ffb",
+  "branch": "draft/aeos-v2-visual",
+  "unchanged_tracked_count": 127,
+  "modified_tracked_scope": [
+    "aeos/README.md"
+  ],
+  "prototype_sha256": {
+    "previews/aeos-v2-visual/index.html": "d5922fcd2cff17dc78c6146ba459a31432af0ae9d3898a035d814d875a441fce",
+    "previews/aeos-v2-visual/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "previews/aeos-v2-visual/script.js": "6a0b042b41ee9f72481701a2727e082f0e7954aeebcaa1f6e3c9ec9be6000a8a",
+    "tests/aeos-v2-visual.test.mjs": "69f87fc6d4b656ebddfcb1a5786a6c1570684770b29c4865cb347a3b25d71841"
+  },
+  "evidence_sha256": {
+    "desktop-flow-corrected.png": "39d915981ef6d1f484d947467cb1f9235f4c6eaec241368b16ecaf86830ad27a",
+    "desktop-flow.png": "0defbc2dac6c065b09c4ae8d8f62424b0f06aead5a3cc76cbdb293f0e2ccad81",
+    "desktop-hero.png": "02a82454d7a101d4788260ebc5a12c1025341bf5074c3508dac21394ff55c279",
+    "desktop-principles.png": "1a37bb5117e1881aec8b2a8e2aefebb8b0c82846357383777d4207572428eb7c",
+    "desktop-workspace.png": "4f8ef186b38645552b1c865404825393d68d892cd798a3027d2f2d67cd108c6a",
+    "fallbacks.json": "40b9901337b866434b6ec068071bb2320749c626f154b1228dff692ac55876e7",
+    "interactions.json": "853041dbeacf621706e2021d562004ef7905c26784556f34c1ec9ed39ca4807a",
+    "narrow-workflow-legible.png": "1e6e038eaa6077f51b53e9c913952af17ce2255478ce9a29216f119f31e93a13",
+    "narrow-workflow.png": "4b7de3824068a8808856d91d404a77f6e6bfa9c4d09713f72e549db14143defb",
+    "phone-details.png": "58334db457ee1e67dab2aa04f0a45d538914b71fdfb3bd4d3fd909a4e115ba0d",
+    "phone-explorer.png": "5acff317cf13bba546461951c404c44571401d14b5d93952de4dae72d7850750",
+    "phone-hero.png": "2f3842f4acf4ca3cbbcbdc40aa166364adc3df72628216078e636ace8a372d36",
+    "reading-load.json": "8e401da29e3227a404f9230b1364aa1194b3f34afbfa7ae38c6460dce3f4e7fe",
+    "scroll-anchor-green.json": "484c262d2d5ad42177a89558bac8da24c20081d75393ebe62db722df0bdf53c6",
+    "scroll-anchor-red.json": "f2b8c36e0fc0b3eeff388ab6de71386b1012776de748e040d6361ecb070173c6",
+    "widths.json": "38d742a0c2f7c439f60aaf8906fe34095b18ef2fb0d2e032e286911065df8108"
+  },
+  "focused_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "viewport_count": 5,
+  "scroll_positions_verified": 4,
+  "reading_load": {
+    "original_default_visible_words": 2428,
+    "prototype_default_visible_words": 623,
+    "reduction_percent": 74.3,
+    "scope": "Same 1440px browser, default disclosures and Evidence view. This is visible page text, not deleted content."
+  },
+  "status": "local owner-review prototype; uncommitted and unpublished"
+}

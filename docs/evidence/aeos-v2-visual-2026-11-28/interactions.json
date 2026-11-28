@@ -1,0 +1,31 @@
+{
+  "scroll": [
+    {
+      "step": 0,
+      "active": "0",
+      "caption": "An approved question defines the work. It does not establish the answer.",
+      "stickyTop": 400.328125
+    },
+    {
+      "step": 1,
+      "active": "1",
+      "caption": "A registered source has an identity. Its relevance and actual reading still need to be established.",
+      "stickyTop": 120
+    },
+    {
+      "step": 2,
+      "active": "2",
+      "caption": "A test result records actual work. Its meaning and material limitations stay beside it.",
+      "stickyTop": 120
+    },
+    {
+      "step": 3,
+      "active": "3",
+      "caption": "A reviewed paper informs a decision. The auditor retains reliance, conclusions and communication.",
+      "stickyTop": 120
+    }
+  ],
+  "disclosures": "all nine toggle and restore",
+  "prior_controls": "all four explorer views selected; ArrowRight selects and focuses Testing; manual motion on/off passed",
+  "harness_limit": "Background requestAnimationFrame wait timed out; active owned tab and short foreground render-settle check used instead. No product edit."
+}

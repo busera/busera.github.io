@@ -1,6 +1,14 @@
 # AEOS introduction website
 
-## Current publication — unlisted AEOS v2
+## Current local exploration — v2 visual prototype
+
+Owner selected a local visual prototype with less visible text and restrained motion, retaining the white/blue identity. Review entry: `previews/aeos-v2-visual/index.html` from repository root. Its [prototype guide](../previews/aeos-v2-visual/README.md) owns composition, source mapping, interaction checks, limits and the owner-review shortlist. It is an uncommitted/unpublished sibling on `draft/aeos-v2-visual`, based on `588efd7`; nothing replaces the published page below.
+
+The prototype adds a labelled fictional evidence/testing/papers/review explorer, a scroll-led desktop document map, a shared-files visual, compact principles and expandable detail. System reduced-motion, a manual motion-off control and a readable no-JS fallback are exercised. Eight focused prototype/published-v2 contracts pass, alongside five-width browser and desktop/phone visual checks. The initial prototype measurement reduced default-visible text from 2,428 to 623 words under the same browser/default-disclosure conditions; the later owner-requested EWP wording amendment is recorded in the prototype guide. Full-reference content remains linked and unchanged. The proposed headline is provisional, not owner-selected.
+
+Next action: owner visual review of the hero/explorer, desktop scroll flow and phone density. Commit/publication remain separate decisions. Current published sources/shared styles/scripts/profile are byte-preserved. No dependency, model, runtime, source-authority or configuration change follows from this exploration.
+
+## Published version — unlisted AEOS v2
 
 Published at `https://busera.github.io/aeos/v2/`. The requested URL without the trailing slash redirects there and returns HTTP 200. Product source commit: `37b5714da27bed0279a6d7a100d32451700c934c`; successful exact-source Pages run: `46195280043`. The closing documentation commit does not change that verified product candidate.
 

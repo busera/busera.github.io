@@ -1,0 +1,10 @@
+{
+  "expected": "2",
+  "observed": {
+    "stepTop": 145.328125,
+    "stepBottom": 625.328125,
+    "readingLine": 400,
+    "active": "3"
+  },
+  "defect": "nearest-heading selection advances before the current story block leaves the reading line"
+}

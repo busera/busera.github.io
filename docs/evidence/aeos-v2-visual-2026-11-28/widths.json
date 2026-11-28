@@ -1,0 +1,42 @@
+[
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "canvas": "rgb(255, 255, 255)",
+    "smallControls": [],
+    "missingFragments": [],
+    "sticky": "sticky"
+  },
+  {
+    "width": 1024,
+    "scroll": 1024,
+    "canvas": "rgb(255, 255, 255)",
+    "smallControls": [],
+    "missingFragments": [],
+    "sticky": "sticky"
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "canvas": "rgb(255, 255, 255)",
+    "smallControls": [],
+    "missingFragments": [],
+    "sticky": "sticky"
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "canvas": "rgb(255, 255, 255)",
+    "smallControls": [],
+    "missingFragments": [],
+    "sticky": "relative"
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "canvas": "rgb(255, 255, 255)",
+    "smallControls": [],
+    "missingFragments": [],
+    "sticky": "relative"
+  }
+]
