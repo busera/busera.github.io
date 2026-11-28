@@ -1,0 +1,51 @@
+{
+  "candidate": "37b5714da27bed0279a6d7a100d32451700c934c",
+  "requested_route_readback": "200 https://busera.github.io/aeos/v2/ 1",
+  "urls": {
+    "https://busera.github.io/aeos/v2": {
+      "sha256": "b8e4ea86035eb257f56982707982bc79308b2537536c8c65885edb40998a61fd",
+      "bytes": 28497,
+      "exact_source_match": true
+    },
+    "https://busera.github.io/aeos/v2/": {
+      "sha256": "b8e4ea86035eb257f56982707982bc79308b2537536c8c65885edb40998a61fd",
+      "bytes": 28497,
+      "exact_source_match": true
+    },
+    "https://busera.github.io/aeos/styles.css": {
+      "sha256": "90070cc2f0a4e0db241041ef673452edf3f9254df718299929289c60d90ca52c",
+      "bytes": 26780,
+      "exact_source_match": true
+    },
+    "https://busera.github.io/aeos/studio/studio.css": {
+      "sha256": "9ef45820d2052a69d160eeb04e4883ed2b081647ade6d34a9ef1f4adebd612d5",
+      "bytes": 12918,
+      "exact_source_match": true
+    },
+    "https://busera.github.io/aeos/studio/white.css": {
+      "sha256": "cf605b4c85786a18ed49d5597cb6c8ab1ecccb14ea2d1dd706940914396aef47",
+      "bytes": 1079,
+      "exact_source_match": true
+    },
+    "https://busera.github.io/images/favicon.ico": {
+      "sha256": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c",
+      "bytes": 1150,
+      "exact_source_match": true
+    },
+    "https://busera.github.io/": {
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+      "bytes": 39592,
+      "unchanged_from_before": true
+    },
+    "https://busera.github.io/aeos/": {
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+      "bytes": 41005,
+      "unchanged_from_before": true
+    },
+    "https://busera.github.io/aeos/studio/white.html": {
+      "sha256": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5",
+      "bytes": 41183,
+      "unchanged_from_before": true
+    }
+  }
+}

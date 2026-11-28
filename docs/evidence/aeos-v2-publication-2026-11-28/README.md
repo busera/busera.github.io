@@ -1,5 +1,13 @@
 # Unlisted AEOS v2 publication
 
+## Verified publication
+
+Product source `37b5714da27bed0279a6d7a100d32451700c934c` deployed successfully in Pages run `46195280043` (`https://github.com/busera/busera.github.io/actions/runs/46195280043`). The owner-requested URL returns HTTP 200 after its normal directory-slash redirect. `deployment.json` binds the exact run/source/status; `live.json` binds exact live bytes for both URL forms, three CSS files and favicon, and unchanged pre/post root-profile/AEOS/white-companion hashes.
+
+`browser.json` retains five live viewport observations (1440/1024/768/390/320), correct white canvas and robots marker, one H1, all section targets, no overflow or checked controls below 44 px. Both native disclosures toggle/restore; all six actual section-nav links update the correct fragment. Desktop, 390 and 320 px screenshots were inspected with vision: no observed clipping/overlap or broken layout. The initial nav-probe string had a selector-quoting syntax error; parent corrected the probe and reran the same bounded browser check, without changing product bytes or repeating the static suite.
+
+The source is an unlisted, noindex page, not private content. Existing entry pages and theme remain unchanged. The final closure commit changes documentation/evidence only, not the tested product candidate. The sections below retain the pre-publication plan and observations as history, not pending work.
+
 ## Authorized scope
 
 Owner instruction, 2026-11-28: commit the reviewed page and publish it under `https://busera.github.io/aeos/v2` as a hidden link. The canonical directory route is `/aeos/v2/`. Keep `noindex, nofollow` and add no main/profile navigation link. This is unlisted, not access-protected. No credential, Pages configuration, dependency, model, product or unrelated-site change is authorized by this wave.

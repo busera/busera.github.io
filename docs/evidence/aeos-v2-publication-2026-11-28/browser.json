@@ -1,0 +1,118 @@
+{
+  "url": "https://busera.github.io/aeos/v2/#roadmap",
+  "checks": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "missingFragments": [],
+      "smallControls": [],
+      "styles": [
+        "https://busera.github.io/aeos/styles.css",
+        "https://busera.github.io/aeos/studio/studio.css",
+        "https://busera.github.io/aeos/studio/white.css"
+      ],
+      "sectionOrder": [
+        "principles",
+        "support",
+        "what-it-is",
+        "methods",
+        "setup",
+        "roadmap"
+      ]
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "missingFragments": [],
+      "smallControls": [],
+      "styles": [
+        "https://busera.github.io/aeos/styles.css",
+        "https://busera.github.io/aeos/studio/studio.css",
+        "https://busera.github.io/aeos/studio/white.css"
+      ],
+      "sectionOrder": [
+        "principles",
+        "support",
+        "what-it-is",
+        "methods",
+        "setup",
+        "roadmap"
+      ]
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "missingFragments": [],
+      "smallControls": [],
+      "styles": [
+        "https://busera.github.io/aeos/styles.css",
+        "https://busera.github.io/aeos/studio/studio.css",
+        "https://busera.github.io/aeos/studio/white.css"
+      ],
+      "sectionOrder": [
+        "principles",
+        "support",
+        "what-it-is",
+        "methods",
+        "setup",
+        "roadmap"
+      ]
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "missingFragments": [],
+      "smallControls": [],
+      "styles": [
+        "https://busera.github.io/aeos/styles.css",
+        "https://busera.github.io/aeos/studio/studio.css",
+        "https://busera.github.io/aeos/studio/white.css"
+      ],
+      "sectionOrder": [
+        "principles",
+        "support",
+        "what-it-is",
+        "methods",
+        "setup",
+        "roadmap"
+      ]
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "missingFragments": [],
+      "smallControls": [],
+      "styles": [
+        "https://busera.github.io/aeos/styles.css",
+        "https://busera.github.io/aeos/studio/studio.css",
+        "https://busera.github.io/aeos/studio/white.css"
+      ],
+      "sectionOrder": [
+        "principles",
+        "support",
+        "what-it-is",
+        "methods",
+        "setup",
+        "roadmap"
+      ]
+    }
+  ],
+  "native_disclosures": "both toggled and restored",
+  "navigation": "six actual navigation links clicked and hash targets verified",
+  "harness_correction": "Selector quoting corrected after initial probe syntax error; product unchanged."
+}

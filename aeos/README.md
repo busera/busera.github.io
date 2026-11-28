@@ -1,6 +1,8 @@
 # AEOS introduction website
 
-## Current publication wave — unlisted AEOS v2
+## Current publication — unlisted AEOS v2
+
+Published at `https://busera.github.io/aeos/v2/`. The requested URL without the trailing slash redirects there and returns HTTP 200. Product source commit: `37b5714da27bed0279a6d7a100d32451700c934c`; successful exact-source Pages run: `46195280043`. The closing documentation commit does not change that verified product candidate.
 
 Owner instruction, 2026-11-28: commit the reviewed draft and publish it under `https://busera.github.io/aeos/v2` as a hidden link. This authorizes scoped local commits, the existing Git push/Pages deployment and exact live readback. It does not authorize changes to the profile, existing AEOS landing page, Pages settings, credentials or product implementation.
 
@@ -8,9 +10,9 @@ The approved draft is preserved in checkpoint `094a40f`. The publication candida
 
 The v2 URL is unlisted: no profile/main-page navigation link is added, and `noindex, nofollow` remains. This discourages compliant search-engine indexing; it is not authentication, confidentiality or guaranteed undiscoverability. The repository remains public. Public-source links to the URL are not added as a marketing/navigation change.
 
-Direct PA path-only HTML relocation and focused tests are proportionate; Pi/Codex handoff overhead adds no benefit, and parked OpenCode routes are not used. Candidate checks: four focused v2 contracts and the retained AEOS regression boundary, local path/style rendering and exact approved-copy parity. The existing Git transport works. The `gh` client times out at TCP connection; public API reads use credential-free curl, without changing credentials or routing. The latest observed Pages workflow uses `main` and `dynamic/pages/pages-build-deployment` at the pre-draft baseline.
+Direct PA path-only HTML relocation and focused tests are proportionate; Pi/Codex handoff overhead adds no benefit, and parked OpenCode routes are not used. Candidate checks: four focused v2 contracts and the retained AEOS regression boundary, local path/style rendering and exact approved-copy parity. The existing Git transport works. The `gh` client times out at TCP connection; public API reads use credential-free curl, without changing credentials or routing. Pre-publication verification observed the existing Pages workflow using `main` and `dynamic/pages/pages-build-deployment` at the pre-draft baseline; the exact new source deployment is recorded above.
 
-Publication status: candidate prepared; push/deployment and live verification pending. Detailed evidence belongs in `docs/evidence/aeos-v2-publication-2026-11-28/`. Stop condition: exact-source deployment success, v2 live bytes/styles/noindex/controls verified, existing AEOS/profile unchanged, documentation-only closure and clean synchronized Git.
+Publication verified: the requested route and canonical v2 page, all three stylesheets and favicon match local source exactly. The profile root, AEOS main and white companion retain their pre-publication live hashes. Live browser checks at 1440/1024/768/390/320 px found no overflow, missing fragments or checked controls below 44 px; both disclosures and all six section-navigation links worked. Desktop and two phone-width screenshots were visually inspected without observed overlap or clipping. Evidence: `docs/evidence/aeos-v2-publication-2026-11-28/`. The publication stop condition is met; final records are documentation/evidence only. No broader AEOS product readiness or physical-device acceptance is implied.
 
 ### Recommended owner review
 
