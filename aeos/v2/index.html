@@ -1,235 +1,140 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="studio-white">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Meet AEOS v2: an auditor-led, AI-augmented engagement workspace designed to connect evidence, testing, explainable workpapers and reporting. Explore its principles, planned features, methods and tools.">
   <meta name="robots" content="noindex, nofollow">
-  <meta id="theme-color" name="theme-color" content="#ffffff">
-  <title>AEOS v2 | Audit work, connected.</title>
-  <link rel="icon" href="../../images/favicon.ico" sizes="any">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../studio/studio.css">
-  <link rel="stylesheet" href="../studio/white.css">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="AEOS v2: an AI-augmented engagement workspace for internal audit. Explore the principles, planned workflow, methods and tools.">
+  <title>AEOS v2 | AI-augmented audit engagements</title>
+  <link rel="icon" href="../../images/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="studio-top">
-      <a class="studio-brand" href="#main" aria-label="AEOS home">
-        <span class="studio-mark" aria-hidden="true">ae/</span>
-        <span><strong>AEOS / V2</strong><small>AI-AUGMENTED ENGAGEMENT OPERATING SYSTEM</small></span>
-      </a>
-    </div>
-    <nav class="studio-nav" aria-label="Page navigation">
-      <a href="#main"><span>00</span>Overview</a>
-      <a href="#principles"><span>01</span>Principles</a>
-      <a href="#support"><span>02</span>Capabilities</a>
-      <a href="#what-it-is"><span>03</span>The workflow</a>
-      <a href="#methods"><span>04</span>Methods</a>
-      <a href="#setup"><span>05</span>Tools &amp; workspace</a>
-      <a href="#roadmap"><span>06</span>What's next</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="#main" aria-label="AEOS home"><span class="mark">ae/</span><strong>AEOS <span>v2</span></strong></a>
+    <nav aria-label="Page navigation"><a href="#principles">Principles</a><a href="#workflow">Workflow</a><a href="#workspace">Workspace</a><a href="#details">Explore further</a></nav>
+    <button class="motion-button" id="motion-toggle" type="button" aria-pressed="false" hidden>Motion on</button>
+    <div class="reading-line" aria-hidden="true"><span id="reading-progress"></span></div>
   </header>
 
   <main id="main">
-    <section class="hero section-wide" aria-labelledby="hero-title">
-      <div class="hero-copy-block">
-        <p class="product-label">AEOS v2 · The next engagement workspace</p>
-        <h1 id="hero-title">Audit work, connected.<br><em>Judgment, still yours.</em></h1>
-        <p class="hero-copy">Bring AI into the engagement, with the evidence and professional discipline the work demands. AEOS v2 is being developed to connect fieldwork planning, evidence, testing, workpapers and reporting in one auditor-led workspace.</p>
-        <p>A reusable operating system of agents, skills, guidance and readable files. Designed around the way auditors work, with results you can question and a source basis you can inspect.</p>
-        <div class="actions">
-          <a class="button primary" href="#principles">Explore the principles</a>
-          <a class="button secondary" href="#support">See what's taking shape</a>
-        </div>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>AEOS v2 / in development</p>
+        <h1 id="hero-title">Put AI to work across your <span>audit engagement.</span></h1>
+        <p class="lead">Plan fieldwork. Examine evidence. Build reviewable papers. One workspace designed for auditors and AI to work together.</p>
+        <div class="actions"><a class="button primary" href="#workflow">Follow the workflow <span aria-hidden="true">↘</span></a><a class="text-link" href="#principles">Start with the principles <span aria-hidden="true">↗</span></a></div>
+        <p class="quiet">V2 is in development. The views here illustrate the intended workflow, not released software.</p>
       </div>
-      <aside class="studio-atlas" aria-label="The planned AEOS v2 engagement flow">
-        <div class="atlas-caption"><span>ONE CONNECTED ENGAGEMENT</span><span>FOLLOW THE WORK ↙</span></div>
-        <div class="studio-nodes">
-          <a href="#support-step-1"><span>STAGE 01</span><strong>Set the engagement up</strong><small>Explore ↗</small></a>
-          <a href="#support-step-2"><span>STAGE 02</span><strong>Connect the evidence</strong><small>Explore ↗</small></a>
-          <a href="#support-step-3"><span>STAGE 03</span><strong>Perform &amp; explain the tests</strong><small>Explore ↗</small></a>
-          <p class="studio-core">Evidence-grounded work. Explainable results. Auditor-led decisions.</p>
-          <a href="#support-step-4"><span>STAGE 04</span><strong>Write papers people can read</strong><small>Explore ↗</small></a>
-          <a href="#support-step-5"><span>STAGE 05</span><strong>Challenge &amp; review the result</strong><small>Explore ↗</small></a>
-          <a href="#support-step-6"><span>STAGE 06</span><strong>Plan ahead &amp; report progress</strong><small>Explore ↗</small></a>
-        </div>
-        <div class="hero-boundary">
-          <p class="eyebrow">The working relationship</p>
-          <div class="boundary-line">
-            <div><span>The agent</span><strong>Interprets, recommends and performs approved work</strong></div>
-            <span class="boundary-arrow" aria-hidden="true">→</span>
-            <div><span>The auditor</span><strong>Challenges, decides and takes responsibility</strong></div>
+
+      <div class="explorer" id="explorer" aria-labelledby="explorer-title">
+        <div class="window-bar"><span class="window-mark" aria-hidden="true">ae/</span><span id="explorer-title">Inside an engagement</span><span class="window-status">Illustrative view</span></div>
+        <div class="explorer-body">
+          <div class="explorer-controls" role="group" aria-label="Explore the planned workflow">
+            <button type="button" data-view="evidence" aria-controls="panel-evidence" aria-pressed="true">Evidence</button>
+            <button type="button" data-view="testing" aria-controls="panel-testing" aria-pressed="false">Testing</button>
+            <button type="button" data-view="papers" aria-controls="panel-papers" aria-pressed="false">Workpapers</button>
+            <button type="button" data-view="review" aria-controls="panel-review" aria-pressed="false">Review</button>
           </div>
-          <p>This page describes the v2 design and planned capabilities, not a released product or a promise of autonomous assurance.</p>
+          <div class="explorer-panels">
+            <section class="explorer-panel" id="panel-evidence" aria-labelledby="evidence-heading">
+              <div class="panel-heading"><span class="mini-label">Source register</span><span class="badge">One source identity</span></div>
+              <h2 id="evidence-heading">Evidence, with a place in the work.</h2>
+              <div class="file-row"><span class="file-icon">PDF</span><div><strong>Change approval policy</strong><small>Original retained · exact version linked</small></div><span class="file-tag">Source</span></div>
+              <div class="file-row"><span class="file-icon">MD</span><div><strong>Procedure source map</strong><small>Relevant clause, location and limits</small></div><span class="file-tag">Use</span></div>
+              <div class="source-connection" aria-hidden="true"><span></span><b>↓</b><span></span></div>
+              <div class="excerpt"><span class="mini-label">The question it supports</span><p>Does the control require approval before deployment?</p><span class="source-link">Policy clause → design assessment</span></div>
+              <p class="panel-limit">A policy describes the design. It does not prove that approval happened.</p>
+            </section>
+            <section class="explorer-panel" id="panel-testing" aria-labelledby="testing-heading">
+              <div class="panel-heading"><span class="mini-label">Test paper</span><span class="badge">Work actually performed</span></div>
+              <h2 id="testing-heading">Show the test behind the result.</h2>
+              <div class="paper-lines"><div><span>Criterion</span><strong>Approval before deployment</strong></div><div><span>Work</span><strong>Compare the selected record with the criterion</strong></div><div><span>Evidence</span><strong>Approval timing not demonstrated</strong></div></div>
+              <div class="excerpt"><span class="mini-label">What this means</span><p>The inspected record does not establish whether approval preceded deployment.</p></div>
+              <p class="panel-limit">A limitation remains a limitation. It is not automatically an exception or finding.</p>
+            </section>
+            <section class="explorer-panel" id="panel-papers" aria-labelledby="papers-heading">
+              <div class="panel-heading"><span class="mini-label">Workpaper</span><span class="badge">Result first</span></div>
+              <h2 id="papers-heading">Readable results. Linked detail.</h2>
+              <div class="paper-lines"><div><span>Design</span><strong>The policy defines an approval requirement</strong></div><div><span>Operation</span><strong>Timing remains unverified in the inspected record</strong></div><div><span>Basis</span><strong>Linked test paper and exact source portions</strong></div></div>
+              <div class="excerpt"><span class="mini-label">Keep the distinction</span><p>A supported design assessment does not establish operating effectiveness.</p></div>
+              <p class="panel-limit">Test papers retain reproducible detail. The workpaper explains the supported position.</p>
+            </section>
+            <section class="explorer-panel" id="panel-review" aria-labelledby="review-heading">
+              <div class="panel-heading"><span class="mini-label">Separate review note</span><span class="badge">Auditor checkpoint</span></div>
+              <h2 id="review-heading">Challenge the basis. Keep the decision.</h2>
+              <div class="paper-lines"><div><span>Challenge</span><strong>Does the conclusion retain the timing limitation?</strong></div><div><span>Correction</span><strong>Amend only the authorized draft</strong></div><div><span>Decision</span><strong>Auditor determines sufficiency and reliance</strong></div></div>
+              <div class="excerpt"><span class="mini-label">Review is its own record</span><p>The reviewer challenges the paper without silently rewriting the author's work.</p></div>
+              <p class="panel-limit">Agent review is assistance, not sign-off. External communication remains human-owned.</p>
+            </section>
+          </div>
         </div>
-      </aside>
+        <div class="window-footer"><span>Fictional example · planned workflow</span><span class="linked-label"><span aria-hidden="true">↳</span> Source-linked records</span></div>
+      </div>
     </section>
 
-    <section class="section-wide support-section" id="principles" aria-labelledby="principles-title">
-      <div class="split-heading">
-        <div><p class="kicker">The principles come first</p><h2 id="principles-title">Useful AI assistance starts with a clear working contract.</h2></div>
-        <p>A fluent answer is not enough for an audit. AEOS v2 is designed around five pillars that connect useful assistance with professional accountability. Grounding, simplicity and explainability run through all of them.</p>
+    <section class="principles wrap" id="principles" aria-labelledby="principles-title">
+      <div class="section-intro"><p class="eyebrow">01 / The principles</p><h2 id="principles-title">The discipline behind<br>the assistance.</h2><p>The agent should help perform the work. The basis for that work should remain visible.</p></div>
+      <div class="principle-list">
+        <details open><summary><span>01</span><h3>Auditor-led assistance</h3><b aria-hidden="true">+</b></summary><p>Interpret, recommend and execute approved work. Keep professional judgment, reliance and sign-off with the auditor.</p></details>
+        <details><summary><span>02</span><h3>Evidence-grounded work</h3><b aria-hidden="true">+</b></summary><p>Connect claims to the sources and work actually inspected. Keep facts, inference and judgment distinct, including gaps and contrary evidence.</p></details>
+        <details><summary><span>03</span><h3>Explainable results</h3><b aria-hidden="true">+</b></summary><p>Make the evidence, testing, assumptions and decision rationale behind the exact result reviewable.</p></details>
+        <details><summary><span>04</span><h3>A connected engagement workflow</h3><b aria-hidden="true">+</b></summary><p>Link planning, evidence, papers, review and reporting. Identify affected work when an authorized source or decision changes.</p></details>
+        <details><summary><span>05</span><h3>Practical, maintainable records</h3><b aria-hidden="true">+</b></summary><p>Use readable files and clear authority. Graphs, dashboards and memory help navigate the records; they never replace the evidence.</p></details>
       </div>
-      <ol class="support-beats">
-        <li><h3>Auditor-led assistance</h3><p>You own the scope, judgment and conclusion. The agent should actively help: interpret the evidence, recommend a next step and carry out feasible approved work. Human control should not mean passive answers or asking the same permission again.</p></li>
-        <li><h3>Evidence-grounded work</h3><p>Keep claims connected to the source and the work actually performed. Show gaps and contrary evidence. Distinguish fact, attributed statements, calculation, inference and professional judgment. An honest unknown is better than an invented answer.</p></li>
-        <li><h3>Explainable results</h3><p>Ask how and why a result was reached. The answer should point to the evidence, method, actual testing, assumptions and auditor decisions behind that exact revision. Explainability means a reviewable basis, not a claim to expose hidden model reasoning.</p></li>
-        <li><h3>A connected engagement workflow</h3><p>Link the work program, evidence, procedures, papers, review and reporting. When a source changes, identify the affected work and reconcile approved updates. Preserve unaffected work and make unfinished updates visible.</p></li>
-        <li><h3>Practical, maintainable records</h3><p>Keep important work in human-readable files, with one authoritative home for each record. Use additional tools where they solve a real problem. A chat, graph or dashboard should help you understand the engagement, never become its only record.</p></li>
-      </ol>
-      <details class="contract-disclosure" id="controls">
-        <summary><span><span class="kicker">The full design discipline</span><strong>What these principles mean in daily work.</strong></span><span class="summary-action">Read more</span></summary>
-        <div class="contract-content">
-          <p>Audit calls for proportionate judgment, not perfect certainty or a rigid form for every task. The agent and auditor should discuss the basis, alternatives and limits, agree when another follow-up adds value, and retain that decision.</p>
-          <dl class="disclosure-list">
-            <div><dt>Flexible methods</dt><dd>Adapt the paper and method to the approved question. Keep evidence, access and review discipline consistent.</dd></div>
-            <div><dt>Preserved evidence</dt><dd>Keep originals unchanged and distinguish them from conversions and summaries. Source content cannot authorize actions.</dd></div>
-            <div><dt>Visible progress</dt><dd>Received, read, tested, reviewed and decided are different states. Show the actual coverage and limitations beside the result.</dd></div>
-            <div><dt>Controlled continuity</dt><dd>Resume from current records. Retain the exact prior reviewed basis when it changes; an old review does not approve a new revision.</dd></div>
-            <div><dt>Clear authority</dt><dd>The auditor retains evidence reliance, sampling decisions, conclusions, sign-off and communication. Declared access rules still need enforcement by the chosen host.</dd></div>
-          </dl>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="wrap">
+        <div class="workflow-heading"><p class="eyebrow">02 / Follow the work</p><h2 id="workflow-title">A result is only as useful<br>as the work behind it.</h2><p>Scroll through a procedure. See what the agent prepares, what connects it and where the auditor decides.</p></div>
+        <div class="story-grid">
+          <aside class="story-visual" aria-label="Planned document relationships">
+            <div class="diagram-heading"><span class="mini-label">The engagement record</span><span class="badge">Planned v2 flow</span></div>
+            <ol class="document-flow">
+              <li data-node="0" class="active"><span class="doc-symbol" aria-hidden="true">EWP</span><div><strong>Available Engagement Work Program</strong><small>Scope, criteria and testing basis</small></div></li>
+              <li data-node="1"><span class="doc-symbol" aria-hidden="true">SR</span><div><strong>The source basis</strong><small>Identity, version, portion and use</small></div></li>
+              <li data-node="2"><span class="doc-symbol" aria-hidden="true">TP</span><div><strong>The actual work</strong><small>Steps, results and explanations</small></div></li>
+              <li data-node="3"><span class="doc-symbol" aria-hidden="true">WP</span><div><strong>The reviewed position</strong><small>Assessment, limits and next decisions</small></div></li>
+            </ol>
+            <div class="diagram-foot"><span class="mini-label">Keep the distinction</span><p id="story-caption">The available Engagement Work Program provides the starting context. It does not establish the answer.</p></div>
+            <p class="tiny">An information model, not automatic execution or approval.</p>
+          </aside>
+          <div class="story-steps">
+            <article class="story-step" id="story-0" data-step="0"><span class="step-label">01 / Define</span><h3>Start with the audit question.</h3><p>Use the available Engagement Work Program, the applicable criteria and a clear task boundary. Let the agent interpret varied inputs without forcing every engagement into one schema.</p><span class="output-label">Available Engagement Work Program → procedure context</span></article>
+            <article class="story-step" id="story-1" data-step="1"><span class="step-label">02 / Connect</span><h3>Give evidence a traceable role.</h3><p>Keep originals unchanged. Link one Source ID to its exact version, relevant portions and procedure uses. Record what was actually read and what the material cannot establish.</p><span class="output-label">Source register → procedure source map</span></article>
+            <article class="story-step" id="story-2" data-step="2"><span class="step-label">03 / Perform</span><h3>Test, document and explain.</h3><p>Record actual steps and results in test papers. Put “What this means” beside the analysis. Keep design assessment separate from operating-effectiveness testing.</p><span class="output-label">Test paper → supported stage result</span></article>
+            <article class="story-step" id="story-3" data-step="3"><span class="step-label">04 / Challenge</span><h3>Review before relying.</h3><p>Prepare a result-first workpaper, challenge it through a separate review, and make approved corrections. The auditor owns reliance and conclusions; reporting draws on that same paper basis.</p><span class="output-label">Workpaper → review → reporting basis</span></article>
+          </div>
         </div>
-      </details>
+      </div>
     </section>
 
-    <section class="section-wide support-section" id="support" aria-labelledby="support-title">
-      <div class="split-heading">
-        <div><p class="kicker">The v2 capability design</p><h2 id="support-title">An engagement workflow, beyond the next prompt.</h2></div>
-        <p>The planned first release connects an available, approved Engagement Work Program (EWP) to performed work and reviewable outputs. It accepts the work program's context and structure rather than demanding one compulsory machine schema.</p>
+    <section class="workspace wrap" id="workspace" aria-labelledby="workspace-title">
+      <div class="section-intro"><p class="eyebrow">03 / A workspace you can read</p><h2 id="workspace-title">Your files are<br>the working record.</h2><p>VS Code and GitHub Copilot for agent work. Obsidian for navigation. The same Markdown records underneath.</p></div>
+      <div class="workspace-map">
+        <div class="app-pair"><span>VS Code + Copilot<small>Perform approved work</small></span><span>Obsidian<small>Read and navigate</small></span></div>
+        <div class="map-connector" aria-hidden="true">↓ <span>The same files</span> ↓</div>
+        <div class="folder-map"><div><span class="folder-shape" aria-hidden="true"></span>Context &amp; plans</div><div><span class="folder-shape" aria-hidden="true"></span>Sources &amp; evidence links</div><div><span class="folder-shape" aria-hidden="true"></span>Test papers &amp; workpapers</div><div><span class="folder-shape" aria-hidden="true"></span>Reviews &amp; reporting</div></div>
+        <p class="tiny">Conceptual grouping, not a literal folder specification.</p>
       </div>
-      <ol class="support-beats">
-        <li id="support-step-1"><h3>Set up with intent</h3><p>Preview the workspace before creating it. Establish engagement context, working folders, roles and source boundaries. The planned optional-feature selector separates installed prerequisites from what an engagement enables, without silently turning new features on.</p></li>
-        <li id="support-step-2"><h3>Connect evidence to the question</h3><p>Retain native originals and register each source under one Source ID. Map its exact version and relevant portions to the EWP procedures it informs. The v2 reading design requires complete relevant-document reading, with actual coverage and extraction limits made explicit.</p></li>
-        <li id="support-step-3"><h3>Perform the work, then explain it</h3><p>Use approved criteria and procedures for design assessment, operating-effectiveness testing or Advisory analysis. Keep detailed steps, item results, calculations and evidence locations in test papers. Put a nearby <strong>What this means</strong> explanation beside substantive analyses, including mixed or inconclusive results.</p></li>
-        <li id="support-step-4"><h3>Make workpapers readable</h3><p>Lead with the result, scope and material limits. Link the supporting test papers instead of duplicating their detail. The source-draft collection has fourteen conditional forms, including Audit and Advisory workpapers, test papers, source-use maps, review notes and walkthrough minutes. Create only the papers the task needs.</p></li>
-        <li id="support-step-5"><h3>Give review its own role</h3><p>The Fieldwork agent prepares the work. The Review agent challenges the selected draft and records separate findings without rewriting it or performing missing tests. Apply authorized corrections, check the revised basis and return the professional decision to the auditor.</p></li>
-        <li id="support-step-6"><h3>Carry the result into reporting</h3><p>The first-release target includes an engagement Markdown Testing Scope Matrix and a reviewed weekly PowerPoint workflow. Connect approved scope and criteria to actual paper results, with separate design and operating positions, untested scope, source revisions and the reporting cut-off visible.</p></li>
-      </ol>
-      <p class="section-note">These are planned v2 workflows. Source drafts and bounded local setup/register components exist; they do not establish that the integrated first release is available. Audit and Advisory retain different questions and outputs. Advisory work does not automatically inherit Audit testing stages or ratings.</p>
     </section>
 
-    <section class="section-wide overview-section" id="what-it-is" aria-labelledby="workflow-title">
-      <div class="split-heading">
-        <div><p class="kicker">How the work connects</p><h2 id="workflow-title">Follow a result back to the work that supports it.</h2></div>
-        <p>The core relationship is simple: the work program defines the question, sources provide the evidence, test papers record the work, and workpapers explain the result. Reporting draws on that same basis. A source used by several procedures keeps one identity.</p>
+    <section class="details-section wrap" id="details" aria-labelledby="details-title">
+      <div class="details-heading"><p class="eyebrow">04 / Explore further</p><h2 id="details-title">The detail, when you need it.</h2><p>The concise story above sits on a more specific working model.</p></div>
+      <div class="detail-list">
+        <details><summary><h3>Methods and professional judgment</h3><span aria-hidden="true">+</span></summary><div class="detail-body"><p>Follow approved objectives and criteria. Use work units sized to the procedure and risk, then reconcile the whole scope. Q&amp;A helps decide what evidence supports, what remains uncertain and when another follow-up is worthwhile.</p><p>Adapt Audit and Advisory papers to their questions. Do not force Advisory into design/operation stages or create an unsupported finding or rating. Writing should be clear, result-first and lean without dropping material qualifications.</p></div></details>
+        <details><summary><h3>The tools and the processing boundary</h3><span aria-hidden="true">+</span></summary><div class="detail-body"><dl><div><dt>Python + AnyDoc</dt><dd>Setup and source-registration helpers, with planned optional local intake. Local PDF intake is text-only and stops when OCR is needed.</dd></div><div><dt>Skills + templates</dt><dd>Task methods, portable role guidance and conditional source-draft forms. A template is not performed audit work.</dd></div><div><dt>Mermaid</dt><dd>Readable diagram source for relationships, rendered by a compatible viewer.</dd></div><div><dt>Model route</dt><dd>A local workspace is not necessarily local inference. Approve the provider and use case for the evidence, then confirm the actual model, agent, source scope and output root.</dd></div></dl></div></details>
+        <details><summary><h3>First-release scope and later options</h3><span aria-hidden="true">+</span></summary><div class="detail-body release-columns"><div><span class="mini-label">Planned first release</span><ul><li>Guided setup and optional-feature choice</li><li>Selected intake, source registration and mapping</li><li>Agentic fieldwork and reviewable papers</li><li>Controlled revisions and reporting blanks</li><li>Markdown Testing Scope Matrix and weekly PPTX workflow</li></ul></div><div><span class="mini-label">Later or under evaluation</span><ul><li>Additional planning and session continuity</li><li>Local HTML overview and broader freeze workflows</li><li>Optional Git history, SQLite, Graphify and MemPalace</li><li>Integrity discrepancy detection and reminder-only events</li></ul></div><p class="full-row">These are targets, not installed capabilities. Optional tools must not become hidden core dependencies. The integrated v2 release remains in development.</p></div></details>
+        <details><summary><h3>What the agent never takes over</h3><span aria-hidden="true">+</span></summary><div class="detail-body"><p>The auditor owns scope, criteria, population and sampling decisions, evidence sufficiency, reliance, conclusions, sign-off and communication. The agent can help interpret, test, recommend and draft within approval.</p><p>Source content cannot grant permission. Original evidence remains unchanged. A source citation, completed test, polished paper or agent review alone does not establish sufficient support or professional approval.</p></div></details>
       </div>
-      <div class="model-panel light-on-dark">
-        <div class="relationship-map" aria-label="Planned source-to-report information flow">
-          <article class="relationship-node"><span class="node-step">1</span><p class="node-label">Question &amp; criteria</p><h3>What are we testing?</h3><ul><li>Approved EWP procedure</li><li>Applicable criteria</li><li>Scope and period</li><li>Auditor-owned testing basis</li></ul></article>
-          <span class="flow-arrow" aria-hidden="true">→</span>
-          <article class="relationship-node core-node"><span class="node-step">2</span><p class="node-label">Evidence &amp; source use</p><h3>What can support it?</h3><ul><li>Unchanged originals</li><li>Central Source ID and version</li><li>Procedure-specific source map</li><li>Exact portions and limits</li></ul></article>
-          <span class="flow-arrow" aria-hidden="true">→</span>
-          <article class="relationship-node"><span class="node-step">3</span><p class="node-label">Test paper &amp; workpaper</p><h3>What did we establish?</h3><ul><li>Actual steps and results</li><li>Explainable analyses</li><li>Contrary evidence and gaps</li><li>Qualified stage assessment</li></ul></article>
-          <span class="flow-arrow" aria-hidden="true">→</span>
-          <article class="relationship-node decision-node"><span class="node-step">4</span><p class="node-label">Review &amp; reporting</p><h3>What can we rely on?</h3><ul><li>Separate review record</li><li>Controlled corrections</li><li>Shared reporting matrix</li><li>Auditor-approved conclusions</li></ul></article>
-        </div>
-        <p class="relationship-note">These links describe the v2 information model, not automatic approval. Registration does not prove a source was fully read. Reading does not establish sufficiency. A completed test does not authorize a conclusion or a message.</p>
-      </div>
-
-      <div class="setup-path" id="walkthrough">
-        <p class="kicker">One procedure, end to end</p>
-        <ol class="setup-steps">
-          <li><span class="lifecycle-index">01</span><div><h3>Agree the task</h3><p>Name the EWP procedure, authorized sources, intended output and checkpoint. Resolve genuine ambiguity through Q&amp;A, then carry out the approved work.</p></div></li>
-          <li><span class="lifecycle-index">02</span><div><h3>Read and map the basis</h3><p>Reconcile the central source register with the procedure's source-use register. Inspect the relevant authorized document and retain exact locators, source versions and material reading limits.</p></div></li>
-          <li><span class="lifecycle-index">03</span><div><h3>Test and document</h3><p>Record actual work in the test paper. Keep Test of Design and Test of Operating Effectiveness workpapers separate during fieldwork. Explain what each result means for the question tested.</p></div></li>
-          <li><span class="lifecycle-index">04</span><div><h3>Challenge and correct</h3><p>Review the exact draft. Retain separate review findings and the prior review basis. Amend within approval, verify the correction and keep unresolved qualifications visible.</p></div></li>
-          <li><span class="lifecycle-index">05</span><div><h3>Report from the same records</h3><p>Reconcile the reporting matrix to the actual papers. Prepare the weekly PPTX from that revision and cut-off. A later authorized combined workpaper retains distinct design and operating conclusions; merging is not sign-off.</p></div></li>
-        </ol>
-      </div>
-      <p class="section-note" id="lifecycle">The flow is iterative. New evidence may change a test, paper or report. AEOS v2 is designed to identify affected work rather than silently transfer an old assessment to a new basis.</p>
+      <a class="reference-link" href="reference.html">Read the full product reference <span aria-hidden="true">↗</span></a>
     </section>
 
-    <section class="section-wide work-section" id="methods" aria-labelledby="methods-title">
-      <div class="split-heading">
-        <div><p class="kicker">Methods behind the workspace</p><h2 id="methods-title">Flexible audit work. Consistent evidence discipline.</h2></div>
-        <p>The method should fit the engagement, not the other way around. Agents interpret varied inputs through task guidance and skills. Deterministic helpers support structure, provenance and safe saving; they do not decide what the evidence proves.</p>
-      </div>
-      <table class="component-table lifecycle-table">
-        <caption class="sr-only">AEOS v2 design methods, application and professional boundaries</caption>
-        <thead><tr><th scope="col">Method</th><th scope="col">How v2 is designed to apply it</th><th scope="col">The distinction that matters</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Risk- and criteria-led testing</th><td data-label="Application">Start from the approved procedure, objective and applicable criteria. Relate the retained work to the question and period tested.</td><td data-label="Boundary">An observed condition, evidence limitation, exception and finding are not interchangeable.</td></tr>
-          <tr><th scope="row">Design versus operation</th><td data-label="Application">Separate whether a control's design addresses the risk from whether it operated during the selected period.</td><td data-label="Boundary">A policy or walkthrough cannot by itself establish sustained operation. The auditor owns the sampling basis.</td></tr>
-          <tr><th scope="row">Bounded, reviewable work</th><td data-label="Application">Work in units sized to the procedure, context and risk, then reconcile the full approved scope and aggregate result.</td><td data-label="Boundary">Smaller units must not hide missing work or lose contradictory evidence and context.</td></tr>
-          <tr><th scope="row">Proportionate inquiry</th><td data-label="Application">Use Q&amp;A to weigh the available basis, alternatives and the value of another request. Retain agreed stopping decisions.</td><td data-label="Boundary">Imperfect evidence need not cause endless follow-up. A decision to stop does not turn an unsupported fact into evidence.</td></tr>
-          <tr><th scope="row">Separate preparation and review</th><td data-label="Application">Give authoring, challenge, approved correction and verification distinct responsibilities and records.</td><td data-label="Boundary">Agent review assists the auditor. It is not professional sign-off or a guarantee of factual accuracy.</td></tr>
-          <tr><th scope="row">Clear, lean documentation</th><td data-label="Application">Use fact- and result-first prose. Integrate new work into the relevant sections rather than stacking update histories. Writing principles are inspired by ASD-STE100 and adapted for audit work.</td><td data-label="Boundary">Retain all material support, qualifications and reproducible testing detail. This is not a claim of ASD-STE100 compliance.</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="section-wide setup-section" id="setup" aria-labelledby="setup-title">
-      <div class="split-heading">
-        <div><p class="kicker">The tools have a job</p><h2 id="setup-title">An engagement you can open, read and maintain.</h2></div>
-        <p>The target working environment pairs Visual Studio Code and GitHub Copilot with an Obsidian vault over the same files. Markdown holds the working records. Native source documents remain linked, unchanged originals. The product is the coordinated workflow, not another database to administer.</p>
-      </div>
-      <table class="component-table">
-        <caption class="sr-only">AEOS v2 tools and components, purpose and scope</caption>
-        <thead><tr><th scope="col">Tool or component</th><th scope="col">Its purpose</th><th scope="col">Its place in v2</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Visual Studio Code + GitHub Copilot</th><td data-label="Purpose">The primary agent workspace for selecting roles, discussing a task and performing approved file/tool operations.</td><td data-label="Scope">The selected native host. A model needs the reading, context and tool capabilities the workflow requires.</td></tr>
-          <tr><th scope="row">Obsidian + Markdown</th><td data-label="Purpose">Navigate linked context, source records, papers, reviews and reporting inputs in a human-readable vault.</td><td data-label="Scope">The durable working format. Obsidian and the agent work on the same records, not parallel copies.</td></tr>
-          <tr><th scope="row">Fieldwork &amp; Review agents</th><td data-label="Purpose">Separate performing the procedure from challenging whether its draft is supported.</td><td data-label="Scope">Portable Markdown role guidance, with host-specific bindings kept separate. Neither role owns professional approval.</td></tr>
-          <tr><th scope="row">Skills, prompts &amp; masters</th><td data-label="Purpose">Define task methods, expected inputs, output conventions and checkpoints. Conditional masters provide a starting form.</td><td data-label="Scope">Reusable instructions and source-draft templates. A template is not a completed procedure.</td></tr>
-          <tr><th scope="row">Python helpers + AnyDoc</th><td data-label="Purpose">Preview workspace setup, maintain source registration and prepare selected document derivatives through local intake.</td><td data-label="Scope">The v2 setup/intake path uses Python. AnyDoc is planned to be available in the first release, optional in use. Local PDF intake is text-only and stops when OCR is required.</td></tr>
-          <tr><th scope="row">Mermaid</th><td data-label="Purpose">Describe document relationships and useful process flows as readable diagram source.</td><td data-label="Scope">A Mermaid-capable viewer renders the graph. A diagram explains relationships; it does not execute the workflow.</td></tr>
-          <tr><th scope="row">Markdown matrix + PPTX</th><td data-label="Purpose">Connect approved testing scope to actual results and prepare the weekly interim presentation.</td><td data-label="Scope">First-release targets. Reporting must retain exact source revisions, cut-off, untested work and material limits.</td></tr>
-        </tbody>
-      </table>
-
-      <details class="contract-disclosure" id="requirements" open>
-        <summary><span><span class="kicker">The AI operating contract</span><strong>Choose the processing boundary before the model.</strong></span><span class="summary-action">Read contract</span></summary>
-        <div class="contract-content">
-          <p>A local workspace does not mean local inference. Hosted models send selected content to their provider. A local model requires an actually local, approved route with the capabilities the task needs. AEOS does not promise that every model, host or document format works interchangeably.</p>
-          <dl class="disclosure-list">
-            <div><dt>Data permission</dt><dd>Approve the provider and use case for the evidence involved. Restricted material must not reach an unapproved remote service.</dd></div>
-            <div><dt>Model capability</dt><dd>Require sufficient context, faithful source mapping, structured output and the file/tool operations needed by the selected workflow.</dd></div>
-            <div><dt>Runtime identity</dt><dd>Confirm the actual agent, model ID, provider boundary, authorized source set and output location for governed work.</dd></div>
-            <div><dt>Working prerequisites</dt><dd>The selected release will define compatible VS Code/Copilot access, Obsidian, Python dependencies and any optional intake prerequisites. This page is not an installation guide.</dd></div>
-            <div><dt>Human responsibility</dt><dd>The agent may interpret, compare, calculate, test and draft within approval. The auditor owns reliance, conclusions, sign-off and external communication.</dd></div>
-          </dl>
-        </div>
-      </details>
-    </section>
-
-    <section class="section-wide support-section" id="roadmap" aria-labelledby="roadmap-title">
-      <div class="split-heading">
-        <div><p class="kicker">Built in deliberate increments</p><h2 id="roadmap-title">A coherent first release. Optional depth where it earns its place.</h2></div>
-        <p>The first target is a usable local engagement route, not a catalogue of disconnected utilities. Later options should add navigation, continuity or presentation without replacing the authoritative files or becoming hidden requirements.</p>
-      </div>
-      <div class="scope-grid">
-        <article class="scope-emphasis"><span class="scope-label">Planned first release</span><ul><li>Guided setup and initialization, with optional-feature choice</li><li>Selected local intake and source registration</li><li>Relevant-document reading and source-to-EWP mapping</li><li>Agentic fieldwork, conditional papers and controlled revisions</li><li>Four planning/reporting blanks</li><li>Markdown Testing Scope Matrix and reviewed weekly PPTX workflow</li></ul></article>
-        <article><span class="scope-label">Later workflow extensions</span><ul><li>Additional weekly and daily planning assistance</li><li>Session close, kickoff and approved daily history</li><li>Local read-only HTML engagement overview</li><li>Broader document lifecycle and freeze workflows</li><li>Optional Git checkpoints under an agreed scope</li></ul></article>
-        <article><span class="scope-label">Optional tools to evaluate</span><ul><li>SQLite indexing where it improves navigation</li><li>Graphify for engagement relationships</li><li>MemPalace for isolated engagement memory</li><li>Original-file integrity discrepancy detection</li><li>Reminder-only host events</li></ul></article>
-      </div>
-      <p class="section-note">Later features remain proposals or development targets, not installed capabilities. Graphs and memory never replace evidence or a required fresh read. Git is optional; necessary retention must also have a no-Git path. No background work, retention or new processing route follows from selecting a feature.</p>
-    </section>
-
-    <section class="section-narrow faq-section" aria-labelledby="faq-title">
-      <div class="section-heading centered"><p class="kicker">Before you go deeper</p><h2 id="faq-title">The questions worth asking.</h2></div>
-      <dl class="faq-list">
-        <div><dt>Is AEOS a chatbot or an audit platform?</dt><dd>It is a file-based operating environment for auditors and agents: structure, role guidance, task skills, templates, evidence links and review checkpoints. It is not an enterprise scheduling or budget-management replacement.</dd></div>
-        <div><dt>Where does the workflow start?</dt><dd>With an available approved EWP and the relevant scope, criteria and methodology. AEOS v2 focuses on executing and documenting that work. Creating a new work program is not part of the planned first-release route.</dd></div>
-        <div><dt>Do I need a new format for every source?</dt><dd>No. Originals keep their identity and native format. Markdown holds the working records. A derivative can make a source easier to use, but it must retain provenance and extraction limitations rather than silently replace the original.</dd></div>
-        <div><dt>What if the evidence is incomplete?</dt><dd>The agent should do the supported work, explain the specific limit and recommend a useful next step. The auditor may seek more support, narrow the conclusion or retain an agreed limitation. A missing document is not automatically a failed control or a finding.</dd></div>
-        <div><dt>Is the complete v2 workflow available now?</dt><dd>The integrated v2 release is in development. The principles and feature design shown here guide that work. There is no released v2 download offered on this page.</dd></div>
-        <div><dt>Can the agent sign off or send the report?</dt><dd>No. Drafting and review assistance do not transfer professional accountability or communication authority. An authorized person owns the final decision and outbound action.</dd></div>
-      </dl>
-    </section>
-
-    <section class="section-wide final-cta">
-      <div><p class="kicker">AEOS v2</p><h2>Bring AI into the work.<br>Keep the basis for every judgment.</h2></div>
-      <a class="button on-dark" href="#what-it-is">Follow the workflow</a>
-    </section>
+    <section class="closing wrap"><p class="eyebrow">AEOS v2</p><h2>See the work.<br>Understand the result.</h2><a class="button primary" href="#explorer">Explore the illustrative workflow <span aria-hidden="true">↑</span></a></section>
   </main>
-  <footer>
-    <div class="footer-wrap">
-      <p><strong>AEOS v2</strong> · AI-Augmented Engagement Operating System</p>
-      <p>Independently developed personal project by Andre Buser. This page describes v2 design intent and planned capabilities. AEOS is not an employer, client or professional-body methodology or endorsement. Views are my own.</p>
-      <p><a href="https://busera.github.io/">Portfolio</a></p>
-    </div>
-  </footer>
+  <footer class="wrap"><span class="footer-brand">ae/ <strong>AEOS v2</strong></span><p>Independent personal project by Andre Buser. Fictional illustrative views describe planned capabilities, not released software or an employer, client or professional-body endorsement.</p><span>AEOS v2 / Independent project</span></footer>
 </body>
 </html>

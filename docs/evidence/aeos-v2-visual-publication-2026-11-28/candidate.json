@@ -1,0 +1,31 @@
+{
+  "baseline": "588efd7dcf722c683ac4050a4a7f0fc22d5d5ffb",
+  "tests": {
+    "argv": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests/aeos-v2-publication-visual.test.mjs",
+      "tests/aeos-v2.test.mjs",
+      "tests/aeos-v2-visual.test.mjs",
+      "tests/aeos-publication.test.mjs"
+    ],
+    "tests": 14,
+    "pass": 14,
+    "fail": 0
+  },
+  "preserved_baseline_files": 125,
+  "allowed_modified_baseline_paths": [
+    "aeos/README.md",
+    "aeos/v2/index.html",
+    "tests/aeos-v2.test.mjs"
+  ],
+  "product_sha256": {
+    "aeos/v2/index.html": "79454152817e692a1fa4279ed88d60968e8e6070c4cef30025064100ce94355e",
+    "aeos/v2/reference.html": "4e60f69317c4ca6ea3a8a7fbea2a1870c8779ad8ef6b094728ca661feb32d6bc",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "d03f8ce804febf4e21c05265e49116791a600ac67832bbb10bf96b727667bf7a"
+  },
+  "original_source_backup_sha256": "b8e4ea86035eb257f56982707982bc79308b2537536c8c65885edb40998a61fd",
+  "status": "local static checks passed; browser/deployment pending"
+}

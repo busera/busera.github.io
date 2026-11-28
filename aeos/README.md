@@ -1,6 +1,16 @@
 # AEOS introduction website
 
-## Current local exploration — v2 visual prototype
+## Current publication candidate — visual AEOS v2
+
+Owner instruction: “clean, commit and publish”, continuing the existing unlisted `https://busera.github.io/aeos/v2/` route. The reviewed visual draft and EWP input correction are frozen at checkpoint `b077aea`. Direct PA handles deterministic static promotion and its focused contract updates; Pi/Codex overhead is not justified for this bounded surface. Parked OpenCode routes are not invoked. The requested stop condition is the new visual entry served at that route, working interactions/mobile/motion, preserved full reference and unchanged main/profile surfaces. No installation, upstream setup, model, product-runtime or shared-config change is involved.
+
+The production entry is `aeos/v2/index.html`, with local `styles.css` and `script.js`. The prior text-heavy page is retained as `aeos/v2/reference.html`, except its rejected slogan and approval-qualified EWP input are corrected consistently with the owner's instructions. Its exact original source/served bytes remain in the publication evidence. The visual entry differs from the frozen prototype only in six declared publication-label/reference-URL substitutions; CSS and JS are byte-identical. Local-prototype labels are removed, but development status, fictional-example and non-endorsement qualifications stay visible. The frozen review artifact is not overwritten.
+
+Unlisted remains `noindex, nofollow` on both pages and no new inbound link from the profile/main site. This discourages compliant indexing; it is not authentication, confidentiality or guaranteed undiscoverability, and the repository stays public. `aeos/index.html`, the white companion, shared assets and profile sources stay unchanged. Existing `main` → `dynamic/pages/pages-build-deployment` is the verified delivery route; no Pages setting or credential changes are authorized or needed.
+
+Verification and exact source/deployment fingerprints: [visual publication evidence](../docs/evidence/aeos-v2-visual-publication-2026-11-28/README.md). At candidate creation publication/live checks are pending; completion is recorded here only after readback.
+
+## Historical local exploration — v2 visual prototype
 
 Owner selected a local visual prototype with less visible text and restrained motion, retaining the white/blue identity. Review entry: `previews/aeos-v2-visual/index.html` from repository root. Its [prototype guide](../previews/aeos-v2-visual/README.md) owns composition, source mapping, interaction checks, limits and the owner-review shortlist. It is an uncommitted/unpublished sibling on `draft/aeos-v2-visual`, based on `588efd7`; nothing replaces the published page below.
 
@@ -8,7 +18,7 @@ The prototype adds a labelled fictional evidence/testing/papers/review explorer,
 
 Next action: owner visual review of the hero/explorer, desktop scroll flow and phone density. Commit/publication remain separate decisions. Current published sources/shared styles/scripts/profile are byte-preserved. No dependency, model, runtime, source-authority or configuration change follows from this exploration.
 
-## Published version — unlisted AEOS v2
+## Historical publication — first unlisted AEOS v2
 
 Published at `https://busera.github.io/aeos/v2/`. The requested URL without the trailing slash redirects there and returns HTTP 200. Product source commit: `37b5714da27bed0279a6d7a100d32451700c934c`; successful exact-source Pages run: `46195280043`. The closing documentation commit does not change that verified product candidate.
 

@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: Published main preserves the accepted white edition except for removed comparison chrome
+ok 1 - Published main preserves the accepted white edition except for removed comparison chrome
+  ---
+  duration_ms: 1.470875
+  type: 'test'
+  ...
+# Subtest: Published and all retained versions have valid local resources and fragments
+ok 2 - Published and all retained versions have valid local resources and fragments
+  ---
+  duration_ms: 1.314875
+  type: 'test'
+  ...
+# Subtest: Main and companion have matching image sources and figure captions
+ok 3 - Main and companion have matching image sources and figure captions
+  ---
+  duration_ms: 0.512958
+  type: 'test'
+  ...
+# Subtest: Published visual edition matches the reviewed prototype except declared publication labels and reference URL
+ok 4 - Published visual edition matches the reviewed prototype except declared publication labels and reference URL
+  ---
+  duration_ms: 1.031333
+  type: 'test'
+  ...
+# Subtest: Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+ok 5 - Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+  ---
+  duration_ms: 1.007375
+  type: 'test'
+  ...
+# Subtest: Visual production entry retains explorer, scroll stages, native details and real full reference
+ok 6 - Visual production entry retains explorer, scroll stages, native details and real full reference
+  ---
+  duration_ms: 0.241208
+  type: 'test'
+  ...
+# Subtest: Visual prototype is complete, local and keeps its independent review identity
+ok 7 - Visual prototype is complete, local and keeps its independent review identity
+  ---
+  duration_ms: 0.759917
+  type: 'test'
+  ...
+# Subtest: Every explorer control binds one existing, readable panel
+ok 8 - Every explorer control binds one existing, readable panel
+  ---
+  duration_ms: 0.440042
+  type: 'test'
+  ...
+# Subtest: Motion has reduced-motion and manual-off rules without scroll hijacking or external actions
+ok 9 - Motion has reduced-motion and manual-off rules without scroll hijacking or external actions
+  ---
+  duration_ms: 0.178583
+  type: 'test'
+  ...
+# Subtest: The prototype keeps deeper content and a full-reference path available without scripts
+ok 10 - The prototype keeps deeper content and a full-reference path available without scripts
+  ---
+  duration_ms: 0.168417
+  type: 'test'
+  ...
+# Subtest: V2 full reference preserves the prior draft with only declared publication amendments
+ok 11 - V2 full reference preserves the prior draft with only declared publication amendments
+  ---
+  duration_ms: 1.567292
+  type: 'test'
+  ...
+# Subtest: V2 is unlisted and noindex without changing the existing AEOS or profile entry
+ok 12 - V2 is unlisted and noindex without changing the existing AEOS or profile entry
+  ---
+  duration_ms: 0.963167
+  type: 'test'
+  ...
+# Subtest: V2 retains the white stylesheet chain, unique IDs and valid local references
+ok 13 - V2 retains the white stylesheet chain, unique IDs and valid local references
+  ---
+  duration_ms: 0.668875
+  type: 'test'
+  ...
+# Subtest: V2 retains principles first, planned features and two native disclosures
+ok 14 - V2 retains principles first, planned features and two native disclosures
+  ---
+  duration_ms: 0.186834
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 47.805958
