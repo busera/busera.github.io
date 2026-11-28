@@ -1,5 +1,28 @@
 # AEOS introduction website
 
+## Current local draft — AEOS v2, 2026-11-28
+
+Owner request: start updating the AEOS page for v2, beginning with its principles and planned features, explain flows/methods/tools and retain the existing theme. The implementation is an **unpublished, uncommitted owner-review draft** on `draft/aeos-v2-product-page`. Nothing was pushed, deployed or changed in the AEOS product repository. Earlier publication records below describe the prior website, not this draft.
+
+The main `index.html` and white companion `studio/white.html` now carry the same v2 product content, with their existing path-depth/comparison-chrome differences. They retain the white canvas, typography, blue accents and shared CSS byte-for-byte. The profile, original/dark editions, scripts, images and Draw.io sources remain untouched. The old text-bearing diagrams are retained in those editions rather than presented as v2 diagrams; the active v2 page uses an accessible HTML source-to-report flow and native disclosures instead.
+
+Content sequence: product positioning → five audience-facing principles → six planned capability stages → evidence/paper/report relationships and operator sequence → methods → tools and AI operating contract → first-release/later roadmap → FAQ. The page describes design intent and distinguishes planned first-release scope from later options; it offers no released-v2 download, fabricated benefits, autonomous assurance or employer endorsement. Exact current software installation/version guidance is deliberately out of scope. A draft-only `noindex, nofollow` marker must be reconsidered before any separately approved publication.
+
+- Review entry: [main draft](index.html), [matching white companion](studio/white.html).
+- Recovery: [exact local pre-v2 HTML source](../_backups/aeos-before-v2-2026-11-28/README.md), with source commit and integrity manifest. This is a local-source snapshot, not a new live-site capture.
+- Sources, verification, screenshots and limits: [v2 draft evidence](../docs/evidence/aeos-v2-page-2026-11-28/README.md).
+- Next action: owner review of positioning and feature emphasis, then a separate exact publication decision if desired. No installation, public-source verification, product qualification or deployment was attempted.
+
+### Recommended owner review
+
+1. `index.html` → hero and `#principles`: assess the sharper product positioning and the five pillars. This is where the visitor decides what AEOS is and why it matters.
+2. `index.html` → `#support` and `#what-it-is`: confirm the planned workflow and evidence/TP/WP/report relationships describe the intended product without implying availability.
+3. `index.html` → `#setup` and `#roadmap`: confirm the Python/AnyDoc distinction, approved processing boundary and first-release versus later feature split.
+
+Optional content/visual inspection is the remaining review. No additional owner code review is recommended for unchanged CSS/scripts and this static content-only change. Publication remains a separate gate. Repository-map follow-up remains unchanged: `CLAUDE.md` is the existing guide; no root `AGENTS.md` was introduced.
+
+## Historical publication — pre-v2 introduction
+
 The white-background Studio design is published as the main version at `index.html`, following the owner's explicit publication instruction on 2026-11-16. That AEOS publication did not change the personal profile at the repository root; subsequent profile changes are tracked separately in the [profile delivery record](../docs/profile-white-proposal.md). Verified AEOS deployment evidence is recorded below.
 
 ## Saved versions

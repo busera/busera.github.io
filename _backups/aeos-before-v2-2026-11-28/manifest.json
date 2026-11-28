@@ -1,0 +1,8 @@
+{
+  "source_commit": "04d110ef5d09dae322c16daefb17ee9a54921a25",
+  "scope": "Exact tracked local source before v2 rewrite; not a new live-site capture.",
+  "files": {
+    "aeos/index.html": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+    "aeos/studio/white.html": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5"
+  }
+}

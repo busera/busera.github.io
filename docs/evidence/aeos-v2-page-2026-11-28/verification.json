@@ -1,0 +1,50 @@
+{
+  "baseline_commit": "04d110ef5d09dae322c16daefb17ee9a54921a25",
+  "branch": "draft/aeos-v2-product-page",
+  "product_sha256": {
+    "aeos/README.md": "7545e32e33c3dda381ff5173fee1788e2606eabee1ca80732b36cfcc854b96d5",
+    "aeos/index.html": "a0636604bc5753abc08b012596b88202e4bf24a2a36d0d27c9bf95f1919d3e15",
+    "aeos/studio/white.html": "fd397beb17080940f35ce2c0588d892c4b95aa0bf659229e86ed0bbdb73a6761",
+    "tests/aeos-publication.test.mjs": "a393a2f903e4b6fd50209e2e4d2e60f6c2cdc43f1850f3aa5490ea43cd42a30d",
+    "tests/aeos-white.test.mjs": "f6e84d58db67091667f7fa14def6e25dddd9141dbd6f5b6365f4d51c46f0164b"
+  },
+  "source_revision_observed": "f893e129c100d808e16a453c66a6977949936911",
+  "source_sha256": {
+    "README.md": "10df29610702583b078627cf52f30d1808486ccf966efe616a2dab92f93906f9",
+    "docs/PROJECT_CHARTER.md": "1fc1533c35f3aa6b3bd64a7d78ca3dc7c4cfa3674e08d2867dbe2cf621bf8e1c",
+    "docs/ROADMAP.md": "40a657c0fe3feffcad256a48f7bd3d5617517e9857a261f23607caf0d4015d66",
+    "docs/PROJECT_STATE.md": "761f505e172d6f840798724fc6a1e1fee83d46277b8b8c800dde2605c370955f",
+    "config/aeos-v2-startup/90_system/guides/AEOS User Guide.md": "deea66bcd5d4087b8e1b0a78e7bded59b57d414be5f1ee70a4e7c1019a934aac"
+  },
+  "unchanged_tracked_file_count": 99,
+  "verified_backup_count": 2,
+  "verified_document_link_count": 5,
+  "screenshot_sha256": {
+    "1440-main.png": "b1f821764e567f755623e59ef05453b6c42f7e31d1e42d70f921b7bc324241df",
+    "1440-principles.png": "d713f8d67fcef799eaf06ed1cb0e4c38b0523cf9fded9a2cb0acb9c00717a5ff",
+    "1440-roadmap.png": "68464b9edcc7b632b0e7ffbd89a8bd5436e5fa31752bdcbb13345a5637e1ca1a",
+    "1440-setup.png": "5def599598ec225e4b9e03d1f48d3098ae660ccd555767f9d3658e4bd083bb9b",
+    "1440-what-it-is.png": "93ecca36bdad6b20ceea3bcdac5405e07fd143748774aaa07baba8578107b667",
+    "390-main.png": "352fc4e3389554e5f3a5a530e71377fc7de182c78e0d1470cf628d8c6fac90b8",
+    "390-methods.png": "7ae23f18e3ab9bb37218058eb9544834b681d3faf7d7a8788a29cc05b62a3123",
+    "390-requirements.png": "902796e00727260886dc939cbb9b6fb21f941cccd2d0a8a429f8a05b4e75d672"
+  },
+  "focused_tests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "affected_aeos_tests": {
+    "passed": 35,
+    "failed": 0
+  },
+  "browser_observed_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "browser_observations": "No horizontal overflow/missing fragments/checked controls below 44px; white canvas; one H1; two native disclosures toggled/restored.",
+  "publication": "not attempted",
+  "commit": "not created"
+}

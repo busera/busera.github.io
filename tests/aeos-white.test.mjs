@@ -5,15 +5,15 @@ import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const folder = resolve(root, 'aeos/studio');
-const dark = readFileSync(resolve(folder, 'index.html'), 'utf8');
+const main = readFileSync(resolve(root, 'aeos/index.html'), 'utf8');
 const white = readFileSync(resolve(folder, 'white.html'), 'utf8');
 const css = readFileSync(resolve(folder, 'white.css'), 'utf8');
 const text = html => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
-test('White edition retains all main content and the disclaimer', () => {
+test('White v2 companion retains selected main content and the disclaimer', () => {
   for (const tag of ['main', 'footer']) {
     const part = html => text(html.match(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)</${tag}>`))[1]);
-    assert.equal(part(white), part(dark));
+    assert.equal(part(white), part(main));
   }
 });
 
@@ -27,17 +27,14 @@ test('White edition loads its isolated colour layer last and uses white metadata
   assert.doesNotMatch(white, /localStorage|theme-toggle/);
 });
 
-test('White edition resources, fragments and all five dialogs resolve', () => {
+test('White v2 companion resources, fragments and native disclosures resolve', () => {
   const ids = [...white.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   assert.equal(new Set(ids).size, ids.length);
   for (const [,href] of white.matchAll(/(?:src|href)="([^"]+)"/g)) {
     if (href.startsWith('#')) assert.ok(ids.includes(href.slice(1)), href);
     else if (!/^https?:/.test(href)) assert.ok(existsSync(resolve(folder, href.split('#')[0])), href);
   }
-  const dialogs = [...white.matchAll(/data-dialog="([^"]+)"/g)].map(m=>m[1]);
-  assert.equal(dialogs.length, 5);
-  for (const id of dialogs) assert.ok(ids.includes(id));
-  const images = [...white.matchAll(/<img[^>]+src="([^"]+)"/g)].map(m=>m[1]);
-  assert.equal(images.length, 10);
-  assert.ok(images.every(src=>!src.includes('-dark.png')));
+  assert.equal([...white.matchAll(/<details\b/g)].length, 2);
+  assert.equal([...white.matchAll(/<summary\b/g)].length, 2);
+  assert.doesNotMatch(white, /data-dialog=|<script\b|<img\b/);
 });
