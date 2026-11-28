@@ -1,0 +1,25 @@
+{
+  "no_js": {
+    "enhanced": false,
+    "visiblePanels": 4,
+    "motionHidden": true,
+    "controlsDisplay": "none",
+    "reference": "reference.html"
+  },
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true,
+    "label": "Reduced motion",
+    "scroll": "auto",
+    "animations": 0
+  },
+  "reference_click": {
+    "url": "https://busera.github.io/aeos/v2/reference.html",
+    "h1": "Put AI to work across youraudit engagement.",
+    "robots": "noindex, nofollow",
+    "width": 320,
+    "scroll": 320,
+    "ewp": true,
+    "rejected": false
+  }
+}

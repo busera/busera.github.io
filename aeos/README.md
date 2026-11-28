@@ -1,6 +1,6 @@
 # AEOS introduction website
 
-## Current publication candidate — visual AEOS v2
+## Current publication — visual AEOS v2
 
 Owner instruction: “clean, commit and publish”, continuing the existing unlisted `https://busera.github.io/aeos/v2/` route. The reviewed visual draft and EWP input correction are frozen at checkpoint `b077aea`. Direct PA handles deterministic static promotion and its focused contract updates; Pi/Codex overhead is not justified for this bounded surface. Parked OpenCode routes are not invoked. The requested stop condition is the new visual entry served at that route, working interactions/mobile/motion, preserved full reference and unchanged main/profile surfaces. No installation, upstream setup, model, product-runtime or shared-config change is involved.
 
@@ -8,7 +8,9 @@ The production entry is `aeos/v2/index.html`, with local `styles.css` and `scrip
 
 Unlisted remains `noindex, nofollow` on both pages and no new inbound link from the profile/main site. This discourages compliant indexing; it is not authentication, confidentiality or guaranteed undiscoverability, and the repository stays public. `aeos/index.html`, the white companion, shared assets and profile sources stay unchanged. Existing `main` → `dynamic/pages/pages-build-deployment` is the verified delivery route; no Pages setting or credential changes are authorized or needed.
 
-Verification and exact source/deployment fingerprints: [visual publication evidence](../docs/evidence/aeos-v2-visual-publication-2026-11-28/README.md). At candidate creation publication/live checks are pending; completion is recorded here only after readback.
+Published at `https://busera.github.io/aeos/v2/` from product source `43adb24cf89cf15dc14cd24eaf05abe8645081c6`, successful exact-source Pages run `46197553973`. The requested no-slash route redirects to the canonical URL and returns HTTP 200. All new HTML/CSS/JS and the retained reference resources match source bytes; profile/main/white live hashes remain unchanged. Fourteen focused contracts and syntax pass. Live checks cover five widths, all four explorer states, keyboard selection, nine native disclosures, four navigation anchors and scroll stages, manual/system reduced motion, no-JS readability and the real full-reference link. Desktop and phone screenshots, including the longer EWP wording and retained reference, were visually inspected without observed clipping/overlap. One initially hidden browser tab paused animation-frame updates in the scroll probe; bringing it to front and waiting for actual frames fixed the probe without a product change.
+
+Verification, source/deployment fingerprints and exact before-image: [visual publication evidence](../docs/evidence/aeos-v2-visual-publication-2026-11-28/README.md). The publication slice is complete; the closing commit changes documentation/evidence only, not the tested product. No further implementation or release gate is implied. The retained historical sections below describe their original draft/publication moments, not current status. No broader product-readiness or physical-device acceptance is claimed.
 
 ## Historical local exploration — v2 visual prototype
 

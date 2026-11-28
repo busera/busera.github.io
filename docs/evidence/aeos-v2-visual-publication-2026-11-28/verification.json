@@ -1,0 +1,61 @@
+{
+  "product_source": "43adb24cf89cf15dc14cd24eaf05abe8645081c6",
+  "product_deployment": {
+    "id": 46197553973,
+    "head_sha": "43adb24cf89cf15dc14cd24eaf05abe8645081c6",
+    "path": "dynamic/pages/pages-build-deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/busera/busera.github.io/actions/runs/46197553973",
+    "created_at": "2026-11-28T22:37:03Z",
+    "updated_at": "2026-11-28T22:37:49Z"
+  },
+  "acceptance": "published visual v2; exact-source and live browser checks passed",
+  "tests": {
+    "argv": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests/aeos-v2-publication-visual.test.mjs",
+      "tests/aeos-v2.test.mjs",
+      "tests/aeos-v2-visual.test.mjs",
+      "tests/aeos-publication.test.mjs"
+    ],
+    "tests": 14,
+    "pass": 14,
+    "fail": 0
+  },
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "unchanged_live_surfaces": [
+    "/",
+    "/aeos/",
+    "/aeos/studio/white.html"
+  ],
+  "frozen_preview_unchanged": true,
+  "cleanup": "publication labels removed; no permanent deletion or unrelated file edits",
+  "evidence_sha256": {
+    "README.md": "34968290b26bbe85b925c9347329b5c6ef5f8670bf2284d27a5d4ed68d730ba7",
+    "before-v2.html": "b8e4ea86035eb257f56982707982bc79308b2537536c8c65885edb40998a61fd",
+    "before.json": "0b18a4614adb3612d2cbfc48a7e98850a342bc39143ff96d802f84a08f140edb",
+    "candidate.json": "3c67bdc819ea05be0cac3e6199cb3d8e5607a5f063e665ed6431f09c187045a1",
+    "deployment.json": "bd8a7e087b3f3a7a83d853905d70b38842fdf285ece2274bfef3a6e2f86dd504",
+    "fallbacks.json": "47ffb3876bccc1960ed706b95abdcbe93d2f4349c4d91a998bdd563f6f5ed556",
+    "focused-tests.tap": "1e1ec07312d0990b197f2fa2eed292c55d134695b92668948c5711c576b3495b",
+    "interactions.json": "ad34547f7eb65927ac071726a1f29bb99e47f8d8654d267395deaf91fa26a3bd",
+    "live-1440.png": "967690668732a2822dd971a3de299774fa106812a4154843444afef9ea9544d0",
+    "live-320.png": "b02cbf6593d7e3cedb3380493d1f15f7e3b247ea08272a9d5208173a998c0dd2",
+    "live-390.png": "a67671ae0b24a0f01570ef87ee640d7d34aa38c1e34dd895c93cd7f25f67b90a",
+    "live-desktop-flow.png": "f6e50db885c724c4003de85d1c214a39c05b4d3636ae6b447398c3b542b48007",
+    "live-phone-flow.png": "962d9ea47267ba9784430abf15af6a587d791bec9d7a01ff2dc85a1eb0802607",
+    "live-reference-320.png": "89cab0ff894d9c5ccdab94671a3ecd079a4e2c63afa9a76b3dca610ae5cdf0fc",
+    "live.json": "9e86b37e80d1a2ac563654c0767cc4674e28cf8e5b6c9ccac619e0f1a255721a",
+    "widths.json": "b542f98cd13dc4be0ae68b6b731bd89b03cbaf0dc6966c97ab906dfa6b6f42c8"
+  },
+  "closure": "records-only commit; verify its run and unchanged product hashes afterward, without self-referencing HEAD"
+}

@@ -1,0 +1,94 @@
+{
+  "explorer": [
+    {
+      "pressed": [
+        "evidence"
+      ],
+      "visible": [
+        "panel-evidence"
+      ]
+    },
+    {
+      "pressed": [
+        "testing"
+      ],
+      "visible": [
+        "panel-testing"
+      ]
+    },
+    {
+      "pressed": [
+        "papers"
+      ],
+      "visible": [
+        "panel-papers"
+      ]
+    },
+    {
+      "pressed": [
+        "review"
+      ],
+      "visible": [
+        "panel-review"
+      ]
+    }
+  ],
+  "native_keyboard": "ArrowRight selects and focuses Testing",
+  "details": [
+    "Auditor-led assistance",
+    "Evidence-grounded work",
+    "Explainable results",
+    "A connected engagement workflow",
+    "Practical, maintainable records",
+    "Methods and professional judgment",
+    "The tools and the processing boundary",
+    "First-release scope and later options",
+    "What the agent never takes over"
+  ],
+  "nav": [
+    {
+      "expected": "#principles",
+      "actual": "#principles"
+    },
+    {
+      "expected": "#workflow",
+      "actual": "#workflow"
+    },
+    {
+      "expected": "#workspace",
+      "actual": "#workspace"
+    },
+    {
+      "expected": "#details",
+      "actual": "#details"
+    }
+  ],
+  "manual_motion_off": true,
+  "scroll": [
+    {
+      "step": 0,
+      "active": "0",
+      "caption": "The available Engagement Work Program provides the starting context. It does not establish the answer.",
+      "visibility": "visible"
+    },
+    {
+      "step": 1,
+      "active": "1",
+      "caption": "A registered source has an identity. Its relevance and actual reading still need to be established.",
+      "visibility": "visible"
+    },
+    {
+      "step": 2,
+      "active": "2",
+      "caption": "A test result records actual work. Its meaning and material limitations stay beside it.",
+      "visibility": "visible"
+    },
+    {
+      "step": 3,
+      "active": "3",
+      "caption": "A reviewed paper informs a decision. The auditor retains reliance, conclusions and communication.",
+      "visibility": "visible"
+    }
+  ],
+  "probe_correction": "Initial scroll probe read active 0 at step 1 while document.visibilityState was hidden; requestAnimationFrame was paused. Bringing the test tab to front and awaiting two frames yielded active 1 at unchanged y=1885/step-top=400.328125. Product unchanged; corrected visible-frame checks pass."
+}
