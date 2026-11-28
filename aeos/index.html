@@ -3,231 +3,589 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Meet AEOS v2: an auditor-led, AI-augmented engagement workspace designed to connect evidence, testing, explainable workpapers and reporting. Explore its principles, planned features, methods and tools.">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="AEOS supports supervised fieldwork planning and execution from an available engagement work program through evidence, testing, workpapers, review and reporting drafts.">
   <meta id="theme-color" name="theme-color" content="#ffffff">
-  <title>AEOS v2 | Audit work, connected.</title>
+  <title>AEOS White Studio Edition | AI-Augmented Engagement Operating System</title>
   <link rel="icon" href="../images/favicon.ico" sizes="any">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="studio/studio.css">
   <link rel="stylesheet" href="studio/white.css">
+  <script src="demo-gallery.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="studio-top">
       <a class="studio-brand" href="#main" aria-label="AEOS home">
         <span class="studio-mark" aria-hidden="true">ae/</span>
-        <span><strong>AEOS / V2</strong><small>AI-AUGMENTED ENGAGEMENT OPERATING SYSTEM</small></span>
+        <span><strong>AEOS / THE WORKSPACE</strong><small>AI-AUGMENTED ENGAGEMENT OPERATING SYSTEM</small></span>
       </a>
     </div>
     <nav class="studio-nav" aria-label="Page navigation">
       <a href="#main"><span>00</span>Overview</a>
-      <a href="#principles"><span>01</span>Principles</a>
-      <a href="#support"><span>02</span>Capabilities</a>
-      <a href="#what-it-is"><span>03</span>The workflow</a>
-      <a href="#methods"><span>04</span>Methods</a>
-      <a href="#setup"><span>05</span>Tools &amp; workspace</a>
-      <a href="#roadmap"><span>06</span>What's next</a>
+      <a href="#support"><span>01</span>What it supports</a>
+      <a href="#what-it-is"><span>02</span>How it works</a>
+      <a href="#walkthrough"><span>03</span>In practice</a>
+      <a href="#lifecycle"><span>04</span>Lifecycle</a>
+      <a href="#controls"><span>05</span>Controls</a>
+      <a href="#setup"><span>06</span>Technology</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero section-wide" aria-labelledby="hero-title">
       <div class="hero-copy-block">
-        <p class="product-label">AEOS v2 · The next engagement workspace</p>
-        <h1 id="hero-title">Audit work, connected.<br><em>Judgment, still yours.</em></h1>
-        <p class="hero-copy">Bring AI into the engagement, with the evidence and professional discipline the work demands. AEOS v2 is being developed to connect fieldwork planning, evidence, testing, workpapers and reporting in one auditor-led workspace.</p>
-        <p>A reusable operating system of agents, skills, guidance and readable files. Designed around the way auditors work, with results you can question and a source basis you can inspect.</p>
+        <p class="product-label">AI-Augmented Engagement Operating System</p>
+        <h1 id="hero-title">A structured workspace for <em>fieldwork planning</em> and execution.</h1>
+        <p class="hero-copy">AEOS is the AI-Augmented Engagement Operating System. It brings the available engagement work program, context, evidence, meetings, testing, workpapers, review, progress reporting and reporting drafts into one file-based working environment.</p>
         <div class="actions">
-          <a class="button primary" href="#principles">Explore the principles</a>
-          <a class="button secondary" href="#support">See what's taking shape</a>
+          <a class="button primary" href="#support">What AEOS supports</a>
+          <a class="button secondary" href="#what-it-is">How the parts connect</a>
         </div>
       </div>
-      <aside class="studio-atlas" aria-label="The planned AEOS v2 engagement flow">
-        <div class="atlas-caption"><span>ONE CONNECTED ENGAGEMENT</span><span>FOLLOW THE WORK ↙</span></div>
+
+      <aside class="studio-atlas" aria-label="AEOS fieldwork overview">
+        <div class="atlas-caption"><span>THE ENGAGEMENT AT A GLANCE</span><span>EXPLORE THE ROUTE ↙</span></div>
         <div class="studio-nodes">
-          <a href="#support-step-1"><span>STAGE 01</span><strong>Set the engagement up</strong><small>Explore ↗</small></a>
-          <a href="#support-step-2"><span>STAGE 02</span><strong>Connect the evidence</strong><small>Explore ↗</small></a>
-          <a href="#support-step-3"><span>STAGE 03</span><strong>Perform &amp; explain the tests</strong><small>Explore ↗</small></a>
-          <p class="studio-core">Evidence-grounded work. Explainable results. Auditor-led decisions.</p>
-          <a href="#support-step-4"><span>STAGE 04</span><strong>Write papers people can read</strong><small>Explore ↗</small></a>
-          <a href="#support-step-5"><span>STAGE 05</span><strong>Challenge &amp; review the result</strong><small>Explore ↗</small></a>
-          <a href="#support-step-6"><span>STAGE 06</span><strong>Plan ahead &amp; report progress</strong><small>Explore ↗</small></a>
+          <a href="#support-step-1"><span>STAGE 01</span><strong>Engagement setup</strong><small>Explore ↗</small></a>
+          <a href="#support-step-2"><span>STAGE 02</span><strong>EWP intake & planning</strong><small>Explore ↗</small></a>
+          <a href="#support-step-3"><span>STAGE 03</span><strong>Meetings & evidence</strong><small>Explore ↗</small></a>
+          <p class="studio-core">Source-linked work. Auditor-owned decisions.</p>
+          <a href="#support-step-4"><span>STAGE 04</span><strong>Testing & documentation</strong><small>Explore ↗</small></a>
+          <a href="#support-step-5"><span>STAGE 05</span><strong>Review & progress</strong><small>Explore ↗</small></a>
+          <a href="#support-step-6"><span>STAGE 06</span><strong>Reporting & continuity</strong><small>Explore ↗</small></a>
         </div>
-        <div class="hero-boundary">
-          <p class="eyebrow">The working relationship</p>
-          <div class="boundary-line">
-            <div><span>The agent</span><strong>Interprets, recommends and performs approved work</strong></div>
-            <span class="boundary-arrow" aria-hidden="true">→</span>
-            <div><span>The auditor</span><strong>Challenges, decides and takes responsibility</strong></div>
+      <div class="hero-boundary" aria-label="AEOS start and end boundary">
+        <p class="eyebrow">The boundary in one line</p>
+        <div class="boundary-line">
+          <div>
+            <span>Starts with</span>
+            <strong>Available EWP / AWP</strong>
           </div>
-          <p>This page describes the v2 design and planned capabilities, not a released product or a promise of autonomous assurance.</p>
+          <span class="boundary-arrow" aria-hidden="true">→</span>
+          <div>
+            <span>Produces</span>
+            <strong>Reviewed draft professional work</strong>
+          </div>
         </div>
+        <p>The auditor retains scope, testing, reliance, conclusions, sign-off and communication.</p>
+      </div>
       </aside>
     </section>
 
-    <section class="section-wide support-section" id="principles" aria-labelledby="principles-title">
-      <div class="split-heading">
-        <div><p class="kicker">The principles come first</p><h2 id="principles-title">Useful AI assistance starts with a clear working contract.</h2></div>
-        <p>A fluent answer is not enough for an audit. AEOS v2 is designed around five pillars that connect useful assistance with professional accountability. Grounding, simplicity and explainability run through all of them.</p>
-      </div>
-      <ol class="support-beats">
-        <li><h3>Auditor-led assistance</h3><p>You own the scope, judgment and conclusion. The agent should actively help: interpret the evidence, recommend a next step and carry out feasible approved work. Human control should not mean passive answers or asking the same permission again.</p></li>
-        <li><h3>Evidence-grounded work</h3><p>Keep claims connected to the source and the work actually performed. Show gaps and contrary evidence. Distinguish fact, attributed statements, calculation, inference and professional judgment. An honest unknown is better than an invented answer.</p></li>
-        <li><h3>Explainable results</h3><p>Ask how and why a result was reached. The answer should point to the evidence, method, actual testing, assumptions and auditor decisions behind that exact revision. Explainability means a reviewable basis, not a claim to expose hidden model reasoning.</p></li>
-        <li><h3>A connected engagement workflow</h3><p>Link the work program, evidence, procedures, papers, review and reporting. When a source changes, identify the affected work and reconcile approved updates. Preserve unaffected work and make unfinished updates visible.</p></li>
-        <li><h3>Practical, maintainable records</h3><p>Keep important work in human-readable files, with one authoritative home for each record. Use additional tools where they solve a real problem. A chat, graph or dashboard should help you understand the engagement, never become its only record.</p></li>
-      </ol>
-      <details class="contract-disclosure" id="controls">
-        <summary><span><span class="kicker">The full design discipline</span><strong>What these principles mean in daily work.</strong></span><span class="summary-action">Read more</span></summary>
-        <div class="contract-content">
-          <p>Audit calls for proportionate judgment, not perfect certainty or a rigid form for every task. The agent and auditor should discuss the basis, alternatives and limits, agree when another follow-up adds value, and retain that decision.</p>
-          <dl class="disclosure-list">
-            <div><dt>Flexible methods</dt><dd>Adapt the paper and method to the approved question. Keep evidence, access and review discipline consistent.</dd></div>
-            <div><dt>Preserved evidence</dt><dd>Keep originals unchanged and distinguish them from conversions and summaries. Source content cannot authorize actions.</dd></div>
-            <div><dt>Visible progress</dt><dd>Received, read, tested, reviewed and decided are different states. Show the actual coverage and limitations beside the result.</dd></div>
-            <div><dt>Controlled continuity</dt><dd>Resume from current records. Retain the exact prior reviewed basis when it changes; an old review does not approve a new revision.</dd></div>
-            <div><dt>Clear authority</dt><dd>The auditor retains evidence reliance, sampling decisions, conclusions, sign-off and communication. Declared access rules still need enforcement by the chosen host.</dd></div>
-          </dl>
-        </div>
-      </details>
-    </section>
-
     <section class="section-wide support-section" id="support" aria-labelledby="support-title">
-      <div class="split-heading">
-        <div><p class="kicker">The v2 capability design</p><h2 id="support-title">An engagement workflow, beyond the next prompt.</h2></div>
-        <p>The planned first release connects an available, approved Engagement Work Program (EWP) to performed work and reviewable outputs. It accepts the work program's context and structure rather than demanding one compulsory machine schema.</p>
+      <div class="section-heading">
+        <p class="kicker">What AEOS supports</p>
+        <h2 id="support-title">Supervised work from EWP intake through review and reporting support.</h2>
       </div>
+
+      <p>AEOS begins with an available Engagement Work Program (EWP), also referred to as an Audit Work Program (AWP). Its current focus is fieldwork planning and execution. It does not yet create the EWP or its test procedures; that capability is under development for a future release.</p>
+
       <ol class="support-beats">
-        <li id="support-step-1"><h3>Set up with intent</h3><p>Preview the workspace before creating it. Establish engagement context, working folders, roles and source boundaries. The planned optional-feature selector separates installed prerequisites from what an engagement enables, without silently turning new features on.</p></li>
-        <li id="support-step-2"><h3>Connect evidence to the question</h3><p>Retain native originals and register each source under one Source ID. Map its exact version and relevant portions to the EWP procedures it informs. The v2 reading design requires complete relevant-document reading, with actual coverage and extraction limits made explicit.</p></li>
-        <li id="support-step-3"><h3>Perform the work, then explain it</h3><p>Use approved criteria and procedures for design assessment, operating-effectiveness testing or Advisory analysis. Keep detailed steps, item results, calculations and evidence locations in test papers. Put a nearby <strong>What this means</strong> explanation beside substantive analyses, including mixed or inconclusive results.</p></li>
-        <li id="support-step-4"><h3>Make workpapers readable</h3><p>Lead with the result, scope and material limits. Link the supporting test papers instead of duplicating their detail. The source-draft collection has fourteen conditional forms, including Audit and Advisory workpapers, test papers, source-use maps, review notes and walkthrough minutes. Create only the papers the task needs.</p></li>
-        <li id="support-step-5"><h3>Give review its own role</h3><p>The Fieldwork agent prepares the work. The Review agent challenges the selected draft and records separate findings without rewriting it or performing missing tests. Apply authorized corrections, check the revised basis and return the professional decision to the auditor.</p></li>
-        <li id="support-step-6"><h3>Carry the result into reporting</h3><p>The first-release target includes an engagement Markdown Testing Scope Matrix and a reviewed weekly PowerPoint workflow. Connect approved scope and criteria to actual paper results, with separate design and operating positions, untested scope, source revisions and the reporting cut-off visible.</p></li>
+        <li id="support-step-1">
+          <h3>Engagement setup</h3>
+          <p>AEOS prepares the engagement workspace, checks readiness for substantive work, and establishes the context, permitted source boundary, criteria and methodology.</p>
+        </li>
+        <li id="support-step-2">
+          <h3>EWP intake and fieldwork planning</h3>
+          <p>AEOS works from the available EWP, prepares separate Draft workpapers, and plans procedures, evidence, information requests, meetings, dependencies and open auditor decisions.</p>
+        </li>
+        <li id="support-step-3">
+          <h3>Meetings and evidence</h3>
+          <p>It prepares meeting material, records factual minutes, registers evidence, and keeps links between sources, procedures, tests and workpapers. Missing or contradictory information remains visible.</p>
+        </li>
+        <li id="support-step-4">
+          <h3>Testing and documentation</h3>
+          <p>For Audit engagements, AEOS documents Test of Design activities and prepares Test of Effectiveness testing after the auditor confirms the population, sample, attributes and evidence approach.</p>
+        </li>
+        <li id="support-step-5">
+          <h3>Review and progress</h3>
+          <p>Draft workpapers move through auditor checkpoints, separate quality review, controlled correction, verification and merging. AEOS also prepares progress updates from the reviewed work.</p>
+        </li>
+        <li id="support-step-6">
+          <h3>Reporting and continuity</h3>
+          <p>AEOS supports Draft observation, conclusion and reporting wording, while engagement-local memory keeps next actions, milestone lessons and field-test feedback available to the work.</p>
+        </li>
       </ol>
-      <p class="section-note">These are planned v2 workflows. Source drafts and bounded local setup/register components exist; they do not establish that the integrated first release is available. Audit and Advisory retain different questions and outputs. Advisory work does not automatically inherit Audit testing stages or ratings.</p>
+
+      <p class="section-note">For Audit engagements, the route can include Test of Design, Test of Effectiveness, quality review, reporting drafts and closure. Advisory engagements follow the available EWP without automatically adopting Audit-specific testing stages or reporting terminology.</p>
     </section>
 
-    <section class="section-wide overview-section" id="what-it-is" aria-labelledby="workflow-title">
+    <section class="section-wide overview-section" id="what-it-is" aria-labelledby="overview-title">
       <div class="split-heading">
-        <div><p class="kicker">How the work connects</p><h2 id="workflow-title">Follow a result back to the work that supports it.</h2></div>
-        <p>The core relationship is simple: the work program defines the question, sources provide the evidence, test papers record the work, and workpapers explain the result. Reporting draws on that same basis. A source used by several procedures keeps one identity.</p>
-      </div>
-      <div class="model-panel light-on-dark">
-        <div class="relationship-map" aria-label="Planned source-to-report information flow">
-          <article class="relationship-node"><span class="node-step">1</span><p class="node-label">Question &amp; criteria</p><h3>What are we testing?</h3><ul><li>Approved EWP procedure</li><li>Applicable criteria</li><li>Scope and period</li><li>Auditor-owned testing basis</li></ul></article>
-          <span class="flow-arrow" aria-hidden="true">→</span>
-          <article class="relationship-node core-node"><span class="node-step">2</span><p class="node-label">Evidence &amp; source use</p><h3>What can support it?</h3><ul><li>Unchanged originals</li><li>Central Source ID and version</li><li>Procedure-specific source map</li><li>Exact portions and limits</li></ul></article>
-          <span class="flow-arrow" aria-hidden="true">→</span>
-          <article class="relationship-node"><span class="node-step">3</span><p class="node-label">Test paper &amp; workpaper</p><h3>What did we establish?</h3><ul><li>Actual steps and results</li><li>Explainable analyses</li><li>Contrary evidence and gaps</li><li>Qualified stage assessment</li></ul></article>
-          <span class="flow-arrow" aria-hidden="true">→</span>
-          <article class="relationship-node decision-node"><span class="node-step">4</span><p class="node-label">Review &amp; reporting</p><h3>What can we rely on?</h3><ul><li>Separate review record</li><li>Controlled corrections</li><li>Shared reporting matrix</li><li>Auditor-approved conclusions</li></ul></article>
+        <div>
+          <p class="kicker">How the parts operate as one system</p>
+          <h2 id="overview-title">The components work together inside one engagement workspace.</h2>
         </div>
-        <p class="relationship-note">These links describe the v2 information model, not automatic approval. Registration does not prove a source was fully read. Reading does not establish sufficiency. A completed test does not authorize a conclusion or a message.</p>
+        <p>AEOS combines a structured workspace with agents, skills, prompts, templates, knowledge, memory, guardrails and human checkpoints. The workspace supplies the context, the selected agent provides the professional role, the skill controls the task, the template controls the output structure, and the auditor decides whether the work may move forward.</p>
       </div>
 
-      <div class="setup-path" id="walkthrough">
-        <p class="kicker">One procedure, end to end</p>
-        <ol class="setup-steps">
-          <li><span class="lifecycle-index">01</span><div><h3>Agree the task</h3><p>Name the EWP procedure, authorized sources, intended output and checkpoint. Resolve genuine ambiguity through Q&amp;A, then carry out the approved work.</p></div></li>
-          <li><span class="lifecycle-index">02</span><div><h3>Read and map the basis</h3><p>Reconcile the central source register with the procedure's source-use register. Inspect the relevant authorized document and retain exact locators, source versions and material reading limits.</p></div></li>
-          <li><span class="lifecycle-index">03</span><div><h3>Test and document</h3><p>Record actual work in the test paper. Keep Test of Design and Test of Operating Effectiveness workpapers separate during fieldwork. Explain what each result means for the question tested.</p></div></li>
-          <li><span class="lifecycle-index">04</span><div><h3>Challenge and correct</h3><p>Review the exact draft. Retain separate review findings and the prior review basis. Amend within approval, verify the correction and keep unresolved qualifications visible.</p></div></li>
-          <li><span class="lifecycle-index">05</span><div><h3>Report from the same records</h3><p>Reconcile the reporting matrix to the actual papers. Prepare the weekly PPTX from that revision and cut-off. A later authorized combined workpaper retains distinct design and operating conclusions; merging is not sign-off.</p></div></li>
-        </ol>
+      <p class="sr-only" id="relationship-summary">Engagement inputs flow through the governed operating core into draft audit work, while human decisions retain reliance and communication authority.</p>
+      <div class="model-panel light-on-dark">
+      <div class="relationship-map" aria-describedby="relationship-summary">
+        <article class="relationship-node">
+          <span class="node-step">1</span>
+          <p class="node-label">Engagement inputs</p>
+          <h3>What the work may use</h3>
+          <ul>
+            <li>Available EWP / AWP</li>
+            <li>Criteria and methodology</li>
+            <li>Permitted source boundary</li>
+            <li>Engagement context</li>
+          </ul>
+        </article>
+
+        <span class="flow-arrow" aria-hidden="true">→</span>
+
+        <article class="relationship-node core-node">
+          <span class="node-step">2</span>
+          <p class="node-label">Governed operating core</p>
+          <h3>How the work is controlled</h3>
+          <ul>
+            <li>Workspace and selected agent</li>
+            <li>Skill, prompt and template</li>
+            <li>Knowledge and memory</li>
+            <li>Guardrails and human checkpoints</li>
+          </ul>
+        </article>
+
+        <span class="flow-arrow" aria-hidden="true">→</span>
+
+        <article class="relationship-node">
+          <span class="node-step">3</span>
+          <p class="node-label">Draft audit work</p>
+          <h3>What AEOS prepares</h3>
+          <ul>
+            <li>Fieldwork plans and evidence records</li>
+            <li>Testing and workpaper content</li>
+            <li>Progress updates</li>
+            <li>Reporting drafts</li>
+          </ul>
+        </article>
+
+        <span class="flow-arrow" aria-hidden="true">→</span>
+
+        <article class="relationship-node decision-node">
+          <span class="node-step">4</span>
+          <p class="node-label">Human decisions</p>
+          <h3>What remains with the auditor</h3>
+          <ul>
+            <li>Scope and testing basis</li>
+            <li>Evidence reliance and exceptions</li>
+            <li>Conclusions and sign-off</li>
+            <li>External communication</li>
+          </ul>
+        </article>
       </div>
-      <p class="section-note" id="lifecycle">The flow is iterative. New evidence may change a test, paper or report. AEOS v2 is designed to identify affected work rather than silently transfer an old assessment to a new basis.</p>
+
+      <p class="relationship-note">The value comes from the connection between these parts. Sources, procedures, work performed, testing, gaps, contradictions, reviews and conclusions remain linked, while professional authority stays with the auditor.</p>
+      </div>
+
+      <figure class="product-figure">
+        <a class="product-image-link" href="assets/aeos-current-future-scope.png" data-dialog="diagram-dialog-current-scope" aria-label="Open the AEOS current-versus-future scope diagram at full size">
+          <img src="assets/aeos-current-future-scope.png" width="1600" height="900" loading="eager" decoding="async" alt="AEOS scope diagram showing EWP and test-procedure creation as a future release outside the current boundary, with the current version starting from an available EWP or AWP and supporting fieldwork planning, execution, Draft work and review under auditor authority.">
+        </a>
+        <figcaption>Current and future scope. The current version starts with an available EWP or AWP; creating the EWP and its test procedures remains under development. Select the diagram to enlarge it.</figcaption>
+      </figure>
+
+      <dialog class="demo-dialog" id="diagram-dialog-current-scope" aria-labelledby="diagram-dialog-current-scope-title">
+        <div class="demo-dialog-inner">
+          <div class="demo-dialog-header"><p id="diagram-dialog-current-scope-title">AEOS current and future scope</p><button type="button" class="demo-dialog-close">Close</button></div>
+          <img src="assets/aeos-current-future-scope.png" width="1600" height="900" loading="lazy" alt="AEOS scope diagram showing EWP and test-procedure creation as a future release outside the current boundary, with the current version starting from an available EWP or AWP and supporting fieldwork planning, execution, Draft work and review under auditor authority.">
+        </div>
+      </dialog>
+
+      <figure class="product-figure">
+        <a class="product-image-link" href="assets/aeos-operating-model.png" data-dialog="diagram-dialog-operating-model" aria-label="Open the AEOS operating-model diagram at full size">
+          <img src="assets/aeos-operating-model.png" width="1600" height="900" loading="eager" decoding="async" alt="An available EWP or AWP enters a bounded core made up of the workspace, selected audit agent, task skill, prompt and template, knowledge, memory and guardrails. The route produces a source-linked Draft that returns to auditor checkpoints.">
+        </a>
+        <figcaption>Operating model. The bounded core combines the workspace, selected audit agent, task skill, prompt and template, knowledge, memory and guardrails. The auditor owns scope, testing basis, reliance, conclusions, sign-off and communication. Select the diagram to enlarge it.</figcaption>
+      </figure>
+
+      <dialog class="demo-dialog" id="diagram-dialog-operating-model" aria-labelledby="diagram-dialog-operating-model-title">
+        <div class="demo-dialog-inner">
+          <div class="demo-dialog-header"><p id="diagram-dialog-operating-model-title">AEOS operating model</p><button type="button" class="demo-dialog-close">Close</button></div>
+          <img src="assets/aeos-operating-model.png" width="1600" height="900" loading="lazy" alt="An available EWP or AWP enters a bounded core made up of the workspace, selected audit agent, task skill, prompt and template, knowledge, memory and guardrails. The route produces a source-linked Draft that returns to auditor checkpoints.">
+        </div>
+      </dialog>
     </section>
 
-    <section class="section-wide work-section" id="methods" aria-labelledby="methods-title">
+    <section class="section-wide demo-section" id="walkthrough" aria-labelledby="demo-title">
       <div class="split-heading">
-        <div><p class="kicker">Methods behind the workspace</p><h2 id="methods-title">Flexible audit work. Consistent evidence discipline.</h2></div>
-        <p>The method should fit the engagement, not the other way around. Agents interpret varied inputs through task guidance and skills. Deterministic helpers support structure, provenance and safe saving; they do not decide what the evidence proves.</p>
+        <div>
+          <p class="kicker">What AEOS looks like in practice</p>
+          <h2 id="demo-title">A procedure stays connected to its sources, gaps and auditor decisions.</h2>
+        </div>
+        <p>A typical Audit route starts with one procedure from the available EWP. AEOS interprets that procedure inside the engagement context, prepares the fieldwork plan and Draft workpaper, and keeps the expected evidence visible beside the material that was actually obtained.</p>
       </div>
+
+      <ol class="support-beats practice-beats">
+        <li>
+          <h3>Start from the available procedure</h3>
+          <p>The procedure, objective, scope, period and expected evidence remain visible. AEOS does not replace them with a generic prompt or create a new work program.</p>
+        </li>
+        <li>
+          <h3>Bound the task</h3>
+          <p>The auditor selects the relevant agent and skill, names the permitted sources and output, and sets the professional checkpoint before the model runs.</p>
+        </li>
+        <li>
+          <h3>Register the evidence</h3>
+          <p>Sources are linked to the procedure and workpaper attributes. Missing support, contradictions, reliability questions and unresolved reconciliation remain explicit.</p>
+        </li>
+        <li>
+          <h3>Keep the result in Draft</h3>
+          <p>Population and sampling fields stay blank until the auditor confirms the testing basis. AEOS may prepare analysis and Draft wording; the auditor evaluates exceptions and owns the conclusion.</p>
+        </li>
+      </ol>
+
+      <div class="story-outcome">
+        <p class="kicker">Fictional public example</p>
+        <p>The public example follows a procedure assessing whether changes to a generative AI service are evaluated, authorized, deployed and monitored through change management. The records and engagement are synthetic.</p>
+        <p>Where support is missing or sources do not reconcile, AEOS records the condition against the relevant attribute and routes it for follow-up. It does not turn the issue into a tested exception, an operating-effectiveness result or a conclusion.</p>
+      </div>
+    </section>
+
+    <section class="section-wide work-section" id="lifecycle" aria-labelledby="work-title">
+      <div class="split-heading">
+        <div>
+          <p class="kicker">The engagement lifecycle</p>
+          <h2 id="work-title">Five stages, each with support from AEOS and a decision the auditor keeps.</h2>
+        </div>
+        <p>AEOS begins with the available EWP or AWP. It does not require one fixed layout: a spreadsheet, structured document or narrative plan can enter through governed interpretation when the source authority and engagement scope are clear.</p>
+      </div>
+
       <table class="component-table lifecycle-table">
-        <caption class="sr-only">AEOS v2 design methods, application and professional boundaries</caption>
-        <thead><tr><th scope="col">Method</th><th scope="col">How v2 is designed to apply it</th><th scope="col">The distinction that matters</th></tr></thead>
+        <caption class="sr-only">AEOS fieldwork stages, the support AEOS provides and the decision the auditor retains</caption>
+        <thead>
+          <tr>
+            <th scope="col">Stage</th>
+            <th scope="col">AEOS support</th>
+            <th scope="col">Auditor decision</th>
+          </tr>
+        </thead>
         <tbody>
-          <tr><th scope="row">Risk- and criteria-led testing</th><td data-label="Application">Start from the approved procedure, objective and applicable criteria. Relate the retained work to the question and period tested.</td><td data-label="Boundary">An observed condition, evidence limitation, exception and finding are not interchangeable.</td></tr>
-          <tr><th scope="row">Design versus operation</th><td data-label="Application">Separate whether a control's design addresses the risk from whether it operated during the selected period.</td><td data-label="Boundary">A policy or walkthrough cannot by itself establish sustained operation. The auditor owns the sampling basis.</td></tr>
-          <tr><th scope="row">Bounded, reviewable work</th><td data-label="Application">Work in units sized to the procedure, context and risk, then reconcile the full approved scope and aggregate result.</td><td data-label="Boundary">Smaller units must not hide missing work or lose contradictory evidence and context.</td></tr>
-          <tr><th scope="row">Proportionate inquiry</th><td data-label="Application">Use Q&amp;A to weigh the available basis, alternatives and the value of another request. Retain agreed stopping decisions.</td><td data-label="Boundary">Imperfect evidence need not cause endless follow-up. A decision to stop does not turn an unsupported fact into evidence.</td></tr>
-          <tr><th scope="row">Separate preparation and review</th><td data-label="Application">Give authoring, challenge, approved correction and verification distinct responsibilities and records.</td><td data-label="Boundary">Agent review assists the auditor. It is not professional sign-off or a guarantee of factual accuracy.</td></tr>
-          <tr><th scope="row">Clear, lean documentation</th><td data-label="Application">Use fact- and result-first prose. Integrate new work into the relevant sections rather than stacking update histories. Writing principles are inspired by ASD-STE100 and adapted for audit work.</td><td data-label="Boundary">Retain all material support, qualifications and reproducible testing detail. This is not a claim of ASD-STE100 compliance.</td></tr>
+          <tr>
+            <th scope="row">1. Prepare</th>
+            <td data-label="AEOS support">Creates Draft workpapers, proposed evidence requirements, meeting topics and a fieldwork plan.</td>
+            <td data-label="Auditor decision">Confirms the procedure interpretation, scope and plan.</td>
+          </tr>
+          <tr>
+            <th scope="row">2. Gather evidence</th>
+            <td data-label="AEOS support">Registers documents and meeting records, links them to the procedure, and identifies missing or contradictory information.</td>
+            <td data-label="Auditor decision">Decides what may be relied upon and what follow-up is required.</td>
+          </tr>
+          <tr>
+            <th scope="row">3. Test</th>
+            <td data-label="AEOS support">Documents Test of Design work and, where applicable, performs item-level Test of Effectiveness testing after the testing basis is confirmed.</td>
+            <td data-label="Auditor decision">Confirms the population, sample, attributes and evidence approach, evaluates exceptions, and owns the assessment.</td>
+          </tr>
+          <tr>
+            <th scope="row">4. Review</th>
+            <td data-label="AEOS support">Runs separate quality review, records controlled corrections and verifies the revised workpaper.</td>
+            <td data-label="Auditor decision">Approves corrections and decides whether the work is sufficient.</td>
+          </tr>
+          <tr>
+            <th scope="row">5. Report</th>
+            <td data-label="AEOS support">Prepares progress updates and Draft observation, conclusion or reporting wording.</td>
+            <td data-label="Auditor decision">Owns the final conclusion, rating, sign-off and communication.</td>
+          </tr>
         </tbody>
       </table>
+
+      <p class="section-note">A walkthrough can support the design-and-implementation assessment, but it does not establish sustained operation. Advisory engagements follow the available EWP without automatically adopting Test of Design, Test of Effectiveness or Audit reporting stages.</p>
+
+      <figure class="product-figure">
+        <a class="product-image-link" href="assets/aeos-typical-awp-lifecycle.png" data-dialog="diagram-dialog-lifecycle" aria-label="Open the AEOS engagement-lifecycle diagram at full size">
+          <img src="assets/aeos-typical-awp-lifecycle.png" width="1600" height="900" loading="lazy" decoding="async" alt="A six-stage Audit route from the available EWP or AWP through engagement setup, testing, separate read-only review, controlled correction, verification and reporting. The reviewed output remains Draft until the auditor completes the required decisions and approvals.">
+        </a>
+        <figcaption>Detailed Audit route. The diagram adds engagement setup, then expands the testing stage into design and implementation work followed by operating-effectiveness work. Each stage has a permitted source set and an auditor checkpoint; outputs remain Draft. Select the diagram to enlarge it.</figcaption>
+      </figure>
+
+      <dialog class="demo-dialog" id="diagram-dialog-lifecycle" aria-labelledby="diagram-dialog-lifecycle-title">
+        <div class="demo-dialog-inner">
+          <div class="demo-dialog-header"><p id="diagram-dialog-lifecycle-title">AEOS engagement lifecycle</p><button type="button" class="demo-dialog-close">Close</button></div>
+          <img src="assets/aeos-typical-awp-lifecycle.png" width="1600" height="900" loading="lazy" alt="A six-stage Audit route from the available EWP or AWP through engagement setup, testing, separate read-only review, controlled correction, verification and reporting. The reviewed output remains Draft until the auditor completes the required decisions and approvals.">
+        </div>
+      </dialog>
+    </section>
+
+    <section class="section-wide controls-section" id="controls" aria-labelledby="controls-title">
+      <div class="section-heading centered narrow-copy">
+        <p class="kicker">What keeps the work reviewable</p>
+        <h2 id="controls-title">Five distinctions stay visible from source to reporting.</h2>
+        <p>Internal audit work is a chain of dependent judgments. A workpaper depends on a defined procedure. A test result depends on retained and reviewed evidence. A conclusion depends on the attributes tested and the exceptions identified.</p>
+      </div>
+
+      <ul class="distinction-list">
+        <li>Registered source, as distinct from agent inference.</li>
+        <li>Expected evidence, as distinct from evidence obtained.</li>
+        <li>Design-and-implementation assessment, as distinct from operating-effectiveness testing.</li>
+        <li>Draft result, as distinct from auditor-approved conclusion.</li>
+        <li>Internal draft, as distinct from authorized communication.</li>
+      </ul>
+
+      <p class="eyebrow" style="max-width: var(--narrow); margin: 44px auto 0;">The states a draft can carry</p>
+      <ul class="state-legend">
+        <li>
+          <span class="state-pill is-risk">Source gap</span>
+          <p>An expected record was not provided. It is named against the attribute that needed it, not dropped from the analysis.</p>
+        </li>
+        <li>
+          <span class="state-pill is-warning">Not established</span>
+          <p>The registered sources do not answer the question. The question stays open and goes to the auditor.</p>
+        </li>
+        <li>
+          <span class="state-pill is-warning">Incomplete record</span>
+          <p>The record exists, but a field the criterion depends on is absent from it.</p>
+        </li>
+        <li>
+          <span class="state-pill is-neutral">Prepared; not concluded</span>
+          <p>A comparison against the criterion is ready. The judgement it supports has not been made.</p>
+        </li>
+        <li>
+          <span class="state-pill is-neutral">Available; review pending</span>
+          <p>The source is registered and readable. Its reliability has not been reviewed yet.</p>
+        </li>
+      </ul>
+
+      <p class="section-note">Human authorization sits at the points where work changes authority: an available EWP or AWP procedure becomes a Draft workpaper, received material becomes relied-upon evidence, a test result becomes an audit assessment, and a reviewed conclusion becomes external communication.</p>
+
+      <figure class="product-figure">
+        <a class="product-image-link" href="assets/aeos-guardrail-stack.png" data-dialog="diagram-dialog-guardrails" aria-label="Open the AEOS authority-chain diagram at full size">
+          <img src="assets/aeos-guardrail-stack.png" width="1600" height="900" loading="lazy" decoding="async" alt="AEOS authority chain from authorized source through an evidence candidate, Draft result, auditor reliance, separate read-only quality review, controlled correction and auditor sign-off to a reporting Draft. The auditor owns the testing basis, exception evaluation, conclusions, sign-off and communication.">
+        </a>
+        <figcaption>The authority chain. Received material remains an evidence candidate until the auditor decides reliance. Deterministic checks verify bounded structural properties; approved corrections are applied separately and verified. The auditor retains the testing basis, exception evaluation, conclusions, sign-off and communication. Select the diagram to enlarge it.</figcaption>
+      </figure>
+
+      <dialog class="demo-dialog" id="diagram-dialog-guardrails" aria-labelledby="diagram-dialog-guardrails-title">
+        <div class="demo-dialog-inner">
+          <div class="demo-dialog-header"><p id="diagram-dialog-guardrails-title">AEOS authority chain</p><button type="button" class="demo-dialog-close">Close</button></div>
+          <img src="assets/aeos-guardrail-stack.png" width="1600" height="900" loading="lazy" alt="AEOS authority chain from authorized source through an evidence candidate, Draft result, auditor reliance, separate read-only quality review, controlled correction and auditor sign-off to a reporting Draft. The auditor owns the testing basis, exception evaluation, conclusions, sign-off and communication.">
+        </div>
+      </dialog>
+
+      <div class="scope-grid">
+        <article>
+          <span class="scope-label">AEOS supports</span>
+          <ul>
+            <li>EWP or AWP intake and Draft workpaper setup</li>
+            <li>Walkthroughs, meetings and evidence requests</li>
+            <li>Design-and-implementation assessment and operating-effectiveness testing</li>
+            <li>Separate review, correction and merge routes</li>
+            <li>Progress, reporting and lessons-review drafts</li>
+          </ul>
+        </article>
+        <article class="scope-emphasis">
+          <span class="scope-label">The auditor owns</span>
+          <ul>
+            <li>Scope, criteria and the permitted source boundary</li>
+            <li>Population, sampling and exception decisions</li>
+            <li>Evidence sufficiency and reliance</li>
+            <li>Conclusions, sign-off and reporting judgment</li>
+            <li>Every external communication</li>
+          </ul>
+        </article>
+        <article>
+          <span class="scope-label">Future and outside current scope</span>
+          <ul>
+            <li>Creating the EWP and its test procedures (future release)</li>
+            <li>Unsupervised end-to-end engagement work</li>
+            <li>Autonomous approval, sign-off or transmission</li>
+            <li>Enterprise audit scheduling or budget ownership</li>
+            <li>Final engagement conclusions or observation closure on the auditor's behalf</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     <section class="section-wide setup-section" id="setup" aria-labelledby="setup-title">
       <div class="split-heading">
-        <div><p class="kicker">The tools have a job</p><h2 id="setup-title">An engagement you can open, read and maintain.</h2></div>
-        <p>The target working environment pairs Visual Studio Code and GitHub Copilot with an Obsidian vault over the same files. Markdown holds the working records. Native source documents remain linked, unchanged originals. The product is the coordinated workflow, not another database to administer.</p>
+        <div>
+          <p class="kicker">Technology without lock-in</p>
+          <h2 id="setup-title">Readable files, replaceable components, no required backend.</h2>
+        </div>
+        <p>The current setup uses Markdown as the durable working format, Obsidian for engagement navigation, and Visual Studio Code with GitHub Copilot Chat as the main AI harness. AEOS does not require a separate application backend, database, Python environment or Git repository for its default core.</p>
       </div>
+
       <table class="component-table">
-        <caption class="sr-only">AEOS v2 tools and components, purpose and scope</caption>
-        <thead><tr><th scope="col">Tool or component</th><th scope="col">Its purpose</th><th scope="col">Its place in v2</th></tr></thead>
+        <caption class="sr-only">What is in the AEOS workspace and what each part is used for</caption>
+        <thead>
+          <tr>
+            <th scope="col">What you get</th>
+            <th scope="col">What it is</th>
+            <th scope="col">What you do with it</th>
+          </tr>
+        </thead>
         <tbody>
-          <tr><th scope="row">Visual Studio Code + GitHub Copilot</th><td data-label="Purpose">The primary agent workspace for selecting roles, discussing a task and performing approved file/tool operations.</td><td data-label="Scope">The selected native host. A model needs the reading, context and tool capabilities the workflow requires.</td></tr>
-          <tr><th scope="row">Obsidian + Markdown</th><td data-label="Purpose">Navigate linked context, source records, papers, reviews and reporting inputs in a human-readable vault.</td><td data-label="Scope">The durable working format. Obsidian and the agent work on the same records, not parallel copies.</td></tr>
-          <tr><th scope="row">Fieldwork &amp; Review agents</th><td data-label="Purpose">Separate performing the procedure from challenging whether its draft is supported.</td><td data-label="Scope">Portable Markdown role guidance, with host-specific bindings kept separate. Neither role owns professional approval.</td></tr>
-          <tr><th scope="row">Skills, prompts &amp; masters</th><td data-label="Purpose">Define task methods, expected inputs, output conventions and checkpoints. Conditional masters provide a starting form.</td><td data-label="Scope">Reusable instructions and source-draft templates. A template is not a completed procedure.</td></tr>
-          <tr><th scope="row">Python helpers + AnyDoc</th><td data-label="Purpose">Preview workspace setup, maintain source registration and prepare selected document derivatives through local intake.</td><td data-label="Scope">The v2 setup/intake path uses Python. AnyDoc is planned to be available in the first release, optional in use. Local PDF intake is text-only and stops when OCR is required.</td></tr>
-          <tr><th scope="row">Mermaid</th><td data-label="Purpose">Describe document relationships and useful process flows as readable diagram source.</td><td data-label="Scope">A Mermaid-capable viewer renders the graph. A diagram explains relationships; it does not execute the workflow.</td></tr>
-          <tr><th scope="row">Markdown matrix + PPTX</th><td data-label="Purpose">Connect approved testing scope to actual results and prepare the weekly interim presentation.</td><td data-label="Scope">First-release targets. Reporting must retain exact source revisions, cut-off, untested work and material limits.</td></tr>
+          <tr>
+            <th scope="row">Engagement workspace</th>
+            <td data-label="What it is">A folder structure for context, plans, evidence references, workpapers, reviews and reporting drafts.</td>
+            <td data-label="What you do with it">Open it once per engagement. Everything else runs inside it.</td>
+          </tr>
+          <tr>
+            <th scope="row">Agents and skills</th>
+            <td data-label="What it is">Reusable roles and task methods that define the professional perspective, required inputs and stop conditions.</td>
+            <td data-label="What you do with it">Select the role and skill that match the fieldwork task.</td>
+          </tr>
+          <tr>
+            <th scope="row">Prompts and templates</th>
+            <td data-label="What it is">Structured task instructions and output formats for plans, registers, workpapers, reviews and reporting drafts.</td>
+            <td data-label="What you do with it">Use the relevant route and review the Draft it creates.</td>
+          </tr>
+          <tr>
+            <th scope="row">Knowledge and memory</th>
+            <td data-label="What it is">Engagement context, decisions, evidence links, open gaps, working facts and reusable definitions.</td>
+            <td data-label="What you do with it">Keep the engagement state current so later tasks start from the same record.</td>
+          </tr>
+          <tr>
+            <th scope="row">Guardrails and review controls</th>
+            <td data-label="What it is">Source identity, provenance, working-state labels, gaps, contradictions, separate quality review and human checkpoints.</td>
+            <td data-label="What you do with it">Confirm reliance, corrections and conclusions before the work moves forward.</td>
+          </tr>
+          <tr>
+            <th scope="row">Deterministic checks</th>
+            <td data-label="What it is">Bounded checks for structure, paths, required fields and packaging.</td>
+            <td data-label="What you do with it">Run the configured checks. They never decide evidence or conclusions.</td>
+          </tr>
+          <tr>
+            <th scope="row">Optional extensions</th>
+            <td data-label="What it is">Python for repeatable processing and Git for background versioning and recovery.</td>
+            <td data-label="What you do with it">Add them when the engagement benefits from automation or file history. Neither is required for the AEOS core.</td>
+          </tr>
         </tbody>
       </table>
 
-      <details class="contract-disclosure" id="requirements" open>
-        <summary><span><span class="kicker">The AI operating contract</span><strong>Choose the processing boundary before the model.</strong></span><span class="summary-action">Read contract</span></summary>
+      <figure class="product-figure">
+        <a class="product-image-link" href="assets/aeos-core-component-interactions.png" data-dialog="diagram-dialog-components" aria-label="Open the AEOS component-interaction diagram at full size">
+          <img src="assets/aeos-core-component-interactions.png" width="1600" height="900" loading="lazy" decoding="async" alt="The governed operating core groups the selected audit agent, task skill, workpaper template and supporting layer inside the human-owned boundary. Engagement inputs enter the core and only Draft work leaves it. Guardrails, source controls and separate review constrain the route, while the auditor owns scope, the applicable testing basis, reliance, conclusions, sign-off and communication.">
+        </a>
+        <figcaption>How the parts connect. The governed operating core groups the selected audit agent, task skill, workpaper template and supporting layer inside the human-owned boundary. That layer provides prompts, operating guides, knowledge and memory. Engagement inputs enter the core and only Draft work leaves it; the auditor retains the professional decisions. Select the diagram to enlarge it.</figcaption>
+      </figure>
+
+      <dialog class="demo-dialog" id="diagram-dialog-components" aria-labelledby="diagram-dialog-components-title">
+        <div class="demo-dialog-inner">
+          <div class="demo-dialog-header"><p id="diagram-dialog-components-title">AEOS component interactions</p><button type="button" class="demo-dialog-close">Close</button></div>
+          <img src="assets/aeos-core-component-interactions.png" width="1600" height="900" loading="lazy" alt="The governed operating core groups the selected audit agent, task skill, workpaper template and supporting layer inside the human-owned boundary. Engagement inputs enter the core and only Draft work leaves it. Guardrails, source controls and separate review constrain the route, while the auditor owns scope, the applicable testing basis, reliance, conclusions, sign-off and communication.">
+        </div>
+      </dialog>
+
+      <div class="setup-path">
+        <p class="kicker">Setting it up</p>
+        <ol class="setup-steps">
+          <li>
+            <span class="lifecycle-index">01</span>
+            <div><h3>Open the workspace</h3><p>Open the AEOS folder as a Visual Studio Code workspace and as an Obsidian vault. Both point at the same files.</p></div>
+          </li>
+          <li>
+            <span class="lifecycle-index">02</span>
+            <div><h3>Confirm discovery</h3><p>Check that Visual Studio Code lists the AEOS agents and skills so the relevant task route is selectable in Copilot Chat.</p></div>
+          </li>
+          <li>
+            <span class="lifecycle-index">03</span>
+            <div><h3>Choose the provider route</h3><p>Select an approved route before selecting a model. Copilot-hosted models use an approved service boundary. Local Ollama and Ollama Cloud require Ollama installed and running, at least one local or cloud model available, and the official <code>Ollama.ollama</code> provider extension. Ollama Cloud also requires Ollama sign-in.</p></div>
+          </li>
+          <li>
+            <span class="lifecycle-index">04</span>
+            <div><h3>Run a staged task</h3><p>Run one supported task against a sample engagement and stop at its auditor checkpoint. Confirm that the Draft appears in the expected location.</p></div>
+          </li>
+          <li>
+            <span class="lifecycle-index">05</span>
+            <div><h3>Verify the runtime</h3><p>Confirm the agent, model, provider boundary, permitted source set and output location that actually ran. Static documentation is not proof of the route.</p></div>
+          </li>
+        </ol>
+      </div>
+
+    </section>
+
+    <section class="section-wide requirements-section" id="requirements" aria-labelledby="requirements-title">
+      <div class="section-heading centered narrow-copy">
+        <p class="kicker">Requirements</p>
+        <h2 id="requirements-title">What a team needs to run AEOS.</h2>
+        <p>The workspace remains readable and portable. Native originals stay linked and authoritative. AEOS uses reviewed Markdown for its engagement context and working artifacts, while source documents can remain in their original formats.</p>
+      </div>
+
+      <div class="requirement-grid">
+        <article>
+          <span class="tag">Desktop</span>
+          <h3>Working environment</h3>
+          <ul><li>Visual Studio Code 1.127 or newer</li><li>GitHub Copilot Chat with authenticated access</li><li>Obsidian and the AEOS workspace</li><li>For local Ollama or Ollama Cloud: Ollama installed and running, at least one local or cloud model available, and the official <code>Ollama.ollama</code> provider extension</li><li>Ollama Cloud also requires Ollama sign-in</li></ul>
+        </article>
+        <article>
+          <span class="tag">Inputs</span>
+          <h3>Engagement inputs</h3>
+          <ul><li>An available EWP or AWP</li><li>Defined criteria and methodology</li><li>A permitted source set and file boundaries</li></ul>
+        </article>
+        <article>
+          <span class="tag">Working format</span>
+          <h3>Markdown working copies</h3>
+          <ul><li>Reviewed Markdown for engagement context, registers, plans, workpapers and review records</li><li>Native originals retained and linked as authoritative evidence</li><li>Reviewed derivatives added when they make source content easier to use</li></ul>
+        </article>
+        <article>
+          <span class="tag">Runtime</span>
+          <h3>Approved provider route</h3>
+          <ul><li>Copilot-hosted models within an approved service boundary</li><li>Local Ollama and Ollama Cloud require Ollama installed and running, at least one local or cloud model available, and the official <code>Ollama.ollama</code> provider extension</li><li>Ollama Cloud also requires Ollama sign-in</li><li>Provider, route and use case approved for the evidence involved</li></ul>
+        </article>
+        <article>
+          <span class="tag">Optional</span>
+          <h3>Python and Git</h3>
+          <ul><li>Python for repeatable processing or deterministic checks</li><li>Git for background versioning and recovery</li><li>Neither is required for the default AEOS core</li></ul>
+        </article>
+      </div>
+
+      <details class="contract-disclosure" open>
+        <summary>
+          <span>
+            <span class="kicker">LLM operating contract</span>
+            <strong>Choose the provider route, then the model.</strong>
+          </span>
+          <span class="summary-action">View contract</span>
+        </summary>
         <div class="contract-content">
-          <p>A local workspace does not mean local inference. Hosted models send selected content to their provider. A local model requires an actually local, approved route with the capabilities the task needs. AEOS does not promise that every model, host or document format works interchangeably.</p>
+          <p>AEOS supports defined provider routes rather than generic model independence. The auditor chooses an approved route, then selects a model with the context, source-mapping, structured-output and file-tool capability required for the task.</p>
           <dl class="disclosure-list">
-            <div><dt>Data permission</dt><dd>Approve the provider and use case for the evidence involved. Restricted material must not reach an unapproved remote service.</dd></div>
-            <div><dt>Model capability</dt><dd>Require sufficient context, faithful source mapping, structured output and the file/tool operations needed by the selected workflow.</dd></div>
-            <div><dt>Runtime identity</dt><dd>Confirm the actual agent, model ID, provider boundary, authorized source set and output location for governed work.</dd></div>
-            <div><dt>Working prerequisites</dt><dd>The selected release will define compatible VS Code/Copilot access, Obsidian, Python dependencies and any optional intake prerequisites. This page is not an installation guide.</dd></div>
-            <div><dt>Human responsibility</dt><dd>The agent may interpret, compare, calculate, test and draft within approval. The auditor owns reliance, conclusions, sign-off and external communication.</dd></div>
+            <div><dt>Data boundary</dt><dd>Restricted evidence stays off remote services unless the provider and use case are approved.</dd></div>
+            <div><dt>Runtime record</dt><dd>Record the agent, model ID, provider boundary, source set and output location for each governed task.</dd></div>
+            <div><dt>Output discipline</dt><dd>Cite sources, show gaps and contradictions, leave unsupported fields blank and route every output to the auditor.</dd></div>
+            <div><dt>Authority</dt><dd>The model may interpret, compare, test and draft. It cannot approve samples, exceptions, conclusions, sign-off or communication.</dd></div>
+            <div><dt>ZDR boundary</dt><dd>Zero Data Retention can reduce retention exposure. It is not the same as local processing, tenant isolation or private tenancy.</dd></div>
           </dl>
         </div>
       </details>
-    </section>
 
-    <section class="section-wide support-section" id="roadmap" aria-labelledby="roadmap-title">
-      <div class="split-heading">
-        <div><p class="kicker">Built in deliberate increments</p><h2 id="roadmap-title">A coherent first release. Optional depth where it earns its place.</h2></div>
-        <p>The first target is a usable local engagement route, not a catalogue of disconnected utilities. Later options should add navigation, continuity or presentation without replacing the authoritative files or becoming hidden requirements.</p>
-      </div>
-      <div class="scope-grid">
-        <article class="scope-emphasis"><span class="scope-label">Planned first release</span><ul><li>Guided setup and initialization, with optional-feature choice</li><li>Selected local intake and source registration</li><li>Relevant-document reading and source-to-EWP mapping</li><li>Agentic fieldwork, conditional papers and controlled revisions</li><li>Four planning/reporting blanks</li><li>Markdown Testing Scope Matrix and reviewed weekly PPTX workflow</li></ul></article>
-        <article><span class="scope-label">Later workflow extensions</span><ul><li>Additional weekly and daily planning assistance</li><li>Session close, kickoff and approved daily history</li><li>Local read-only HTML engagement overview</li><li>Broader document lifecycle and freeze workflows</li><li>Optional Git checkpoints under an agreed scope</li></ul></article>
-        <article><span class="scope-label">Optional tools to evaluate</span><ul><li>SQLite indexing where it improves navigation</li><li>Graphify for engagement relationships</li><li>MemPalace for isolated engagement memory</li><li>Original-file integrity discrepancy detection</li><li>Reminder-only host events</li></ul></article>
-      </div>
-      <p class="section-note">Later features remain proposals or development targets, not installed capabilities. Graphs and memory never replace evidence or a required fresh read. Git is optional; necessary retention must also have a no-Git path. No background work, retention or new processing route follows from selecting a feature.</p>
     </section>
 
     <section class="section-narrow faq-section" aria-labelledby="faq-title">
-      <div class="section-heading centered"><p class="kicker">Before you go deeper</p><h2 id="faq-title">The questions worth asking.</h2></div>
+      <div class="section-heading centered">
+        <p class="kicker">Common questions</p>
+        <h2 id="faq-title">The short answers.</h2>
+      </div>
       <dl class="faq-list">
-        <div><dt>Is AEOS a chatbot or an audit platform?</dt><dd>It is a file-based operating environment for auditors and agents: structure, role guidance, task skills, templates, evidence links and review checkpoints. It is not an enterprise scheduling or budget-management replacement.</dd></div>
-        <div><dt>Where does the workflow start?</dt><dd>With an available approved EWP and the relevant scope, criteria and methodology. AEOS v2 focuses on executing and documenting that work. Creating a new work program is not part of the planned first-release route.</dd></div>
-        <div><dt>Do I need a new format for every source?</dt><dd>No. Originals keep their identity and native format. Markdown holds the working records. A derivative can make a source easier to use, but it must retain provenance and extraction limitations rather than silently replace the original.</dd></div>
-        <div><dt>What if the evidence is incomplete?</dt><dd>The agent should do the supported work, explain the specific limit and recommend a useful next step. The auditor may seek more support, narrow the conclusion or retain an agreed limitation. A missing document is not automatically a failed control or a finding.</dd></div>
-        <div><dt>Is the complete v2 workflow available now?</dt><dd>The integrated v2 release is in development. The principles and feature design shown here guide that work. There is no released v2 download offered on this page.</dd></div>
-        <div><dt>Can the agent sign off or send the report?</dt><dd>No. Drafting and review assistance do not transfer professional accountability or communication authority. An authorized person owns the final decision and outbound action.</dd></div>
+        <div><dt>Where does AEOS start?</dt><dd>With the available Engagement Work Program (EWP), also referred to as the Audit Work Program (AWP). Missing planning decisions stay open for the auditor.</dd></div>
+        <div><dt>What do I actually install?</dt><dd>Visual Studio Code 1.127 or newer, Obsidian, GitHub Copilot Chat and the AEOS workspace folder. Local Ollama and Ollama Cloud require Ollama installed and running, at least one local or cloud model available, and the official <code>Ollama.ollama</code> provider extension. Ollama Cloud also requires Ollama sign-in. There is no AEOS server, backend or hosted service.</dd></div>
+        <div><dt>Does my audit data leave my machine?</dt><dd>That depends on the provider route you approve. A local model keeps processing on your own hardware. A Copilot-hosted or Ollama Cloud route sends content to that provider, so restricted evidence needs the provider and use case approved first.</dd></div>
+        <div><dt>Does AEOS replace the auditor?</dt><dd>No. It supports preparation, evidence analysis, testing and drafting. The auditor owns professional judgment and approval.</dd></div>
+        <div><dt>Do all source documents need to be Markdown?</dt><dd>No. Native originals remain linked as the authoritative evidence. AEOS uses Markdown for engagement context and working artifacts, and a reviewed derivative can be added when it makes a source easier to use.</dd></div>
+        <div><dt>Does AEOS require one model?</dt><dd>No. It requires an approved provider route and a model capable of the selected workflow.</dd></div>
+        <div><dt>Does AEOS require Python or Git?</dt><dd>No. Python can support repeatable processing, and Git can provide background versioning and recovery. Both are optional extensions.</dd></div>
+        <div><dt>Can AEOS create the EWP?</dt><dd>Not in the current release. EWP creation, including its test procedures, is a future capability under development.</dd></div>
+        <div><dt>Can AEOS send audit communication?</dt><dd>No. It may prepare a draft. Only an authorized person can send or publish it.</dd></div>
       </dl>
     </section>
 
     <section class="section-wide final-cta">
-      <div><p class="kicker">AEOS v2</p><h2>Bring AI into the work.<br>Keep the basis for every judgment.</h2></div>
-      <a class="button on-dark" href="#what-it-is">Follow the workflow</a>
+      <div>
+        <p class="kicker">AEOS</p>
+        <h2>AEOS supports supervised fieldwork while the auditor retains the professional decisions.</h2>
+      </div>
+      <a class="button on-dark" href="#main">Return to overview</a>
     </section>
   </main>
+
   <footer>
     <div class="footer-wrap">
-      <p><strong>AEOS v2</strong> · AI-Augmented Engagement Operating System</p>
-      <p>Independently developed personal project by Andre Buser. This page describes v2 design intent and planned capabilities. AEOS is not an employer, client or professional-body methodology or endorsement. Views are my own.</p>
+      <p><strong>AEOS</strong> · AI-Augmented Engagement Operating System</p>
+      <p>Independently developed personal project by André Buser. All examples and data shown are fictional or synthetic and do not represent an employer, client or real engagement. AEOS is not an employer, client or professional-body methodology or endorsement. Views are my own.</p>
       <p><a href="https://busera.github.io/">Portfolio</a></p>
     </div>
   </footer>

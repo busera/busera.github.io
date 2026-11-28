@@ -1,6 +1,22 @@
 # AEOS introduction website
 
-## Current local draft — AEOS v2, 2026-11-28
+## Current publication wave — unlisted AEOS v2
+
+Owner instruction, 2026-11-28: commit the reviewed draft and publish it under `https://busera.github.io/aeos/v2` as a hidden link. This authorizes scoped local commits, the existing Git push/Pages deployment and exact live readback. It does not authorize changes to the profile, existing AEOS landing page, Pages settings, credentials or product implementation.
+
+The approved draft is preserved in checkpoint `094a40f`. The publication candidate is `aeos/v2/index.html`, with only four relative resource URLs changed for the extra path depth. Existing `aeos/index.html`, `aeos/studio/white.html` and their original tests are restored byte-for-byte from pre-draft baseline `04d110e`; the v2 content is not promoted over those pages. Shared CSS, scripts, assets and profile sources remain unchanged.
+
+The v2 URL is unlisted: no profile/main-page navigation link is added, and `noindex, nofollow` remains. This discourages compliant search-engine indexing; it is not authentication, confidentiality or guaranteed undiscoverability. The repository remains public. Public-source links to the URL are not added as a marketing/navigation change.
+
+Direct PA path-only HTML relocation and focused tests are proportionate; Pi/Codex handoff overhead adds no benefit, and parked OpenCode routes are not used. Candidate checks: four focused v2 contracts and the retained AEOS regression boundary, local path/style rendering and exact approved-copy parity. The existing Git transport works. The `gh` client times out at TCP connection; public API reads use credential-free curl, without changing credentials or routing. The latest observed Pages workflow uses `main` and `dynamic/pages/pages-build-deployment` at the pre-draft baseline.
+
+Publication status: candidate prepared; push/deployment and live verification pending. Detailed evidence belongs in `docs/evidence/aeos-v2-publication-2026-11-28/`. Stop condition: exact-source deployment success, v2 live bytes/styles/noindex/controls verified, existing AEOS/profile unchanged, documentation-only closure and clean synchronized Git.
+
+### Recommended owner review
+
+Open the v2 URL and review the hero/principles, then capabilities and roadmap. No additional owner code review is recommended for path-only changes with exact approved-copy parity. This review is optional; the current instruction already authorizes publication of that copy.
+
+## Historical local draft — AEOS v2, 2026-11-28
 
 Owner request: start updating the AEOS page for v2, beginning with its principles and planned features, explain flows/methods/tools and retain the existing theme. The implementation is an **unpublished, uncommitted owner-review draft** on `draft/aeos-v2-product-page`. Nothing was pushed, deployed or changed in the AEOS product repository. Earlier publication records below describe the prior website, not this draft.
 
