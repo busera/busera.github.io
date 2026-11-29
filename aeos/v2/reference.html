@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reference.css">
   <link rel="stylesheet" href="document-flow.css">
+  <link rel="stylesheet" href="document-trees.css">
   <script src="reference-script.js" defer></script>
   <script src="document-flow.js" defer></script>
 </head>
@@ -130,21 +131,23 @@
             <div class="doc-definition doc-horizontal">
               <details class="doc-record" name="aeos-document" id="doc-ecr" data-flow-node="ecr" data-flow-neighbours="cr ewp">
 <summary><span class="doc-kind">Approved basis</span><strong>Controls &amp; requirements</strong><span class="doc-note">Applicable criteria and authorised obligations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Feeds into</p><ul>
-<li data-edge-from="ecr" data-edge-to="ewp" data-edge-label="informs"><a href="#doc-ewp">Available Engagement Work Program</a><span>informs</span></li>
-<li data-edge-from="ecr" data-edge-to="cr" data-edge-label="informs"><a href="#doc-cr">Criteria Register</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Controls &amp; requirements">
+<div class="doc-tree-current" data-tree-current="ecr"><span class="sr-only">Selected document: </span><strong>Controls &amp; requirements</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="ecr" data-edge-to="ewp" data-edge-label="informs"><a href="#doc-ewp">Available Engagement Work Program</a><span class="sr-only">informs</span></li>
+<li data-edge-from="ecr" data-edge-to="cr" data-edge-label="informs"><a href="#doc-cr">Criteria Register</a><span class="sr-only">informs</span></li>
 </ul>
 </div></details>
               <span class="doc-connector" aria-hidden="true">informs →</span>
               <details class="doc-record" name="aeos-document" id="doc-ewp" data-flow-node="ewp" data-flow-neighbours="ecr wp">
 <summary><span class="doc-kind">EWP</span><strong>Available Engagement Work Program</strong><span class="doc-note">The starting scope for the engagement.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Available Engagement Work Program">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span class="sr-only">informs</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="ewp" data-edge-to="wp" data-edge-label="defines procedure scope"><a href="#doc-wp">Procedure work package</a><span>defines procedure scope</span></li>
+<div class="doc-tree-current" data-tree-current="ewp"><span class="sr-only">Selected document: </span><strong>Available Engagement Work Program</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="ewp" data-edge-to="wp" data-edge-label="defines procedure scope"><a href="#doc-wp">Procedure work package</a><span class="sr-only">defines procedure scope</span></li>
 </ul>
 </div></details>
             </div>
@@ -157,47 +160,51 @@
                 <div class="doc-source-chain">
                   <details class="doc-record" name="aeos-document" id="doc-evidence" data-flow-node="evidence" data-flow-neighbours="ewpSr sr">
 <summary><span class="doc-kind">Engagement</span><strong>Evidence Vault</strong><span class="doc-note">Native originals and their retained evidence basis.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Feeds into</p><ul>
-<li data-edge-from="evidence" data-edge-to="sr" data-edge-label="informs"><a href="#doc-sr">Source Register</a><span>informs</span></li>
-<li data-edge-from="evidence" data-edge-to="ewpSr" data-edge-label="informs"><a href="#doc-ewpSr">Procedure Source Register</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Evidence Vault">
+<div class="doc-tree-current" data-tree-current="evidence"><span class="sr-only">Selected document: </span><strong>Evidence Vault</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="evidence" data-edge-to="sr" data-edge-label="informs"><a href="#doc-sr">Source Register</a><span class="sr-only">informs</span></li>
+<li data-edge-from="evidence" data-edge-to="ewpSr" data-edge-label="informs"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">informs</span></li>
 </ul>
 </div></details>
                   <span class="doc-connector" aria-hidden="true">↓ informs</span>
                   <details class="doc-record" name="aeos-document" id="doc-sr" data-flow-node="sr" data-flow-neighbours="evidence ewpSr">
 <summary><span class="doc-kind">Engagement</span><strong>Source Register</strong><span class="doc-note">One central source identity, version and portion.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Source Register">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span class="sr-only">informs</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="sr" data-edge-to="ewpSr" data-edge-label="feeds"><a href="#doc-ewpSr">Procedure Source Register</a><span>feeds</span></li>
+<div class="doc-tree-current" data-tree-current="sr"><span class="sr-only">Selected document: </span><strong>Source Register</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="sr" data-edge-to="ewpSr" data-edge-label="feeds"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">feeds</span></li>
 </ul>
 </div></details>
                   <span class="doc-connector" aria-hidden="true">↓ feeds</span>
                   <details class="doc-record" name="aeos-document" id="doc-ewpSr" data-flow-node="ewpSr" data-flow-neighbours="evidence sr tod toe">
 <summary><span class="doc-kind">Procedure / EWPx</span><strong>Procedure Source Register</strong><span class="doc-note">Reuses central identities for this procedure’s source use.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span>informs</span></li>
-<li class="doc-input"><a href="#doc-sr">Source Register</a><span>feeds</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Procedure Source Register">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span class="sr-only">informs</span></li>
+<li class="doc-input"><a href="#doc-sr">Source Register</a><span class="sr-only">feeds</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="ewpSr" data-edge-to="tod" data-edge-label="supports"><a href="#doc-tod">TOD workpaper</a><span>supports</span></li>
-<li data-edge-from="ewpSr" data-edge-to="toe" data-edge-label="supports"><a href="#doc-toe">TOE workpaper</a><span>supports</span></li>
+<div class="doc-tree-current" data-tree-current="ewpSr"><span class="sr-only">Selected document: </span><strong>Procedure Source Register</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="ewpSr" data-edge-to="tod" data-edge-label="supports"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">supports</span></li>
+<li data-edge-from="ewpSr" data-edge-to="toe" data-edge-label="supports"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">supports</span></li>
 </ul>
 </div></details>
                 </div>
                 <div class="doc-criteria"><details class="doc-record" name="aeos-document" id="doc-cr" data-flow-node="cr" data-flow-neighbours="ecr matrix tod toe">
 <summary><span class="doc-kind">Optional / EWPx</span><strong>Criteria Register</strong><span class="doc-note">Procedure-specific criteria mapping, where useful.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Criteria Register">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span class="sr-only">informs</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="cr" data-edge-to="tod" data-edge-label="informs"><a href="#doc-tod">TOD workpaper</a><span>informs</span></li>
-<li data-edge-from="cr" data-edge-to="toe" data-edge-label="informs"><a href="#doc-toe">TOE workpaper</a><span>informs</span></li>
-<li data-edge-from="cr" data-edge-to="matrix" data-edge-label="criteria mapping, where used"><a href="#doc-matrix">Testing Scope Matrix</a><span>criteria mapping, where used</span></li>
+<div class="doc-tree-current" data-tree-current="cr"><span class="sr-only">Selected document: </span><strong>Criteria Register</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="cr" data-edge-to="tod" data-edge-label="informs"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">informs</span></li>
+<li data-edge-from="cr" data-edge-to="toe" data-edge-label="informs"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">informs</span></li>
+<li data-edge-from="cr" data-edge-to="matrix" data-edge-label="criteria mapping, where used"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">criteria mapping, where used</span></li>
 </ul>
 </div></details></div>
                 <p class="doc-group-note">The procedure Source Register supports both stage workpapers. The optional Criteria Register maps the applicable approved basis.</p>
@@ -206,14 +213,15 @@
                 <p class="doc-group-label">EWP defines the procedure scope ↓</p>
                 <details class="doc-record" name="aeos-document" id="doc-wp" data-flow-node="wp" data-flow-neighbours="ewp matrix tod toe">
 <summary><span class="doc-kind">Procedure / EWPx</span><strong>Procedure work package</strong><span class="doc-note">Conceptual grouping of the procedure’s records.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-ewp">Available Engagement Work Program</a><span>defines procedure scope</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Procedure work package">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-ewp">Available Engagement Work Program</a><span class="sr-only">defines procedure scope</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="wp" data-edge-to="tod" data-edge-label="separate stage documentation"><a href="#doc-tod">TOD workpaper</a><span>separate stage documentation</span></li>
-<li data-edge-from="wp" data-edge-to="toe" data-edge-label="separate stage documentation"><a href="#doc-toe">TOE workpaper</a><span>separate stage documentation</span></li>
-<li data-edge-from="wp" data-edge-to="matrix" data-edge-label="approved EWP scope and stage WP results"><a href="#doc-matrix">Testing Scope Matrix</a><span>approved scope and stage workpaper results</span></li>
+<div class="doc-tree-current" data-tree-current="wp"><span class="sr-only">Selected document: </span><strong>Procedure work package</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="wp" data-edge-to="tod" data-edge-label="separate stage documentation"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">separate stage documentation</span></li>
+<li data-edge-from="wp" data-edge-to="toe" data-edge-label="separate stage documentation"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">separate stage documentation</span></li>
+<li data-edge-from="wp" data-edge-to="matrix" data-edge-label="approved EWP scope and stage WP results"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">approved scope and stage workpaper results</span></li>
 </ul>
 </div></details>
                 <p class="doc-stage-label">Separate stage documentation</p>
@@ -221,50 +229,54 @@
                   <div class="doc-stage">
                     <details class="doc-record" name="aeos-document" id="doc-tod" data-flow-node="tod" data-flow-neighbours="cr ewpSr tpTod wp">
 <summary><span class="doc-kind">Test of Design</span><strong>TOD workpaper</strong><span class="doc-note">The qualified design assessment.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span>separate stage documentation</span></li>
-<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span>supports</span></li>
-<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOD workpaper">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">separate stage documentation</span></li>
+<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">supports</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span class="sr-only">informs</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="tod" data-edge-to="tpTod" data-edge-label="informs"><a href="#doc-tpTod">TOD test papers</a><span>informs</span></li>
+<div class="doc-tree-current" data-tree-current="tod"><span class="sr-only">Selected document: </span><strong>TOD workpaper</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="tod" data-edge-to="tpTod" data-edge-label="informs"><a href="#doc-tpTod">TOD test papers</a><span class="sr-only">informs</span></li>
 </ul>
 </div></details>
                     <span class="doc-connector" aria-hidden="true">↓ informs</span>
                     <details class="doc-record" name="aeos-document" id="doc-tpTod" data-flow-node="tpTod" data-flow-neighbours="matrix tod">
 <summary><span class="doc-kind">Detailed testing</span><strong>TOD test papers</strong><span class="doc-note">Actual design tests, evidence and limitations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-tod">TOD workpaper</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOD test papers">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">informs</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="tpTod" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span>actual tests, evidence and limitations</span></li>
+<div class="doc-tree-current" data-tree-current="tpTod"><span class="sr-only">Selected document: </span><strong>TOD test papers</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="tpTod" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">actual tests, evidence and limitations</span></li>
 </ul>
 </div></details>
                   </div>
                   <div class="doc-stage">
                     <details class="doc-record" name="aeos-document" id="doc-toe" data-flow-node="toe" data-flow-neighbours="cr ewpSr tpToe wp">
 <summary><span class="doc-kind">Test of Operating Effectiveness</span><strong>TOE workpaper</strong><span class="doc-note">The qualified operating assessment.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span>separate stage documentation</span></li>
-<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span>supports</span></li>
-<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOE workpaper">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">separate stage documentation</span></li>
+<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">supports</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span class="sr-only">informs</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="toe" data-edge-to="tpToe" data-edge-label="informs"><a href="#doc-tpToe">TOE test papers</a><span>informs</span></li>
+<div class="doc-tree-current" data-tree-current="toe"><span class="sr-only">Selected document: </span><strong>TOE workpaper</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="toe" data-edge-to="tpToe" data-edge-label="informs"><a href="#doc-tpToe">TOE test papers</a><span class="sr-only">informs</span></li>
 </ul>
 </div></details>
                     <span class="doc-connector" aria-hidden="true">↓ informs</span>
                     <details class="doc-record" name="aeos-document" id="doc-tpToe" data-flow-node="tpToe" data-flow-neighbours="matrix toe">
 <summary><span class="doc-kind">Detailed testing</span><strong>TOE test papers</strong><span class="doc-note">Actual operating tests, evidence and limitations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-toe">TOE workpaper</a><span>informs</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOE test papers">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">informs</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="tpToe" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span>actual tests, evidence and limitations</span></li>
+<div class="doc-tree-current" data-tree-current="tpToe"><span class="sr-only">Selected document: </span><strong>TOE test papers</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="tpToe" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">actual tests, evidence and limitations</span></li>
 </ul>
 </div></details>
                   </div>
@@ -279,16 +291,17 @@
                 <p class="doc-group-label">Procedure scope + paper results ↓</p>
                 <details class="doc-record" name="aeos-document" id="doc-matrix" data-flow-node="matrix" data-flow-neighbours="cr dashboard tpTod tpToe weekly wp">
 <summary><span class="doc-kind">Engagement / Markdown</span><strong>Testing Scope Matrix</strong><span class="doc-note">Scoped and untested work, stage results and material limits.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span>approved scope and stage workpaper results</span></li>
-<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span>criteria mapping, where used</span></li>
-<li class="doc-input"><a href="#doc-tpTod">TOD test papers</a><span>actual tests, evidence and limitations</span></li>
-<li class="doc-input"><a href="#doc-tpToe">TOE test papers</a><span>actual tests, evidence and limitations</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Testing Scope Matrix">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">approved scope and stage workpaper results</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span class="sr-only">criteria mapping, where used</span></li>
+<li class="doc-input"><a href="#doc-tpTod">TOD test papers</a><span class="sr-only">actual tests, evidence and limitations</span></li>
+<li class="doc-input"><a href="#doc-tpToe">TOE test papers</a><span class="sr-only">actual tests, evidence and limitations</span></li>
 </ul>
-<p>Feeds into</p><ul>
-<li data-edge-from="matrix" data-edge-to="dashboard" data-edge-label="shared reporting basis"><a href="#doc-dashboard">Engagement dashboard</a><span>shared reporting basis</span></li>
-<li data-edge-from="matrix" data-edge-to="weekly" data-edge-label="shared reporting basis"><a href="#doc-weekly">Weekly interim report</a><span>shared reporting basis</span></li>
+<div class="doc-tree-current" data-tree-current="matrix"><span class="sr-only">Selected document: </span><strong>Testing Scope Matrix</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="matrix" data-edge-to="dashboard" data-edge-label="shared reporting basis"><a href="#doc-dashboard">Engagement dashboard</a><span class="sr-only">shared reporting basis</span></li>
+<li data-edge-from="matrix" data-edge-to="weekly" data-edge-label="shared reporting basis"><a href="#doc-weekly">Weekly interim report</a><span class="sr-only">shared reporting basis</span></li>
 </ul>
 </div></details>
                 <p class="doc-group-note">Reconcile scope and stage workpaper results with actual tests, evidence, limitations and criteria mapping.</p>
@@ -297,17 +310,19 @@
                 <p class="doc-group-label">Shared reporting basis</p>
                 <details class="doc-record" name="aeos-document" id="doc-weekly" data-flow-node="weekly" data-flow-neighbours="matrix">
 <summary><span class="doc-kind">First-release target / PPTX</span><strong>Weekly interim report</strong><span class="doc-note">Engagement reporting with procedure-specific detail.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span>shared reporting basis</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Weekly interim report">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">shared reporting basis</span></li>
 </ul>
+<div class="doc-tree-current" data-tree-current="weekly"><span class="sr-only">Selected document: </span><strong>Weekly interim report</strong></div>
 </div></details>
                 <details class="doc-record" name="aeos-document" id="doc-dashboard" data-flow-node="dashboard" data-flow-neighbours="matrix">
 <summary><span class="doc-kind">Later / HTML</span><strong>Engagement dashboard</strong><span class="doc-note">A combined view with distinct TOD and TOE positions.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
-<div class="doc-links">
-<p>Inputs to this record</p><ul>
-<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span>shared reporting basis</span></li>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Engagement dashboard">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">shared reporting basis</span></li>
 </ul>
+<div class="doc-tree-current" data-tree-current="dashboard"><span class="sr-only">Selected document: </span><strong>Engagement dashboard</strong></div>
 </div></details>
               </div>
             </div>

@@ -1,0 +1,32 @@
+{
+  "checkpoint": "e91783fe309dd596fcd383442c33d3f89ddcf255",
+  "changed_checkpoint_files": [
+    "aeos/README.md",
+    "aeos/v2/reference.html",
+    "tests/aeos-document-flow.test.mjs",
+    "tests/aeos-document-trees.test.mjs",
+    "tests/aeos-v2.test.mjs"
+  ],
+  "preserved_checkpoint_files": 388,
+  "product_sha256": {
+    "aeos/v2/index.html": "197ca1b385544b4f1a734963e8b5454cf60a21d6f69e164fcbbfe5d8bd8f9b1b",
+    "aeos/v2/reference.html": "dff158844c95cf5041687c537349f6db07357cd555c9c2da012008e414e089a6",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+    "aeos/v2/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "aeos/v2/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "aeos/v2/document-trees.css": "5c6df17850e0c888f9ea18e2bdfbc947be6494cb71788eb4108752f750212273",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "tests": {
+    "argv": "node --check aeos/v2/document-flow.js && node --check aeos/v2/reference-script.js && node --test tests/aeos-document-trees.test.mjs tests/aeos-principles.test.mjs tests/aeos-document-flow.test.mjs tests/aeos-v2.test.mjs tests/aeos-v2-publication-visual.test.mjs tests/aeos-publication.test.mjs && git diff --check",
+    "exit_code": 0,
+    "tests": 26,
+    "pass": 26,
+    "fail": 0
+  },
+  "frozen_preview_unchanged": true,
+  "probe_correction": "Post-test parser expected a TAP # prefix; installed Node default uses the \u2139 spec reporter. Parsed the retained same successful output, no test rerun or product changes."
+}

@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = path => readFileSync(resolve(root, path), 'utf8');
 const folder = 'previews/aeos-document-trees';
+const backup = '_backups/aeos-before-document-trees-2026-11-29';
 const html = read(`${folder}/reference.html`);
 const source = JSON.parse(read('docs/evidence/aeos-document-flow-2026-11-29/source-map.json'));
 const records = [...html.matchAll(/(<details class="doc-record"[^>]*data-flow-node="([^"]+)"[^>]*>)([\s\S]*?)(<\/details>)/g)];
@@ -54,7 +55,7 @@ test('The rest of the full reference and every original summary remain unchanged
     .replace('  <link rel="stylesheet" href="document-trees.css">\n', '');
   const normalize = page => page.replace(/(<details class="doc-record"[^>]*>)([\s\S]*?)(<\/details>)/g,
     (_, opening, body, closing) => opening + body.slice(0, body.search(/<div class="doc-links(?: doc-tree)?"/)) + 'TREE' + closing);
-  assert.equal(normalize(restored), normalize(read('aeos/v2/reference.html')));
+  assert.equal(normalize(restored), normalize(read(`${backup}/reference.html`)));
 });
 
 test('Trees reuse native controls and local assets without another script or renderer', () => {
@@ -77,10 +78,32 @@ test('Trees reuse native controls and local assets without another script or ren
   assert.match(css, /doc-tree-children/);
 });
 
-test('Published pages, shared assets and earlier evidence retain their baseline bytes', () => {
+test('Prior reference and contracts are preserved while shared assets and earlier evidence retain baseline bytes', () => {
   const before = JSON.parse(read('docs/evidence/aeos-document-trees-2026-11-29/before.json'));
+  const retained = {
+    'aeos/v2/reference.html': `${backup}/reference.html`,
+    'tests/aeos-document-flow.test.mjs': `${backup}/tests/aeos-document-flow.test.mjs`,
+    'tests/aeos-v2.test.mjs': `${backup}/tests/aeos-v2.test.mjs`
+  };
   for (const [file, sha] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, file))).digest('hex'), sha, file);
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file] || file))).digest('hex'), sha, file);
+  }
+});
+
+test('Published document trees equal the reviewed preview with exactly six resource/link relocations', () => {
+  let promoted = html;
+  for (const name of ['styles.css', 'reference.css', 'document-flow.css']) {
+    promoted = promoted.replace(`href="../../aeos/v2/${name}"`, `href="${name}"`);
+  }
+  for (const name of ['reference-script.js', 'document-flow.js']) {
+    promoted = promoted.replace(`src="../../aeos/v2/${name}"`, `src="${name}"`);
+  }
+  promoted = promoted.replace('href="../../aeos/v2/index.html"', 'href="index.html"');
+  assert.equal(read('aeos/v2/reference.html'), promoted);
+  assert.equal(read('aeos/v2/document-trees.css'), read(`${folder}/document-trees.css`));
+  const original = JSON.parse(read('docs/evidence/aeos-document-trees-publication-2026-11-29/before.json'));
+  for (const [file, receipt] of Object.entries(original.backup)) {
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, receipt.backup))).digest('hex'), receipt.sha256, file);
   }
 });

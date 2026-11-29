@@ -112,13 +112,13 @@ test('Prior entries and contracts are preserved; shared assets and historical ev
   }
 });
 
-test('Outside the separately tested principles, entries retain the draft and declared shadow/reporting amendments', () => {
+test('Outside the separately tested principles, landing and pre-tree reference retain the draft and declared shadow/reporting amendments', () => {
   const shadow = read('aeos/v2/styles.css').match(/\.explorer\s*\{[^}]*box-shadow:\s*([^;]+);/)[1];
   assert.equal(withoutPrinciples(read('aeos/v2/index.html')), withoutPrinciples(read(`${folder}/index.html`)
     .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('src="../../aeos/v2/script.js"', 'src="script.js"')
     .replace('<aside class="story-visual"', `<aside class="story-visual" style="box-shadow: ${shadow};"`)));
-  assert.equal(withoutPrinciples(read('aeos/v2/reference.html')), withoutPrinciples(page
+  assert.equal(withoutPrinciples(read('_backups/aeos-before-document-trees-2026-11-29/reference.html')), withoutPrinciples(page
     .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('href="../../aeos/v2/reference.css"', 'href="reference.css"')
     .replace('src="../../aeos/v2/reference-script.js"', 'src="reference-script.js"')
