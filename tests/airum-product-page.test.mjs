@@ -65,8 +65,10 @@ test('Every tracked baseline file, including AEOS, profile and historical eviden
   for (const [file, sha] of Object.entries(before.tracked_sha256)) assert.equal(digest(file), sha, file);
 });
 
-test('Published AIRUM equals the reviewed page with only resource relocation and identical CSS/JS', () => {
-  assert.equal(read('airum/index.html'), page.replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico'));
+test('Published AIRUM retains the reviewed page with the owner-approved planning headline and resource relocation', () => {
+  const expected = page.replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico').replace('AI audit discovery.', 'AI audit planning.');
+  assert.equal(read('airum/index.html'), expected);
+  assert.match(read('airum/index.html'), /<h1 id="hero-title">Prepare your next <span>AI audit planning\.<\/span><\/h1>/);
   for (const name of ['airum.css', 'script.js']) assert.equal(read(`airum/${name}`), read(`${folder}/${name}`), name);
   for (const [, ref] of read('airum/index.html').matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^https?:/.test(ref)) continue;
