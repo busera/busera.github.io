@@ -63,7 +63,7 @@
     'A test result records actual work. Its meaning and material limitations stay beside it.',
     'A reviewed paper informs a decision. The auditor retains reliance, conclusions and communication.'
   ];
-  const navLinks = [...document.querySelectorAll('.header nav a')];
+  const navLinks = [...document.querySelectorAll('.header nav a[href^="#"]')];
   const sections = navLinks.map(link => document.querySelector(link.getAttribute('href')));
   const progress = document.getElementById('reading-progress');
   let scheduled = false;

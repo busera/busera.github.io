@@ -8,6 +8,7 @@
   <meta id="theme-color" name="theme-color" content="#ffffff">
   <title>AEOS | Product reference</title>
   <link rel="icon" href="../../images/favicon.ico" sizes="any">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reference.css">
   <link rel="stylesheet" href="document-flow.css">
@@ -16,13 +17,17 @@
   <link rel="stylesheet" href="startup-flow.css">
   <script src="reference-script.js" defer></script>
   <script src="document-flow.js" defer></script>
+  <link rel="stylesheet" href="theme.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header ref-header">
     <a class="brand" href="index.html" aria-label="Back to the AEOS overview"><span class="mark">ae/</span><strong>AEOS</strong><span class="ref-edition">Full reference</span></a>
     <nav aria-label="Page navigation"><a href="#principles">Principles</a><a href="#what-it-is">Workflow</a><a href="#methods">Methods</a><a href="#setup">Tools</a></nav>
+    <div class="header-controls">
     <button class="motion-button" id="ref-motion" type="button" aria-pressed="false" hidden>Motion on</button>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/></svg></button>
+    </div>
     <div class="reading-line" aria-hidden="true"><span id="ref-progress"></span></div>
   </header>
 

@@ -61,11 +61,12 @@ test('Prior reference/contracts and frozen overview artifacts retain their revie
   const retained = JSON.parse(read('docs/evidence/aeos-startup-overview-publication-2026-11-29/before.json')).backup;
   for (const [file, sha] of Object.entries({...before.tracked_sha256, ...before.prior_draft_sha256})) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file]?.backup || file))).digest('hex'), sha, file);
+    const published = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json')).backup;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file]?.backup || published[file]?.backup || file))).digest('hex'), sha, file);
   }
 });
 
-test('Published startup and overview equal the accepted integrated preview with exactly eight relocated resources/links', () => {
+test('Pre-menu startup and overview equal the accepted integrated preview with exactly eight relocated resources/links', () => {
   let promoted = page;
   for (const name of ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css']) {
     promoted = promoted.replace(`href="../../aeos/v2/${name}"`, `href="${name}"`);
@@ -75,7 +76,7 @@ test('Published startup and overview equal the accepted integrated preview with 
   }
   promoted = promoted.replace('href="../../aeos/v2/index.html"', 'href="index.html"')
     .replace('href="../aeos-document-overview/document-overview.css"', 'href="document-overview.css"');
-  assert.equal(read('aeos/v2/reference.html'), promoted);
+  assert.equal(read('_backups/aeos-before-menu-theme-2026-11-29/aeos/v2/reference.html'), promoted);
   assert.equal(read('aeos/v2/document-overview.css'), read('previews/aeos-document-overview/document-overview.css'));
   assert.equal(read('aeos/v2/startup-flow.css'), read(`${folder}/startup-flow.css`));
   const before = JSON.parse(read('docs/evidence/aeos-startup-overview-publication-2026-11-29/before.json'));

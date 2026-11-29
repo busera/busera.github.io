@@ -28,7 +28,7 @@ function restorePage(name) {
 }
 
 test('Both menus have exactly one accessible shared theme toggle, with content/IDs unchanged', () => {
-  for (const [name, original] of [['index.html', 'previews/aeos-full-reference-menu/index.html'], ['reference.html', 'aeos/v2/reference.html']]) {
+  for (const [name, original] of [['index.html', 'previews/aeos-full-reference-menu/index.html'], ['reference.html', '_backups/aeos-before-menu-theme-2026-11-29/aeos/v2/reference.html']]) {
     const html = read(`${folder}/${name}`);
     assert.equal(restorePage(name), read(original));
     assert.equal((html.match(/id="theme-toggle"/g) || []).length, 1);
@@ -117,6 +117,27 @@ test('All earlier published and draft artifacts remain byte-identical except cur
   const before = JSON.parse(read('docs/evidence/aeos-menu-theme-2026-11-29/before.json'));
   for (const [file, sha] of Object.entries(before.prior_sha256)) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, file))).digest('hex'), sha, file);
+    const published = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json')).backup;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, published[file]?.backup || file))).digest('hex'), sha, file);
+  }
+});
+
+test('Published menus/theme equal the reviewed linked pair with only canonical resource relocations', () => {
+  for (const name of ['index.html', 'reference.html']) {
+    let expected = read(`${folder}/${name}`);
+    if (name === 'index.html') expected = expected.replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
+      .replace('src="../aeos-full-reference-menu/script.js"', 'src="script.js"');
+    else {
+      for (const sheet of ['styles', 'reference', 'document-flow', 'document-trees', 'document-overview', 'startup-flow']) expected = expected.replace(`href="../../aeos/v2/${sheet}.css"`, `href="${sheet}.css"`);
+      for (const file of ['reference-script', 'document-flow']) expected = expected.replace(`src="../../aeos/v2/${file}.js"`, `src="${file}.js"`);
+    }
+    assert.equal(read(`aeos/v2/${name}`), expected);
+  }
+  for (const name of ['theme.css', 'theme.js']) assert.equal(read(`aeos/v2/${name}`), read(`${folder}/${name}`));
+  assert.equal(read('aeos/v2/script.js'), read('previews/aeos-full-reference-menu/script.js'));
+  const before = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json'));
+  for (const [file, sha] of Object.entries(before.tracked_sha256)) {
+    if (file === 'aeos/README.md') continue;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, before.backup[file]?.backup || file))).digest('hex'), sha, file);
   }
 });

@@ -108,13 +108,14 @@ test('Prior entries and contracts are preserved; shared assets and historical ev
   };
   for (const [file, expected] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file] || file))).digest('hex'), expected, file);
+    const published = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json')).backup;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file] || published[file]?.backup || file))).digest('hex'), expected, file);
   }
 });
 
 test('Outside the separately tested principles, landing and pre-tree reference retain the draft and declared shadow/reporting amendments', () => {
   const shadow = read('aeos/v2/styles.css').match(/\.explorer\s*\{[^}]*box-shadow:\s*([^;]+);/)[1];
-  assert.equal(withoutPrinciples(read('aeos/v2/index.html')), withoutPrinciples(read(`${folder}/index.html`)
+  assert.equal(withoutPrinciples(read('_backups/aeos-before-menu-theme-2026-11-29/aeos/v2/index.html')), withoutPrinciples(read(`${folder}/index.html`)
     .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('src="../../aeos/v2/script.js"', 'src="script.js"')
     .replace('<aside class="story-visual"', `<aside class="story-visual" style="box-shadow: ${shadow};"`)));
