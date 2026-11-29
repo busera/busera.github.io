@@ -36,7 +36,7 @@ test('Both live v2 pages are unlisted, qualified and free of the rejected slogan
   for (const file of ['index.html', 'reference.html']) {
     const html = read(`${folder}/${file}`);
     assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
-    assert.doesNotMatch(html, /Audit work, connected|Judgment, still yours|approved (?:EWP|Engagement Work Program)/);
+    assert.doesNotMatch(html.replace(/<[^>]*>/g, ' '), /Audit work, connected|Judgment, still yours|approved (?:EWP|Engagement Work Program)/);
     assert.match(html, /available Engagement Work Program/);
     assert.match(html, /integrated release (?:is|remains) in development/);
     assert.doesNotMatch(html.replace(/(?:href|src)="[^"]*"/g, ''), /\bv2\b/i);

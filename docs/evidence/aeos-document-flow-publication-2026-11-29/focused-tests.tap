@@ -1,0 +1,30 @@
+✔ Pinned owner diagram preserves its 14 nodes and 20 material directed edges (2.076875ms)
+✔ Every record has reciprocal input links and the exact connected-node set (0.474791ms)
+✔ Reference remainder and overview remain exact baseline copies with declared integration paths (1.423ms)
+✔ Draft retains local resources, valid links, unique IDs and public AEOS naming (4.085125ms)
+✔ Diagram adds native disclosures and progressive enhancement without new services or motion (0.231625ms)
+✔ Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical (58.040875ms)
+✔ Published document-flow entries preserve the reviewed draft with only resource relocation (0.298583ms)
+✔ Published main preserves the accepted white edition except for removed comparison chrome (1.590083ms)
+✔ Published and all retained versions have valid local resources and fragments (2.463333ms)
+✔ Main and companion have matching image sources and figure captions (0.527791ms)
+✔ Pre-copy landing preserves the reviewed prototype and declared publication amendments (2.833833ms)
+✔ Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input (1.172209ms)
+✔ Visual production entry retains explorer, scroll stages, native details and real full reference (0.22475ms)
+✔ Reference visual draft preserves the complete existing main content and original anchors (2.786375ms)
+✔ Three explanatory maps expose the lifecycle, source-use branches and controlled review loop (0.152875ms)
+✔ Reference draft retains white/blue tokens, safe local assets, valid IDs and native disclosures (1.2875ms)
+✔ Exact prior landing/reference backups and unchanged shared assets retain the prior publication bytes (1.203416ms)
+✔ Pre-copy full reference preserves the approved named draft with only three relocated URLs (0.879458ms)
+✔ Archived reference preserves the prior draft with only declared publication amendments (1.593542ms)
+✔ V2 is unlisted and noindex without changing the existing AEOS or profile entry (2.145417ms)
+✔ AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references (1.016917ms)
+✔ V2 retains principles first, planned features and the document-flow disclosures (0.28775ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 187.620292

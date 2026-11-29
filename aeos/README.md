@@ -1,6 +1,12 @@
 # AEOS introduction website
 
-## Current unpublished draft — the adopted document flow
+## Current publication in progress — the adopted document flow
+
+Owner approved “commit and publish”. The reviewed draft is preserved at checkpoint `2e2163f` and is promoted to the existing unlisted `/aeos/v2/` and `/aeos/v2/reference.html` routes, with only resource-path relocation. `document-flow.css` and `document-flow.js` retain the reviewed bytes. Direct PA handles this deterministic promotion and affected publication contracts; Pi/Codex overhead is not justified. Deployment continues through the verified `main` → `dynamic/pages/pages-build-deployment` binding, with no configuration or credential changes. Publication verification is pending.
+
+Exact prior source entries, verified against served responses, and affected prior contracts are [preserved](../_backups/aeos-before-document-flow-2026-11-29/README.md). The shared theme, prior lifecycle/review loop, full reference remainder, frozen previews, historical evidence, root profile, selected `/aeos/` page and white companion are unchanged. No product runtime, dependency, model, licence or policy change is involved. Keep `noindex, nofollow` and no new main/profile inbound link. This discourages compliant indexing; it is not authentication, confidentiality or guaranteed undiscoverability, and the repository remains public.
+
+## Historical local draft — the adopted document flow
 
 Owner requested visualising and integrating the document flow he created. Review entry: [document flow](../previews/aeos-document-flow/reference.html#evidence-graph), with an [integrated overview](../previews/aeos-document-flow/index.html). The isolated draft on `draft/aeos-document-flow` is based on `c39283d`; the published pages remain unchanged. The [preview guide](../previews/aeos-document-flow/README.md) owns the bounded source mapping, presentation choices, exclusions and review order.
 

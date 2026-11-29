@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const folder = 'previews/aeos-document-flow';
 const evidence = 'docs/evidence/aeos-document-flow-2026-11-29';
+const backup = '_backups/aeos-before-document-flow-2026-11-29';
 const read = path => readFileSync(resolve(root, path), 'utf8');
 const page = read(`${folder}/reference.html`);
 const source = JSON.parse(read(`${evidence}/source-map.json`));
@@ -44,7 +45,7 @@ test('Every record has reciprocal input links and the exact connected-node set',
 });
 
 test('Reference remainder and overview remain exact baseline copies with declared integration paths', () => {
-  const original = read('aeos/v2/reference.html');
+  const original = read(`${backup}/reference.html`);
   const normalized = page.replace(graph, 'GRAPH')
     .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('href="../../aeos/v2/reference.css"', 'href="reference.css"')
@@ -55,7 +56,7 @@ test('Reference remainder and overview remain exact baseline copies with declare
   const landing = read(`${folder}/index.html`).replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('src="../../aeos/v2/script.js"', 'src="script.js"')
     .replace('\n            <a class="text-link" href="reference.html#evidence-graph">Explore the complete document flow <span aria-hidden="true">↗</span></a>', '');
-  assert.equal(landing, read('aeos/v2/index.html'));
+  assert.equal(landing, read(`${backup}/index.html`));
 });
 
 test('Draft retains local resources, valid links, unique IDs and public AEOS naming', () => {
@@ -96,10 +97,27 @@ test('Diagram adds native disclosures and progressive enhancement without new se
   assert.match(css, /@media \(max-width: 480px\)/);
 });
 
-test('Production, shared assets, frozen previews and historical evidence remain byte-identical', () => {
+test('Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical', () => {
   const before = JSON.parse(read(`${evidence}/before.json`));
+  const retained = {
+    'aeos/v2/index.html': `${backup}/index.html`,
+    'aeos/v2/reference.html': `${backup}/reference.html`,
+    'tests/aeos-v2.test.mjs': `${backup}/tests/aeos-v2.test.mjs`,
+    'tests/aeos-v2-publication-visual.test.mjs': `${backup}/tests/aeos-v2-publication-visual.test.mjs`
+  };
   for (const [file, expected] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, file))).digest('hex'), expected, file);
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file] || file))).digest('hex'), expected, file);
   }
+});
+
+test('Published document-flow entries preserve the reviewed draft with only resource relocation', () => {
+  assert.equal(read('aeos/v2/index.html'), read(`${folder}/index.html`)
+    .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
+    .replace('src="../../aeos/v2/script.js"', 'src="script.js"'));
+  assert.equal(read('aeos/v2/reference.html'), page
+    .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
+    .replace('href="../../aeos/v2/reference.css"', 'href="reference.css"')
+    .replace('src="../../aeos/v2/reference-script.js"', 'src="reference-script.js"'));
+  for (const file of ['document-flow.css', 'document-flow.js']) assert.equal(read(`aeos/v2/${file}`), read(`${folder}/${file}`));
 });

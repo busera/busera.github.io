@@ -37,7 +37,7 @@ test('V2 is unlisted and noindex without changing the existing AEOS or profile e
 test('AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references', () => {
   assert.match(page, /class="reference-page"/);
   assert.deepEqual([...page.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(match => match[1]),
-    ['styles.css', 'reference.css']);
+    ['styles.css', 'reference.css', 'document-flow.css']);
   const ids = [...page.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length);
   for (const [, ref] of page.matchAll(/(?:src|href)="([^"]+)"/g)) {
@@ -45,15 +45,17 @@ test('AEOS reference retains the reviewed white/blue stylesheet chain, unique ID
     if (ref.startsWith('#')) assert.ok(ids.includes(ref.slice(1)), ref);
     else assert.ok(existsSync(resolve(root, 'aeos/v2', ref.split('#')[0])), ref);
   }
-  assert.deepEqual([...page.matchAll(/<script src="([^"]+)"/g)].map(match => match[1]), ['reference-script.js']);
+  assert.deepEqual([...page.matchAll(/<script src="([^"]+)"/g)].map(match => match[1]), ['reference-script.js', 'document-flow.js']);
   assert.doesNotMatch(page, /<iframe\b|<img\b/);
 });
 
-test('V2 retains principles first, planned features and two native disclosures', () => {
+test('V2 retains principles first, planned features and the document-flow disclosures', () => {
   assert.ok(page.indexOf('id="principles"') < page.indexOf('id="support"'));
   assert.equal([...page.matchAll(/id="support-step-/g)].length, 6);
-  assert.equal([...page.matchAll(/<details\b/g)].length, 2);
-  assert.equal([...page.matchAll(/<summary\b/g)].length, 2);
+  assert.equal([...page.matchAll(/<details\b/g)].length, 16);
+  assert.equal([...page.matchAll(/<summary\b/g)].length, 16);
+  assert.equal([...page.matchAll(/data-flow-node="/g)].length, 14);
+  assert.equal([...page.matchAll(/data-edge-from="/g)].length, 20);
   assert.match(page, /integrated release is in development/);
   for (const id of ['principles', 'support', 'what-it-is', 'methods', 'setup', 'roadmap']) {
     assert.ok(page.includes(`id="${id}"`), id);

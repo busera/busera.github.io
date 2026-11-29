@@ -10,7 +10,9 @@
   <link rel="icon" href="../../images/favicon.ico" sizes="any">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reference.css">
+  <link rel="stylesheet" href="document-flow.css">
   <script src="reference-script.js" defer></script>
+  <script src="document-flow.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -120,25 +122,202 @@
         <p class="relationship-note">These links describe the information model. Record registration, actual reading, testing and review as distinct states. The auditor decides evidence sufficiency, conclusions and communication.</p>
       </div>
 
-      <figure class="ref-figure" id="evidence-graph" aria-labelledby="graph-title">
-        <figcaption><span class="kicker">02 / Evidence relationship graph</span><h3 id="graph-title">One source. Several uses. A visible basis for each result.</h3><p>Illustrative document relationships. The branches show how one source can inform separate procedures without duplicating its identity.</p></figcaption>
-        <div class="ref-lineage">
-          <div class="graph-source graph-card"><span class="graph-kind">Original + central source register</span><strong>One Source ID · exact version</strong><p>Native original retained. Relevant portions and actual reading limits stay traceable.</p></div>
-          <div class="graph-branches">
-            <div class="graph-branch" aria-label="Illustrative procedure A relationships">
-              <div class="graph-card"><span class="graph-kind">Procedure A / source-use map</span><strong>Relevant to this question</strong><p>Link the Source ID, exact portions and use. Relevance is procedure-specific.</p></div>
-              <div class="graph-card"><span class="graph-kind">Test paper A</span><strong>Work actually performed</strong><p>Record steps, results and evidence locations. Explain what the result means.</p></div>
-              <div class="graph-card"><span class="graph-kind">Workpaper A</span><strong>The supported position</strong><p>Link the detailed test paper. Retain the assessment, contrary evidence and limits.</p></div>
+      <figure class="ref-figure doc-map" id="evidence-graph" aria-labelledby="graph-title">
+        <figcaption><span class="kicker">02 / The document flow</span><h3 id="graph-title">Connect the scope, the papers and the reporting.</h3><p>The planned Audit document model, organised into Definition, Fieldwork documentation and Reporting. Open a record to explore its inputs and outputs.</p></figcaption>
+        <div class="doc-lanes">
+          <section class="doc-lane" aria-labelledby="doc-definition-title">
+            <h4 id="doc-definition-title"><span>01</span>Definition</h4>
+            <div class="doc-definition doc-horizontal">
+              <details class="doc-record" name="aeos-document" id="doc-ecr" data-flow-node="ecr" data-flow-neighbours="cr ewp">
+<summary><span class="doc-kind">Approved basis</span><strong>Controls &amp; requirements</strong><span class="doc-note">Applicable criteria and authorised obligations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Feeds into</p><ul>
+<li data-edge-from="ecr" data-edge-to="ewp" data-edge-label="informs"><a href="#doc-ewp">Available Engagement Work Program</a><span>informs</span></li>
+<li data-edge-from="ecr" data-edge-to="cr" data-edge-label="informs"><a href="#doc-cr">Criteria Register</a><span>informs</span></li>
+</ul>
+</div></details>
+              <span class="doc-connector" aria-hidden="true">informs →</span>
+              <details class="doc-record" name="aeos-document" id="doc-ewp" data-flow-node="ewp" data-flow-neighbours="ecr wp">
+<summary><span class="doc-kind">EWP</span><strong>Available Engagement Work Program</strong><span class="doc-note">The starting scope for the engagement.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span>informs</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="ewp" data-edge-to="wp" data-edge-label="defines procedure scope"><a href="#doc-wp">Procedure work package</a><span>defines procedure scope</span></li>
+</ul>
+</div></details>
             </div>
-            <div class="graph-branch" aria-label="Illustrative procedure B relationships">
-              <div class="graph-card"><span class="graph-kind">Procedure B / source-use map</span><strong>The same source, another use</strong><p>Reuse the source identity and establish this procedure's evidence basis and assessment separately.</p></div>
-              <div class="graph-card"><span class="graph-kind">Test paper B</span><strong>A separate work record</strong><p>Retain this procedure's actual work, source portions and results alongside its citations.</p></div>
-              <div class="graph-card"><span class="graph-kind">Workpaper B</span><strong>A separate assessment</strong><p>Keep the question, result and material qualifications distinct from the other procedure.</p></div>
+          </section>
+          <section class="doc-lane" aria-labelledby="doc-fieldwork-title">
+            <h4 id="doc-fieldwork-title"><span>02</span>Fieldwork documentation</h4>
+            <div class="doc-fieldwork">
+              <div class="doc-inputs">
+                <p class="doc-group-label">Evidence &amp; criteria</p>
+                <div class="doc-source-chain">
+                  <details class="doc-record" name="aeos-document" id="doc-evidence" data-flow-node="evidence" data-flow-neighbours="ewpSr sr">
+<summary><span class="doc-kind">Engagement</span><strong>Evidence Vault</strong><span class="doc-note">Native originals and their retained evidence basis.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Feeds into</p><ul>
+<li data-edge-from="evidence" data-edge-to="sr" data-edge-label="informs"><a href="#doc-sr">Source Register</a><span>informs</span></li>
+<li data-edge-from="evidence" data-edge-to="ewpSr" data-edge-label="informs"><a href="#doc-ewpSr">Procedure Source Register</a><span>informs</span></li>
+</ul>
+</div></details>
+                  <span class="doc-connector" aria-hidden="true">↓ informs</span>
+                  <details class="doc-record" name="aeos-document" id="doc-sr" data-flow-node="sr" data-flow-neighbours="evidence ewpSr">
+<summary><span class="doc-kind">Engagement</span><strong>Source Register</strong><span class="doc-note">One central source identity, version and portion.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span>informs</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="sr" data-edge-to="ewpSr" data-edge-label="feeds"><a href="#doc-ewpSr">Procedure Source Register</a><span>feeds</span></li>
+</ul>
+</div></details>
+                  <span class="doc-connector" aria-hidden="true">↓ feeds</span>
+                  <details class="doc-record" name="aeos-document" id="doc-ewpSr" data-flow-node="ewpSr" data-flow-neighbours="evidence sr tod toe">
+<summary><span class="doc-kind">Procedure / EWPx</span><strong>Procedure Source Register</strong><span class="doc-note">Reuses central identities for this procedure’s source use.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span>informs</span></li>
+<li class="doc-input"><a href="#doc-sr">Source Register</a><span>feeds</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="ewpSr" data-edge-to="tod" data-edge-label="supports"><a href="#doc-tod">TOD workpaper</a><span>supports</span></li>
+<li data-edge-from="ewpSr" data-edge-to="toe" data-edge-label="supports"><a href="#doc-toe">TOE workpaper</a><span>supports</span></li>
+</ul>
+</div></details>
+                </div>
+                <div class="doc-criteria"><details class="doc-record" name="aeos-document" id="doc-cr" data-flow-node="cr" data-flow-neighbours="ecr matrix tod toe">
+<summary><span class="doc-kind">Optional / EWPx</span><strong>Criteria Register</strong><span class="doc-note">Procedure-specific criteria mapping, where useful.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span>informs</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="cr" data-edge-to="tod" data-edge-label="informs"><a href="#doc-tod">TOD workpaper</a><span>informs</span></li>
+<li data-edge-from="cr" data-edge-to="toe" data-edge-label="informs"><a href="#doc-toe">TOE workpaper</a><span>informs</span></li>
+<li data-edge-from="cr" data-edge-to="matrix" data-edge-label="criteria mapping, where used"><a href="#doc-matrix">Testing Scope Matrix</a><span>criteria mapping, where used</span></li>
+</ul>
+</div></details></div>
+                <p class="doc-group-note">The procedure Source Register supports both stage workpapers. The optional Criteria Register maps the applicable approved basis.</p>
+              </div>
+              <div class="doc-procedure">
+                <p class="doc-group-label">EWP defines the procedure scope ↓</p>
+                <details class="doc-record" name="aeos-document" id="doc-wp" data-flow-node="wp" data-flow-neighbours="ewp matrix tod toe">
+<summary><span class="doc-kind">Procedure / EWPx</span><strong>Procedure work package</strong><span class="doc-note">Conceptual grouping of the procedure’s records.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-ewp">Available Engagement Work Program</a><span>defines procedure scope</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="wp" data-edge-to="tod" data-edge-label="separate stage documentation"><a href="#doc-tod">TOD workpaper</a><span>separate stage documentation</span></li>
+<li data-edge-from="wp" data-edge-to="toe" data-edge-label="separate stage documentation"><a href="#doc-toe">TOE workpaper</a><span>separate stage documentation</span></li>
+<li data-edge-from="wp" data-edge-to="matrix" data-edge-label="approved EWP scope and stage WP results"><a href="#doc-matrix">Testing Scope Matrix</a><span>approved scope and stage workpaper results</span></li>
+</ul>
+</div></details>
+                <p class="doc-stage-label">Separate stage documentation</p>
+                <div class="doc-stages">
+                  <div class="doc-stage">
+                    <details class="doc-record" name="aeos-document" id="doc-tod" data-flow-node="tod" data-flow-neighbours="cr ewpSr tpTod wp">
+<summary><span class="doc-kind">Test of Design</span><strong>TOD workpaper</strong><span class="doc-note">The qualified design assessment.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span>separate stage documentation</span></li>
+<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span>supports</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span>informs</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="tod" data-edge-to="tpTod" data-edge-label="informs"><a href="#doc-tpTod">TOD test papers</a><span>informs</span></li>
+</ul>
+</div></details>
+                    <span class="doc-connector" aria-hidden="true">↓ informs</span>
+                    <details class="doc-record" name="aeos-document" id="doc-tpTod" data-flow-node="tpTod" data-flow-neighbours="matrix tod">
+<summary><span class="doc-kind">Detailed testing</span><strong>TOD test papers</strong><span class="doc-note">Actual design tests, evidence and limitations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-tod">TOD workpaper</a><span>informs</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="tpTod" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span>actual tests, evidence and limitations</span></li>
+</ul>
+</div></details>
+                  </div>
+                  <div class="doc-stage">
+                    <details class="doc-record" name="aeos-document" id="doc-toe" data-flow-node="toe" data-flow-neighbours="cr ewpSr tpToe wp">
+<summary><span class="doc-kind">Test of Operating Effectiveness</span><strong>TOE workpaper</strong><span class="doc-note">The qualified operating assessment.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span>separate stage documentation</span></li>
+<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span>supports</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span>informs</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="toe" data-edge-to="tpToe" data-edge-label="informs"><a href="#doc-tpToe">TOE test papers</a><span>informs</span></li>
+</ul>
+</div></details>
+                    <span class="doc-connector" aria-hidden="true">↓ informs</span>
+                    <details class="doc-record" name="aeos-document" id="doc-tpToe" data-flow-node="tpToe" data-flow-neighbours="matrix toe">
+<summary><span class="doc-kind">Detailed testing</span><strong>TOE test papers</strong><span class="doc-note">Actual operating tests, evidence and limitations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-toe">TOE workpaper</a><span>informs</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="tpToe" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span>actual tests, evidence and limitations</span></li>
+</ul>
+</div></details>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>
-          <div class="graph-report graph-card"><span class="graph-kind">Reviewed paper basis → reporting</span><strong>Testing Scope Matrix + weekly PPTX</strong><p>Reconcile actual paper results, untested scope, revisions and reporting cut-off. The auditor retains reliance and communication.</p></div>
+          </section>
+          <section class="doc-lane" aria-labelledby="doc-reporting-title">
+            <h4 id="doc-reporting-title"><span>03</span>Reporting</h4>
+            <div class="doc-reporting">
+              <div class="doc-matrix">
+                <p class="doc-group-label">Procedure scope + paper results ↓</p>
+                <details class="doc-record" name="aeos-document" id="doc-matrix" data-flow-node="matrix" data-flow-neighbours="cr dashboard tpTod tpToe weekly wp">
+<summary><span class="doc-kind">Engagement / Markdown</span><strong>Testing Scope Matrix</strong><span class="doc-note">Scoped and untested work, stage results and material limits.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span>approved scope and stage workpaper results</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span>criteria mapping, where used</span></li>
+<li class="doc-input"><a href="#doc-tpTod">TOD test papers</a><span>actual tests, evidence and limitations</span></li>
+<li class="doc-input"><a href="#doc-tpToe">TOE test papers</a><span>actual tests, evidence and limitations</span></li>
+</ul>
+<p>Feeds into</p><ul>
+<li data-edge-from="matrix" data-edge-to="dashboard" data-edge-label="shared reporting basis"><a href="#doc-dashboard">Engagement dashboard</a><span>shared reporting basis</span></li>
+<li data-edge-from="matrix" data-edge-to="weekly" data-edge-label="shared reporting basis"><a href="#doc-weekly">Weekly interim report</a><span>shared reporting basis</span></li>
+</ul>
+</div></details>
+                <p class="doc-group-note">Reconcile scope and stage workpaper results with actual tests, evidence, limitations and criteria mapping.</p>
+              </div>
+              <div class="doc-outputs">
+                <p class="doc-group-label">Shared reporting basis</p>
+                <details class="doc-record" name="aeos-document" id="doc-weekly" data-flow-node="weekly" data-flow-neighbours="matrix">
+<summary><span class="doc-kind">First-release target / PPTX</span><strong>Weekly interim report</strong><span class="doc-note">Engagement reporting with procedure-specific detail.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span>shared reporting basis</span></li>
+</ul>
+</div></details>
+                <details class="doc-record" name="aeos-document" id="doc-dashboard" data-flow-node="dashboard" data-flow-neighbours="matrix">
+<summary><span class="doc-kind">Later / HTML</span><strong>Engagement dashboard</strong><span class="doc-note">A combined view with distinct TOD and TOE positions.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links">
+<p>Inputs to this record</p><ul>
+<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span>shared reporting basis</span></li>
+</ul>
+</div></details>
+              </div>
+            </div>
+          </section>
         </div>
-        <p class="figure-boundary">Arrows describe source use, supporting work and reporting inputs.</p>
+        <p class="doc-status" id="doc-status" aria-live="polite">Open any record to explore its document relationships.</p>
+        <div class="doc-reading-notes">
+          <p>Audit keeps separate TOD and TOE papers during fieldwork. An authorised merge follows review of the exact stage revisions; the auditor signs off separately. Advisory follows its approved question and applicable papers.</p>
+          <p>Reports use a selected matrix revision and an explicit reporting cut-off. Corrections start in the record that owns the fact, then reconcile the matrix and derived views.</p>
+        </div>
       </figure>
 
       <div class="setup-path" id="walkthrough">

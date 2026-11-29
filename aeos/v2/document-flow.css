@@ -1,0 +1,84 @@
+/* The accepted AEOS tokens remain in the read-only shared stylesheets. */
+.doc-map .doc-lanes { margin-top: 32px; }
+.doc-lane { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 24px; padding: 30px 0; border-top: 1px solid var(--line); }
+.doc-lane > h4 { margin: 0; font: 500 15px/1.5 var(--sans); color: var(--ink); }
+.doc-lane > h4 > span { display: block; margin-bottom: 12px; color: var(--blue); font: 11px var(--mono); }
+.doc-horizontal { display: grid; grid-template-columns: minmax(0, 1fr) 74px minmax(0, 1fr); align-items: start; }
+.doc-record { min-width: 0; margin: 0; background: var(--canvas); border: 1px solid var(--line); border-radius: 6px; position: relative; scroll-margin-top: 145px; }
+.doc-record summary { display: flex; flex-direction: column; justify-content: center; gap: 8px; position: relative; min-height: 136px; padding: 18px 34px 18px 18px; list-style: none; cursor: pointer; border-radius: 5px; }
+.doc-record summary::-webkit-details-marker { display: none; }
+.doc-record summary::marker { content: ''; }
+.doc-record summary:hover { background: var(--soft); }
+.doc-kind { color: var(--blue); font: 10px/1.5 var(--mono); letter-spacing: .025em; }
+.doc-record summary > strong { font: 600 16px/1.35 var(--sans); color: var(--ink); overflow-wrap: anywhere; }
+.doc-record .doc-note { font: 12px/1.6 var(--sans); color: var(--body); }
+.doc-expand { position: absolute; right: 13px; top: 17px; color: var(--blue); font: 18px var(--sans); }
+.doc-record[open] { border-color: var(--blue); box-shadow: 0 4px 20px -12px var(--blue); }
+.doc-record[open] > summary { background: var(--blue); border-radius: 4px 4px 0 0; }
+.doc-record[open] > summary > * { color: white; }
+.doc-record[open] .doc-expand { transform: rotate(45deg); }
+.doc-record[data-related='true'] { border-color: var(--blue); background: var(--pale); }
+.doc-record:target { outline: 2px solid var(--blue); outline-offset: 4px; }
+.doc-links { padding: 16px; }
+.doc-links > p { font: 600 12px/1.5 var(--sans); color: var(--blue); }
+.doc-links > p:not(:first-child) { margin-top: 18px; }
+.doc-links ul { padding: 0; margin: 6px 0 0; list-style: none; }
+.doc-links li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.doc-links li:last-child { border-bottom: 0; }
+.doc-links li > a { display: flex; align-items: center; min-height: 44px; color: var(--blue-dark); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.doc-links li > span { display: block; color: var(--body); font: 12px/1.6 var(--sans); }
+.doc-connector { display: flex; justify-content: center; align-items: center; align-self: center; min-height: 32px; color: var(--blue); font: 11px/1.5 var(--mono); }
+.doc-fieldwork { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: 32px; align-items: start; }
+.doc-group-label { margin-bottom: 14px; color: var(--blue); font: 11px/1.6 var(--mono); }
+.doc-group-note { margin-top: 14px; font: 12px/1.7 var(--sans); color: var(--body); }
+.doc-source-chain .doc-record summary { min-height: 112px; }
+.doc-criteria { margin-top: 24px; }
+.doc-criteria .doc-record { border-style: dashed; }
+.doc-stage-label { position: relative; padding: 20px 0 27px; text-align: center; color: var(--blue); font: 11px/1.6 var(--mono); }
+.doc-stage-label::before { content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: var(--line); z-index: -1; }
+.doc-stages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; position: relative; }
+.doc-stages::before { content: ''; position: absolute; top: -12px; left: 25%; right: 25%; border-top: 1px solid var(--blue); }
+.doc-stage { position: relative; min-width: 0; }
+.doc-stage::before { content: '↓'; position: absolute; top: -24px; left: 50%; transform: translateX(-50%); color: var(--blue); }
+.doc-stages .doc-record summary { min-height: 160px; }
+.doc-reporting { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 54px; align-items: start; }
+.doc-matrix { align-self: center; }
+.doc-matrix .doc-record { background: var(--pale); border-color: var(--blue); }
+.doc-outputs { position: relative; }
+.doc-outputs::before { content: '→'; position: absolute; left: -36px; top: 45%; color: var(--blue); font-size: 22px; }
+.doc-outputs > .doc-record + .doc-record { margin-top: 18px; }
+.doc-outputs > .doc-record:last-child { border-style: dashed; }
+.doc-status { padding: 15px 18px; margin-top: 10px; background: var(--pale); color: var(--blue-dark); font: 13px/1.7 var(--sans); }
+.doc-reading-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 22px; }
+.doc-reading-notes p { font: 12px/1.8 var(--sans); }
+@media (max-width: 1100px) {
+  .doc-lane { grid-template-columns: 1fr; gap: 22px; }
+  .doc-lane > h4 { display: flex; gap: 16px; align-items: baseline; }
+  .doc-lane > h4 > span { margin-bottom: 0; }
+}
+@media (max-width: 700px) {
+  .doc-fieldwork { grid-template-columns: 1fr; gap: 32px; }
+  .doc-inputs { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .doc-source-chain { max-width: none; }
+  .doc-stages .doc-record summary { min-height: 146px; }
+  .doc-reading-notes { grid-template-columns: 1fr; gap: 14px; }
+  .doc-record summary > strong { font-size: 17px; }
+  .doc-kind, .doc-group-label, .doc-stage-label, .doc-connector { font-size: 12px; }
+  .doc-record .doc-note, .doc-group-note, .doc-reading-notes p { font-size: 13px; }
+}
+@media (max-width: 480px) {
+  .doc-horizontal, .doc-stages, .doc-reporting { grid-template-columns: 1fr; }
+  .doc-horizontal > .doc-connector { font-size: 0; min-height: 38px; }
+  .doc-horizontal > .doc-connector::after { content: '↓ informs'; font-size: 12px; }
+  .doc-stages { gap: 28px; border-left: 1px solid var(--blue); padding-left: 16px; }
+  .doc-stages::before, .doc-stage::before { content: none; }
+  .doc-stage { border-top: 1px solid var(--blue); padding-top: 12px; }
+  .doc-stage-label { text-align: left; padding: 18px 0; }
+  .doc-stage-label::before { content: none; }
+  .doc-stages .doc-record summary { min-height: 132px; }
+  .doc-reporting { gap: 26px; }
+  .doc-outputs { border-left: 1px solid var(--blue); padding-left: 16px; }
+  .doc-outputs::before { content: none; }
+  .doc-outputs > .doc-record { border-top-color: var(--blue); }
+  .doc-lane { padding: 24px 0; }
+}
