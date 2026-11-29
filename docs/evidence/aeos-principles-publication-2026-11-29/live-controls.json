@@ -1,0 +1,168 @@
+[
+  {
+    "page": "index",
+    "details": [
+      {
+        "i": 0,
+        "id": "",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 1,
+        "id": "",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 2,
+        "id": "",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 3,
+        "id": "supporting-principles",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 4,
+        "id": "",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 5,
+        "id": "",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 6,
+        "id": "",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 7,
+        "id": "",
+        "changed": true,
+        "restored": true
+      }
+    ],
+    "native_keyboard_open_close": true,
+    "expanded_phone": {
+      "width": 320,
+      "scrollWidth": 320,
+      "visibleSupporting": 7
+    }
+  },
+  {
+    "page": "reference.html",
+    "details": [
+      {
+        "i": 0,
+        "id": "controls",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 1,
+        "id": "doc-ecr",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 2,
+        "id": "doc-ewp",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 3,
+        "id": "doc-evidence",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 4,
+        "id": "doc-sr",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 5,
+        "id": "doc-ewpSr",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 6,
+        "id": "doc-cr",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 7,
+        "id": "doc-wp",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 8,
+        "id": "doc-tod",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 9,
+        "id": "doc-tpTod",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 10,
+        "id": "doc-toe",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 11,
+        "id": "doc-tpToe",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 12,
+        "id": "doc-matrix",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 13,
+        "id": "doc-weekly",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 14,
+        "id": "doc-dashboard",
+        "changed": true,
+        "restored": true
+      },
+      {
+        "i": 15,
+        "id": "requirements",
+        "changed": true,
+        "restored": true
+      }
+    ],
+    "native_keyboard_open_close": true,
+    "expanded_phone": {
+      "width": 320,
+      "scrollWidth": 320,
+      "visibleSupporting": 7
+    }
+  }
+]

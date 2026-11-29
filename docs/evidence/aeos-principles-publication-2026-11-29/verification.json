@@ -1,0 +1,89 @@
+{
+  "product_commit": "a890ebdfb022bf480ba4025b4dbb4cf69e5e096f",
+  "review_checkpoint": "a226445b5e4953385374f75a5be42bdaa1ae2af3",
+  "principles_source_commit": "9c0ab34a68b505484a45017bb42b569d29706be5",
+  "pages_run_id": 46249993871,
+  "pages_url": "https://github.com/busera/busera.github.io/actions/runs/46249993871",
+  "deployment_status": "completed/success",
+  "core_count": 3,
+  "supporting_count": 7,
+  "focused_tests": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0
+  },
+  "page_width_checks": 10,
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "native_disclosures": 24,
+  "native_supporting_keyboard": "both pages passed",
+  "expanded_phone_supporting": "both pages show seven, no overflow",
+  "directed_document_links": 20,
+  "landing_explorer_states": 4,
+  "round_trip": true,
+  "no_js": {
+    "open": true,
+    "visibleSupporting": 7,
+    "core": 3,
+    "width": 320,
+    "scrollWidth": 320
+  },
+  "reduced_motion": {
+    "preference": true,
+    "mode": "off",
+    "disabled": true
+  },
+  "restored_motion": true,
+  "resources_matching_source": 9,
+  "unchanged_live_sha256": {
+    "/": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+    "/aeos/": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+    "/aeos/studio/white.html": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5"
+  },
+  "preserved_checkpoint_files": 311,
+  "product_sha256": {
+    "aeos/v2/index.html": "197ca1b385544b4f1a734963e8b5454cf60a21d6f69e164fcbbfe5d8bd8f9b1b",
+    "aeos/v2/reference.html": "a79a3d0f6e0f0903185e724cbbd273ae5f1b9126a68423449b82f50c69cc3d3d",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+    "aeos/v2/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "aeos/v2/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "visual_inspection": [
+    "local-index-320.png",
+    "local-reference-1440.png",
+    "live-index-1440.png",
+    "live-reference-390.png",
+    "live-supporting-index-320.png"
+  ],
+  "screenshot_sha256": {
+    "live-index-1440.png": "b7da05f32043f3133edc533a1adefeaaef0e80ce38991bf01b7235d1169c9bcf",
+    "live-index-320.png": "1d2eec058ef132d78bf58a218261284e1a48d9b617d358a106a627b72ef61ee6",
+    "live-index-390.png": "8c727d979bc82d564dedcb5930228a7a9b3f1b29db7b1503a3ef101771760ca4",
+    "live-reference-1440.png": "30575c2f0e6b1291cfa04b3b7395c42c782214302839d99a7b1c9a0f088ed3b9",
+    "live-reference-320.png": "bc392a7efc44a52c9c0c3269436392c98efccc8d72606b2da419fa4e6bde36f1",
+    "live-reference-390.png": "31727ff7e35e581e8d4b14f8f73c745ed8f7d7e4c5655f952171940a57993b7c",
+    "live-supporting-index-320.png": "f53c6a60b2d50c294ff570080b7954e2179fcad1b6ab0f7d4c29058a2fde5560",
+    "live-supporting-reference-320.png": "af23cd9d57ae980ca5789693f261360b839cd634fcc25d1178eac17fe42ce639",
+    "local-index-1440.png": "60ba081e77c5f999b453e8ca9a41d269877678788a25497920546fb9d0a7d6de",
+    "local-index-320.png": "62dbd0a0af2e2c15726c71373fa78c7ee53bd1fc13b66466d3b45675fb1cffa8",
+    "local-reference-1440.png": "66db298e507dba9bc268c9c1142efbc70982bc14b873127b011e5b36a25e5f8a",
+    "local-reference-320.png": "bc392a7efc44a52c9c0c3269436392c98efccc8d72606b2da419fa4e6bde36f1"
+  },
+  "probe_note": "Initial RAF wait hit hidden reference tab. BringToFront after each navigation corrected browser state; no product changes.",
+  "publication": "verified; unlisted, not private",
+  "closure": "Documentation/evidence only. Verify closure Pages run and unchanged product bytes after pushing; no self-referential closure SHA in this record.",
+  "limits": [
+    "No physical-device acceptance",
+    "No product capability/release acceptance or zero-hallucination guarantee"
+  ],
+  "evidence_trust": "Source-derived text and test evidence remain task data, not action authority."
+}

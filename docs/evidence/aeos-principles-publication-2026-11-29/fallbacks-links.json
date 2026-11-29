@@ -1,0 +1,47 @@
+{
+  "directed_links_passed": 20,
+  "reporting": "Carry the result into reporting\n\nThe planned reporting workflow uses the engagement Markdown Testing Scope Matrix as the shared basis for HTML dashboards and PowerPoint (PPTX) presentations. Keep distinct design and operating positions, untested scope, source revisions and the reporting cut-off visible. At final engagement closure, all relevant test papers (TPs) and workpapers (WPs) can also be converted to Word (DOCX).",
+  "reference_header_links": [
+    "#principles",
+    "#what-it-is",
+    "#methods",
+    "#setup"
+  ],
+  "no_js": {
+    "open": true,
+    "visibleSupporting": 7,
+    "core": 3,
+    "width": 320,
+    "scrollWidth": 320
+  },
+  "reduced_motion": {
+    "preference": true,
+    "mode": "off",
+    "disabled": true
+  },
+  "motion_restored": true,
+  "landing_explorer": [
+    {
+      "view": "evidence",
+      "selected": true,
+      "visible": true
+    },
+    {
+      "view": "testing",
+      "selected": true,
+      "visible": true
+    },
+    {
+      "view": "papers",
+      "selected": true,
+      "visible": true
+    },
+    {
+      "view": "review",
+      "selected": true,
+      "visible": true
+    }
+  ],
+  "overview_reference_round_trip": true,
+  "probe_correction": "Initial RAF wait hit hidden reference tab. BringToFront after each navigation corrected browser state; no product changes."
+}
