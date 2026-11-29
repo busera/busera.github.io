@@ -72,17 +72,18 @@ test('Reference draft retains white/blue tokens, safe local assets, valid IDs an
 test('Exact prior landing/reference backups and unchanged shared assets retain the prior publication bytes', () => {
   const manifest = JSON.parse(read('docs/evidence/aeos-v2-visual-publication-2026-11-28/candidate.json'));
   for (const [file, expected] of Object.entries(manifest.product_sha256)) {
-    const retained = ['aeos/v2/index.html', 'aeos/v2/reference.html'].includes(file)
-      ? `_backups/aeos-reference-before-visual-2026-11-29/${file.split('/').at(-1)}` : file;
+    const retained = file === 'aeos/v2/script.js' ? '_backups/aeos-before-positive-copy-2026-11-29/script.js'
+      : ['aeos/v2/index.html', 'aeos/v2/reference.html'].includes(file)
+        ? `_backups/aeos-reference-before-visual-2026-11-29/${file.split('/').at(-1)}` : file;
     assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained))).digest('hex'), expected, retained);
   }
 });
 
-test('Published full reference matches the approved named draft with only three relocated resource URLs', () => {
+test('Pre-copy full reference preserves the approved named draft with only three relocated URLs', () => {
   const expected = page.replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('href="../../aeos/v2/index.html"', 'href="index.html"')
     .replace('src="script.js"', 'src="reference-script.js"');
-  assert.equal(read('aeos/v2/reference.html'), expected);
+  assert.equal(read('_backups/aeos-before-positive-copy-2026-11-29/reference.html'), expected);
   assert.equal(read('aeos/v2/reference.css'), read('previews/aeos-v2-reference/reference.css'));
   assert.equal(read('aeos/v2/reference-script.js'), read('previews/aeos-v2-reference/script.js'));
 });

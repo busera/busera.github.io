@@ -1,0 +1,28 @@
+{
+  "baseline": "6350db310a6834b0b82320dac0402c23fe56258a",
+  "tests": {
+    "argv": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests/aeos-positive-copy.test.mjs",
+      "tests/aeos-v2-reference-visual.test.mjs",
+      "tests/aeos-v2-publication-visual.test.mjs",
+      "tests/aeos-v2.test.mjs",
+      "tests/aeos-publication.test.mjs"
+    ],
+    "tests": 19,
+    "pass": 19,
+    "fail": 0
+  },
+  "product_sha256": {
+    "aeos/v2/index.html": "f60f6d2b9a908a914b24e4b0ea86a2d37caf31cfb06a30e0450bf5e6d7b6fb15",
+    "aeos/v2/reference.html": "6bedb37a43d8932a9e515d69e5375ea9cd01a659865f0e1a4f95afcf9703cdc9",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b"
+  },
+  "prior_scope_proof": "../aeos-positive-copy-2026-11-29/verification.json",
+  "delta": "two HTML copy edits and first caption literal only; no further implementation"
+}

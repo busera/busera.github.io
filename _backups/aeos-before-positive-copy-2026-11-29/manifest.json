@@ -1,0 +1,9 @@
+{
+  "baseline": "6350db310a6834b0b82320dac0402c23fe56258a",
+  "snapshot": "local source, not a fresh live capture",
+  "sha256": {
+    "index.html": "77033e08fe1d3dba0b51f3f10a0763796422e38050c0e52031221142663780b5",
+    "reference.html": "ba4c805a93896dab59fd2f1c53e9dac9429582258a7752b210288e21ad17440c",
+    "script.js": "d03f8ce804febf4e21c05265e49116791a600ac67832bbb10bf96b727667bf7a"
+  }
+}

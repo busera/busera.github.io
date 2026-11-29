@@ -9,7 +9,7 @@ const folder = 'aeos/v2';
 const page = read(`${folder}/index.html`);
 
 // Retrospective publication coverage, not a claimed RED/GREEN cycle.
-test('Published visual edition matches the reviewed prototype except declared publication labels and reference URL', () => {
+test('Pre-copy landing preserves the reviewed prototype and declared publication amendments', () => {
   let expected = read('previews/aeos-v2-visual/index.html');
   for (const [before, after] of [
     ['A visual design prototype for AEOS v2, the AI-augmented engagement workspace for internal audit.', 'AEOS v2: an AI-augmented engagement workspace for internal audit. Explore the principles, planned workflow, methods and tools.'],
@@ -25,9 +25,10 @@ test('Published visual edition matches the reviewed prototype except declared pu
   expected = expected.replace('AEOS <span>v2</span>', 'AEOS').replaceAll('AEOS v2', 'AEOS')
     .replace('V2 is in development', 'AEOS is in development')
     .replace('Planned v2 flow', 'Planned flow').replace('integrated v2 release', 'integrated release');
-  assert.equal(page, expected);
+  assert.equal(read('_backups/aeos-before-positive-copy-2026-11-29/index.html'), expected);
   for (const file of ['styles.css', 'script.js']) {
-    assert.equal(read(`${folder}/${file}`), read(`previews/aeos-v2-visual/${file}`), file);
+    const retained = file === 'script.js' ? `_backups/aeos-before-positive-copy-2026-11-29/${file}` : `${folder}/${file}`;
+    assert.equal(read(retained), read(`previews/aeos-v2-visual/${file}`), file);
   }
 });
 
@@ -58,6 +59,6 @@ test('Visual production entry retains explorer, scroll stages, native details an
   assert.doesNotMatch(page, /Local visual prototype|design preview|visual study|<iframe\b/);
   assert.match(page, /Illustrative view/);
   assert.match(page, /Fictional example · planned workflow/);
-  assert.match(page, /not released software/);
-  assert.match(page, /professional-body endorsement/);
+  assert.match(page, /AEOS is in development/);
+  assert.match(page, /Independent personal project by Andre Buser/);
 });

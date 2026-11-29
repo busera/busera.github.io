@@ -1,0 +1,48 @@
+{
+  "baseline": "6350db310a6834b0b82320dac0402c23fe56258a",
+  "branch": "draft/aeos-positive-copy",
+  "status": "uncommitted and unpublished wording draft",
+  "tests": {
+    "tests": 19,
+    "pass": 19,
+    "fail": 0,
+    "report": "focused-tests.tap"
+  },
+  "current_pages": [
+    "aeos/v2/index.html",
+    "aeos/v2/reference.html"
+  ],
+  "markup_attribute_sequences_unchanged": true,
+  "script_delta": "first caption literal only; static and dynamic copy agree",
+  "preserved_baseline_files": 222,
+  "modified_baseline_files": [
+    "aeos/README.md",
+    "aeos/v2/index.html",
+    "aeos/v2/reference.html",
+    "aeos/v2/script.js",
+    "tests/aeos-v2-publication-visual.test.mjs",
+    "tests/aeos-v2-reference-visual.test.mjs"
+  ],
+  "new_contract": "tests/aeos-positive-copy.test.mjs",
+  "source_sha256": {
+    "aeos/v2/index.html": "f60f6d2b9a908a914b24e4b0ea86a2d37caf31cfb06a30e0450bf5e6d7b6fb15",
+    "aeos/v2/reference.html": "6bedb37a43d8932a9e515d69e5375ea9cd01a659865f0e1a4f95afcf9703cdc9",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db"
+  },
+  "browser_width_rows": 10,
+  "explorer_states": 4,
+  "caption_round_trip": [
+    "0",
+    "1",
+    "0"
+  ],
+  "wording_boundary": "Current marketing copy only; factual uncertainty retained affirmatively; frozen history/evidence unchanged",
+  "evidence_sha256": {
+    "focused-tests.tap": "1ae115a3ec2cc43de22e049765720eb3b147958e7032f930807a7aaf7134e209",
+    "interactions.json": "2da120c54984e9f5e093e9a877903b054359dcafba5402e23f7e9bf49a7871ff",
+    "reference-graph-1440.png": "afe0b0aedc61bd1d06af9550703b3f426134e281457d6a933c4a7c4fa8f4c560",
+    "reference-graph-320.png": "db22b701606abe4a298bb60eac07b11f4f4bd5d177daff04f319528b08912ddf",
+    "widths.json": "c165f2fcf27ead844ce4ee814960336c94c4287b96224ccb453861f817933b94"
+  },
+  "publication": "not attempted"
+}

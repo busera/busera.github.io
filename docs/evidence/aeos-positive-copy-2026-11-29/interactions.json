@@ -1,0 +1,50 @@
+{
+  "explorer": [
+    {
+      "visible": [
+        "panel-evidence"
+      ],
+      "pressed": [
+        "evidence"
+      ]
+    },
+    {
+      "visible": [
+        "panel-testing"
+      ],
+      "pressed": [
+        "testing"
+      ]
+    },
+    {
+      "visible": [
+        "panel-papers"
+      ],
+      "pressed": [
+        "papers"
+      ]
+    },
+    {
+      "visible": [
+        "panel-review"
+      ],
+      "pressed": [
+        "review"
+      ]
+    }
+  ],
+  "caption_round_trip": [
+    {
+      "active": "0",
+      "caption": "The available Engagement Work Program provides the starting context. Evidence and performed work support the answer."
+    },
+    {
+      "active": "1",
+      "caption": "A registered source has an identity. Its relevance and actual reading still need to be established."
+    },
+    {
+      "active": "0",
+      "caption": "The available Engagement Work Program provides the starting context. Evidence and performed work support the answer."
+    }
+  ]
+}

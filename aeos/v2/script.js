@@ -58,7 +58,7 @@
   const nodes = [...document.querySelectorAll('[data-node]')];
   const caption = document.getElementById('story-caption');
   const captions = [
-    'The available Engagement Work Program provides the starting context. It does not establish the answer.',
+    'The available Engagement Work Program provides the starting context. Evidence and performed work support the answer.',
     'A registered source has an identity. Its relevance and actual reading still need to be established.',
     'A test result records actual work. Its meaning and material limitations stay beside it.',
     'A reviewed paper informs a decision. The auditor retains reliance, conclusions and communication.'

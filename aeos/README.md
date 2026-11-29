@@ -1,5 +1,13 @@
 # AEOS introduction website
 
+## Current local draft — affirmative product copy
+
+Owner requested removing descriptions of what the product is not, including the Graphify-view disclaimer. On `draft/aeos-positive-copy`, the current landing and full-reference sources now state the product, workflow and responsibilities affirmatively. FAQs, diagram notes, footers, methods/tools copy and the first animated caption are included. The example's unresolved approval timing, development status, evidence limits, exact-revision review and auditor-owned sign-off/communication remain explicit. Frozen previews, historical evidence and archived pages remain unchanged.
+
+Direct PA wording-only implementation and focused contract updates are proportionate; no external builder, dependency or product-runtime change is involved. Both HTML tag/attribute sequences are byte-identical to their pre-edit markup; the first caption literal is the only script change. CSS, diagrams, links and control behavior remain unchanged. Exact [pre-edit local sources](../_backups/aeos-before-positive-copy-2026-11-29/README.md) are preserved against baseline `6350db3`.
+
+Nineteen focused checks and script syntax pass. Both local pages pass five widths with affirmative body copy and retained development status. Four explorer states and the animated caption's 0→1→0 round trip pass; the removed language stays absent after scrolling. Desktop/narrow graph screenshots were inspected. Evidence: `docs/evidence/aeos-positive-copy-2026-11-29/verification.json`. Uncommitted/unpublished: the live publication below remains unchanged. Next action: owner wording review, then a separate commit/push decision.
+
 ## Current publication — AEOS full reference and public naming
 
 Owner instruction: “clean, commit and push” the reviewed graph-rich reference and public-name amendment. The accepted draft is preserved at checkpoint `78268f8`. The published reference is `aeos/v2/reference.html`, with exactly three resource/link path changes; `reference.css` and `reference-script.js` are byte-identical to the reviewed draft. The landing page receives only the owner-directed public-name correction to AEOS; its layout, interactions and other copy remain unchanged. Internal `/aeos/v2/` routes remain intact. Recovery sources are [preserved exactly](../_backups/aeos-reference-before-visual-2026-11-29/README.md), not deleted.
