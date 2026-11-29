@@ -1,0 +1,34 @@
+{
+  "manual_motion_toggle": true,
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true
+  },
+  "no_js": {
+    "steps": 3,
+    "nodes": 14,
+    "edges": 20,
+    "motionHidden": true,
+    "relatedAbsent": true,
+    "pageOverflow": false,
+    "foreignResources": 0
+  },
+  "overrides_restored": true,
+  "round_trip": [
+    "reference.html",
+    "index.html",
+    "reference.html"
+  ],
+  "explorer_views": [
+    "evidence",
+    "testing",
+    "papers",
+    "review"
+  ],
+  "naming": {
+    "brand": "AEOS",
+    "title": "\ud83d\udc34 AEOS | Product reference",
+    "bodyInternalVersion": false,
+    "metadataInternalVersion": false
+  }
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "width": 1440,
+    "pageOverflow": false,
+    "h1": 1,
+    "canvas": "rgb(255, 255, 255)",
+    "robots": "noindex, nofollow",
+    "brokenFragments": [],
+    "steps": [
+      {
+        "key": "initialize",
+        "textContained": true,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "details",
+        "textContained": true,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "papers",
+        "textContained": true,
+        "arrow": "none"
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20,
+    "minNewLinkHeight": 44
+  },
+  {
+    "width": 1024,
+    "pageOverflow": false,
+    "h1": 1,
+    "canvas": "rgb(255, 255, 255)",
+    "robots": "noindex, nofollow",
+    "brokenFragments": [],
+    "steps": [
+      {
+        "key": "initialize",
+        "textContained": true,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "details",
+        "textContained": true,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "papers",
+        "textContained": true,
+        "arrow": "none"
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20,
+    "minNewLinkHeight": 44
+  },
+  {
+    "width": 768,
+    "pageOverflow": false,
+    "h1": 1,
+    "canvas": "rgb(255, 255, 255)",
+    "robots": "noindex, nofollow",
+    "brokenFragments": [],
+    "steps": [
+      {
+        "key": "initialize",
+        "textContained": true,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "details",
+        "textContained": true,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "papers",
+        "textContained": true,
+        "arrow": "none"
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20,
+    "minNewLinkHeight": 44
+  },
+  {
+    "width": 390,
+    "pageOverflow": false,
+    "h1": 1,
+    "canvas": "rgb(255, 255, 255)",
+    "robots": "noindex, nofollow",
+    "brokenFragments": [],
+    "steps": [
+      {
+        "key": "initialize",
+        "textContained": true,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "details",
+        "textContained": true,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "papers",
+        "textContained": true,
+        "arrow": "none"
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20,
+    "minNewLinkHeight": 44
+  },
+  {
+    "width": 320,
+    "pageOverflow": false,
+    "h1": 1,
+    "canvas": "rgb(255, 255, 255)",
+    "robots": "noindex, nofollow",
+    "brokenFragments": [],
+    "steps": [
+      {
+        "key": "initialize",
+        "textContained": true,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "details",
+        "textContained": true,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "papers",
+        "textContained": true,
+        "arrow": "none"
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20,
+    "minNewLinkHeight": 44
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "source": "d280bfe5680d703fd9583e06903c50e4d6a0f348",
+  "checkpoint": "22117f51727849d80833fee6df3ee1c0dda533b9",
+  "deployment_run": 46268371764,
+  "status": "Product published and live-verified; documentation-only closure follows.",
+  "focused_tests": {
+    "tests": 37,
+    "pass": 37,
+    "fail": 0
+  },
+  "matching_live_resources": 12,
+  "unchanged_routes": [
+    "",
+    "aeos/",
+    "aeos/studio/white.html",
+    "aeos/v2/"
+  ],
+  "live_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "startup_states_checked": 15,
+  "source_model": {
+    "nodes": 14,
+    "directed_relationships": 20
+  },
+  "interactions": {
+    "hover_trace_wp": [
+      "ewp>wp",
+      "wp>matrix",
+      "wp>tod",
+      "wp>toe"
+    ],
+    "mobile_start_link": {
+      "ewpVisible": true,
+      "scrollLeft": 443
+    },
+    "keyboard_pan": true,
+    "links_tested": 56,
+    "kinds": {
+      "overview": 14,
+      "record": 40,
+      "startup": 2
+    },
+    "native_disclosures_toggled": 16,
+    "native_keyboard_ewp": true,
+    "stage_01_destination": "#startup-process",
+    "anchors_clicked": [
+      "#principles",
+      "#what-it-is",
+      "#methods",
+      "#setup",
+      "#startup-process",
+      "#support-step-1",
+      "#support-step-2",
+      "#support-step-3",
+      "#support-step-4",
+      "#support-step-5",
+      "#support-step-6",
+      "#main",
+      "#support",
+      "#review-flow",
+      "#roadmap"
+    ]
+  },
+  "fallbacks_roundtrip": {
+    "manual_motion_toggle": true,
+    "reduced_motion": {
+      "mode": "off",
+      "disabled": true
+    },
+    "no_js": {
+      "steps": 3,
+      "nodes": 14,
+      "edges": 20,
+      "motionHidden": true,
+      "relatedAbsent": true,
+      "pageOverflow": false,
+      "foreignResources": 0
+    },
+    "overrides_restored": true,
+    "round_trip": [
+      "reference.html",
+      "index.html",
+      "reference.html"
+    ],
+    "explorer_views": [
+      "evidence",
+      "testing",
+      "papers",
+      "review"
+    ],
+    "naming": {
+      "brand": "AEOS",
+      "title": "\ud83d\udc34 AEOS | Product reference",
+      "bodyInternalVersion": false,
+      "metadataInternalVersion": false
+    }
+  },
+  "accepted_preview_reused_by_identity": {
+    "exact_HTML_with_eight_resource_relocations": true,
+    "both_new_CSS_files_identical": true,
+    "draft_all_node_geometry_and_route_obstacle_checks_reused": true,
+    "prior_record_expansion_geometry_reused": true
+  },
+  "visual_review": [
+    "live-startup-1440.png",
+    "live-overview-1440.png",
+    "live-papers-390.png",
+    "live-papers-320.png"
+  ],
+  "no_product_mutation_after_verification": true,
+  "limits": "Public unlisted page, not confidential. Presentation/source qualification, not product runtime or physical-device acceptance. Full graph is dense and uses tracing; narrow screens pan the complete graph.",
+  "publication_URLs": [
+    "https://busera.github.io/aeos/v2/reference.html#startup-process",
+    "https://busera.github.io/aeos/v2/reference.html#document-overview"
+  ]
+}

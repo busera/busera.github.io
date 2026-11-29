@@ -1,0 +1,39 @@
+{
+  "hover_trace_wp": [
+    "ewp>wp",
+    "wp>matrix",
+    "wp>tod",
+    "wp>toe"
+  ],
+  "mobile_start_link": {
+    "ewpVisible": true,
+    "scrollLeft": 443
+  },
+  "keyboard_pan": true,
+  "links_tested": 56,
+  "kinds": {
+    "overview": 14,
+    "record": 40,
+    "startup": 2
+  },
+  "native_disclosures_toggled": 16,
+  "native_keyboard_ewp": true,
+  "stage_01_destination": "#startup-process",
+  "anchors_clicked": [
+    "#principles",
+    "#what-it-is",
+    "#methods",
+    "#setup",
+    "#startup-process",
+    "#support-step-1",
+    "#support-step-2",
+    "#support-step-3",
+    "#support-step-4",
+    "#support-step-5",
+    "#support-step-6",
+    "#main",
+    "#support",
+    "#review-flow",
+    "#roadmap"
+  ]
+}
