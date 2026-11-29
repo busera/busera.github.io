@@ -1,0 +1,316 @@
+{
+  "states": [
+    {
+      "theme": "light",
+      "visible": "visible",
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        483,
+        957
+      ],
+      "methodCenters": [
+        483,
+        957
+      ],
+      "parallelRail": [
+        216,
+        1224
+      ],
+      "parallelCenters": [
+        216,
+        468,
+        720,
+        972,
+        1224
+      ],
+      "branchArrow": "\"\u2193\"",
+      "reviewArrow": "\"\u2192\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 1440
+    },
+    {
+      "theme": "light",
+      "visible": "visible",
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        275,
+        749
+      ],
+      "methodCenters": [
+        275,
+        749
+      ],
+      "parallelRail": [
+        120,
+        904
+      ],
+      "parallelCenters": [
+        120,
+        316,
+        512,
+        708,
+        904
+      ],
+      "branchArrow": "\"\u2193\"",
+      "reviewArrow": "\"\u2192\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 1024
+    },
+    {
+      "theme": "light",
+      "visible": "visible",
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        196,
+        572
+      ],
+      "methodCenters": [
+        196,
+        572
+      ],
+      "parallelRail": null,
+      "parallelCenters": [
+        404.5,
+        404.5,
+        404.5,
+        404.5,
+        404.5
+      ],
+      "branchArrow": "\"\u2192\"",
+      "reviewArrow": "\"\u2193\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 768
+    },
+    {
+      "theme": "light",
+      "visible": "visible",
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        103.5,
+        286.5
+      ],
+      "methodCenters": [
+        103.5,
+        286.5
+      ],
+      "parallelRail": null,
+      "parallelCenters": [
+        215.5,
+        215.5,
+        215.5,
+        215.5,
+        215.5
+      ],
+      "branchArrow": "\"\u2192\"",
+      "reviewArrow": "\"\u2193\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 390
+    },
+    {
+      "theme": "light",
+      "visible": "visible",
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        86,
+        234
+      ],
+      "methodCenters": [
+        86,
+        234
+      ],
+      "parallelRail": null,
+      "parallelCenters": [
+        180.5,
+        180.5,
+        180.5,
+        180.5,
+        180.5
+      ],
+      "branchArrow": "\"\u2192\"",
+      "reviewArrow": "\"\u2193\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 320
+    },
+    {
+      "theme": "dark",
+      "visible": "visible",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        483,
+        957
+      ],
+      "methodCenters": [
+        483,
+        957
+      ],
+      "parallelRail": [
+        216,
+        1224
+      ],
+      "parallelCenters": [
+        216,
+        468,
+        720,
+        972,
+        1224
+      ],
+      "branchArrow": "\"\u2193\"",
+      "reviewArrow": "\"\u2192\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 1440
+    },
+    {
+      "theme": "dark",
+      "visible": "visible",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        275,
+        749
+      ],
+      "methodCenters": [
+        275,
+        749
+      ],
+      "parallelRail": [
+        120,
+        904
+      ],
+      "parallelCenters": [
+        120,
+        316,
+        512,
+        708,
+        904
+      ],
+      "branchArrow": "\"\u2193\"",
+      "reviewArrow": "\"\u2192\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 1024
+    },
+    {
+      "theme": "dark",
+      "visible": "visible",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        196,
+        572
+      ],
+      "methodCenters": [
+        196,
+        572
+      ],
+      "parallelRail": null,
+      "parallelCenters": [
+        404.5,
+        404.5,
+        404.5,
+        404.5,
+        404.5
+      ],
+      "branchArrow": "\"\u2192\"",
+      "reviewArrow": "\"\u2193\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 768
+    },
+    {
+      "theme": "dark",
+      "visible": "visible",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        103.5,
+        286.5
+      ],
+      "methodCenters": [
+        103.5,
+        286.5
+      ],
+      "parallelRail": null,
+      "parallelCenters": [
+        215.5,
+        215.5,
+        215.5,
+        215.5,
+        215.5
+      ],
+      "branchArrow": "\"\u2192\"",
+      "reviewArrow": "\"\u2193\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 390
+    },
+    {
+      "theme": "dark",
+      "visible": "visible",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "visuals": 3,
+      "h1": 1,
+      "outside": [],
+      "methodEnds": [
+        86,
+        234
+      ],
+      "methodCenters": [
+        86,
+        234
+      ],
+      "parallelRail": null,
+      "parallelCenters": [
+        180.5,
+        180.5,
+        180.5,
+        180.5,
+        180.5
+      ],
+      "branchArrow": "\"\u2192\"",
+      "reviewArrow": "\"\u2193\"",
+      "humanOutside": true,
+      "http": [],
+      "width": 320
+    }
+  ]
+}

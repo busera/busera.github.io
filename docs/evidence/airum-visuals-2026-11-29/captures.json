@@ -1,0 +1,80 @@
+[
+  {
+    "file": "method-light-1440.png",
+    "theme": "light",
+    "width": 1440,
+    "geometry": {
+      "top": 97.625,
+      "bottom": 714.171875,
+      "header": 78,
+      "viewport": 1000,
+      "overflow": false,
+      "visible": "visible"
+    }
+  },
+  {
+    "file": "audit-use-light-1440.png",
+    "theme": "light",
+    "width": 1440,
+    "geometry": {
+      "top": 98.015625,
+      "bottom": 663.140625,
+      "header": 78,
+      "viewport": 1000,
+      "overflow": false,
+      "visible": "visible"
+    }
+  },
+  {
+    "file": "review-light-1440.png",
+    "theme": "light",
+    "width": 1440,
+    "geometry": {
+      "top": 97.515625,
+      "bottom": 907.390625,
+      "header": 78,
+      "viewport": 1000,
+      "overflow": false,
+      "visible": "visible"
+    }
+  },
+  {
+    "file": "method-dark-320.png",
+    "theme": "dark",
+    "width": 320,
+    "geometry": {
+      "top": 135.265625,
+      "bottom": 897.203125,
+      "header": 115,
+      "viewport": 1000,
+      "overflow": false,
+      "visible": "visible"
+    }
+  },
+  {
+    "file": "audit-use-dark-320.png",
+    "theme": "dark",
+    "width": 320,
+    "geometry": {
+      "top": 135.453125,
+      "bottom": 1371.703125,
+      "header": 115,
+      "viewport": 1422,
+      "overflow": false,
+      "visible": "visible"
+    }
+  },
+  {
+    "file": "review-dark-320.png",
+    "theme": "dark",
+    "width": 320,
+    "geometry": {
+      "top": 135.328125,
+      "bottom": 1468.546875,
+      "header": 115,
+      "viewport": 1519,
+      "overflow": false,
+      "visible": "visible"
+    }
+  }
+]

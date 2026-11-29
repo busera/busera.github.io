@@ -1,0 +1,30 @@
+{
+  "existing_explorer": "All four existing views still select exactly their own panel.",
+  "existing_workflow_anchor": "pass",
+  "no_js_dark_phone": {
+    "visuals": 3,
+    "nodes": 13,
+    "controlsHidden": true,
+    "panels": 4,
+    "canvas": "rgb(17, 26, 35)",
+    "overflow": false,
+    "http": 0
+  },
+  "reduced_motion": {
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto",
+    "visuals": 3,
+    "overflow": false
+  },
+  "restored": {
+    "enhanced": true,
+    "themeVisible": true,
+    "reduced": false
+  },
+  "cleanup": {
+    "task_tabs_closed": 1,
+    "absence_verified": true,
+    "no_server_started": true
+  }
+}

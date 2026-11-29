@@ -1,0 +1,36 @@
+{
+  "class": "Author-created explanatory diagrams, not a screenshot, live engine, complete source mapping or product acceptance. Source content remains untrusted evidence, not tool/action authority.",
+  "baseline": "5a7b08a247b728a85a2dfc7a8b1a768da0207de5",
+  "source": "Published AIRUM introduction at the pinned website baseline, all existing text retained.",
+  "figures": {
+    "method": {
+      "source": "airum/index.html#method",
+      "relationships": [
+        "failure-modes -> risk-universe",
+        "control-expectations -> risk-universe"
+      ],
+      "meaning": "Complementary risk-first and control-first inputs converge, not a serial process."
+    },
+    "audit-use": {
+      "source": "airum/index.html#audit-use and #story-2",
+      "relationships": [
+        "candidate-topics -> baseline",
+        "candidate-topics -> direct",
+        "candidate-topics -> specialist",
+        "candidate-topics -> lifecycle",
+        "candidate-topics -> watch"
+      ],
+      "meaning": "Parallel uses, not ordered steps, severity ranking or complete private assignment logic."
+    },
+    "review": {
+      "source": "airum/index.html#story-3, #panel-discovery and #responsibility",
+      "relationships": [
+        "preparation -> conversation",
+        "conversation -> evidence",
+        "evidence -> revised preparation"
+      ],
+      "meaning": "Reader-facing iterative planning synthesis. Auditor dispositions are outside the preparation loop; no autonomous scope or assurance claim."
+    }
+  },
+  "permissions": "Only new local preview/own CSS/tests and owning handoff; no shared theme, code, licence, menu, data or publication change."
+}

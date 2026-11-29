@@ -1,6 +1,14 @@
 # AIRUM website
 
-## Current published page
+## Current visualization draft
+
+[Open the visualization preview](../previews/airum-visuals/index.html). Three additional authored HTML/CSS diagrams explain the two source paths into the risk universe, five parallel audit-use groups, and evidence feedback with a separate auditor decision owner. The existing page copy, planning headline, links, identifiers, theme and scripts are retained. These are explanatory maps, not a view of a running engine or disclosure of private mappings.
+
+Direct PA was selected for this bounded presentation-only addition. Branch `draft/airum-visuals`, clean baseline `5a7b08a`; no existing page was replaced, so the unchanged source and baseline are the recovery point. [Preview guide](../previews/airum-visuals/README.md), [source map](../docs/evidence/airum-visuals-2026-11-29/sources.json) and [verification](../docs/evidence/airum-visuals-2026-11-29/verification.json) own the scope and checks. Recommended review: source convergence, parallel audit uses, then the review loop in desktop/light and phone/dark. No additional owner code review recommended for the static markup/CSS-only slice; visual owner review is the useful next step.
+
+Uncommitted and unpublished. The existing published page and all prior previews remain unchanged. The unresolved main-menu-link request is excluded. Next action: review the diagrams, then approve a separate commit/publication wave if wanted.
+
+## Published baseline
 
 Latest wording correction: owner requested **AI audit planning** instead of **AI audit discovery** in the hero. Commit `1f4981032160d48183992a326eb410c5cacc2166` changes only that phrase in the page plus its focused parity assertion. [Wording verification](../docs/evidence/airum-planning-headline-2026-11-29/verification.json) records the successful deployment, exact live bytes, five-width checks and inspected headline captures. The original preview, other discovery terminology, theme, scripts, URLs and product mechanics remain unchanged. The prior clean commit `d2119f0` is the recovery point for this one-phrase correction; this closure is documentation/evidence only.
 

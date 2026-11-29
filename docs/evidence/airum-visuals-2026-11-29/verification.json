@@ -1,0 +1,108 @@
+{
+  "baseline": "5a7b08a247b728a85a2dfc7a8b1a768da0207de5",
+  "branch": "draft/airum-visuals",
+  "publication": "not attempted; canonical HTML and all shared assets remain unchanged",
+  "surface": "Existing AIRUM explainer, with three added source-grounded native HTML/CSS diagrams in an isolated preview.",
+  "implementation": "Direct PA for bounded markup/CSS/contracts. No builder, JavaScript, renderer, dependency, model, new data or runtime route.",
+  "tests": {
+    "command": "node --test tests/airum-visuals.test.mjs tests/airum-product-page.test.mjs",
+    "total": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  "browser": {
+    "theme_width_states": 10,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320
+    ],
+    "result": "No page or diagram-text overflow. Convergence rail endpoints align within two pixels with both source centers. Five-use branches and cycle arrows reflow correctly. Three figures and thirteen nodes remain visible; auditor gate outside loop.",
+    "geometry_scope": "Text ranges measured inside real cards, excluding deliberate pseudo-element connector extents. Full-figure captures fit beneath the sticky header.",
+    "existing_controls": "Four exclusive explorer panels and actual workflow anchor still operate; script bytes unchanged.",
+    "fallbacks": {
+      "existing_explorer": "All four existing views still select exactly their own panel.",
+      "existing_workflow_anchor": "pass",
+      "no_js_dark_phone": {
+        "visuals": 3,
+        "nodes": 13,
+        "controlsHidden": true,
+        "panels": 4,
+        "canvas": "rgb(17, 26, 35)",
+        "overflow": false,
+        "http": 0
+      },
+      "reduced_motion": {
+        "motion": "off",
+        "disabled": true,
+        "scroll": "auto",
+        "visuals": 3,
+        "overflow": false
+      },
+      "restored": {
+        "enhanced": true,
+        "themeVisible": true,
+        "reduced": false
+      },
+      "cleanup": {
+        "task_tabs_closed": 1,
+        "absence_verified": true,
+        "no_server_started": true
+      }
+    }
+  },
+  "visual_review": {
+    "images": [
+      "method-light-1440.png",
+      "audit-use-light-1440.png",
+      "review-light-1440.png",
+      "method-dark-320.png",
+      "audit-use-dark-320.png",
+      "review-dark-320.png"
+    ],
+    "result": "All six inspected: desktop/light and narrow dark for each changed figure. Source paths converge, audit uses remain parallel, feedback return and human decision ownership are clear. No concrete clipping, overlap or unreadability found."
+  },
+  "source_mapping": "docs/evidence/airum-visuals-2026-11-29/sources.json",
+  "preservation": {
+    "baseline_files_unchanged_except_handoff": 658,
+    "canonical_source_unchanged": true,
+    "prior_previews_unchanged": true,
+    "normalization": "Removing exactly three marked diagram blocks and normalizing only resource links reproduces canonical HTML byte-for-byte.",
+    "recovery": "Pinned clean baseline and original source retained, no existing page replaced."
+  },
+  "limits": [
+    "Explanatory narrative synthesis, not a product engine, running trace, private mapping or assurance claim",
+    "No physical-device or complete accessibility qualification",
+    "Unresolved menu request excluded; no publication performed"
+  ],
+  "recommended_owner_review": [
+    "Source convergence after principles",
+    "Parallel audit-use map before existing story",
+    "Feedback loop and separate auditor dispositions below outputs"
+  ],
+  "artifact_sha256": {
+    "previews/airum-visuals/README.md": "9e800683d1ca3bddb0836b5fac8b9afe744d496f4516ef49f9b513ec6aa3484a",
+    "previews/airum-visuals/index.html": "1ebe3689913e18a676dc2af875f4998f638581a1f5573901bb87a9be292ff923",
+    "previews/airum-visuals/visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755"
+  },
+  "evidence_sha256": {
+    "audit-use-dark-320.png": "eb4a13439573bcc2e2a22e6178169095ff87872924de08a22790c0cd27164102",
+    "audit-use-light-1440.png": "8228761cff52da5f2c1b0363df6993d0b17084ebd61c04c884965b7ecb41edfd",
+    "before.json": "401026e63d75f855c7629555a835273366995f0f3db0da075b514c5e3d92d22b",
+    "captures.json": "9a246e2d15a35e6cb6f394e24fa8a466a888a0231b84da5932b33a313c3bb658",
+    "checks.txt": "e26a5ed1f94eef87fd0333a7d0ce289ad36c96bfc181c549d50a86f2520542cd",
+    "fallbacks.json": "3387882b4eccf75489b165eaadd3f2abc6db5f5d6a35130bf65444f6b3fffae6",
+    "method-dark-320.png": "506e1be0b5d4668eae0802656b4dd80bc677db6e4fc7676e1320ad7a07228ffa",
+    "method-light-1440.png": "ddb13c7e76d345a51a321a3dc5e3a87bb18297c50f004ba3f1cd21defc5aee63",
+    "review-dark-320.png": "d0b84f501d3771b2d388013b8df2d07cc941ec0b4aac7aaf0e4f092a2bdc7fe7",
+    "review-light-1440.png": "7fcb84a239e6292244994f7607b57fd90b476219f7520a16dd97b6222c23feb5",
+    "sources.json": "86ab3f0fe5c83a8578d64faaa43b523e84b11e8254aa1c0706ebedf0418d1ae4",
+    "widths.json": "7173a2368c265b859a675870f0ea264c0c9b56dbd9f78a48bc877987bc84f80f"
+  }
+}

@@ -1,0 +1,17 @@
+✔ AIRUM uses the accepted AEOS typography/theme and native controls with valid local references (1.743583ms)
+✔ Presentation logic differs from the accepted template only by four source-grounded captions (0.69025ms)
+✔ AIRUM story keeps public boundaries, seven families and professional responsibility without private implementation (0.872209ms)
+✔ Every tracked baseline file, including AEOS, profile and historical evidence, remains byte-identical (130.258041ms)
+✔ Published AIRUM retains the reviewed page with the owner-approved planning headline and resource relocation (0.7565ms)
+✔ Added visuals retain the entire accepted page apart from resource relocation (1.573667ms)
+✔ Three figures expose complementary sources, parallel audit uses and an outside human decision owner (0.622042ms)
+✔ The diagrams are native readable markup with no extra script, network or private implementation (0.960416ms)
+✔ All baseline assets and earlier previews stay byte-identical except the owning AIRUM handoff (129.883666ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 250.689458
