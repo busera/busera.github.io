@@ -1,0 +1,9 @@
+{
+  "source_commit": "5a7b08a247b728a85a2dfc7a8b1a768da0207de5",
+  "reviewed_checkpoint": "9d4c04aff2a0cc9a1a9c211d2f27c22d06584db7",
+  "class": "Exact prior local source, not live capture.",
+  "sha256": {
+    "index.html": "832b83a88816d7a5aab691e7a58d8943aef707ab38624f65c2da264f7bef9382"
+  },
+  "recovery": "Prior source HTML plus unchanged original AIRUM/AEOS assets. No recovery performed."
+}

@@ -1,0 +1,54 @@
+{
+  "checkpoint": "9d4c04aff2a0cc9a1a9c211d2f27c22d06584db7",
+  "baseline": "5a7b08a247b728a85a2dfc7a8b1a768da0207de5",
+  "approval": "Direct owner: commit and publish three reviewed diagrams. Pending menu-link clarification excluded.",
+  "binding": {
+    "build_type": "legacy",
+    "branch": "main",
+    "path": "/"
+  },
+  "route": "Direct PA deterministic promotion and focused parity updates; no new design or script/dependency.",
+  "source_sha256": {
+    "airum/index.html": "1e2d5e7427bc8087ca3cb507596716a7c8d73bbcf6b5c8e3b6ec7b14ab4b31ed",
+    "airum/visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+    "airum/airum.css": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47",
+    "airum/script.js": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/theme.js": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "unaffected_routes": [
+    {
+      "requested": "https://busera.github.io/",
+      "resolved": "https://busera.github.io/",
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b"
+    },
+    {
+      "requested": "https://busera.github.io/aeos/",
+      "resolved": "https://busera.github.io/aeos/",
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d"
+    },
+    {
+      "requested": "https://busera.github.io/aeos/v2/",
+      "resolved": "https://busera.github.io/aeos/v2/",
+      "sha256": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f"
+    },
+    {
+      "requested": "https://busera.github.io/aeos/v2/reference.html",
+      "resolved": "https://busera.github.io/aeos/v2/reference.html",
+      "sha256": "7d940f1f6b9969c96de28f4514994811cfdf56ed7d37e94069c68fd6b1aa7274"
+    },
+    {
+      "requested": "https://demo.airum.ai/",
+      "resolved": "https://demo.airum.ai/",
+      "sha256": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5"
+    },
+    {
+      "requested": "https://demo.airum.ai/explore/",
+      "resolved": "https://demo.airum.ai/explore/",
+      "sha256": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3"
+    }
+  ],
+  "scope": "Exact reviewed preview HTML with resource relocation and identical visuals.css; existing AIRUM base CSS/script, AEOS, profile, demo, metadata and noindex boundary unchanged."
+}

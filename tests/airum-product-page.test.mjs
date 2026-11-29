@@ -65,8 +65,8 @@ test('Every tracked baseline file, including AEOS, profile and historical eviden
   for (const [file, sha] of Object.entries(before.tracked_sha256)) assert.equal(digest(file), sha, file);
 });
 
-test('Published AIRUM retains the reviewed page with the owner-approved planning headline and resource relocation', () => {
-  const expected = page.replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico').replace('AI audit discovery.', 'AI audit planning.');
+test('Published AIRUM matches the reviewed visualization preview with resource relocation', () => {
+  const expected = read('previews/airum-visuals/index.html').replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico').replace('href="../../airum/airum.css"', 'href="airum.css"').replace('src="../../airum/script.js"', 'src="script.js"');
   assert.equal(read('airum/index.html'), expected);
   assert.match(read('airum/index.html'), /<h1 id="hero-title">Prepare your next <span>AI audit planning\.<\/span><\/h1>/);
   for (const name of ['airum.css', 'script.js']) assert.equal(read(`airum/${name}`), read(`${folder}/${name}`), name);

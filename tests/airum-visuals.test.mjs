@@ -22,8 +22,8 @@ test('Added visuals retain the entire accepted page apart from resource relocati
     .replace('../../images/favicon.ico', '../images/favicon.ico')
     .replace('href="../../airum/airum.css"', 'href="airum.css"')
     .replace('src="../../airum/script.js"', 'src="script.js"');
-  assert.equal(retained, read('airum/index.html'));
-  assert.equal(digest('airum/index.html'), before.source_html_sha256);
+  assert.equal(retained, read('_backups/airum-before-visuals-2026-11-29/index.html'));
+  assert.equal(digest('_backups/airum-before-visuals-2026-11-29/index.html'), before.source_html_sha256);
 });
 
 test('Three figures expose complementary sources, parallel audit uses and an outside human decision owner', () => {
@@ -57,9 +57,15 @@ test('The diagrams are native readable markup with no extra script, network or p
   assert.match(css, /var\(--blue\)/);
 });
 
-test('All baseline assets and earlier previews stay byte-identical except the owning AIRUM handoff', () => {
+test('Baseline assets and prior previews stay byte-identical except the declared canonical page, handoff and affected contract', () => {
   for (const [p, h] of Object.entries(before.tracked_sha256)) {
-    if (p === 'airum/README.md') continue;
+    if (['airum/README.md', 'airum/index.html', 'tests/airum-product-page.test.mjs'].includes(p)) continue;
     assert.equal(digest(p), h, p);
   }
+});
+
+test('Canonical visual HTML/CSS equal the reviewed preview with only resource relocation', () => {
+  const expected = page.replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico').replace('href="../../airum/airum.css"', 'href="airum.css"').replace('src="../../airum/script.js"', 'src="script.js"');
+  assert.equal(read('airum/index.html'), expected);
+  assert.equal(read('airum/visuals.css'), css);
 });

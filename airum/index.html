@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="../aeos/v2/styles.css">
   <link rel="stylesheet" href="../aeos/v2/theme.css">
   <link rel="stylesheet" href="airum.css">
+  <link rel="stylesheet" href="visuals.css">
   <script src="script.js" defer></script>
 </head>
 <body class="airum-page">
@@ -97,9 +98,39 @@
       </div>
     </section>
 
+<!-- AIRUM visual:method:start -->
+    <section class="visual-section wrap" aria-labelledby="method-map-title">
+      <figure class="airum-visual" data-airum-visual="method">
+        <figcaption><p class="eyebrow">How the risk universe takes shape</p><h2 id="method-map-title">Two ways in.<br>One structured risk universe.</h2><p>Start with what can go wrong, and work backwards from what good control should prevent.</p></figcaption>
+        <div class="method-map" aria-label="Two complementary source paths inform the same AI risk universe">
+          <ul class="method-inputs">
+            <li class="visual-node" data-visual-node="failure-modes"><span class="visual-label">Risk-first path</span><h3>Known failure modes</h3><p>Threats, incidents and documented AI risks.</p></li>
+            <li class="visual-node" data-visual-node="control-expectations"><span class="visual-label">Control-first path</span><h3>Governance and control expectations</h3><p>What negative outcome is each requirement meant to prevent?</p></li>
+          </ul>
+          <div class="visual-node visual-merge" data-visual-node="risk-universe"><span class="visual-label">Bring the two paths together</span><h3>Source-backed AI risk universe</h3><p>Connect risks, expected controls and audit-relevant process areas.</p></div>
+        </div>
+        <p class="visual-note">Complementary inputs, not successive stages. This map explains the method; it does not expose the private mappings or scoring rules.</p>
+      </figure>
+    </section>
+<!-- AIRUM visual:method:end -->
+
     <section class="workflow" id="workflow" aria-labelledby="workflow-title">
       <div class="wrap">
         <div class="workflow-heading"><p class="eyebrow">02 / Follow the preparation</p><h2 id="workflow-title">From a risk universe<br>to a focused conversation.</h2><p>Explore broadly, bring in the context, then challenge the candidate topics before settling the audit scope.</p></div>
+<!-- AIRUM visual:audit-use:start -->
+        <figure class="airum-visual use-visual" data-airum-visual="audit-use">
+          <figcaption><p class="eyebrow">Different uses, different conversations</p><h2 id="audit-use-map-title">A candidate topic is not<br>automatically an audit test.</h2><p>Separate the role a topic plays before deciding how the team should address it.</p></figcaption>
+          <div class="use-origin visual-node" data-visual-node="candidate-topics"><span class="visual-label">A shared starting pool</span><h3>Candidate topics</h3></div>
+          <ul class="use-branches" aria-label="Five parallel audit uses, not five sequential steps">
+            <li class="visual-node" data-visual-node="baseline"><h3>Baseline governance</h3><p>Consider across the engagement's AI governance context.</p></li>
+            <li class="visual-node" data-visual-node="direct"><h3>Direct process risks</h3><p>Examine in the process under discussion.</p></li>
+            <li class="visual-node" data-visual-node="specialist"><h3>Specialist dependencies</h3><p>Bring in expertise outside the core team's remit.</p></li>
+            <li class="visual-node" data-visual-node="lifecycle"><h3>Lifecycle considerations</h3><p>Check relevance to the current or planned stage.</p></li>
+            <li class="visual-node" data-visual-node="watch"><h3>Contextual watch items</h3><p>Revisit when the conversation establishes more facts.</p></li>
+          </ul>
+          <p class="visual-note">Parallel audit-use distinctions. They do not represent a ranking, five mandatory steps or a final scope decision.</p>
+        </figure>
+<!-- AIRUM visual:audit-use:end -->
         <div class="story-grid">
           <aside class="story-visual" aria-label="AIRUM high-level preparation flow">
             <div class="diagram-heading"><span class="mini-label">The discovery preparation flow</span><span class="badge">Four connected steps</span></div>
@@ -132,6 +163,24 @@
         <p class="tiny">The linked example export illustrates the output using synthetic context.</p>
       </div>
     </section>
+
+<!-- AIRUM visual:review:start -->
+    <section class="visual-section wrap review-section" aria-labelledby="review-map-title">
+      <figure class="airum-visual" data-airum-visual="review">
+        <figcaption><p class="eyebrow">Evidence changes the preparation</p><h2 id="review-map-title">Make the first plan<br>easy to challenge.</h2><p>Bring assumptions into the discussion, then revise them as the actual process becomes clearer.</p></figcaption>
+        <div class="review-loop">
+          <ol class="review-cycle" aria-label="Preparation, discussion and evidence feed an iterative review">
+            <li class="visual-node" data-visual-node="preparation"><span class="visual-label">Prepare</span><h3>Candidate risks and assumptions</h3><p>Bring expected controls, questions and evidence requests.</p></li>
+            <li class="visual-node" data-visual-node="conversation"><span class="visual-label">Discuss</span><h3>The auditee's actual context</h3><p>Confirm AI use, ownership, dependencies and lifecycle.</p></li>
+            <li class="visual-node" data-visual-node="evidence"><span class="visual-label">Challenge</span><h3>Evidence and revised assumptions</h3><p>Identify what supports, changes or removes a candidate topic.</p></li>
+          </ol>
+          <p class="feedback-return"><span aria-hidden="true">↶</span> Revise the preparation when evidence changes the assumptions.</p>
+        </div>
+        <div class="auditor-gate" data-visual-node="auditor-decisions"><span class="visual-label">Decision owner, outside the preparation loop</span><h3>The auditor decides</h3><ul aria-label="Possible auditor dispositions"><li>Retain</li><li>Amend</li><li>Escalate</li><li>Defer</li><li>Remove</li></ul><p>Final scope, evidence judgments and conclusions remain with the auditor.</p></div>
+        <p class="visual-note">An explanatory review loop, not an autonomous audit workflow or a released decision engine.</p>
+      </figure>
+    </section>
+<!-- AIRUM visual:review:end -->
 
     <section class="details-section wrap" id="details" aria-labelledby="details-title">
       <div class="details-heading"><p class="eyebrow">04 / Explore further</p><h2 id="details-title">Understand the method.<br>Know how to use the result.</h2><p>The operating distinctions behind the concise story.</p></div>
