@@ -1,0 +1,100 @@
+{
+  "landing_explorer_views": [
+    {
+      "view": "evidence",
+      "selected": true,
+      "panelVisible": true
+    },
+    {
+      "view": "testing",
+      "selected": true,
+      "panelVisible": true
+    },
+    {
+      "view": "papers",
+      "selected": true,
+      "panelVisible": true
+    },
+    {
+      "view": "review",
+      "selected": true,
+      "panelVisible": true
+    }
+  ],
+  "landing_disclosures": [
+    {
+      "i": 0,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 1,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 2,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 3,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 4,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 5,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 6,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 7,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 8,
+      "opened": true,
+      "closed": true
+    }
+  ],
+  "reference_base_disclosures": [
+    {
+      "i": 0,
+      "opened": true,
+      "closed": true
+    },
+    {
+      "i": 1,
+      "opened": true,
+      "closed": true
+    }
+  ],
+  "record_controls_passed": 14,
+  "relationship_links_passed": 20,
+  "native_keyboard_close_reopen": true,
+  "expanded_mobile": [
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "minLinkHeight": 44
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "minLinkHeight": 44
+    }
+  ],
+  "overview_reference_round_trip": true,
+  "probe_note": "Initial unlabelled separate-call disclosure assertion retained no control identity, so labelled atomic snapshots replaced it. A later keyboard probe assumed the matrix was open after DOM-ordered links, which actually end at weekly. Explicitly opening the matrix before the native close/reopen test corrected that initial-state assumption. No product changes."
+}

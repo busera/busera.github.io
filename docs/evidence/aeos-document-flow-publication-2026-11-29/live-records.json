@@ -1,0 +1,222 @@
+[
+  {
+    "node": "ecr",
+    "open": [
+      "ecr"
+    ],
+    "related": [
+      "cr",
+      "ewp"
+    ],
+    "expected": [
+      "cr",
+      "ewp"
+    ]
+  },
+  {
+    "node": "ewp",
+    "open": [
+      "ewp"
+    ],
+    "related": [
+      "ecr",
+      "wp"
+    ],
+    "expected": [
+      "ecr",
+      "wp"
+    ]
+  },
+  {
+    "node": "evidence",
+    "open": [
+      "evidence"
+    ],
+    "related": [
+      "ewpSr",
+      "sr"
+    ],
+    "expected": [
+      "ewpSr",
+      "sr"
+    ]
+  },
+  {
+    "node": "sr",
+    "open": [
+      "sr"
+    ],
+    "related": [
+      "evidence",
+      "ewpSr"
+    ],
+    "expected": [
+      "evidence",
+      "ewpSr"
+    ]
+  },
+  {
+    "node": "ewpSr",
+    "open": [
+      "ewpSr"
+    ],
+    "related": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ]
+  },
+  {
+    "node": "cr",
+    "open": [
+      "cr"
+    ],
+    "related": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ]
+  },
+  {
+    "node": "wp",
+    "open": [
+      "wp"
+    ],
+    "related": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ]
+  },
+  {
+    "node": "tod",
+    "open": [
+      "tod"
+    ],
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ]
+  },
+  {
+    "node": "tpTod",
+    "open": [
+      "tpTod"
+    ],
+    "related": [
+      "matrix",
+      "tod"
+    ],
+    "expected": [
+      "matrix",
+      "tod"
+    ]
+  },
+  {
+    "node": "toe",
+    "open": [
+      "toe"
+    ],
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ]
+  },
+  {
+    "node": "tpToe",
+    "open": [
+      "tpToe"
+    ],
+    "related": [
+      "matrix",
+      "toe"
+    ],
+    "expected": [
+      "matrix",
+      "toe"
+    ]
+  },
+  {
+    "node": "matrix",
+    "open": [
+      "matrix"
+    ],
+    "related": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ]
+  },
+  {
+    "node": "weekly",
+    "open": [
+      "weekly"
+    ],
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ]
+  },
+  {
+    "node": "dashboard",
+    "open": [
+      "dashboard"
+    ],
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "no_js": {
+    "open": true,
+    "nodes": 14,
+    "edges": 20,
+    "enhancementAbsent": true,
+    "width": 320,
+    "scrollWidth": 320,
+    "foreignResources": []
+  },
+  "system_reduced_motion": {
+    "preference": true,
+    "mode": "off",
+    "disabled": true
+  },
+  "manual_motion_modes": [
+    "off",
+    "on"
+  ],
+  "restored_default": true
+}

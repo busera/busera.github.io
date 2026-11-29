@@ -1,0 +1,147 @@
+{
+  "conclusion": "success",
+  "databaseId": 46245135922,
+  "headSha": "57a636730bef2585dc53544e8618f64172329789",
+  "jobs": [
+    {
+      "completedAt": "2026-11-29T08:59:17Z",
+      "conclusion": "success",
+      "databaseId": 141290486766,
+      "name": "build",
+      "startedAt": "2026-11-29T08:59:00Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-29T08:59:01Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-29T08:59:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:06Z",
+          "conclusion": "success",
+          "name": "Pull ghcr.io/actions/jekyll-build-pages:v1.0.13",
+          "number": 2,
+          "startedAt": "2026-11-29T08:59:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:08Z",
+          "conclusion": "success",
+          "name": "Checkout",
+          "number": 3,
+          "startedAt": "2026-11-29T08:59:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:14Z",
+          "conclusion": "success",
+          "name": "Build with Jekyll",
+          "number": 4,
+          "startedAt": "2026-11-29T08:59:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:15Z",
+          "conclusion": "success",
+          "name": "Upload artifact",
+          "number": 5,
+          "startedAt": "2026-11-29T08:59:14Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:16Z",
+          "conclusion": "success",
+          "name": "Post Checkout",
+          "number": 10,
+          "startedAt": "2026-11-29T08:59:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:16Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 11,
+          "startedAt": "2026-11-29T08:59:16Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/busera/busera.github.io/actions/runs/46245135922/job/141290486766"
+    },
+    {
+      "completedAt": "2026-11-29T08:59:22Z",
+      "conclusion": "success",
+      "databaseId": 141290561908,
+      "name": "report-build-status",
+      "startedAt": "2026-11-29T08:59:19Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-29T08:59:20Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-29T08:59:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:21Z",
+          "conclusion": "success",
+          "name": "Report Build Status",
+          "number": 2,
+          "startedAt": "2026-11-29T08:59:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:21Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 3,
+          "startedAt": "2026-11-29T08:59:21Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/busera/busera.github.io/actions/runs/46245135922/job/141290561908"
+    },
+    {
+      "completedAt": "2026-11-29T08:59:30Z",
+      "conclusion": "success",
+      "databaseId": 141290561932,
+      "name": "deploy",
+      "startedAt": "2026-11-29T08:59:21Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-29T08:59:23Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-29T08:59:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:28Z",
+          "conclusion": "success",
+          "name": "Deploy to GitHub Pages",
+          "number": 2,
+          "startedAt": "2026-11-29T08:59:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T08:59:28Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 3,
+          "startedAt": "2026-11-29T08:59:28Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/busera/busera.github.io/actions/runs/46245135922/job/141290561932"
+    }
+  ],
+  "name": "pages build and deployment",
+  "status": "completed",
+  "url": "https://github.com/busera/busera.github.io/actions/runs/46245135922"
+}

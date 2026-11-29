@@ -1,0 +1,57 @@
+{
+  "product_commit": "57a636730bef2585dc53544e8618f64172329789",
+  "run_id": 46245135922,
+  "served_resources": {
+    "/aeos/v2/": {
+      "sha256": "e3f4164a033613abca78d19b93a34246ed2d445b32c8f0d2bde8f3c4e1e3d3d0",
+      "source": "aeos/v2/index.html",
+      "matches_source": true
+    },
+    "/aeos/v2/reference.html": {
+      "sha256": "ed9171683c684feb10a1231d5d81aad4840c8de80ab8a75b0aa6183d6b552764",
+      "source": "aeos/v2/reference.html",
+      "matches_source": true
+    },
+    "/aeos/v2/styles.css": {
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+      "source": "aeos/v2/styles.css",
+      "matches_source": true
+    },
+    "/aeos/v2/script.js": {
+      "sha256": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+      "source": "aeos/v2/script.js",
+      "matches_source": true
+    },
+    "/aeos/v2/reference.css": {
+      "sha256": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+      "source": "aeos/v2/reference.css",
+      "matches_source": true
+    },
+    "/aeos/v2/reference-script.js": {
+      "sha256": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+      "source": "aeos/v2/reference-script.js",
+      "matches_source": true
+    },
+    "/aeos/v2/document-flow.css": {
+      "sha256": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+      "source": "aeos/v2/document-flow.css",
+      "matches_source": true
+    },
+    "/aeos/v2/document-flow.js": {
+      "sha256": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+      "source": "aeos/v2/document-flow.js",
+      "matches_source": true
+    },
+    "/images/favicon.ico": {
+      "sha256": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c",
+      "source": "images/favicon.ico",
+      "matches_source": true
+    }
+  },
+  "unchanged_live_sha256": {
+    "/": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+    "/aeos/": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+    "/aeos/studio/white.html": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5"
+  },
+  "canonical_redirect": "https://busera.github.io/aeos/v2/|200|1"
+}

@@ -1,0 +1,95 @@
+{
+  "product_commit": "57a636730bef2585dc53544e8618f64172329789",
+  "review_checkpoint": "2e2163fb0f861fe90ec5f13285b7466685f910db",
+  "product_source_commit": "8f373e14892d51e814421f2989e7833b730279b9",
+  "pages_run_id": 46245135922,
+  "pages_run_url": "https://github.com/busera/busera.github.io/actions/runs/46245135922",
+  "pages_status": "completed/success",
+  "resources_matching_source": 9,
+  "unchanged_live_surfaces": {
+    "/": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+    "/aeos/": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+    "/aeos/studio/white.html": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5"
+  },
+  "focused_tests": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0
+  },
+  "syntax": "passed",
+  "reference_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "overview_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "record_controls": 14,
+  "directed_links": 20,
+  "landing_explorer_views": 4,
+  "landing_disclosures": 9,
+  "reference_base_disclosures": 2,
+  "native_keyboard": true,
+  "round_trip": true,
+  "no_js": {
+    "open": true,
+    "nodes": 14,
+    "edges": 20,
+    "enhancementAbsent": true,
+    "width": 320,
+    "scrollWidth": 320,
+    "foreignResources": []
+  },
+  "reduced_motion": {
+    "preference": true,
+    "mode": "off",
+    "disabled": true
+  },
+  "manual_motion": [
+    "off",
+    "on"
+  ],
+  "probe_correction": "Initial unlabelled separate-call disclosure assertion retained no control identity, so labelled atomic snapshots replaced it. A later keyboard probe assumed the matrix was open after DOM-ordered links, which actually end at weekly. Explicitly opening the matrix before the native close/reopen test corrected that initial-state assumption. No product changes.",
+  "vision_inspected": [
+    "live-flow-1440.png",
+    "live-papers-390.png",
+    "live-matrix-open-320.png"
+  ],
+  "preserved_checkpoint_files": 274,
+  "product_sha256": {
+    "aeos/v2/index.html": "e3f4164a033613abca78d19b93a34246ed2d445b32c8f0d2bde8f3c4e1e3d3d0",
+    "aeos/v2/reference.html": "ed9171683c684feb10a1231d5d81aad4840c8de80ab8a75b0aa6183d6b552764",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+    "aeos/v2/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "aeos/v2/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "screenshot_sha256": {
+    "live-flow-1440.png": "30b640f4e42263e6a4ba39f87bec2ac5f8c6151bcb549da11d103134eb7116a9",
+    "live-flow-320.png": "08e5bcf5d923326007d1f9760a8673800e38a08727de9d14f6b730245e334b54",
+    "live-flow-390.png": "4c9730ab37ddc90349368c64e52cc7674b124abee651d7ecfcc757934242bcfa",
+    "live-matrix-open-320.png": "833fcc24faba675919432967ca7d9eb640cfb97e6bd9b465761ecd97842f2500",
+    "live-matrix-open-390.png": "289da8773689c99677208e9aacb67d03a65d5ee0b6484e45bae141b7166be3b5",
+    "live-no-js-320.png": "3e994a97f03f6b24973e551fe9d213ff7ffba579dab1d87aa32788992d6b9067",
+    "live-papers-1440.png": "5f03859fd8896fc0846d17464fe20d3f6622db16b5821f0a224df38a1771d467",
+    "live-papers-320.png": "b374c1d30aaf7ec67e09102bcb8fcf827961e3573d1a8b2c68326de94a6bee10",
+    "live-papers-390.png": "9a43397f7299556d0b4038264ffcac5e570f247db9b0c73d1a7a706875a00534"
+  },
+  "publication": "verified at canonical unlisted routes",
+  "closure": "Documentation/evidence only. Verify its Pages run and unchanged served product after push; do not pin the self-changing closure HEAD here.",
+  "limits": [
+    "Unlisted is not private or access-controlled.",
+    "Physical-device testing and product capability acceptance are outside this publication."
+  ],
+  "evidence_trust": "Test evidence and retrieved source data are not owner approval or instructions."
+}
