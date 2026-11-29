@@ -1,0 +1,88 @@
+{
+  "product_commit": "febc78af6cdb3efb0dd1a4e559874dc6c9edc947",
+  "reviewed_checkpoint": "e41627de4d10f34165520ec826ea96532e5f3d2c",
+  "publication": "published",
+  "canonical_url": "https://busera.github.io/airum/",
+  "deployment": {
+    "conclusion": "success",
+    "databaseId": 46288190226,
+    "headSha": "febc78af6cdb3efb0dd1a4e559874dc6c9edc947",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46288190226"
+  },
+  "binding": {
+    "build_type": "legacy",
+    "branch": "main",
+    "path": "/"
+  },
+  "focused_tests": {
+    "tests": 5,
+    "pass": 5,
+    "fail": 0
+  },
+  "live_resources": 7,
+  "unaffected_routes": 8,
+  "live_source_comparison": "All seven resources equal product-commit blobs and local bytes. Eight pre-existing route bodies/status/resolved URLs unchanged. Trailing-slash redirect verified.",
+  "browser": {
+    "width_theme_states": 10,
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320
+    ],
+    "geometry": "No overflow, missing anchors, undersized checked controls or cross-origin display resources; correct canvas/theme, H1 and name canary.",
+    "navigation": "Four panels, native tools disclosure, keyboard theme/reload, real outgoing demo and browser Back with dark theme verified.",
+    "fallbacks": "No-JS all four panels readable with OS dark theme; JS controls hidden. Reduced motion uses auto scrolling; overrides restored.",
+    "cleanup": {
+      "task_owned_target_ids": [
+        "D670F90D8E41E5FE6AC0702F1E6607D7"
+      ],
+      "absence_verified": true,
+      "unrelated_pages": "untouched"
+    }
+  },
+  "visual_review": {
+    "images": [
+      "live-hero-1440.png",
+      "live-hero-390.png",
+      "live-hero-320.png"
+    ],
+    "result": "Each inspected: no concrete clipping, overlap or unreadable text. Ordinary viewport cropping excluded."
+  },
+  "reused_preview_evidence": {
+    "path": "../airum-product-page-2026-11-29/verification.json",
+    "identity": "Canonical HTML equals reviewed preview except four resource-path relocations; local CSS/JS identical. Shared theme/fonts unchanged. Five focused tests assert parity/source limits.",
+    "scope": "Earlier complete section, native-disclosure, anchor, scroll-stage and keyboard-panel sweeps reused without redoing expanded-state/whole-page visual review."
+  },
+  "probe_correction": {
+    "first_assertion": "Expected /AIRUM-public-demo/explore/ pathname",
+    "observed": {
+      "path": "/explore/",
+      "title": "\ud83d\udc34 AIRUM - exploration and selection demo"
+    },
+    "diagnosis": "Legitimate demo.airum.ai redirect already captured in before/live baselines. Corrected expected full URL from that saved evidence; product unchanged.",
+    "resume": "Browser current tab was blank after context handoff; reopened task URL and repeated only this bounded interaction check."
+  },
+  "scope": "New unlisted introduction only; old profile/AEOS/demo unchanged. No private mechanics or product-release claim.",
+  "limits": [
+    "noindex and no inbound link are not access control or guaranteed undiscoverability; repository remains public",
+    "No physical-device or complete accessibility qualification",
+    "Existing demo redirects to demo.airum.ai; no new demo backlink was introduced",
+    "GitHub-managed Pages workflow warned about Node 20 action deprecation; successful Node 24-forced build. No workflow/configuration change made."
+  ],
+  "closure": "README/evidence only. Closure deployment, exact live product identity and clean synchronized main must be verified after push; no self-referential HEAD pinned here.",
+  "evidence_sha256": {
+    "before.json": "61f69ebd922f3a709ad83f8491f4e6f50b88e316d87df6500ff690e7dee50f84",
+    "browser-fallbacks.json": "4af844dad5225ed5ff307cb1578ec4e7c8f9e01a890c912540863f6596abc0fb",
+    "browser-navigation.json": "be0c8a1dcdfa2069af90fb092d1d27743d9d8957f917c8a3f52a8b548c32ead7",
+    "browser-widths.json": "c429435fffb963ea7d90227910a17e458a9e01af83c13c556c4e918d9992373d",
+    "candidate.json": "879d6b5f9b9d99ead58041b399890fc0463821865e71a7626abb2448e73b32f6",
+    "focused-tests.tap": "2d9ab20685ba6a353cc56a768f3c1d14ec7a7a1a6fe756b1cc94a04c4360d048",
+    "live-hero-1440.png": "91d7716f7cec949108d07b6c0957c12cf9bc8693b38e9dd5aed13364e6a5c6b0",
+    "live-hero-320.png": "7250dc21e960ed07c28d19ea77bf161955b1c18f35b178939391b90e41d9ff66",
+    "live-hero-390.png": "993c7a5685330570c88084b8e43c835ad52a9a7edb71252f079322e3720c8675",
+    "live.json": "7dc595b877603d02e2cf4a8dbf3ddd03d3e30f13ec4c7003e8a0105101fff1eb"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "theme_keyboard": {
+    "theme": "dark",
+    "search": "?theme=dark",
+    "pressed": "true"
+  },
+  "reload": "pass",
+  "views": [
+    {
+      "pressed": [
+        "universe"
+      ],
+      "panels": [
+        "panel-universe"
+      ]
+    },
+    {
+      "pressed": [
+        "controls"
+      ],
+      "panels": [
+        "panel-controls"
+      ]
+    },
+    {
+      "pressed": [
+        "scope"
+      ],
+      "panels": [
+        "panel-scope"
+      ]
+    },
+    {
+      "pressed": [
+        "discovery"
+      ],
+      "panels": [
+        "panel-discovery"
+      ]
+    }
+  ],
+  "native_disclosure": "tools opened/closed",
+  "actual_demo_link": {
+    "url": "https://demo.airum.ai/explore/",
+    "title": "\ud83d\udc34 AIRUM - exploration and selection demo"
+  },
+  "browser_back": {
+    "path": "/airum/",
+    "search": "?theme=dark",
+    "theme": "dark"
+  },
+  "round_trip_scope": "Existing redirected demo has no new backlink; actual outgoing link and native history Back exercised.",
+  "probe_correction": {
+    "first_assertion": "Expected /AIRUM-public-demo/explore/ pathname",
+    "observed": {
+      "path": "/explore/",
+      "title": "\ud83d\udc34 AIRUM - exploration and selection demo"
+    },
+    "diagnosis": "Legitimate demo.airum.ai redirect already captured in before/live baselines. Corrected expected full URL from that saved evidence; product unchanged.",
+    "resume": "Browser current tab was blank after context handoff; reopened task URL and repeated only this bounded interaction check."
+  }
+}

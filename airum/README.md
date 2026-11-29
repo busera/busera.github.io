@@ -1,8 +1,10 @@
 # AIRUM website
 
-## Current publication candidate
+## Current published page
 
-Owner approved **commit and publish** for the reviewed page at checkpoint `e41627de4d10f34165520ec826ea96532e5f3d2c`. The new route is `https://busera.github.io/airum/`. Direct PA promotes the exact reviewed HTML with four resource-path relocations and identical local CSS/JS; shared AEOS theme/fonts remain unchanged. No redesign, dataset/scoring implementation, existing demo, profile, licence or Pages-setting change. Existing legacy Pages `main:/` remains the deployment route. [Publication evidence](../docs/evidence/airum-product-publication-2026-11-29/before.json) owns baselines and scope. Deployment/live verification are pending.
+Live at **https://busera.github.io/airum/**. Owner approved **commit and publish** for the reviewed page at checkpoint `e41627de4d10f34165520ec826ea96532e5f3d2c`; product commit `febc78af6cdb3efb0dd1a4e559874dc6c9edc947` promotes that HTML with four resource-path relocations and identical CSS/JS. Existing legacy Pages `main:/` deployed it successfully. [Publication verification](../docs/evidence/airum-product-publication-2026-11-29/verification.json) owns the exact run, live hashes, browser results and preview-evidence reuse. This handoff/evidence closure changes no product bytes.
+
+The existing profile, AEOS pages, AIRUM demo and shared theme/fonts remain unchanged. No dataset/scoring implementation, licence, dependency or Pages-setting change. `noindex, nofollow` plus no inbound navigation link discourages compliant indexing. It is not authentication, confidentiality or guaranteed undiscoverability, and the repository stays public. Publication verifies the introduction page, not product-release or workflow acceptance. Next action: use the live page; further content changes are a separate request.
 
 ## Historical local draft
 
@@ -16,10 +18,10 @@ Direct PA was selected over Pi/Codex for bounded native markup, source reconcili
 
 [Verification](../docs/evidence/airum-product-page-2026-11-29/verification.json) and [source map](../docs/evidence/airum-product-page-2026-11-29/sources.json) own exact checks and source identity. Four focused contracts and script syntax pass. Both themes pass five widths. All four panels, ten native disclosures, four header anchors and four scroll-linked stages work; keyboard, theme reload, no-JS and reduced-motion reading paths pass. Desktop/phone and changed-section captures were inspected. Every one of the 619 tracked baseline files remains unchanged. This is browser/static-page evidence, not product-workflow, physical-device or complete accessibility acceptance. Linked external-demo availability was not rechecked online.
 
-## Recommended owner review
+## Historical draft review path
 
 1. Hero and principles: confirm the positioning and the four guiding themes represent AIRUM as intended.
 2. Explorer and workflow: try each panel, then scroll through the four steps. Check the distinction between candidate topics and scope decisions.
 3. Outputs and expanded detail: review the method, tool description and reduced-demo boundary before approving publication.
 
-Draft only, uncommitted and unpublished. Next action: owner content/layout review, followed by a separate commit/publication decision. No new inbound link has been added. `noindex, nofollow` discourages indexing after publication; it is not access control.
+At the draft handoff this was uncommitted and unpublished, awaiting owner content/layout review and a separate publication decision. That decision and publication are recorded above. No new inbound link has been added. `noindex, nofollow` discourages indexing; it is not access control.

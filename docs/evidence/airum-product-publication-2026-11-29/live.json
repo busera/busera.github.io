@@ -1,0 +1,93 @@
+{
+  "product_commit": "febc78af6cdb3efb0dd1a4e559874dc6c9edc947",
+  "resources": [
+    {
+      "path": "airum/index.html",
+      "url": "https://busera.github.io/airum/index.html",
+      "sha256": "2405229a68026164fd81e29d8e433d32ca69c2bab0a55cc4ee44082366938ba2",
+      "bytes": 20406
+    },
+    {
+      "path": "airum/airum.css",
+      "url": "https://busera.github.io/airum/airum.css",
+      "sha256": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47",
+      "bytes": 1445
+    },
+    {
+      "path": "airum/script.js",
+      "url": "https://busera.github.io/airum/script.js",
+      "sha256": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c",
+      "bytes": 5233
+    },
+    {
+      "path": "aeos/v2/styles.css",
+      "url": "https://busera.github.io/aeos/v2/styles.css",
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+      "bytes": 19469
+    },
+    {
+      "path": "aeos/v2/theme.css",
+      "url": "https://busera.github.io/aeos/v2/theme.css",
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+      "bytes": 2329
+    },
+    {
+      "path": "aeos/v2/theme.js",
+      "url": "https://busera.github.io/aeos/v2/theme.js",
+      "sha256": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+      "bytes": 2254
+    },
+    {
+      "path": "images/favicon.ico",
+      "url": "https://busera.github.io/images/favicon.ico",
+      "sha256": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c",
+      "bytes": 1150
+    }
+  ],
+  "unaffected_routes": {
+    "/": {
+      "url": "https://busera.github.io/",
+      "status": 200,
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b"
+    },
+    "/aeos/": {
+      "url": "https://busera.github.io/aeos/",
+      "status": 200,
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d"
+    },
+    "/aeos/studio/white.html": {
+      "url": "https://busera.github.io/aeos/studio/white.html",
+      "status": 200,
+      "sha256": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5"
+    },
+    "/aeos/v2/": {
+      "url": "https://busera.github.io/aeos/v2/",
+      "status": 200,
+      "sha256": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f"
+    },
+    "/aeos/v2/reference.html": {
+      "url": "https://busera.github.io/aeos/v2/reference.html",
+      "status": 200,
+      "sha256": "7d940f1f6b9969c96de28f4514994811cfdf56ed7d37e94069c68fd6b1aa7274"
+    },
+    "/AIRUM-public-demo/": {
+      "url": "https://demo.airum.ai/",
+      "status": 200,
+      "sha256": "f35a97507a90497307a195b108bf24dd28664a0f713664a538d4154ea1df1120"
+    },
+    "/AIRUM-public-demo/explore/": {
+      "url": "https://demo.airum.ai/explore/",
+      "status": 200,
+      "sha256": "9c99e957fee63ff212773f56abe2827bda5c09d37e62461870355f32b63215e3"
+    },
+    "/AIRUM-public-demo/examples/reduced-discovery-working-paper.html": {
+      "url": "https://demo.airum.ai/examples/reduced-discovery-working-paper.html",
+      "status": 200,
+      "sha256": "7073219b6f8108d6183e5dd5dfd2afee319f7f092ffe982c75d02f0497380fa9"
+    }
+  },
+  "canonical_redirect": {
+    "requested": "https://busera.github.io/airum",
+    "resolved": "https://busera.github.io/airum/"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "no_js": {
+    "themeHidden": true,
+    "motionHidden": true,
+    "canvas": "rgb(17, 26, 35)",
+    "visiblePanels": [
+      "panel-universe",
+      "panel-controls",
+      "panel-scope",
+      "panel-discovery"
+    ],
+    "canary": true,
+    "overflow": false,
+    "remote": []
+  },
+  "reduced_motion": {
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto",
+    "overflow": false
+  },
+  "restored": {
+    "enabled": true,
+    "themeVisible": true,
+    "reduced": false,
+    "motion": "on"
+  },
+  "cleanup": {
+    "task_owned_target_ids": [
+      "D670F90D8E41E5FE6AC0702F1E6607D7"
+    ],
+    "absence_verified": true,
+    "unrelated_pages": "untouched"
+  }
+}
