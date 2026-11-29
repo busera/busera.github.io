@@ -64,8 +64,19 @@ test('Baseline assets and prior previews stay byte-identical except the declared
   }
 });
 
-test('Canonical visual HTML/CSS equal the reviewed preview with only resource relocation', () => {
-  const expected = page.replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico').replace('href="../../airum/airum.css"', 'href="airum.css"').replace('src="../../airum/script.js"', 'src="script.js"');
+test('Canonical visuals equal the reviewed preview with relocation and the approved introduction menu link', () => {
+  const expected = page.replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico').replace('href="../../airum/airum.css"', 'href="airum.css"').replace('src="../../airum/script.js"', 'src="script.js"').replace('</nav>', '<a href="https://busera.github.io/AIRUM-public-demo/">AIRUM introduction</a></nav>');
   assert.equal(read('airum/index.html'), expected);
   assert.equal(read('airum/visuals.css'), css);
+});
+
+test('The introduction menu link follows Explore further and is the entire page delta', () => {
+  const canonical = read('airum/index.html');
+  const link = '<a href="https://busera.github.io/AIRUM-public-demo/">AIRUM introduction</a>';
+  const baseline = JSON.parse(read('docs/evidence/airum-menu-2026-11-29/before.json'));
+  assert.equal(canonical.split(link).length - 1, 1);
+  assert.ok(canonical.includes(`<a href="#details">Explore further</a>${link}</nav>`));
+  assert.equal(createHash('sha256').update(canonical.replace(link, '')).digest('hex'), baseline.source_sha256['airum/index.html']);
+  assert.equal(digest(baseline.snapshot), baseline.source_sha256['airum/index.html']);
+  for (const [p, sha] of Object.entries(baseline.source_sha256)) if (p !== 'airum/index.html') assert.equal(digest(p), sha, p);
 });

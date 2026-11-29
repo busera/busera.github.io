@@ -1,6 +1,10 @@
 # AIRUM website
 
-## Published visualizations
+## Introduction menu publication candidate
+
+Owner approved adding and publishing **AIRUM introduction** immediately after **Explore further**, reusing the existing introduction destination, `https://busera.github.io/AIRUM-public-demo/`, which redirects to `https://demo.airum.ai/`. The only product delta is one menu anchor. Direct PA handles the HTML and affected parity assertions; the theme, scripts, diagrams, content and other sites remain unchanged. Eleven focused checks pass, with desktop/phone menu geometry and the keyboard-driven destination/back journey checked; the 320px capture was inspected without clipping or overlap. [Menu evidence](../docs/evidence/airum-menu-2026-11-29/before.json) pins the baseline and exact prior source snapshot. Deployment/live verification are pending.
+
+## Historical visualization publication
 
 Published at **https://busera.github.io/airum/**. Owner approved the three reviewed visualizations at checkpoint `9d4c04aff2a0cc9a1a9c211d2f27c22d06584db7`; source commit `a170cec37173ebde448d0fa19d0f75fdf46b655c` deployed successfully through the existing legacy Pages `main:/` route. Direct PA promoted the exact HTML with resource relocation and byte-identical diagram CSS. [Publication verification](../docs/evidence/airum-visuals-publication-2026-11-29/verification.json) owns the run, live hashes, focused browser readback and identity-based reuse of the full preview review. The [prior source](../_backups/airum-before-visuals-2026-11-29/README.md) remains recoverable; no restoration performed.
 

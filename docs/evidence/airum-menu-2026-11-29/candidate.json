@@ -1,0 +1,17 @@
+{
+  "baseline": "f1ada18560e9d4962e16a8f4b4a85e1ef991f978",
+  "sha256": {
+    "airum/index.html": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380",
+    "airum/visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+    "airum/airum.css": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47",
+    "airum/script.js": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/theme.js": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "only_product_delta": "<a href=\"https://busera.github.io/AIRUM-public-demo/\">AIRUM introduction</a>",
+  "visual_review": "320px dark capture inspected; no clipping or overlap.",
+  "reuse": "Existing diagrams, content, CSS, JS and their prior qualification unchanged by identity; no repeated full-page sweep.",
+  "publication": "Approved; awaiting source-bound deploy and live readback."
+}

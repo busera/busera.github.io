@@ -1,0 +1,23 @@
+{
+  "baseline": "f1ada18560e9d4962e16a8f4b4a85e1ef991f978",
+  "source_sha256": {
+    "airum/index.html": "1e2d5e7427bc8087ca3cb507596716a7c8d73bbcf6b5c8e3b6ec7b14ab4b31ed",
+    "airum/visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+    "airum/airum.css": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47",
+    "airum/script.js": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/theme.js": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "snapshot": "_backups/airum-before-menu-2026-11-29/index.html",
+  "snapshot_class": "Exact prior source, not a served capture; baseline also preserves all originals.",
+  "destination": {
+    "requested": "https://busera.github.io/AIRUM-public-demo/",
+    "resolved": "https://demo.airum.ai/",
+    "status": 200
+  },
+  "scope": "One menu anchor immediately after Explore further, reusing the existing introduction destination. No theme, content, diagram or script change.",
+  "route": "Direct PA for one HTML anchor and affected parity tests; no builder or dependencies.",
+  "approval": "Owner selected Add the link and publish it."
+}
