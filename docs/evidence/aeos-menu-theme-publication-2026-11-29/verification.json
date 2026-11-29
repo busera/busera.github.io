@@ -1,0 +1,53 @@
+{
+  "source_commit": "c553e60e0c481933e11d4b70ae3f7f294ee17cab",
+  "checkpoint": "266f47911b1810c51ee88fdcc7f638354b3b0e29",
+  "deployment": {
+    "conclusion": "success",
+    "databaseId": 46282682629,
+    "headSha": "c553e60e0c481933e11d4b70ae3f7f294ee17cab",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46282682629"
+  },
+  "tests": {
+    "tests": 46,
+    "pass": 46,
+    "fail": 0
+  },
+  "live_resources": 14,
+  "unaffected_routes": [
+    "/",
+    "/aeos/",
+    "/aeos/studio/white.html"
+  ],
+  "live_page_theme_width_states": 20,
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "keyboard_round_trip_reload": true,
+  "OS_manual_noJS_print_motion": true,
+  "explorer_states": 4,
+  "native_disclosures_toggled_and_restored": {
+    "overview": 8,
+    "reference": 16
+  },
+  "header_anchors_clicked": 8,
+  "visual_inspection": [
+    "overview-dark-1440.png",
+    "reference-dark-390.png",
+    "overview-dark-320.png"
+  ],
+  "reuse_by_identity": "Reviewed preview dark CSS/JS exact; HTML differs only in canonical resource relocations. Prior contrast, map, EWP/tree palette and broader source relationships remain applicable.",
+  "task_browser_page_cleanup": "closed and absence verified",
+  "publication": "verified live",
+  "closure_scope": "aeos/README.md and this evidence directory only; final closing run and synchronized clean Git verified after push",
+  "limits": [
+    "Unlisted, not private.",
+    "No physical-device acceptance or full accessibility certification.",
+    "320px overview labels wrap but remain contained.",
+    "No product implementation/availability claim."
+  ]
+}

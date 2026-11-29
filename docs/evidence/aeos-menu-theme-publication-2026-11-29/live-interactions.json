@@ -1,0 +1,99 @@
+{
+  "native_keyboard_theme": true,
+  "real_round_trip_and_reload_dark": true,
+  "explorer_views": [
+    {
+      "selected": [
+        "panel-evidence"
+      ],
+      "visible": [
+        "panel-evidence"
+      ]
+    },
+    {
+      "selected": [
+        "panel-testing"
+      ],
+      "visible": [
+        "panel-testing"
+      ]
+    },
+    {
+      "selected": [
+        "panel-papers"
+      ],
+      "visible": [
+        "panel-papers"
+      ]
+    },
+    {
+      "selected": [
+        "panel-review"
+      ],
+      "visible": [
+        "panel-review"
+      ]
+    }
+  ],
+  "native_disclosures_toggled_and_restored": {
+    "overview": 8,
+    "reference": 16
+  },
+  "header_anchors_clicked": [
+    {
+      "page": "overview",
+      "fragment": "#principles"
+    },
+    {
+      "page": "overview",
+      "fragment": "#workflow"
+    },
+    {
+      "page": "overview",
+      "fragment": "#workspace"
+    },
+    {
+      "page": "overview",
+      "fragment": "#details"
+    },
+    {
+      "page": "reference",
+      "fragment": "#principles"
+    },
+    {
+      "page": "reference",
+      "fragment": "#what-it-is"
+    },
+    {
+      "page": "reference",
+      "fragment": "#methods"
+    },
+    {
+      "page": "reference",
+      "fragment": "#setup"
+    }
+  ],
+  "OS_default_and_manual_override": true,
+  "reduced_motion_independent": true,
+  "print_light": true,
+  "no_JS": [
+    {
+      "page": "/aeos/v2/",
+      "canvas": "rgb(17, 26, 35)",
+      "toggleHidden": true,
+      "motionHidden": true,
+      "overflow": false,
+      "otherOrigin": 0
+    },
+    {
+      "page": "/aeos/v2/reference.html",
+      "canvas": "rgb(17, 26, 35)",
+      "toggleHidden": true,
+      "motionHidden": true,
+      "overflow": false,
+      "otherOrigin": 0
+    }
+  ],
+  "script_and_media_restored": true,
+  "reused_by_identity": "Reviewed preview text-contrast, EWP/tree and graph visual evidence; production theme CSS/JS identical and HTML only resource-relocated."
+}

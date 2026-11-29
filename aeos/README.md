@@ -1,6 +1,14 @@
 # AEOS introduction website
 
-## Current unpublished draft, dark-mode switches in both AEOS menus
+## Current publication, dark-mode menus and full reference
+
+Owner approved **Commit and publish** for the reviewed linked pair. Product source `c553e60e0c481933e11d4b70ae3f7f294ee17cab` passed exact-source Pages run `46282682629`. [Open AEOS](https://busera.github.io/aeos/v2/) or [the full reference](https://busera.github.io/aeos/v2/reference.html). Both menus have a keyboard-accessible moon toggle beside Motion, with coordinated dark cards/diagrams/trees. **Full Reference** follows **Explore further** on the overview. System default and URL-carried manual choice work across navigation/reload without cookies or browser storage.
+
+Direct PA promoted the accepted bytes with resource relocations, preserving checkpoint `266f47911b1810c51ee88fdcc7f638354b3b0e29`, exact prior source/served pages and contracts in [the backup](../_backups/aeos-before-menu-theme-2026-11-29/README.md). Existing legacy Pages main:/ is unchanged. Forty-six focused checks pass; fourteen live page/asset bodies match source, three unaffected routes retain their hashes, and live checks cover twenty page/theme/width states plus keyboard, actual round trip/reload, four explorer states, native disclosures, header anchors, OS/manual choice, no-JS, print and independent reduced motion. Desktop and phone captures were inspected. [Publication evidence](../docs/evidence/aeos-menu-theme-publication-2026-11-29/README.md) owns the binding, hashes and limits. This presentation slice is complete; remaining closure edits are documentation/evidence only.
+
+`noindex, nofollow` plus no inbound navigation link discourages compliant indexing. It is not authentication, confidentiality or guaranteed undiscoverability, and the repository stays public. The profile, older AEOS editions, product implementation, dependencies and Pages configuration are unchanged. Physical-device acceptance and complete accessibility certification are outside this slice.
+
+## Historical draft, dark-mode switches in both AEOS menus
 
 [Open the linked overview](../previews/aeos-menu-theme/index.html) or [full reference](../previews/aeos-menu-theme/reference.html). Both main menus now include the same accessible moon toggle beside Motion; **Full Reference** remains after **Explore further**. Shared dark tokens cover cards/diagrams/trees while retaining the light layout and copy. Default follows the system; a manual choice travels via the URL between pages and through reload, without cookies/storage. No-JS follows the OS with the switch hidden; print stays light and reduced motion stays independent. Direct PA kept this bounded native change parent-owned, preserving production and the previous draft byte-for-byte. Eight focused checks and twenty page/theme/width states pass, with real keyboard/round-trip/reload/OS/no-JS/print/motion checks and inspected desktop/phone captures. [Guide](../previews/aeos-menu-theme/README.md) and [evidence](../docs/evidence/aeos-menu-theme-2026-11-29/verification.json) hold details and limits. Existing branch `draft/aeos-full-reference-menu`, baseline `8c073fc`; uncommitted and unpublished. Next action: owner review, then a separate commit/publication decision.
 
@@ -8,7 +16,7 @@
 
 [Open the landing draft](../previews/aeos-full-reference-menu/index.html). **Full Reference** appears immediately after **Explore further**, linking to the existing full reference. Direct PA made one anchor addition plus a necessary one-line scroll-tracker filter for in-page links. The isolated sibling preserves the shared theme, production HTML/JS and every earlier artifact. No redesign or dependency/model/runtime change. Three focused checks, script syntax, five-width order/bounds/touch-target checks, existing active-section highlighting, desktop/keyboard/no-JS navigation and inspected desktop/phone captures pass. At 320px the two longest labels wrap cleanly. [Guide](../previews/aeos-full-reference-menu/README.md), [evidence](../docs/evidence/aeos-full-reference-menu-2026-11-29/verification.json). Baseline `8c073fc`, branch `draft/aeos-full-reference-menu`. Uncommitted and unpublished; next action is owner review then publication decision.
 
-## Published baseline, startup process and complete document overview
+## Historical publication, startup process and complete document overview
 
 Owner approved "Commit and publish" for the integrated startup preview and inherited overview. Product `d280bfe5680d703fd9583e06903c50e4d6a0f348` passed exact-source Pages run `46268371764`. [Start the audit](https://busera.github.io/aeos/v2/reference.html#startup-process), then [view the complete document map](https://busera.github.io/aeos/v2/reference.html#document-overview). The available EWP is the document input, with auditor retention/adoption explicit. Three startup steps lead into the fourteen-node/twenty-relationship overview and existing detailed trees.
 
