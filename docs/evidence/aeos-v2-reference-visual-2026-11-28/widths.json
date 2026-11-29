@@ -1,0 +1,157 @@
+{
+  "rows": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "canvas": "rgb(255, 255, 255)",
+      "blue": "#21658c",
+      "h1": 1,
+      "mode": "on",
+      "missing": [],
+      "small": [],
+      "styles": [
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/aeos/v2/styles.css",
+          "loaded": true
+        },
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/previews/aeos-v2-reference/reference.css",
+          "loaded": true
+        }
+      ],
+      "graphNodes": 8,
+      "figures": 2
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "canvas": "rgb(255, 255, 255)",
+      "blue": "#21658c",
+      "h1": 1,
+      "mode": "on",
+      "missing": [],
+      "small": [],
+      "styles": [
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/aeos/v2/styles.css",
+          "loaded": true
+        },
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/previews/aeos-v2-reference/reference.css",
+          "loaded": true
+        }
+      ],
+      "graphNodes": 8,
+      "figures": 2
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "canvas": "rgb(255, 255, 255)",
+      "blue": "#21658c",
+      "h1": 1,
+      "mode": "on",
+      "missing": [],
+      "small": [],
+      "styles": [
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/aeos/v2/styles.css",
+          "loaded": true
+        },
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/previews/aeos-v2-reference/reference.css",
+          "loaded": true
+        }
+      ],
+      "graphNodes": 8,
+      "figures": 2
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "canvas": "rgb(255, 255, 255)",
+      "blue": "#21658c",
+      "h1": 1,
+      "mode": "on",
+      "missing": [],
+      "small": [],
+      "styles": [
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/aeos/v2/styles.css",
+          "loaded": true
+        },
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/previews/aeos-v2-reference/reference.css",
+          "loaded": true
+        }
+      ],
+      "graphNodes": 8,
+      "figures": 2
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "canvas": "rgb(255, 255, 255)",
+      "blue": "#21658c",
+      "h1": 1,
+      "mode": "on",
+      "missing": [],
+      "small": [],
+      "styles": [
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/aeos/v2/styles.css",
+          "loaded": true
+        },
+        {
+          "url": "file:///Users/busera/Developer/busera.github.io/previews/aeos-v2-reference/reference.css",
+          "loaded": true
+        }
+      ],
+      "graphNodes": 8,
+      "figures": 2
+    }
+  ],
+  "probe_correction": "The initial cssRules inspection hit file-origin restrictions for the unchanged shared stylesheet. Replaced with loaded sheet handles and actual computed palette checks; no product, server or browser security changes.",
+  "final_refinement_rows": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "transition": "03 \u2192 04 / From testing to workpapers",
+      "gap": 0,
+      "reviewColumns": "274px 274px 274px 274px",
+      "reportWidth": 646
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "transition": "03 \u2192 04 / From testing to workpapers",
+      "gap": 0,
+      "reviewColumns": "208.5px 208.5px 208.5px 208.5px",
+      "reportWidth": 607.90625
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "transition": "03 \u2192 04 / From testing to workpapers",
+      "gap": 16,
+      "reviewColumns": "652px",
+      "reportWidth": 554.1875
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "transition": "03 \u2192 04 / From testing to workpapers",
+      "gap": 16,
+      "reviewColumns": "308px",
+      "reportWidth": 308
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "transition": "03 \u2192 04 / From testing to workpapers",
+      "gap": 16,
+      "reviewColumns": "238px",
+      "reportWidth": 238
+    }
+  ]
+}

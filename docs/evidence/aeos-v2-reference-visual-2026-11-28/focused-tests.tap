@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: Published visual edition matches the reviewed prototype except declared publication labels and reference URL
+ok 1 - Published visual edition matches the reviewed prototype except declared publication labels and reference URL
+  ---
+  duration_ms: 2.016958
+  type: 'test'
+  ...
+# Subtest: Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+ok 2 - Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+  ---
+  duration_ms: 1.113459
+  type: 'test'
+  ...
+# Subtest: Visual production entry retains explorer, scroll stages, native details and real full reference
+ok 3 - Visual production entry retains explorer, scroll stages, native details and real full reference
+  ---
+  duration_ms: 0.240833
+  type: 'test'
+  ...
+# Subtest: Reference visual draft preserves the complete existing main content and original anchors
+ok 4 - Reference visual draft preserves the complete existing main content and original anchors
+  ---
+  duration_ms: 1.957084
+  type: 'test'
+  ...
+# Subtest: Three explanatory maps expose the lifecycle, source-use branches and controlled review loop
+ok 5 - Three explanatory maps expose the lifecycle, source-use branches and controlled review loop
+  ---
+  duration_ms: 0.153583
+  type: 'test'
+  ...
+# Subtest: Reference draft retains white/blue tokens, safe local assets, valid IDs and native disclosures
+ok 6 - Reference draft retains white/blue tokens, safe local assets, valid IDs and native disclosures
+  ---
+  duration_ms: 1.157834
+  type: 'test'
+  ...
+# Subtest: Published landing, full reference and shared v2 assets keep the verified publication bytes
+ok 7 - Published landing, full reference and shared v2 assets keep the verified publication bytes
+  ---
+  duration_ms: 0.94525
+  type: 'test'
+  ...
+# Subtest: V2 full reference preserves the prior draft with only declared publication amendments
+ok 8 - V2 full reference preserves the prior draft with only declared publication amendments
+  ---
+  duration_ms: 1.487792
+  type: 'test'
+  ...
+# Subtest: V2 is unlisted and noindex without changing the existing AEOS or profile entry
+ok 9 - V2 is unlisted and noindex without changing the existing AEOS or profile entry
+  ---
+  duration_ms: 2.779667
+  type: 'test'
+  ...
+# Subtest: V2 retains the white stylesheet chain, unique IDs and valid local references
+ok 10 - V2 retains the white stylesheet chain, unique IDs and valid local references
+  ---
+  duration_ms: 0.677416
+  type: 'test'
+  ...
+# Subtest: V2 retains principles first, planned features and two native disclosures
+ok 11 - V2 retains principles first, planned features and two native disclosures
+  ---
+  duration_ms: 0.174417
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 47.834875

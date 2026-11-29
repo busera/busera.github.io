@@ -1,0 +1,13 @@
+{
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "no_js": {
+    "hidden": true,
+    "nodes": 8,
+    "review": 4,
+    "remote": 0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "clicked_anchors": [
+    "#principles",
+    "#what-it-is",
+    "#methods",
+    "#setup",
+    "#support-step-1",
+    "#support-step-2",
+    "#support-step-3",
+    "#support-step-4",
+    "#support-step-5",
+    "#support-step-6",
+    "#main",
+    "#principles",
+    "#support",
+    "#what-it-is",
+    "#review-flow",
+    "#methods",
+    "#setup",
+    "#roadmap"
+  ],
+  "details": [
+    {
+      "id": "controls",
+      "restored": false
+    },
+    {
+      "id": "requirements",
+      "restored": true
+    }
+  ],
+  "active_navigation": [
+    "#principles",
+    "#what-it-is",
+    "#methods",
+    "#setup"
+  ],
+  "manual_motion_off": true
+}

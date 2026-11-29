@@ -1,5 +1,15 @@
 # AEOS introduction website
 
+## Current local draft — visual full reference with graphs
+
+Public naming: owner clarified that **AEOS** is the public product name and **AEOS v2** is only the internal project name. The current full-reference draft removes the suffix from title, metadata, visible copy and accessibility labels. Internal paths and historical records stay unchanged; published pages have not yet received this draft amendment. This changes naming, not development status or capability claims.
+
+Owner requested matching the full reference to the accepted v2 visual concept and adding graphs/flows. Review entry: `previews/aeos-v2-reference/index.html` from repository root, on `draft/aeos-v2-reference-visual`, based on `2565119`. The [draft guide](../previews/aeos-v2-reference/README.md) maps content, exact scope, diagram semantics, checks and review order. This is an isolated uncommitted/unpublished sibling; the live landing and full reference below remain unchanged. The earlier no-AI/licensing proposal remains deferred and is not mixed into this presentation task.
+
+The draft uses the unchanged v2 palette/typography and adds a linked six-stage lifecycle, a split/converging source-use/test-paper/workpaper graph, and a separate review/revision loop with the auditor checkpoint. Detailed main content and original anchors remain, with only the earlier diagram's EWP input label made consistent with the owner's available Engagement Work Program wording. Existing licence, shared CSS/scripts, frozen previews and published sources are untouched. Direct PA implementation and focused tests are proportionate; no new dependency, external builder or model route is used.
+
+Eleven focused contracts and syntax pass. Actual local browser checks cover five widths, eighteen chapter/header/stage anchors, two disclosure toggles/restores, four active-navigation scroll states, manual/system reduced motion and readable no-JS diagrams. Desktop/mobile diagrams were inspected and row continuity/mobile feedback spacing refined. Source/content preservation and evidence are in `docs/evidence/aeos-v2-reference-visual-2026-11-28/verification.json`. Next action: owner review of lifecycle → evidence graph → review loop; publication remains a separate decision. No change to AEOS product functionality or readiness is implied.
+
 ## Current publication — visual AEOS v2
 
 Owner instruction: “clean, commit and publish”, continuing the existing unlisted `https://busera.github.io/aeos/v2/` route. The reviewed visual draft and EWP input correction are frozen at checkpoint `b077aea`. Direct PA handles deterministic static promotion and its focused contract updates; Pi/Codex overhead is not justified for this bounded surface. Parked OpenCode routes are not invoked. The requested stop condition is the new visual entry served at that route, working interactions/mobile/motion, preserved full reference and unchanged main/profile surfaces. No installation, upstream setup, model, product-runtime or shared-config change is involved.

@@ -1,0 +1,12 @@
+{
+  "delta": "public naming only; links/assets/diagrams unchanged",
+  "exact_expected_delta": true,
+  "before_sha256": "0c478a2b8d7a3c7ee787438324a3c5e27089c87730ca8dc46cd02d12198c337b",
+  "after_sha256": "57eee4f901a2a2e74eb3cb8d90babf1db249009d0bc714826d5fa74bb01f4845",
+  "tests": {
+    "tests": 11,
+    "pass": 11,
+    "fail": 0
+  },
+  "status": "uncommitted/unpublished draft"
+}

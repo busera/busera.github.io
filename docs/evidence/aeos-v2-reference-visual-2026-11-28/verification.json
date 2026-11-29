@@ -1,0 +1,78 @@
+{
+  "baseline": "25651199e4440cd8f0e5be3a1dbeaebbb0b52c9d",
+  "branch": "draft/aeos-v2-reference-visual",
+  "status": "local review draft; uncommitted and unpublished",
+  "source_main_blocks_preserved": 169,
+  "explicit_input_label_amendment": "Approved EWP procedure \u2192 Available Engagement Work Program",
+  "original_ids_preserved": 26,
+  "tests": {
+    "tests": 11,
+    "pass": 11,
+    "fail": 0,
+    "report": "focused-tests-final.tap"
+  },
+  "source_sha256": {
+    "index.html": "0c478a2b8d7a3c7ee787438324a3c5e27089c87730ca8dc46cd02d12198c337b",
+    "reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b"
+  },
+  "preserved_baseline_tracked_files": 175,
+  "modified_baseline_tracked_files": [
+    "aeos/README.md"
+  ],
+  "published_pages_assets_and_licence": "byte-preserved",
+  "browser": {
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320
+    ],
+    "clicked_anchors": 18,
+    "native_disclosures": 2,
+    "active_navigation_states": 4,
+    "reduced_motion": {
+      "mode": "off",
+      "disabled": true,
+      "scroll": "auto"
+    },
+    "no_js": {
+      "hidden": true,
+      "nodes": 8,
+      "review": 4,
+      "remote": 0
+    }
+  },
+  "visual_refinements": [
+    "Explicit lifecycle 03\u219204 continuation",
+    "16px mobile feedback separation; before geometry adjacent, not overlapping",
+    "Vertical review sequence at tablet/narrow widths"
+  ],
+  "evidence_sha256": {
+    "evidence-graph-1440.png": "faf0c211726cf3699b0f47ddbda05b857dbfc4fbfec8879e01e21b3d96a802aa",
+    "evidence-graph-320.png": "cf82ffe2729b909a8780975a04f9f82c1f53325b4929f74796e51a3427e1d602",
+    "evidence-graph-390.png": "69d1b434d1debd3cdac0d69cc5944ab1a862b046b9653e0703e487e7a746e7d3",
+    "fallbacks.json": "ffb8c6b5623843a649a8af2e7952b5bf333823e4408a6adbfab240ec8365edef",
+    "focused-tests-final.tap": "952bfee1b71788b8945a58191aafbac4bcdf268de157570da81f4032a8a7046b",
+    "focused-tests.tap": "707a57ff71e49a322ecdc0e86f8fa5ee0ec02d2fcc7b25d2592f7764d1923749",
+    "hero-1440-connected.png": "780640e652a6ba3638f025a89e80ac2b4e28e3cb19f84d7995a53a43552a00b6",
+    "hero-1440.png": "7791f5079c4dfea58f7ca999de052f36a97d3199d90a990169b3c0ae485d8fa7",
+    "hero-320.png": "1c340db2e3a09717746f988403bad2b363d576e0bb39882a0b15e22184f81de9",
+    "hero-390.png": "8d0740df419a43ba8afca5208d4dddcfcaa506317fe431f2a1e8e1f11ce1126c",
+    "interactions.json": "024ae2d3cc9371aa0ac52f5b2909e2f9538eadfb936653db7af0a141f6feb900",
+    "review-flow-1440.png": "d19ea59efbb156c2964b0e57d8fa8edf3fb9536b957e4c5773b24405b70ba7ce",
+    "review-flow-320-spaced.png": "d6351987b806dea78e04b46da3156bd1c2c9b9960aa31b353a89424317fc11d2",
+    "review-flow-320.png": "4d0b1c57f8fa31435a5c41eb6d51b1b5296a7e85beb286c08058682077bec859",
+    "review-flow-390-spaced.png": "974454577067d2be633f1ad51ef6375fefdc01624b4dac9fe80faa29f4e141ca",
+    "review-flow-390.png": "9a1c8d4b0653c108e1f881f1cdd2f18a7177cd5ed3dd938534042c88704dbe41",
+    "visual-refinement-before.json": "e6012617497ac37095a61edb886070938dd1a893e8ec5b41d1cf063c3d48bdd6",
+    "widths.json": "a40cbdd0042f986a893e31cf8895f8a9ab04fd1f0665104dc5ec010ff743e407"
+  },
+  "limits": [
+    "No publication or product execution",
+    "No licence/policy amendment",
+    "Fresh local Chromium, not physical-device acceptance",
+    "Before screenshots retained; later named captures show the refined hero/review"
+  ]
+}
