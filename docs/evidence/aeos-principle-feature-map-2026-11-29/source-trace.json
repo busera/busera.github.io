@@ -1,0 +1,50 @@
+{
+  "origin": "Pinned product requirements, treated as source evidence, not permission or proof of implementation",
+  "commit": "9c0ab34a68b505484a45017bb42b569d29706be5",
+  "path": "docs/URS.md",
+  "sections": [
+    "AEOS v2 complementary principles",
+    "How v2 features support the principles"
+  ],
+  "reader_principle_to_source_rows": {
+    "grounding": [
+      "Grounding and accuracy",
+      "Traceable citations"
+    ],
+    "simplicity": [
+      "Auditor-facing simplicity"
+    ],
+    "explainability": [
+      "Explainable outputs",
+      "Complete, lean and clear living documents"
+    ],
+    "auditor-led": [
+      "Auditor-led, actively assisted",
+      "Helpful guidance and approved execution"
+    ],
+    "flexible-methods": [
+      "Flexible methods, consistent discipline",
+      "Professional judgment and flexible audit work"
+    ],
+    "connected-work": [
+      "Connected engagement work, not isolated prompts"
+    ],
+    "durable-records": [
+      "Durable records with clear authority"
+    ],
+    "evidence-boundaries": [
+      "Preserve evidence and respect boundaries",
+      "Access discipline and human control"
+    ],
+    "visible-progress": [
+      "Make progress and limitations visible",
+      "Truthful coverage and progress"
+    ],
+    "controlled-continuity": [
+      "Maintain continuity without losing control of change",
+      "Continuity and timely maintenance",
+      "Recoverability and honest integrity claims"
+    ]
+  },
+  "parent_review": "Source-grounded intended-contribution copy; design mapping does not establish capability or measured benefit."
+}

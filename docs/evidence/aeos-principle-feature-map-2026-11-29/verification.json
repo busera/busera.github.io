@@ -1,0 +1,50 @@
+{
+  "baseline": "d052aa5722fea058cf61c81ce2e787bd8a20ee81",
+  "branch": "draft/aeos-principle-feature-map",
+  "principle_hierarchy": "Existing three core/seven supporting hierarchy retained",
+  "delta": "Ten planned feature explanations in full reference only",
+  "source_commit": "9c0ab34a68b505484a45017bb42b569d29706be5",
+  "focused_tests": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0
+  },
+  "mapped_principles": 10,
+  "feature_links": 16,
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "expanded": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "no_js": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "scripts_restored": true,
+  "vision_inspected": [
+    "core-features-1440.png",
+    "core-features-390.png",
+    "supporting-features-320.png"
+  ],
+  "reference_outside_principles": "byte-identical",
+  "preserved_baseline_files": 345,
+  "modified_baseline_files": [
+    "aeos/README.md",
+    "aeos/v2/reference.html",
+    "tests/aeos-principles.test.mjs"
+  ],
+  "landing": "byte-identical to published baseline",
+  "theme_scripts_graph": "unchanged",
+  "reference_sha256": "a4d95c9a6704b89c80c455e08ff603e709c2bb9cabe44fcb1883e7720537a036",
+  "publication": "not attempted",
+  "commit": "not attempted",
+  "route": "Direct PA; no external builder or new processing route"
+}

@@ -1,0 +1,630 @@
+{
+  "widths": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "core": 3,
+      "support": 7,
+      "mappings": [
+        {
+          "key": "grounding",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "simplicity",
+          "links": [
+            {
+              "hash": "#support-step-1",
+              "valid": true
+            },
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "explainability",
+          "links": [
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "auditor-led",
+          "links": [
+            {
+              "hash": "#support-step-5",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "flexible-methods",
+          "links": [
+            {
+              "hash": "#methods",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "connected-work",
+          "links": [
+            {
+              "hash": "#evidence-graph",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "durable-records",
+          "links": [
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "evidence-boundaries",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#requirements",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "visible-progress",
+          "links": [
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "controlled-continuity",
+          "links": [
+            {
+              "hash": "#review-flow",
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "supportClosed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "core": 3,
+      "support": 7,
+      "mappings": [
+        {
+          "key": "grounding",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "simplicity",
+          "links": [
+            {
+              "hash": "#support-step-1",
+              "valid": true
+            },
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "explainability",
+          "links": [
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "auditor-led",
+          "links": [
+            {
+              "hash": "#support-step-5",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "flexible-methods",
+          "links": [
+            {
+              "hash": "#methods",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "connected-work",
+          "links": [
+            {
+              "hash": "#evidence-graph",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "durable-records",
+          "links": [
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "evidence-boundaries",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#requirements",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "visible-progress",
+          "links": [
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "controlled-continuity",
+          "links": [
+            {
+              "hash": "#review-flow",
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "supportClosed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "core": 3,
+      "support": 7,
+      "mappings": [
+        {
+          "key": "grounding",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "simplicity",
+          "links": [
+            {
+              "hash": "#support-step-1",
+              "valid": true
+            },
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "explainability",
+          "links": [
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "auditor-led",
+          "links": [
+            {
+              "hash": "#support-step-5",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "flexible-methods",
+          "links": [
+            {
+              "hash": "#methods",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "connected-work",
+          "links": [
+            {
+              "hash": "#evidence-graph",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "durable-records",
+          "links": [
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "evidence-boundaries",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#requirements",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "visible-progress",
+          "links": [
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "controlled-continuity",
+          "links": [
+            {
+              "hash": "#review-flow",
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "supportClosed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "core": 3,
+      "support": 7,
+      "mappings": [
+        {
+          "key": "grounding",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "simplicity",
+          "links": [
+            {
+              "hash": "#support-step-1",
+              "valid": true
+            },
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "explainability",
+          "links": [
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "auditor-led",
+          "links": [
+            {
+              "hash": "#support-step-5",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "flexible-methods",
+          "links": [
+            {
+              "hash": "#methods",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "connected-work",
+          "links": [
+            {
+              "hash": "#evidence-graph",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "durable-records",
+          "links": [
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "evidence-boundaries",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#requirements",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "visible-progress",
+          "links": [
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "controlled-continuity",
+          "links": [
+            {
+              "hash": "#review-flow",
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "supportClosed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "core": 3,
+      "support": 7,
+      "mappings": [
+        {
+          "key": "grounding",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "simplicity",
+          "links": [
+            {
+              "hash": "#support-step-1",
+              "valid": true
+            },
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "explainability",
+          "links": [
+            {
+              "hash": "#support-step-3",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "auditor-led",
+          "links": [
+            {
+              "hash": "#support-step-5",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "flexible-methods",
+          "links": [
+            {
+              "hash": "#methods",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-4",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "connected-work",
+          "links": [
+            {
+              "hash": "#evidence-graph",
+              "valid": true
+            },
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "durable-records",
+          "links": [
+            {
+              "hash": "#setup",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "evidence-boundaries",
+          "links": [
+            {
+              "hash": "#support-step-2",
+              "valid": true
+            },
+            {
+              "hash": "#requirements",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "visible-progress",
+          "links": [
+            {
+              "hash": "#support-step-6",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "key": "controlled-continuity",
+          "links": [
+            {
+              "hash": "#review-flow",
+              "valid": true
+            }
+          ]
+        }
+      ],
+      "supportClosed": true
+    }
+  ],
+  "expanded": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "no_js": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "script_execution_restored": true
+}

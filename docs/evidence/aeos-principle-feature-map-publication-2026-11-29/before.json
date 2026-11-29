@@ -1,0 +1,15 @@
+{
+  "baseline": "d052aa5722fea058cf61c81ce2e787bd8a20ee81",
+  "unchanged_live_sha256": {
+    "/": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+    "/aeos/": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+    "/aeos/studio/white.html": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5",
+    "/aeos/v2/": "197ca1b385544b4f1a734963e8b5454cf60a21d6f69e164fcbbfe5d8bd8f9b1b"
+  },
+  "prior_reference_sha256": "a79a3d0f6e0f0903185e724cbbd273ae5f1b9126a68423449b82f50c69cc3d3d",
+  "pages": {
+    "build_type": "legacy",
+    "branch": "main",
+    "path": "/"
+  }
+}

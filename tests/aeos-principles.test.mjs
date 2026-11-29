@@ -41,3 +41,20 @@ test('Approved shadow, reporting formats and closure remain alongside the restor
   assert.equal([...reference.matchAll(/data-flow-node="/g)].length, 14);
   assert.equal([...reference.matchAll(/data-edge-from="/g)].length, 20);
 });
+
+test('Full reference maps every core and supporting principle to linked planned features', () => {
+  const reference = read('aeos/v2/reference.html');
+  const section = reference.match(/<section\b[^>]*\bid="principles"[^>]*>([\s\S]*?)<\/section>/)[1];
+  const principles = [...section.matchAll(/data-(?:core|supporting)-principle="([^"]+)"/g)].map(m => m[1]);
+  const mappings = [...section.matchAll(/<p\b[^>]*data-feature-support="([^"]+)"[^>]*>([\s\S]*?)<\/p>/g)];
+  assert.equal(mappings.length, 10);
+  assert.equal(new Set(mappings.map(m => m[1])).size, 10);
+  assert.deepEqual(mappings.map(m => m[1]).sort(), principles.sort());
+  for (const [, principle, html] of mappings) {
+    const links = [...html.matchAll(/href="#([^"]+)"/g)].map(m => m[1]);
+    assert.ok(links.length > 0, principle);
+    for (const id of links) assert.ok(reference.includes(`id="${id}"`), `${principle}: ${id}`);
+    assert.match(html, /Supporting features\./);
+  }
+  assert.match(section, /feature links below explain the planned design and its intended contribution/);
+});

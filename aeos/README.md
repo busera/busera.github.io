@@ -1,6 +1,12 @@
 # AEOS introduction website
 
-## Current publication — core and supporting principles
+## Current publication in progress — how features support each principle
+
+The three-core/seven-supporting hierarchy is already published. The remaining part of the owner's reiterated recommendation is now implemented locally: each of the ten principles in the full reference has a concise feature explanation and links to the relevant capability, method, operating contract or record flow. The descriptions explicitly explain planned design and intended contribution. Source: the committed URS complementary-principle and feature/contribution maps at `9c0ab34a68b505484a45017bb42b569d29706be5`; unrelated dirty product URS work is untouched.
+
+Direct PA is proportionate for these ten bounded prose additions and one coverage/anchor test; no builder or new processing route is needed. Landing HTML, hierarchy, labels, expandable controls, theme, scripts, source graph and release-order wording remain unchanged. Baseline `d052aa5`, branch `draft/aeos-principle-feature-map`, exact [prior local reference](../_backups/aeos-before-principle-feature-map-2026-11-29/README.md). Thirteen focused checks pass. Five-width draft browser checks confirm all ten mappings and valid targets, with all explanations readable in the expanded native/no-JS view. Desktop and both phone-width screenshots were inspected. [Draft evidence](../docs/evidence/aeos-principle-feature-map-2026-11-29/verification.json). Owner now approved "clean, commit and publish". The reviewed bytes are being published through the unchanged branch-built Pages/main route, with no additional design or implementation work. Exact-source deployment and live verification are pending.
+
+## Historical publication — core and supporting principles
 
 Owner approved applying the reviewed recommendation and publishing it together with the pending shadow/reporting edits. Both entries now lead with the Charter's three core foundations and expose seven supporting principles in a native disclosure, instead of presenting five audience-facing pillars as the principle hierarchy. Source: `AEOS-v2` Charter at `9c0ab34a68b505484a45017bb42b569d29706be5`. Two supporting titles are shortened affirmatively for readers, with their source identity retained in the [source map](../docs/evidence/aeos-principles-publication-2026-11-29/source-principles.json). This describes product design, not implemented capability or measured benefit.
 
