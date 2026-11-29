@@ -1,0 +1,31 @@
+{
+  "theme_keyboard": {
+    "theme": "dark",
+    "search": "?theme=dark",
+    "pressed": "true"
+  },
+  "theme_reload": "pass",
+  "no_js": {
+    "themeHidden": true,
+    "motionHidden": true,
+    "canvas": "rgb(17, 26, 35)",
+    "visiblePanels": [
+      "panel-universe",
+      "panel-controls",
+      "panel-scope",
+      "panel-discovery"
+    ],
+    "overflow": false,
+    "remote": []
+  },
+  "reduced_motion": {
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto",
+    "overflow": false
+  },
+  "restored": {
+    "enabled": true,
+    "themeVisible": true
+  }
+}

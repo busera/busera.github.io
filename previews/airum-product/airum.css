@@ -1,0 +1,41 @@
+/* AIRUM-only content layouts. Typography and theme tokens come from AEOS unchanged. */
+.airum-page .family-map {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.airum-page .family-map li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 10px;
+  border-radius: 4px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.airum-page .family-map li > span {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 32px;
+  flex: 0 0 29px;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  background: var(--pale);
+  color: var(--blue);
+  font: 10px var(--mono);
+}
+.airum-page .family-map strong { font-size: 12px; line-height: 1.45; font-weight: 500; }
+.airum-page .story-visual { box-shadow: 0 16px 45px -18px rgb(32 42 50 / .2); }
+.airum-page .workspace-map .folder-shape { flex-shrink: 0; }
+@media (max-width: 600px) {
+  .airum-page .family-map li { gap: 7px; padding: 8px; }
+  .airum-page .family-map strong { font-size: 11px; }
+  .airum-page .family-map li > span { width: 23px; height: 27px; flex-basis: 23px; font-size: 9px; }
+  .airum-page .document-flow { grid-template-columns: 1fr; gap: 9px; }
+  .airum-page .document-flow li { flex-direction: row; align-items: center; }
+  .airum-page .document-flow li + li::before { display: block; left: 27px; top: -10px; height: 9px; }
+}

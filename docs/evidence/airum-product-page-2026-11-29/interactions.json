@@ -1,0 +1,137 @@
+{
+  "views": [
+    {
+      "pressed": [
+        "universe"
+      ],
+      "visible": [
+        "panel-universe"
+      ]
+    },
+    {
+      "pressed": [
+        "controls"
+      ],
+      "visible": [
+        "panel-controls"
+      ]
+    },
+    {
+      "pressed": [
+        "scope"
+      ],
+      "visible": [
+        "panel-scope"
+      ]
+    },
+    {
+      "pressed": [
+        "discovery"
+      ],
+      "visible": [
+        "panel-discovery"
+      ]
+    }
+  ],
+  "keyboard": {
+    "focus": "controls",
+    "pressed": "controls"
+  },
+  "disclosures": [
+    {
+      "index": 0,
+      "initial": true,
+      "after": false,
+      "restored": true
+    },
+    {
+      "index": 1,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 2,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 3,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 4,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 5,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 6,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 7,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 8,
+      "initial": false,
+      "after": true,
+      "restored": false
+    },
+    {
+      "index": 9,
+      "initial": false,
+      "after": true,
+      "restored": false
+    }
+  ],
+  "anchors": [
+    "principles",
+    "workflow",
+    "outputs",
+    "details"
+  ],
+  "stages": [
+    {
+      "active": "0",
+      "caption": "Audit context establishes the process, AI use, lifecycle and assumptions to examine."
+    },
+    {
+      "active": "1",
+      "caption": "The risk universe connects candidate topics to expected controls, questions and dependencies."
+    },
+    {
+      "active": "2",
+      "caption": "Audit-use groups separate direct process risks, baseline governance, specialist and lifecycle considerations."
+    },
+    {
+      "active": "3",
+      "caption": "Discovery evidence lets the auditor retain, amend, escalate, defer or remove candidate topics."
+    }
+  ],
+  "narrow_expansion": {
+    "overflow": false,
+    "open": true
+  },
+  "screenshots": [
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-product-page-2026-11-29/principles-light-1440.png",
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-product-page-2026-11-29/workflow-light-1440.png",
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-product-page-2026-11-29/outputs-light-1440.png",
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-product-page-2026-11-29/details-light-1440.png",
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-product-page-2026-11-29/tools-expanded-light-320.png"
+  ]
+}

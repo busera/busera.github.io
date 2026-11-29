@@ -1,0 +1,51 @@
+{
+  "website_baseline": "f27ff9d7eda2d6b73d2f061bf8e57f2aec18aa24",
+  "source_repository": "busera/AIRUM-public-demo",
+  "public_sources": {
+    "README.md": {
+      "commit": "9c79af2189dd8f4e138727c8fc7e20cb76b37d63",
+      "sha256": "8deb233d762eb424027c2dd6dd2239d76709670479e61551ce3a49513d526f0f",
+      "class": "public-project narrative/boundary, verified against committed bytes"
+    },
+    "PRODUCT.md": {
+      "commit": "9c79af2189dd8f4e138727c8fc7e20cb76b37d63",
+      "sha256": "374ce171d5abd458e86934b8efaffadffa8865b80939490e6d0dc3afe8d6abed",
+      "class": "public-project narrative/boundary, verified against committed bytes"
+    },
+    "PUBLICATION_BOUNDARY.md": {
+      "commit": "9c79af2189dd8f4e138727c8fc7e20cb76b37d63",
+      "sha256": "17f345a3ce60701d615e1d1ea76286d3164209cb7b058d814063ad06696ae405",
+      "class": "public-project narrative/boundary, verified against committed bytes"
+    }
+  },
+  "source_status": "The source repository has unrelated working-tree changes; the three selected narrative/boundary files equal their committed bytes. Neither product repository is modified.",
+  "surface": "One Decide/Learn product explainer, not a replacement risk-scoping application.",
+  "content_map": {
+    "hero_principles": "README.md:14-22,46-87; PRODUCT.md:13-32",
+    "four_panels": "README.md:14-22,57-85,139-161",
+    "four_step_workflow": "README.md:57-64",
+    "methods": "README.md:26-44,66-72",
+    "tools_and_format": "README.md:7-12,139-161; existing reduced static demo, no engine copied",
+    "responsibility": "README.md:119-137; PUBLICATION_BOUNDARY.md:1-32",
+    "future": "README.md:72; explicitly future-only"
+  },
+  "principle_presentation": "Four reader-facing themes derived from public narrative, not a claim of an owner-defined core/supporting hierarchy.",
+  "risk_families": {
+    "Strategy & value": "AI strategy and value management",
+    "Organization & culture": "organization and culture",
+    "Governance & risk": "governance and risk",
+    "Data management": "data management",
+    "Engineering & lifecycle": "engineering and lifecycle",
+    "Security & misuse": "security and malicious use",
+    "Society & ethics": "societal and ethical impact"
+  },
+  "captions": {
+    "The available Engagement Work Program provides the starting context. Evidence and performed work support the answer.": "Audit context establishes the process, AI use, lifecycle and assumptions to examine.",
+    "A registered source has an identity. Its relevance and actual reading still need to be established.": "The risk universe connects candidate topics to expected controls, questions and dependencies.",
+    "A test result records actual work. Its meaning and material limitations stay beside it.": "Audit-use groups separate direct process risks, baseline governance, specialist and lifecycle considerations.",
+    "A reviewed paper informs a decision. The auditor retains reliance, conclusions and communication.": "Discovery evidence lets the auditor retain, amend, escalate, defer or remove candidate topics."
+  },
+  "public_scope": "No full row dataset, internal counts/candidate changes, scoring weights/rules, licensed excerpts, private mappings, local source paths or employer/client content copied into the page. No new publication/licensing decision.",
+  "route": "Direct PA instead of Pi/Codex; native one-page copy/layout with existing tested interactions. No new dependency, external API, framework or runtime.",
+  "commit_policy": "Uncommitted review branch; no push or deployment on prepare-page request."
+}

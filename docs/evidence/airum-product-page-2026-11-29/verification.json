@@ -1,0 +1,97 @@
+{
+  "baseline": "f27ff9d7eda2d6b73d2f061bf8e57f2aec18aa24",
+  "branch": "draft/airum-product-page",
+  "publication": "not attempted",
+  "committed": false,
+  "route": "Direct PA, no delegated builder",
+  "focused_tests": {
+    "tests": 4,
+    "pass": 4,
+    "fail": 0
+  },
+  "browser": {
+    "theme_width_states": 10,
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320
+    ],
+    "panels": 4,
+    "native_disclosures": 10,
+    "header_anchors": 4,
+    "scroll_stages": 4,
+    "keyboard": "ArrowRight panel focus/selection and Enter theme toggle passed",
+    "fallbacks": "No-JS all four panels readable, OS dark theme, reduced motion disables motion; overrides restored",
+    "theme_reload": "passed",
+    "network": "No HTTP resource loads observed; external links not followed",
+    "cleanup": "One exact task-owned page closed and absence checked"
+  },
+  "visual_review": {
+    "inspected": [
+      "hero-light-1440.png",
+      "hero-light-390.png",
+      "hero-light-320.png",
+      "hero-dark-1440.png",
+      "principles-light-1440.png",
+      "workflow-light-1440.png",
+      "outputs-light-1440.png",
+      "tools-expanded-light-320.png"
+    ],
+    "result": "No concrete clipping, overlap or readability defect found. Ordinary viewport cropping excluded.",
+    "rejected_semantic_flag": "One vision response questioned the risk-family taxonomy without source context. The seven labels are shortened forms of the exact seven families in the committed public README:18, mapped in sources.json and asserted in the focused test. No taxonomy change made."
+  },
+  "probe_correction": {
+    "observed_failure": {
+      "width": 1024,
+      "theme": "light",
+      "canary": false,
+      "overflow": false,
+      "missing": [],
+      "small": [],
+      "remote": []
+    },
+    "cause": "CSS text-transform uppercases the visible expansion; the mixed-case footer is hidden by the existing responsive template.",
+    "correction": "Case-normalized positive canary; reused the already-passing 1440 state, completed remaining nine states. Product unchanged."
+  },
+  "preservation": {
+    "tracked_baseline_files": 619,
+    "all_unchanged": true,
+    "theme_and_fonts": "Shared AEOS CSS/theme resources unchanged and linked read-only",
+    "AIRUM_repositories": "Read-only inspection, no product edits"
+  },
+  "content_review": {
+    "personal_voice": "Direct, product-first and practical; claims mapped to disclosure-safe source narrative.",
+    "senior_overlay": "Not imposed on a product explainer. Auditor/specialist ownership and decision distinctions are explicit."
+  },
+  "limits": [
+    "Local website draft, not a replacement AIRUM application",
+    "Guiding principles are source-derived presentation themes, not an asserted formal core/supporting hierarchy",
+    "No publication, new licence or release/assurance claim",
+    "No fresh online external-URL availability check",
+    "No physical-device or complete accessibility qualification"
+  ],
+  "artifact_sha256": {
+    "previews/airum-product/index.html": "830fa5bda0a09d8c15338a40d5478eee60b810d15abd70d40de57882a82f48ab",
+    "previews/airum-product/airum.css": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47",
+    "previews/airum-product/script.js": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c",
+    "tests/airum-product-page.test.mjs": "fca2f10f0813443e6891665e70da2dfc2c209d962e79c96455c0e5c1a03876cf",
+    "airum/README.md": "65c769b74d8e4533b81fa0f8214ec08186fe7302963a77954271bbfbd0b58d30",
+    "docs/evidence/airum-product-page-2026-11-29/before.json": "6475e00e14a40824d0eb73a04d8f897f90b0a1fb92b4248b2139aaef51ab4ae8",
+    "docs/evidence/airum-product-page-2026-11-29/details-light-1440.png": "446f6fd71a530166587968fa01648977e95197dd54a890371c4fadedbf1b9faf",
+    "docs/evidence/airum-product-page-2026-11-29/fallbacks.json": "ae7fe9059d0a844ed14f6ac8776547acade17457f92ae603b73e0918765e5f06",
+    "docs/evidence/airum-product-page-2026-11-29/focused-tests.tap": "10e29f6a5528c842b58aa3f6fe2821f6a07c57ced360dc18795efb0fe8f4c1df",
+    "docs/evidence/airum-product-page-2026-11-29/hero-dark-1440.png": "6d7a01195e2ab509ec93f9471450149e407e4edb7c142f4196478f6a19db0c48",
+    "docs/evidence/airum-product-page-2026-11-29/hero-light-1440.png": "1c2ff28a6440494f08bbaf6b2e447aeaaf7837ad530d2c136e826a7923445ee8",
+    "docs/evidence/airum-product-page-2026-11-29/hero-light-320.png": "7250dc21e960ed07c28d19ea77bf161955b1c18f35b178939391b90e41d9ff66",
+    "docs/evidence/airum-product-page-2026-11-29/hero-light-390.png": "993c7a5685330570c88084b8e43c835ad52a9a7edb71252f079322e3720c8675",
+    "docs/evidence/airum-product-page-2026-11-29/interactions.json": "40b95b98796b1d12dbc1e7f3ff84c06466bc1a4a6fb150767fb4e6ffe401c55b",
+    "docs/evidence/airum-product-page-2026-11-29/outputs-light-1440.png": "50c269ad5ed7817fb7618e8d0c453d7655c4eb5ecdc7a12fba7b830dfee244a1",
+    "docs/evidence/airum-product-page-2026-11-29/principles-light-1440.png": "c04eec9fbe9d6f2c6b5b7aff06c234d8dad95121b236c6fd04e58055005c1576",
+    "docs/evidence/airum-product-page-2026-11-29/sources.json": "81c0b0fe67ed101101578ecaecdee8591d200670fe795db7a33436b6032b302f",
+    "docs/evidence/airum-product-page-2026-11-29/tools-expanded-light-320.png": "a8839f95fda87436c3c675813c76baa68e5f2ad9daaecd1e337ab6c83220b128",
+    "docs/evidence/airum-product-page-2026-11-29/widths.json": "9ca892a8dec73274474e83abaf04364e99854dea058662608f10d015ea489465",
+    "docs/evidence/airum-product-page-2026-11-29/workflow-light-1440.png": "59af36e81044123820d4cb2a6b1fa3e1af0e980ec8d3eb7e7ff79f81a43d42b7"
+  }
+}
