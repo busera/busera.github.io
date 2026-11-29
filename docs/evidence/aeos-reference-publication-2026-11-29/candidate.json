@@ -1,0 +1,40 @@
+{
+  "baseline": "25651199e4440cd8f0e5be3a1dbeaebbb0b52c9d",
+  "checkpoint": "78268f8dd76054104de17d00bd12b6d0c53ffcb2",
+  "tests": {
+    "argv": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests/aeos-v2-reference-visual.test.mjs",
+      "tests/aeos-v2-publication-visual.test.mjs",
+      "tests/aeos-v2.test.mjs",
+      "tests/aeos-publication.test.mjs"
+    ],
+    "tests": 15,
+    "pass": 15,
+    "fail": 0
+  },
+  "product_sha256": {
+    "aeos/v2/index.html": "77033e08fe1d3dba0b51f3f10a0763796422e38050c0e52031221142663780b5",
+    "aeos/v2/reference.html": "ba4c805a93896dab59fd2f1c53e9dac9429582258a7752b210288e21ad17440c",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "d03f8ce804febf4e21c05265e49116791a600ac67832bbb10bf96b727667bf7a",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b"
+  },
+  "preserved_checkpoint_tracked_files": 199,
+  "allowed_modified_checkpoint_files": [
+    "aeos/README.md",
+    "aeos/v2/index.html",
+    "aeos/v2/reference.html",
+    "tests/aeos-v2-publication-visual.test.mjs",
+    "tests/aeos-v2-reference-visual.test.mjs",
+    "tests/aeos-v2.test.mjs"
+  ],
+  "backup_sha256": {
+    "index.html": "79454152817e692a1fa4279ed88d60968e8e6070c4cef30025064100ce94355e",
+    "reference.html": "4e60f69317c4ca6ea3a8a7fbea2a1870c8779ad8ef6b094728ca661feb32d6bc"
+  },
+  "status": "static candidate checks passed; publication pending"
+}

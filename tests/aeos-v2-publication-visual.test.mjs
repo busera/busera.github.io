@@ -22,6 +22,9 @@ test('Published visual edition matches the reviewed prototype except declared pu
     assert.equal(expected.split(before).length - 1, 1, before);
     expected = expected.replace(before, after);
   }
+  expected = expected.replace('AEOS <span>v2</span>', 'AEOS').replaceAll('AEOS v2', 'AEOS')
+    .replace('V2 is in development', 'AEOS is in development')
+    .replace('Planned v2 flow', 'Planned flow').replace('integrated v2 release', 'integrated release');
   assert.equal(page, expected);
   for (const file of ['styles.css', 'script.js']) {
     assert.equal(read(`${folder}/${file}`), read(`previews/aeos-v2-visual/${file}`), file);
@@ -34,7 +37,8 @@ test('Both live v2 pages are unlisted, qualified and free of the rejected slogan
     assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
     assert.doesNotMatch(html, /Audit work, connected|Judgment, still yours|approved (?:EWP|Engagement Work Program)/);
     assert.match(html, /available Engagement Work Program/);
-    assert.match(html, /integrated v2 release (?:is|remains) in development/);
+    assert.match(html, /integrated release (?:is|remains) in development/);
+    assert.doesNotMatch(html.replace(/(?:href|src)="[^"]*"/g, ''), /\bv2\b/i);
     assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
     assert.equal(new Set(ids).size, ids.length);

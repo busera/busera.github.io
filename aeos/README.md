@@ -1,6 +1,16 @@
 # AEOS introduction website
 
-## Current local draft — visual full reference with graphs
+## Current publication candidate — AEOS full reference and public naming
+
+Owner instruction: “clean, commit and push” the reviewed graph-rich reference and public-name amendment. The accepted draft is preserved at checkpoint `78268f8`. The current production candidate promotes it to `aeos/v2/reference.html` with exactly three resource/link path changes; `reference.css` and `reference-script.js` are byte-identical to the reviewed draft. The landing page receives only the owner-directed public-name correction to AEOS; its layout, interactions and other copy remain unchanged. Internal `/aeos/v2/` routes remain intact. Recovery sources are [preserved exactly](../_backups/aeos-reference-before-visual-2026-11-29/README.md), not deleted.
+
+Direct PA is proportionate for deterministic static promotion, bounded naming edits and focused contract amendments. No external builder, dependency, model, deployment configuration, credentials, licence or no-AI policy change is involved. The earlier licensing proposal remains deferred. The main `/aeos/` page, profile, white companion, shared base CSS/JS, frozen previews and historical evidence remain unchanged. No product runtime or readiness change is implied.
+
+Fifteen focused contracts and both production scripts' syntax pass. The real local production reference loads its actual assets, graph nodes, review stages and motion controls. Exact approved-copy parity, prior reference/landing backup identity and original detail/anchor retention are checked. Scope proof preserves 199 checkpoint-tracked files. Exact-source deployment and live browser checks are pending at candidate creation; [publication evidence](../docs/evidence/aeos-reference-publication-2026-11-29/README.md) owns their results and source/deployment fingerprints.
+
+The route remains unlisted with `noindex, nofollow` on both entries and no new main/profile inbound navigation link. This discourages compliant indexing; it is not authentication, confidentiality or guaranteed undiscoverability, and the repository remains public. The existing verified `main` → `dynamic/pages/pages-build-deployment` binding is unchanged.
+
+## Historical local draft — visual full reference with graphs
 
 Public naming: owner clarified that **AEOS** is the public product name and **AEOS v2** is only the internal project name. The current full-reference draft removes the suffix from title, metadata, visible copy and accessibility labels. Internal paths and historical records stay unchanged; published pages have not yet received this draft amendment. This changes naming, not development status or capability claims.
 
@@ -10,7 +20,7 @@ The draft uses the unchanged v2 palette/typography and adds a linked six-stage l
 
 Eleven focused contracts and syntax pass. Actual local browser checks cover five widths, eighteen chapter/header/stage anchors, two disclosure toggles/restores, four active-navigation scroll states, manual/system reduced motion and readable no-JS diagrams. Desktop/mobile diagrams were inspected and row continuity/mobile feedback spacing refined. Source/content preservation and evidence are in `docs/evidence/aeos-v2-reference-visual-2026-11-28/verification.json`. Next action: owner review of lifecycle → evidence graph → review loop; publication remains a separate decision. No change to AEOS product functionality or readiness is implied.
 
-## Current publication — visual AEOS v2
+## Historical publication — visual AEOS v2
 
 Owner instruction: “clean, commit and publish”, continuing the existing unlisted `https://busera.github.io/aeos/v2/` route. The reviewed visual draft and EWP input correction are frozen at checkpoint `b077aea`. Direct PA handles deterministic static promotion and its focused contract updates; Pi/Codex overhead is not justified for this bounded surface. Parked OpenCode routes are not invoked. The requested stop condition is the new visual entry served at that route, working interactions/mobile/motion, preserved full reference and unchanged main/profile surfaces. No installation, upstream setup, model, product-runtime or shared-config change is involved.
 

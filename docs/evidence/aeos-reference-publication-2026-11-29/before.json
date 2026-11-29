@@ -1,0 +1,38 @@
+{
+  "remote_baseline": "25651199e4440cd8f0e5be3a1dbeaebbb0b52c9d",
+  "draft_checkpoint": "78268f8dd76054104de17d00bd12b6d0c53ffcb2",
+  "surfaces": {
+    "/": {
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+      "url": "https://busera.github.io/",
+      "status": 200
+    },
+    "/aeos/": {
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+      "url": "https://busera.github.io/aeos/",
+      "status": 200
+    },
+    "/aeos/studio/white.html": {
+      "sha256": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5",
+      "url": "https://busera.github.io/aeos/studio/white.html",
+      "status": 200
+    },
+    "/aeos/v2/": {
+      "sha256": "79454152817e692a1fa4279ed88d60968e8e6070c4cef30025064100ce94355e",
+      "url": "https://busera.github.io/aeos/v2/",
+      "status": 200
+    },
+    "/aeos/v2/reference.html": {
+      "sha256": "4e60f69317c4ca6ea3a8a7fbea2a1870c8779ad8ef6b094728ca661feb32d6bc",
+      "url": "https://busera.github.io/aeos/v2/reference.html",
+      "status": 200
+    }
+  },
+  "deployment": {
+    "id": 46198007168,
+    "head_sha": "25651199e4440cd8f0e5be3a1dbeaebbb0b52c9d",
+    "path": "dynamic/pages/pages-build-deployment",
+    "conclusion": "success",
+    "html_url": "https://github.com/busera/busera.github.io/actions/runs/46198007168"
+  }
+}

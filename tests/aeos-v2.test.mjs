@@ -9,9 +9,9 @@ const read = path => readFileSync(resolve(root, path), 'utf8');
 const page = read('aeos/v2/reference.html');
 const hash = value => createHash('sha256').update(value).digest('hex');
 
-// Full reference preserves the prior draft, except the owner-requested headline/EWP wording.
-test('V2 full reference preserves the prior draft with only declared publication amendments', () => {
-  const restored = page.replace('href="../../images/favicon.ico"', 'href="../images/favicon.ico"')
+// Exact prior source is retained, not silently overwritten in the historical proof.
+test('Archived reference preserves the prior draft with only declared publication amendments', () => {
+  const restored = read('_backups/aeos-reference-before-visual-2026-11-29/reference.html').replace('href="../../images/favicon.ico"', 'href="../images/favicon.ico"')
     .replace('href="../styles.css"', 'href="styles.css"')
     .replace('href="../studio/studio.css"', 'href="studio/studio.css"')
     .replace('href="../studio/white.css"', 'href="studio/white.css"')
@@ -34,10 +34,10 @@ test('V2 is unlisted and noindex without changing the existing AEOS or profile e
   }
 });
 
-test('V2 retains the white stylesheet chain, unique IDs and valid local references', () => {
-  assert.match(page, /data-theme="studio-white"/);
+test('AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references', () => {
+  assert.match(page, /class="reference-page"/);
   assert.deepEqual([...page.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(match => match[1]),
-    ['../styles.css', '../studio/studio.css', '../studio/white.css']);
+    ['styles.css', 'reference.css']);
   const ids = [...page.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length);
   for (const [, ref] of page.matchAll(/(?:src|href)="([^"]+)"/g)) {
@@ -45,7 +45,8 @@ test('V2 retains the white stylesheet chain, unique IDs and valid local referenc
     if (ref.startsWith('#')) assert.ok(ids.includes(ref.slice(1)), ref);
     else assert.ok(existsSync(resolve(root, 'aeos/v2', ref.split('#')[0])), ref);
   }
-  assert.doesNotMatch(page, /<script\b|<iframe\b|<img\b/);
+  assert.deepEqual([...page.matchAll(/<script src="([^"]+)"/g)].map(match => match[1]), ['reference-script.js']);
+  assert.doesNotMatch(page, /<iframe\b|<img\b/);
 });
 
 test('V2 retains principles first, planned features and two native disclosures', () => {
@@ -53,7 +54,7 @@ test('V2 retains principles first, planned features and two native disclosures',
   assert.equal([...page.matchAll(/id="support-step-/g)].length, 6);
   assert.equal([...page.matchAll(/<details\b/g)].length, 2);
   assert.equal([...page.matchAll(/<summary\b/g)].length, 2);
-  assert.match(page, /integrated v2 release is in development/);
+  assert.match(page, /integrated release is in development/);
   for (const id of ['principles', 'support', 'what-it-is', 'methods', 'setup', 'roadmap']) {
     assert.ok(page.includes(`id="${id}"`), id);
   }

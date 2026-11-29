@@ -1,0 +1,3 @@
+# Prior AEOS website sources
+
+Exact pre-reference-promotion local sources, verified equal to served bytes at remote baseline `25651199e4440cd8f0e5be3a1dbeaebbb0b52c9d`: `index.html` (landing before public-name-only amendment), `reference.html` (the complete prior text reference). Preserved under owner-authorized cleanup/commit/push; not current pages or a new content licence. The original source identity and retained detail are asserted by focused tests. Recovery is scoped to these two files and does not imply resetting unrelated work. Live hashes are in `../../docs/evidence/aeos-reference-publication-2026-11-29/before.json`.

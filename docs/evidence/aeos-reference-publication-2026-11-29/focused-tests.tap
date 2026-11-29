@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: Published main preserves the accepted white edition except for removed comparison chrome
+ok 1 - Published main preserves the accepted white edition except for removed comparison chrome
+  ---
+  duration_ms: 1.490625
+  type: 'test'
+  ...
+# Subtest: Published and all retained versions have valid local resources and fragments
+ok 2 - Published and all retained versions have valid local resources and fragments
+  ---
+  duration_ms: 2.849416
+  type: 'test'
+  ...
+# Subtest: Main and companion have matching image sources and figure captions
+ok 3 - Main and companion have matching image sources and figure captions
+  ---
+  duration_ms: 0.485791
+  type: 'test'
+  ...
+# Subtest: Published visual edition matches the reviewed prototype except declared publication labels and reference URL
+ok 4 - Published visual edition matches the reviewed prototype except declared publication labels and reference URL
+  ---
+  duration_ms: 2.685084
+  type: 'test'
+  ...
+# Subtest: Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+ok 5 - Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+  ---
+  duration_ms: 0.886959
+  type: 'test'
+  ...
+# Subtest: Visual production entry retains explorer, scroll stages, native details and real full reference
+ok 6 - Visual production entry retains explorer, scroll stages, native details and real full reference
+  ---
+  duration_ms: 0.190125
+  type: 'test'
+  ...
+# Subtest: Reference visual draft preserves the complete existing main content and original anchors
+ok 7 - Reference visual draft preserves the complete existing main content and original anchors
+  ---
+  duration_ms: 2.310625
+  type: 'test'
+  ...
+# Subtest: Three explanatory maps expose the lifecycle, source-use branches and controlled review loop
+ok 8 - Three explanatory maps expose the lifecycle, source-use branches and controlled review loop
+  ---
+  duration_ms: 0.165583
+  type: 'test'
+  ...
+# Subtest: Reference draft retains white/blue tokens, safe local assets, valid IDs and native disclosures
+ok 9 - Reference draft retains white/blue tokens, safe local assets, valid IDs and native disclosures
+  ---
+  duration_ms: 1.386666
+  type: 'test'
+  ...
+# Subtest: Exact prior landing/reference backups and unchanged shared assets retain the prior publication bytes
+ok 10 - Exact prior landing/reference backups and unchanged shared assets retain the prior publication bytes
+  ---
+  duration_ms: 1.304333
+  type: 'test'
+  ...
+# Subtest: Published full reference matches the approved named draft with only three relocated resource URLs
+ok 11 - Published full reference matches the approved named draft with only three relocated resource URLs
+  ---
+  duration_ms: 0.8535
+  type: 'test'
+  ...
+# Subtest: Archived reference preserves the prior draft with only declared publication amendments
+ok 12 - Archived reference preserves the prior draft with only declared publication amendments
+  ---
+  duration_ms: 2.401125
+  type: 'test'
+  ...
+# Subtest: V2 is unlisted and noindex without changing the existing AEOS or profile entry
+ok 13 - V2 is unlisted and noindex without changing the existing AEOS or profile entry
+  ---
+  duration_ms: 2.495042
+  type: 'test'
+  ...
+# Subtest: AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references
+ok 14 - AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references
+  ---
+  duration_ms: 0.762
+  type: 'test'
+  ...
+# Subtest: V2 retains principles first, planned features and two native disclosures
+ok 15 - V2 retains principles first, planned features and two native disclosures
+  ---
+  duration_ms: 0.2005
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 51.88625
