@@ -1,14 +1,20 @@
 # AEOS introduction website
 
-## Local pending change — reporting and closure formats
+## Current publication in progress — core and supporting principles
+
+Owner approved applying the reviewed recommendation and publishing it together with the pending shadow/reporting edits. Both entries now lead with the Charter's three core foundations and expose seven supporting principles in a native disclosure, instead of presenting five audience-facing pillars as the principle hierarchy. Source: `AEOS-v2` Charter at `9c0ab34a68b505484a45017bb42b569d29706be5`. Two supporting titles are shortened affirmatively for readers, with their source identity retained in the [source map](../docs/evidence/aeos-principles-publication-2026-11-29/source-principles.json). This describes product design, not implemented capability or measured benefit.
+
+Direct PA is proportionate for bounded source-grounded HTML copy, reused native controls and focused contracts; Pi/Codex overhead is not justified. The approved shadow and HTML/PPTX reporting plus optional DOCX closure copy are preserved at checkpoint `a226445`. Shared CSS, scripts, theme, document graph, previous previews, product source and release-order labels are unchanged. Exact prior live entries and affected contracts are [retained](../_backups/aeos-before-principles-2026-11-29/README.md). Deployment uses the existing branch-built Pages/main binding; publication verification is pending. No new navigation from the profile or selected older AEOS entry is added. The routes stay unlisted, not private.
+
+## Historical local draft — reporting and closure formats
 
 Owner clarified the website description: reporting uses HTML dashboards and PowerPoint/PPTX presentations; at final engagement closure all relevant TPs and WPs can also be converted to Word/DOCX. Direct PA updated three copy blocks in the full reference and their explicit parity assertions, continuing the uncommitted website draft. The reporting paragraph, end-to-end walkthrough and formats table now agree. DOCX is optional closure output within the planned product description; no delivery date, implemented converter or product acceptance is asserted. Existing release-order labels, source graph, theme, controls, frozen previews and pending shadow change remain unchanged. Ten focused checks and five-width browser wording/anchor/overflow checks pass. [Evidence](../docs/evidence/aeos-reporting-formats-2026-11-29/verification.json). No product-source change, commit or publication; both pending website edits await owner publication approval.
 
-## Local pending change — matching workflow-card shadow
+## Historical local draft — matching workflow-card shadow
 
 Owner requested the lower-left workflow card use the first top-right explorer's shadow. On `fix/aeos-workflow-shadow`, baseline `1cd8d7b`, one inline `box-shadow` property copies that existing value exactly. Shared stylesheets, frozen previews, copy, geometry and scripts remain unchanged. Direct PA is proportionate for this single presentation property and its explicit parity assertion; no builder overhead is justified. Ten focused checks pass. Browser checks at five widths confirm identical computed shadows, unchanged geometry and no horizontal overflow; desktop/phone screenshots were inspected. [Evidence](../docs/evidence/aeos-workflow-shadow-2026-11-29/verification.json). This change is uncommitted and unpublished; the publication below remains live. Next action: commit/publish only on owner approval.
 
-## Current publication — the adopted document flow
+## Historical publication — the adopted document flow
 
 Owner approved “commit and publish”. The reviewed draft is preserved at checkpoint `2e2163f` and is published to the existing unlisted `/aeos/v2/` and `/aeos/v2/reference.html` routes, with only resource-path relocation. `document-flow.css` and `document-flow.js` retain the reviewed bytes. Direct PA handled deterministic promotion and affected publication contracts; Pi/Codex overhead was not justified. Deployment continues through the verified `main` → `dynamic/pages/pages-build-deployment` binding, with no configuration or credential changes.
 

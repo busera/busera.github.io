@@ -1,0 +1,3 @@
+# Before principles publication
+
+The two HTML files are exact prior published entries from `1cd8d7b0c48dde38a924ca80deeed236d034f4a2`, checked against served bytes. The prior affected test contracts are also retained. The approved shadow/reporting draft is preserved at checkpoint `a226445b5e4953385374f75a5be42bdaa1ae2af3`; `git show` recovers its exact intermediate entries. This backup and Git history preserve both layers without duplicating them. Restore only under separate recovery approval. Current source/hash binding is in `docs/evidence/aeos-principles-publication-2026-11-29/before.json`.

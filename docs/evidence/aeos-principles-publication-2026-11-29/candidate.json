@@ -1,0 +1,36 @@
+{
+  "reviewed_shadow_formats_checkpoint": "a226445b5e4953385374f75a5be42bdaa1ae2af3",
+  "principles_source": "9c0ab34a68b505484a45017bb42b569d29706be5",
+  "core_count": 3,
+  "supporting_count": 7,
+  "reader_label_aliases": {
+    "Connected engagement work, not isolated prompts": "Connected engagement work",
+    "Maintain continuity without losing control of change": "Continuity with controlled change"
+  },
+  "product_sha256": {
+    "aeos/v2/index.html": "197ca1b385544b4f1a734963e8b5454cf60a21d6f69e164fcbbfe5d8bd8f9b1b",
+    "aeos/v2/reference.html": "a79a3d0f6e0f0903185e724cbbd273ae5f1b9126a68423449b82f50c69cc3d3d",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+    "aeos/v2/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "aeos/v2/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "modified_checkpoint_files": [
+    "aeos/README.md",
+    "aeos/v2/index.html",
+    "aeos/v2/reference.html",
+    "tests/aeos-document-flow.test.mjs",
+    "tests/aeos-v2-publication-visual.test.mjs"
+  ],
+  "preserved_checkpoint_files": 311,
+  "focused_tests": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0
+  },
+  "theme_scripts_previews_graph": "unchanged",
+  "publication": "pending exact-source deployment and live verification"
+}

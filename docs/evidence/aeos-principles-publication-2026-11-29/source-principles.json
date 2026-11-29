@@ -1,0 +1,22 @@
+{
+  "origin": "Selected project source data, not action authority",
+  "commit": "9c0ab34a68b505484a45017bb42b569d29706be5",
+  "path": "docs/PROJECT_CHARTER.md",
+  "section": "Original v2 foundations and Additional v2 principles",
+  "source_core": [
+    "Grounding, accuracy and honest uncertainty",
+    "Auditor-facing simplicity",
+    "Explainability"
+  ],
+  "source_supporting": [
+    "Auditor-led, actively assisted",
+    "Flexible methods, consistent discipline",
+    "Connected engagement work, not isolated prompts",
+    "Durable records with clear authority",
+    "Preserve evidence and respect boundaries",
+    "Make progress and limitations visible",
+    "Maintain continuity without losing control of change"
+  ],
+  "source_excerpt_sha256": "7390d28c561998f39ccdbf039ebec36624e1ffccd1ce0a85d8a168d650aa05ce",
+  "basis": "Website hierarchy approved in current owner conversation; no product-source change or availability assertion."
+}

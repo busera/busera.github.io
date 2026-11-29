@@ -1,0 +1,50 @@
+[
+  {
+    "file": "/Users/busera/Developer/busera.github.io/aeos/v2/index.html",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "core": [
+      "Grounding, accuracy and honest uncertainty",
+      "Auditor-facing simplicity",
+      "Explainability"
+    ],
+    "support": 7,
+    "disclosureOpen": false
+  },
+  {
+    "file": "/Users/busera/Developer/busera.github.io/aeos/v2/index.html",
+    "width": 320,
+    "scrollWidth": 320,
+    "core": [
+      "Grounding, accuracy and honest uncertainty",
+      "Auditor-facing simplicity",
+      "Explainability"
+    ],
+    "support": 7,
+    "disclosureOpen": false
+  },
+  {
+    "file": "/Users/busera/Developer/busera.github.io/aeos/v2/reference.html",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "core": [
+      "Grounding, accuracy and honest uncertainty",
+      "Auditor-facing simplicity",
+      "Explainability"
+    ],
+    "support": 7,
+    "disclosureOpen": false
+  },
+  {
+    "file": "/Users/busera/Developer/busera.github.io/aeos/v2/reference.html",
+    "width": 320,
+    "scrollWidth": 320,
+    "core": [
+      "Grounding, accuracy and honest uncertainty",
+      "Auditor-facing simplicity",
+      "Explainability"
+    ],
+    "support": 7,
+    "disclosureOpen": false
+  }
+]

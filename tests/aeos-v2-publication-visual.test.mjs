@@ -54,7 +54,7 @@ test('Both live v2 pages are unlisted, qualified and free of the rejected slogan
 test('Visual production entry retains explorer, scroll stages, native details and real full reference', () => {
   assert.equal([...page.matchAll(/data-view="/g)].length, 4);
   assert.equal([...page.matchAll(/data-step="/g)].length, 4);
-  assert.equal([...page.matchAll(/<details\b/g)].length, 9);
+  assert.equal([...page.matchAll(/<details\b/g)].length, 8);
   assert.match(page, /href="reference.html"/);
   assert.doesNotMatch(page, /Local visual prototype|design preview|visual study|<iframe\b/);
   assert.match(page, /Illustrative view/);

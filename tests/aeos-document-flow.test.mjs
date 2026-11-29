@@ -15,6 +15,7 @@ const records = [...page.matchAll(/<details class="doc-record"[^>]*data-flow-nod
 const graph = /      <figure class="ref-figure(?: doc-map)?" id="evidence-graph"[\s\S]*?<\/figure>/;
 const decode = text => text.replaceAll('&amp;', '&').replaceAll('&#x27;', "'").replaceAll('&quot;', '"');
 const edgeKey = edge => `${edge.source}|${edge.label}|${edge.target}`;
+const withoutPrinciples = html => html.replace(/<section\b[^>]*\bid="principles"[^>]*>[\s\S]*?<\/section>/, 'PRINCIPLES');
 
 // Source/structure coverage; actual rendering and interactions are checked separately.
 test('Pinned owner diagram preserves its 14 nodes and 20 material directed edges', () => {
@@ -111,18 +112,18 @@ test('Prior entries and contracts are preserved; shared assets and historical ev
   }
 });
 
-test('Document-flow entries retain the reviewed draft with declared shadow and reporting-format amendments', () => {
+test('Outside the separately tested principles, entries retain the draft and declared shadow/reporting amendments', () => {
   const shadow = read('aeos/v2/styles.css').match(/\.explorer\s*\{[^}]*box-shadow:\s*([^;]+);/)[1];
-  assert.equal(read('aeos/v2/index.html'), read(`${folder}/index.html`)
+  assert.equal(withoutPrinciples(read('aeos/v2/index.html')), withoutPrinciples(read(`${folder}/index.html`)
     .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('src="../../aeos/v2/script.js"', 'src="script.js"')
-    .replace('<aside class="story-visual"', `<aside class="story-visual" style="box-shadow: ${shadow};"`));
-  assert.equal(read('aeos/v2/reference.html'), page
+    .replace('<aside class="story-visual"', `<aside class="story-visual" style="box-shadow: ${shadow};"`)));
+  assert.equal(withoutPrinciples(read('aeos/v2/reference.html')), withoutPrinciples(page
     .replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
     .replace('href="../../aeos/v2/reference.css"', 'href="reference.css"')
     .replace('src="../../aeos/v2/reference-script.js"', 'src="reference-script.js"')
     .replace('The first-release target includes an engagement Markdown Testing Scope Matrix and a reviewed weekly PowerPoint workflow. Connect approved scope and criteria to actual paper results, with separate design and operating positions, untested scope, source revisions and the reporting cut-off visible.', 'The planned reporting workflow uses the engagement Markdown Testing Scope Matrix as the shared basis for HTML dashboards and PowerPoint (PPTX) presentations. Keep distinct design and operating positions, untested scope, source revisions and the reporting cut-off visible. At final engagement closure, all relevant test papers (TPs) and workpapers (WPs) can also be converted to Word (DOCX).')
     .replace('Reconcile the reporting matrix to the actual papers. Prepare the weekly PPTX from that revision and cut-off. A later authorized combined workpaper retains distinct design and operating conclusions. The auditor signs off separately.', 'Reconcile the reporting matrix to the actual papers. Prepare HTML dashboards and PPTX presentations from the selected matrix revision and reporting cut-off. A later authorized combined workpaper retains distinct design and operating conclusions. The auditor signs off separately.')
-    .replace('<tr><th scope="row">Markdown matrix + PPTX</th><td data-label="Purpose">Connect approved testing scope to actual results and prepare the weekly interim presentation.</td><td data-label="Scope">First-release targets. Reporting must retain exact source revisions, cut-off, untested work and material limits.</td></tr>', '<tr><th scope="row">Reporting &amp; closure formats</th><td data-label="Purpose">Use the Markdown matrix for HTML dashboards and PowerPoint (PPTX) presentations. Convert relevant test papers and workpapers to Word (DOCX) for final engagement closure.</td><td data-label="Scope">Planned reporting and optional closure outputs. Retain exact source revisions, reporting cut-off, untested work and material limits.</td></tr>'));
+    .replace('<tr><th scope="row">Markdown matrix + PPTX</th><td data-label="Purpose">Connect approved testing scope to actual results and prepare the weekly interim presentation.</td><td data-label="Scope">First-release targets. Reporting must retain exact source revisions, cut-off, untested work and material limits.</td></tr>', '<tr><th scope="row">Reporting &amp; closure formats</th><td data-label="Purpose">Use the Markdown matrix for HTML dashboards and PowerPoint (PPTX) presentations. Convert relevant test papers and workpapers to Word (DOCX) for final engagement closure.</td><td data-label="Scope">Planned reporting and optional closure outputs. Retain exact source revisions, reporting cut-off, untested work and material limits.</td></tr>')));
   for (const file of ['document-flow.css', 'document-flow.js']) assert.equal(read(`aeos/v2/${file}`), read(`${folder}/${file}`));
 });
