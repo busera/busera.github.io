@@ -1,0 +1,37 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "heroShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "workflowShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "geometryUnchanged": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "heroShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "workflowShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "geometryUnchanged": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "heroShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "workflowShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "geometryUnchanged": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "heroShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "workflowShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "geometryUnchanged": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "heroShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "workflowShadow": "rgba(32, 42, 50, 0.2) 0px 16px 45px -18px",
+    "geometryUnchanged": true
+  }
+]
