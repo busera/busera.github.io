@@ -1,0 +1,28 @@
+{
+  "keyboard_theme": {
+    "theme": "dark",
+    "search": "?theme=dark",
+    "pressed": "true"
+  },
+  "full_reference": {
+    "path": "/aeos/v2/reference.html",
+    "search": "?theme=dark",
+    "theme": "dark",
+    "faq": [
+      "What is AEOS?",
+      "Where does the workflow start?",
+      "How are source formats handled?",
+      "What if the evidence is incomplete?",
+      "How do I start?",
+      "Who signs off and communicates the result?"
+    ]
+  },
+  "native_ewp_toggle": "pass",
+  "actual_round_trip": {
+    "path": "/aeos/v2/index.html",
+    "search": "?theme=dark",
+    "theme": "dark",
+    "heading": "Put AI to work across your audit engagement."
+  },
+  "reload": "pass"
+}

@@ -1,0 +1,32 @@
+{
+  "no_js": [
+    {
+      "page": "/aeos/v2/index.html",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "hidden": true,
+      "canary": true,
+      "oldLabels": false,
+      "foreign": []
+    },
+    {
+      "page": "/aeos/v2/reference.html",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "hidden": true,
+      "canary": true,
+      "oldLabels": false,
+      "foreign": []
+    }
+  ],
+  "reduced_motion": {
+    "matches": true,
+    "scroll": "auto",
+    "hidden": false,
+    "overflow": false
+  },
+  "overrides_restored": {
+    "themeVisible": true,
+    "systemReduce": false
+  }
+}

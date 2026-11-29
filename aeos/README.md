@@ -1,8 +1,12 @@
 # AEOS introduction website
 
-## Current publication candidate, product-led copy
+## Current publication, product-led copy
 
-Owner approved **commit and publish** for the reviewed two-page copy at checkpoint `90f410a2df71b966a29a78f67b3afbcdf4be90bc`. Direct PA promoted that exact copy with canonical resource relocations; theme/scripts, document identities, source relationships and product implementation are unchanged. Forty-seven focused checks pass. Exact prior pages and ten contracts are [preserved](../_backups/aeos-before-product-copy-2026-11-29/README.md). The [publication evidence](../docs/evidence/aeos-product-copy-publication-2026-11-29/before.json) records scope and the unchanged legacy Pages `main:/` binding. Deployment and live verification are pending; only then is this publication complete.
+Owner approved **commit and publish** for the reviewed two-page copy at checkpoint `90f410a2df71b966a29a78f67b3afbcdf4be90bc`. Published source `e5ab6a97953065c50f4915f2f0ec4ee659b76dc6` passed exact-source Pages run `46285364068`. [Open AEOS](https://busera.github.io/aeos/v2/) or [the full reference](https://busera.github.io/aeos/v2/reference.html). Both pages use direct product copy without repeated development/planned/fictional labels. One **Example engagement** label, genuine roadmap distinctions, evidence limits and auditor-owned decisions remain.
+
+Direct PA promoted the accepted copy with resource relocations only. Forty-seven focused checks pass; fourteen live resources match source and three unaffected routes retain baseline hashes. Twenty live page/theme/width states, keyboard theme control, linked round trip/reload, native EWP disclosure, no-JS and reduced-motion reading checks pass. Desktop/phone/roadmap captures were inspected. Prior expanded-map and contrast evidence is reused by unchanged asset and structure identity. [Exact prior pages and ten contracts](../_backups/aeos-before-product-copy-2026-11-29/README.md) remain recoverable. [Publication evidence](../docs/evidence/aeos-product-copy-publication-2026-11-29/README.md) owns hashes, run identity, checks and limits. This copy-publication slice is complete; closure edits are documentation/evidence only.
+
+The existing legacy Pages `main:/` binding, theme/scripts, document identities, product implementation, dependencies and unrelated profile/AEOS routes are unchanged. Website copy does not establish product-release acceptance. `noindex, nofollow` plus no inbound navigation link discourages compliant indexing. It is not authentication, confidentiality or guaranteed undiscoverability, and the repository stays public. Physical-device acceptance and full accessibility certification are outside this slice.
 
 ## Historical unpublished draft, product-led copy
 

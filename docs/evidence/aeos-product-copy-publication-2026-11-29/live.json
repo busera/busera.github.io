@@ -1,0 +1,107 @@
+{
+  "product_commit": "e5ab6a97953065c50f4915f2f0ec4ee659b76dc6",
+  "resources": [
+    {
+      "path": "aeos/v2/document-flow.css",
+      "url": "https://busera.github.io/aeos/v2/document-flow.css",
+      "sha256": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+      "bytes": 6329
+    },
+    {
+      "path": "aeos/v2/document-flow.js",
+      "url": "https://busera.github.io/aeos/v2/document-flow.js",
+      "sha256": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+      "bytes": 1412
+    },
+    {
+      "path": "aeos/v2/document-overview.css",
+      "url": "https://busera.github.io/aeos/v2/document-overview.css",
+      "sha256": "2044cda06babb240659cfaf22a7ca567c50e4fc65551bb4eee3714ca58eda887",
+      "bytes": 6207
+    },
+    {
+      "path": "aeos/v2/document-trees.css",
+      "url": "https://busera.github.io/aeos/v2/document-trees.css",
+      "sha256": "5c6df17850e0c888f9ea18e2bdfbc947be6494cb71788eb4108752f750212273",
+      "bytes": 3616
+    },
+    {
+      "path": "aeos/v2/index.html",
+      "url": "https://busera.github.io/aeos/v2/index.html",
+      "sha256": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f",
+      "bytes": 20396
+    },
+    {
+      "path": "aeos/v2/reference-script.js",
+      "url": "https://busera.github.io/aeos/v2/reference-script.js",
+      "sha256": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+      "bytes": 2013
+    },
+    {
+      "path": "aeos/v2/reference.css",
+      "url": "https://busera.github.io/aeos/v2/reference.css",
+      "sha256": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+      "bytes": 18750
+    },
+    {
+      "path": "aeos/v2/reference.html",
+      "url": "https://busera.github.io/aeos/v2/reference.html",
+      "sha256": "7d940f1f6b9969c96de28f4514994811cfdf56ed7d37e94069c68fd6b1aa7274",
+      "bytes": 68520
+    },
+    {
+      "path": "aeos/v2/script.js",
+      "url": "https://busera.github.io/aeos/v2/script.js",
+      "sha256": "83bf00e9e1716eb17579edab26a715f7646c82f2e22f9fc63dd67944e6ca9c96",
+      "bytes": 5252
+    },
+    {
+      "path": "aeos/v2/startup-flow.css",
+      "url": "https://busera.github.io/aeos/v2/startup-flow.css",
+      "sha256": "ccf6d960cef100e5dbdb6a38b874b794c40ff124b8a56cdbddfabd712c011217",
+      "bytes": 4330
+    },
+    {
+      "path": "aeos/v2/styles.css",
+      "url": "https://busera.github.io/aeos/v2/styles.css",
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+      "bytes": 19469
+    },
+    {
+      "path": "aeos/v2/theme.css",
+      "url": "https://busera.github.io/aeos/v2/theme.css",
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+      "bytes": 2329
+    },
+    {
+      "path": "aeos/v2/theme.js",
+      "url": "https://busera.github.io/aeos/v2/theme.js",
+      "sha256": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+      "bytes": 2254
+    },
+    {
+      "path": "images/favicon.ico",
+      "url": "https://busera.github.io/images/favicon.ico",
+      "sha256": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c",
+      "bytes": 1150
+    }
+  ],
+  "unaffected_routes": {
+    "/": {
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+      "url": "https://busera.github.io/"
+    },
+    "/aeos/": {
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+      "url": "https://busera.github.io/aeos/"
+    },
+    "/aeos/studio/white.html": {
+      "sha256": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5",
+      "url": "https://busera.github.io/aeos/studio/white.html"
+    }
+  },
+  "canonical_redirect": {
+    "requested": "https://busera.github.io/aeos/v2",
+    "resolved": "https://busera.github.io/aeos/v2/"
+  }
+}

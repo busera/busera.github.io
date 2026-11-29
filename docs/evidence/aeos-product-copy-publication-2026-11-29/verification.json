@@ -1,0 +1,71 @@
+{
+  "product_commit": "e5ab6a97953065c50f4915f2f0ec4ee659b76dc6",
+  "reviewed_checkpoint": "90f410a2df71b966a29a78f67b3afbcdf4be90bc",
+  "deployment": {
+    "conclusion": "success",
+    "databaseId": 46285364068,
+    "headSha": "e5ab6a97953065c50f4915f2f0ec4ee659b76dc6",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46285364068"
+  },
+  "focused_tests": {
+    "tests": 47,
+    "pass": 47,
+    "fail": 0,
+    "skipped": 0
+  },
+  "live_resources": 14,
+  "unaffected_routes": [
+    "/",
+    "/aeos/",
+    "/aeos/studio/white.html"
+  ],
+  "page_theme_width_states": 20,
+  "screenshots_inspected": [
+    "index-light-1440.png",
+    "index-light-390.png",
+    "reference-light-320.png",
+    "reference-roadmap-dark-1440.png"
+  ],
+  "visual_result": "No concrete clipping, overlap or readability defects observed. Ordinary viewport cropping remains.",
+  "browser_interactions": [
+    "keyboard theme toggle",
+    "actual Full Reference/backlink round trip",
+    "manual theme survives linked navigation/reload",
+    "native EWP disclosure",
+    "no-JS OS-dark reading on both pages",
+    "reduced-motion media and auto scrolling",
+    "overrides restored"
+  ],
+  "task_browser_cleanup": "One exact task-owned page closed; absence readback passed. Browser itself and unrelated pages not closed.",
+  "reuse": "Preview copy/layout review plus prior expanded-state, graph-link and contrast evidence reused by exact accepted page/asset and unchanged structural identity; no full graph sweep or contrast repeat.",
+  "scope_preservation": {
+    "unchanged_tracked_files": 573,
+    "prior_source_contract_before_images": 12,
+    "product_runtime": "not modified"
+  },
+  "probe_correction": "Initial visibility check compared Python bool to a string. JSON visibility field corrected the harness; product unchanged.",
+  "limits": [
+    "Website publication, not integrated product-release acceptance",
+    "No physical-device or full accessibility certification",
+    "Unlisted/noindex is not authentication or confidentiality"
+  ],
+  "artifact_sha256": {
+    "before.json": "35080418313af1c0390db5002e72643834d04c75ee0f3a93b1b7554dda2d3d48",
+    "browser-fallbacks.json": "86e4f3261cb8b42cb45d66d060bc321cbbcacde9f19d8576fad6111d44b672d8",
+    "browser-navigation.json": "17cba9b91de527a0d5f9f2d9c488c371c6064868e76a11c6f8df059f6156b2cf",
+    "browser-widths.json": "ae4a5eb33a2c56f2173df462c0ab7bdcfb121959f2cd64c176057e2d1790fdc4",
+    "candidate.json": "d5a9fcdcd67c64af4905082559330f54b448060284904f91a6bc96dfbf0032b1",
+    "copy-tests.tap": "6a76e5d99173139b9cd60ee27577651ee552fdb2e664194b1174fd3f13faf196",
+    "deployment.json": "be71633677029d183b8f2a5f8737bbca3db8ee35e3f556e8bbd9577d36c71e5d",
+    "focused-tests.tap": "c8c2c7ed01ddd811b7213518a2054bf2ab2c5deb2a6a52e9bb7d9eeb2d583323",
+    "index-light-1440.png": "f12c33a7a541e975a4bc1add4026e8623b666901d71fcd5e925f748faa3e9dbb",
+    "index-light-320.png": "27d827ae43cd38e1fc5a082e30a29aa6bb9eb48130db83279a46add19f0ef690",
+    "index-light-390.png": "eb8efbb711b21c7f5aadc99a091f80feb7a5ec0c7e4b3aee6c2dab47ecce80c9",
+    "live.json": "09ccf2302b72ec8d9bfbe56547a28c828ed7f73e2bc510f39a7914270a32b6bd",
+    "reference-light-1440.png": "8b67f9d090fe52434e82893e61b3a134e4617e0a98f855114c1a11dc36ab845b",
+    "reference-light-320.png": "6bc7a53b1ee1ad6b4f4d36de28d4a92d0e8af76921f34ded1817d6f2e379c475",
+    "reference-light-390.png": "4345e464028a1a2397b6ef70f6e1cd85792d111acfb59b49f4d8c2c4572bbe0d",
+    "reference-roadmap-dark-1440.png": "9f126eacbb331b80ee72aa324f397d4fadc263ffb8f76f0899df17d47158c5a5"
+  }
+}
