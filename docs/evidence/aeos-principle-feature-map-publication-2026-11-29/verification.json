@@ -1,0 +1,70 @@
+{
+  "product_commit": "ef5862ecf6b118aa8513202dd088581454068712",
+  "source_commit": "9c0ab34a68b505484a45017bb42b569d29706be5",
+  "pages_run_id": 46251176401,
+  "pages_run_url": "https://github.com/busera/busera.github.io/actions/runs/46251176401",
+  "pages_status": "completed/success",
+  "focused_tests": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0
+  },
+  "principle_mappings": 10,
+  "feature_links_clicked": 16,
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "native_disclosures": 16,
+  "expanded": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "no_js": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true
+  },
+  "motion_restored": true,
+  "round_trip": true,
+  "served_resources_match": 9,
+  "product_sha256": {
+    "aeos/v2/index.html": "197ca1b385544b4f1a734963e8b5454cf60a21d6f69e164fcbbfe5d8bd8f9b1b",
+    "aeos/v2/reference.html": "a4d95c9a6704b89c80c455e08ff603e709c2bb9cabe44fcb1883e7720537a036",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+    "aeos/v2/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "aeos/v2/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "unchanged_live_sha256": {
+    "/": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b",
+    "/aeos/": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d",
+    "/aeos/studio/white.html": "ada61356ca6c0c68b23398617ed7244c894e3f4bbfb429fb1729f239e4adc7f5",
+    "/aeos/v2/": "197ca1b385544b4f1a734963e8b5454cf60a21d6f69e164fcbbfe5d8bd8f9b1b"
+  },
+  "vision_inspected": [
+    "live-features-1440.png",
+    "live-features-390.png",
+    "live-supporting-320.png"
+  ],
+  "screenshot_sha256": {
+    "live-features-1440.png": "5b9533bf19335816ad1e9d24a044c3c0563409bb8674fb3740e91df5ec03d538",
+    "live-features-320.png": "5c0dd81410eb3eec5d07fd1080565df59e4b08509dee37864b8a34ccfbd62e0f",
+    "live-features-390.png": "6fcec31004cdea36bcebcf50402fd4010fb1da63ab4dfb6bf58f0e42dfcb0f1f",
+    "live-supporting-320.png": "76198bb603c5b904640b9db6f7f4a9cc1e7b399ccb7c8376860079bae27fcd1c"
+  },
+  "publication": "verified; unlisted, not private",
+  "closure": "Documentation/evidence only; verify exact closure deployment and unchanged live product after push. No self-referential closure SHA.",
+  "limits": "Website content/controls only, not product capability or physical-device acceptance."
+}

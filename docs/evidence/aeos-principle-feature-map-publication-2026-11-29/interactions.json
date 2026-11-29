@@ -1,0 +1,101 @@
+{
+  "native_disclosures": [
+    {
+      "i": 0,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 1,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 2,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 3,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 4,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 5,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 6,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 7,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 8,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 9,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 10,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 11,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 12,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 13,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 14,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 15,
+      "changed": true,
+      "restored": true
+    }
+  ],
+  "feature_links_clicked": 16,
+  "expanded": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "no_js": {
+    "open": true,
+    "visible": 10,
+    "overflow": false
+  },
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true
+  },
+  "motion_restored": true,
+  "overview_reference_round_trip": true
+}

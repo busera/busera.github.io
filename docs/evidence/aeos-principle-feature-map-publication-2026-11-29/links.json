@@ -1,0 +1,82 @@
+[
+  {
+    "i": 0,
+    "principle": "grounding",
+    "hash": "#support-step-2"
+  },
+  {
+    "i": 1,
+    "principle": "grounding",
+    "hash": "#support-step-3"
+  },
+  {
+    "i": 2,
+    "principle": "simplicity",
+    "hash": "#support-step-1"
+  },
+  {
+    "i": 3,
+    "principle": "simplicity",
+    "hash": "#setup"
+  },
+  {
+    "i": 4,
+    "principle": "explainability",
+    "hash": "#support-step-3"
+  },
+  {
+    "i": 5,
+    "principle": "explainability",
+    "hash": "#support-step-4"
+  },
+  {
+    "i": 6,
+    "principle": "auditor-led",
+    "hash": "#support-step-5"
+  },
+  {
+    "i": 7,
+    "principle": "flexible-methods",
+    "hash": "#methods"
+  },
+  {
+    "i": 8,
+    "principle": "flexible-methods",
+    "hash": "#support-step-4"
+  },
+  {
+    "i": 9,
+    "principle": "connected-work",
+    "hash": "#evidence-graph"
+  },
+  {
+    "i": 10,
+    "principle": "connected-work",
+    "hash": "#support-step-6"
+  },
+  {
+    "i": 11,
+    "principle": "durable-records",
+    "hash": "#setup"
+  },
+  {
+    "i": 12,
+    "principle": "evidence-boundaries",
+    "hash": "#support-step-2"
+  },
+  {
+    "i": 13,
+    "principle": "evidence-boundaries",
+    "hash": "#requirements"
+  },
+  {
+    "i": 14,
+    "principle": "visible-progress",
+    "hash": "#support-step-6"
+  },
+  {
+    "i": 15,
+    "principle": "controlled-continuity",
+    "hash": "#review-flow"
+  }
+]
