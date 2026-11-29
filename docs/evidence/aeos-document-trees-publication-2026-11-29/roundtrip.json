@@ -1,0 +1,44 @@
+{
+  "final_reference_state": {
+    "path": "/aeos/v2/reference.html",
+    "title": "\ud83d\udc34 AEOS | Product reference",
+    "brand": "AEOS",
+    "h1": "Put AI to work across your\naudit engagement.",
+    "trees": 14,
+    "mode": "on",
+    "hasInternalVersion": false,
+    "metadataVersion": false
+  },
+  "overrides_restored": true,
+  "round_trip": [
+    "reference.html",
+    "index.html",
+    "reference.html"
+  ],
+  "explorer_views_asserted": [
+    "evidence",
+    "testing",
+    "papers",
+    "review"
+  ],
+  "landing_widths_asserted": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "landing_assertions": [
+    "no horizontal overflow",
+    "one H1",
+    "white canvas",
+    "noindex, nofollow"
+  ],
+  "foreign_display_resources_asserted_empty": true,
+  "provenance": "Navigation, four explorer states and five landing width checks all completed before the preceding call failed only at its final naming canary. Those successful assertions are retained here, not rerun. Detailed per-width landing rows were not retained.",
+  "probe_corrections": [
+    "Identical-URL navigation did not reload the no-JS document; one explicit Page.reload restored scripts.",
+    "The browser harness prefixes the title with a horse emoji, so startswith was a bad assertion.",
+    "Reference H1 is the product headline, not the brand. The final canary verifies the actual brand element and title instead. No product changes."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "manual_motion_toggle": true,
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true
+  },
+  "restored": true,
+  "probe_correction": "Initial immediate DOM read raced media-query event dispatch. Later read and two focused animation frames confirm expected behavior; product unchanged.",
+  "later_readback": {
+    "url": "https://busera.github.io/aeos/v2/reference.html#doc-matrix",
+    "visibility": "visible",
+    "matches": true,
+    "mode": "off",
+    "disabled": true
+  }
+}

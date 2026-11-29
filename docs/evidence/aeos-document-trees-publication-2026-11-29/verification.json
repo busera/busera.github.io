@@ -1,0 +1,109 @@
+{
+  "source": "ec4679c0d1219507224bfa103a78ff851a5c7a99",
+  "deployment_run": 46257775466,
+  "checkpoint": "e91783fe309dd596fcd383442c33d3f89ddcf255",
+  "acceptance": "published and live-verified; documentation-only closure pending",
+  "focused_tests": {
+    "argv": "node --check aeos/v2/document-flow.js && node --check aeos/v2/reference-script.js && node --test tests/aeos-document-trees.test.mjs tests/aeos-principles.test.mjs tests/aeos-document-flow.test.mjs tests/aeos-v2.test.mjs tests/aeos-v2-publication-visual.test.mjs tests/aeos-publication.test.mjs && git diff --check",
+    "exit_code": 0,
+    "tests": 26,
+    "pass": 26,
+    "fail": 0
+  },
+  "source_relationships": {
+    "records": 14,
+    "directed_edges": 20,
+    "reciprocal_input_links": 20
+  },
+  "reviewed_preview_reused_by_identity": {
+    "all_artifacts_unchanged": true,
+    "expanded_tree_width_checks": 70,
+    "reason": "Published HTML differs only in six resource/link relocations; CSS exactly matches reviewed artifact."
+  },
+  "live_width_checks": 15,
+  "live_link_instances_tested": 40,
+  "native_keyboard": true,
+  "anchors_clicked": 14,
+  "no_js": {
+    "open": true,
+    "treeNodes": 7,
+    "overflow": false,
+    "highlightAbsent": true,
+    "motionHidden": true
+  },
+  "motion": {
+    "manual_motion_toggle": true,
+    "reduced_motion": {
+      "mode": "off",
+      "disabled": true
+    },
+    "restored": true,
+    "probe_correction": "Initial immediate DOM read raced media-query event dispatch. Later read and two focused animation frames confirm expected behavior; product unchanged.",
+    "later_readback": {
+      "url": "https://busera.github.io/aeos/v2/reference.html#doc-matrix",
+      "visibility": "visible",
+      "matches": true,
+      "mode": "off",
+      "disabled": true
+    }
+  },
+  "roundtrip": {
+    "final_reference_state": {
+      "path": "/aeos/v2/reference.html",
+      "title": "\ud83d\udc34 AEOS | Product reference",
+      "brand": "AEOS",
+      "h1": "Put AI to work across your\naudit engagement.",
+      "trees": 14,
+      "mode": "on",
+      "hasInternalVersion": false,
+      "metadataVersion": false
+    },
+    "overrides_restored": true,
+    "round_trip": [
+      "reference.html",
+      "index.html",
+      "reference.html"
+    ],
+    "explorer_views_asserted": [
+      "evidence",
+      "testing",
+      "papers",
+      "review"
+    ],
+    "landing_widths_asserted": [
+      1440,
+      1024,
+      768,
+      390,
+      320
+    ],
+    "landing_assertions": [
+      "no horizontal overflow",
+      "one H1",
+      "white canvas",
+      "noindex, nofollow"
+    ],
+    "foreign_display_resources_asserted_empty": true,
+    "provenance": "Navigation, four explorer states and five landing width checks all completed before the preceding call failed only at its final naming canary. Those successful assertions are retained here, not rerun. Detailed per-width landing rows were not retained.",
+    "probe_corrections": [
+      "Identical-URL navigation did not reload the no-JS document; one explicit Page.reload restored scripts.",
+      "The browser harness prefixes the title with a horse emoji, so startswith was a bad assertion.",
+      "Reference H1 is the product headline, not the brand. The final canary verifies the actual brand element and title instead. No product changes."
+    ]
+  },
+  "matching_live_resources": 10,
+  "unaffected_live_routes": [
+    "",
+    "aeos/",
+    "aeos/studio/white.html",
+    "aeos/v2/"
+  ],
+  "screenshots_inspected": [
+    "live-matrix-1440.png",
+    "live-matrix-390.png",
+    "live-ewpSr-320.png"
+  ],
+  "product_changes_after_testing": false,
+  "public_route": "https://busera.github.io/aeos/v2/reference.html#doc-matrix",
+  "limits": "Unlisted, not private. Browser checks are not physical-device usability or product-feature acceptance. No product source/runtime, deployment configuration, credential, model, dependency or policy changes."
+}

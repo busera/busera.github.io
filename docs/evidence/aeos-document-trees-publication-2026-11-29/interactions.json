@@ -1,0 +1,22 @@
+{
+  "links_tested": 40,
+  "input": 20,
+  "output": 20,
+  "native_keyboard_close_reopen": true,
+  "anchors_clicked": [
+    "#principles",
+    "#what-it-is",
+    "#methods",
+    "#setup",
+    "#support-step-1",
+    "#support-step-2",
+    "#support-step-3",
+    "#support-step-4",
+    "#support-step-5",
+    "#support-step-6",
+    "#main",
+    "#support",
+    "#review-flow",
+    "#roadmap"
+  ]
+}

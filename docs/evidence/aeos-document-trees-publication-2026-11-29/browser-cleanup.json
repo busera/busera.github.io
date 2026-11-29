@@ -1,0 +1,5 @@
+{
+  "matching_task_pages_closed": 1,
+  "no_task_page_remaining": true,
+  "scope": "Isolated named verification browser session only. Initial cleanup stopped at an unmatched current-target URL before mutation. Exact URL scope identified and closed the single task page; absence was read back. Managed browser infrastructure unchanged."
+}
