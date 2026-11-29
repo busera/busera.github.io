@@ -91,7 +91,7 @@ test('Prior reference and contracts are preserved while shared assets and earlie
   }
 });
 
-test('Published document trees equal the reviewed preview with exactly six resource/link relocations', () => {
+test('Pre-overview published document trees retain their exact reviewed preview and six relocated paths', () => {
   let promoted = html;
   for (const name of ['styles.css', 'reference.css', 'document-flow.css']) {
     promoted = promoted.replace(`href="../../aeos/v2/${name}"`, `href="${name}"`);
@@ -100,7 +100,7 @@ test('Published document trees equal the reviewed preview with exactly six resou
     promoted = promoted.replace(`src="../../aeos/v2/${name}"`, `src="${name}"`);
   }
   promoted = promoted.replace('href="../../aeos/v2/index.html"', 'href="index.html"');
-  assert.equal(read('aeos/v2/reference.html'), promoted);
+  assert.equal(read('_backups/aeos-before-startup-overview-2026-11-29/reference.html'), promoted);
   assert.equal(read('aeos/v2/document-trees.css'), read(`${folder}/document-trees.css`));
   const original = JSON.parse(read('docs/evidence/aeos-document-trees-publication-2026-11-29/before.json'));
   for (const [file, receipt] of Object.entries(original.backup)) {

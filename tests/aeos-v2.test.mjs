@@ -37,7 +37,7 @@ test('V2 is unlisted and noindex without changing the existing AEOS or profile e
 test('AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references', () => {
   assert.match(page, /class="reference-page"/);
   assert.deepEqual([...page.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(match => match[1]),
-    ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css']);
+    ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css', 'document-overview.css', 'startup-flow.css']);
   const ids = [...page.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length);
   for (const [, ref] of page.matchAll(/(?:src|href)="([^"]+)"/g)) {

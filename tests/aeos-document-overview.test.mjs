@@ -88,7 +88,7 @@ test('Existing reference content is unchanged apart from the overview, entry-poi
   for (const name of ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css']) normalized = normalized.replace(`href="../../aeos/v2/${name}"`, `href="${name}"`);
   for (const name of ['reference-script.js', 'document-flow.js']) normalized = normalized.replace(`src="../../aeos/v2/${name}"`, `src="${name}"`);
   normalized = normalized.replace('href="../../aeos/v2/index.html"', 'href="index.html"');
-  assert.equal(normalized, read('aeos/v2/reference.html'));
+  assert.equal(normalized, read('_backups/aeos-before-startup-overview-2026-11-29/reference.html'));
 });
 
 test('Overview remains native linked HTML/CSS with accessible relationship text and valid original anchors', () => {
@@ -113,10 +113,11 @@ test('Overview remains native linked HTML/CSS with accessible relationship text 
   for (const id of Object.keys(source.nodes)) assert.ok(css.includes(`data-overview-node="${id}"`), id);
 });
 
-test('Production pages, shared assets and earlier previews/evidence retain all baseline bytes', () => {
+test('Prior reference/contracts and unchanged shared assets retain all baseline bytes', () => {
   const before = JSON.parse(read(`${evidence}/before.json`));
+  const retained = JSON.parse(read('docs/evidence/aeos-startup-overview-publication-2026-11-29/before.json')).backup;
   for (const [file, sha] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, file))).digest('hex'), sha, file);
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file]?.backup || file))).digest('hex'), sha, file);
   }
 });

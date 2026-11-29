@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="reference.css">
   <link rel="stylesheet" href="document-flow.css">
   <link rel="stylesheet" href="document-trees.css">
+  <link rel="stylesheet" href="document-overview.css">
+  <link rel="stylesheet" href="startup-flow.css">
   <script src="reference-script.js" defer></script>
   <script src="document-flow.js" defer></script>
 </head>
@@ -40,7 +42,7 @@
       <aside class="studio-atlas" id="engagement-lifecycle" aria-label="The planned AEOS engagement flow">
         <div class="atlas-caption"><span>01 / LIFECYCLE MAP</span><span>Planned flow</span></div>
         <div class="studio-nodes">
-          <a href="#support-step-1" data-lifecycle="1"><span>STAGE 01</span><strong>Set the engagement up</strong><small>Explore ↗</small></a>
+          <a href="#startup-process" data-lifecycle="1"><span>STAGE 01</span><strong>Set the engagement up</strong><small>Explore ↗</small></a>
           <a href="#support-step-2" data-lifecycle="2"><span>STAGE 02</span><strong>Connect the evidence</strong><small>Explore ↗</small></a>
           <a href="#support-step-3" data-lifecycle="3"><span>STAGE 03</span><strong>Perform &amp; explain the tests</strong><small>Explore ↗</small></a>
           <p class="studio-core"><span class="ref-wrap-link">03 → 04 / From testing to workpapers</span>Evidence-grounded work. Explainable results. Auditor-led decisions.</p>
@@ -125,6 +127,47 @@
 
       <figure class="ref-figure doc-map" id="evidence-graph" aria-labelledby="graph-title">
         <figcaption><span class="kicker">02 / The document flow</span><h3 id="graph-title">Connect the scope, the papers and the reporting.</h3><p>The planned Audit document model, organised into Definition, Fieldwork documentation and Reporting. Open a record to explore its inputs and outputs.</p></figcaption>
+        <section class="startup-process" id="startup-process" aria-labelledby="startup-title">
+          <div class="startup-heading"><p class="kicker">First process / planned Audit setup</p><h4 id="startup-title">Start the audit in three steps.</h4><p>Initialize the workspace, establish the audit context, then use the available EWP to prepare the stage workpapers.</p></div>
+          <ol class="startup-steps">
+            <li class="startup-step" data-startup-step="initialize"><span class="startup-number" aria-hidden="true">01</span><h5>Initialize AEOS</h5><p>Preview and initialize the named audit workspace.</p><span class="startup-output">Audit workspace</span></li>
+            <li class="startup-step" data-startup-step="details"><span class="startup-number" aria-hidden="true">02</span><h5>Set up audit details</h5><p>Establish the engagement context and audit team.</p><span class="startup-output">Engagement details &amp; team</span></li>
+            <li class="startup-step startup-paper-step" data-startup-step="papers"><span class="startup-number" aria-hidden="true">03</span><h5>Prepare TOD and TOE workpapers</h5><p>Use the <strong>available EWP</strong> to prepare Draft papers for the applicable Audit stages.</p><div class="startup-papers" aria-label="Separate Draft stage workpapers"><a href="#doc-tod"><span>Test of Design</span><strong>TOD workpaper</strong></a><a href="#doc-toe"><span>Test of Operating Effectiveness</span><strong>TOE workpaper</strong></a></div></li>
+          </ol>
+          <p class="startup-adoption"><strong>Before testing:</strong> the auditor reviews and adopts the prepared procedures. The original EWP stays with the auditor.</p>
+        </section>
+        <section class="doc-overview" id="document-overview" aria-labelledby="overview-title">
+          <div class="overview-intro"><p class="kicker">The complete picture</p><h4 id="overview-title">AEOS starts with the available Engagement Work Program.</h4><p>You supply the EWP you already have. In the planned workflow, AEOS prepares draft stage workpapers for auditor adoption, then carries those adopted procedures into fieldwork. The auditor retains the original EWP.</p><a class="overview-start-link" href="#overview-ewp">Start at the EWP <span aria-hidden="true">↓</span></a></div>
+          <div class="overview-key"><span><i class="key-core" aria-hidden="true"></i>Scope, papers &amp; reporting</span><span><i class="key-context" aria-hidden="true"></i>Evidence &amp; requirements</span><span><i class="key-optional" aria-hidden="true"></i>Optional criteria mapping</span></div>
+          <p class="overview-pan-hint" id="overview-pan-hint">Hover or keyboard-focus a document to trace its connections. Choose it to open the detail below. On a narrow screen, scroll across the map.</p>
+          <div class="overview-scroll" role="region" tabindex="0" aria-label="Complete Audit document relationship overview" aria-describedby="overview-pan-hint">
+            <div class="overview-canvas">
+<div class="overview-edge" data-overview-from="ecr" data-overview-to="ewp" data-overview-label="informs" aria-hidden="true"><span style="--x:245px;--y:68px;--length:205px;--angle:0deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="wp" data-overview-to="tod" data-overview-label="separate stage documentation" aria-hidden="true"><span style="--x:520px;--y:221px;--length:88.565px;--angle:90deg"></span><span style="--x:520px;--y:309.565px;--length:97.5px;--angle:180deg"></span><span style="--x:422.5px;--y:309.565px;--length:65.435px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="wp" data-overview-to="toe" data-overview-label="separate stage documentation" aria-hidden="true"><span style="--x:585px;--y:221px;--length:55.522px;--angle:90deg"></span><span style="--x:585px;--y:276.522px;--length:167.5px;--angle:0deg"></span><span style="--x:752.5px;--y:276.522px;--length:98.478px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="tod" data-overview-to="tpTod" data-overview-label="informs" aria-hidden="true"><span style="--x:422.5px;--y:451px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="toe" data-overview-to="tpToe" data-overview-label="informs" aria-hidden="true"><span style="--x:752.5px;--y:451px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge" data-overview-from="evidence" data-overview-to="sr" data-overview-label="informs" aria-hidden="true"><span style="--x:142.5px;--y:221px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge" data-overview-from="evidence" data-overview-to="ewpSr" data-overview-label="informs" aria-hidden="true"><span style="--x:245px;--y:183px;--length:40px;--angle:0deg"></span><span style="--x:285px;--y:183px;--length:230px;--angle:90deg"></span><span style="--x:285px;--y:413px;--length:40px;--angle:180deg"></span></div>
+<div class="overview-edge" data-overview-from="sr" data-overview-to="ewpSr" data-overview-label="feeds" aria-hidden="true"><span style="--x:142.5px;--y:336px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge" data-overview-from="ewpSr" data-overview-to="tod" data-overview-label="supports" aria-hidden="true"><span style="--x:245px;--y:396.478px;--length:75px;--angle:0deg"></span></div>
+<div class="overview-edge" data-overview-from="ewpSr" data-overview-to="toe" data-overview-label="supports" aria-hidden="true"><span style="--x:245px;--y:432.826px;--length:30px;--angle:0deg"></span><span style="--x:275px;--y:432.826px;--length:37.002px;--angle:90deg"></span><span style="--x:275px;--y:469.828px;--length:345px;--angle:0deg"></span><span style="--x:620px;--y:469.828px;--length:37.002px;--angle:-90deg"></span><span style="--x:620px;--y:432.826px;--length:30px;--angle:0deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="cr" data-overview-to="tod" data-overview-label="informs" aria-hidden="true"><span style="--x:800px;--y:183px;--length:30px;--angle:180deg"></span><span style="--x:770px;--y:183px;--length:158.379px;--angle:90deg"></span><span style="--x:770px;--y:341.379px;--length:290px;--angle:180deg"></span><span style="--x:480px;--y:341.379px;--length:33.621px;--angle:90deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="cr" data-overview-to="toe" data-overview-label="informs" aria-hidden="true"><span style="--x:902.5px;--y:221px;--length:105.087px;--angle:90deg"></span><span style="--x:902.5px;--y:326.087px;--length:102.5px;--angle:180deg"></span><span style="--x:800px;--y:326.087px;--length:48.913px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="matrix" data-overview-to="dashboard" data-overview-label="shared reporting basis" aria-hidden="true"><span style="--x:625px;--y:681px;--length:18.828px;--angle:90deg"></span><span style="--x:625px;--y:699.828px;--length:127.5px;--angle:0deg"></span><span style="--x:752.5px;--y:699.828px;--length:20.172px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="matrix" data-overview-to="weekly" data-overview-label="shared reporting basis" aria-hidden="true"><span style="--x:550px;--y:681px;--length:18.828px;--angle:90deg"></span><span style="--x:550px;--y:699.828px;--length:127.5px;--angle:180deg"></span><span style="--x:422.5px;--y:699.828px;--length:20.172px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="ewp" data-overview-to="wp" data-overview-label="prepare Drafts; auditor adopts procedures" aria-hidden="true"><span style="--x:552.5px;--y:106px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="ecr" data-overview-to="cr" data-overview-label="informs" aria-hidden="true"><span style="--x:142.5px;--y:106px;--length:18.688px;--angle:90deg"></span><span style="--x:142.5px;--y:124.688px;--length:760px;--angle:0deg"></span><span style="--x:902.5px;--y:124.688px;--length:20.312px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="wp" data-overview-to="matrix" data-overview-label="adopted current scope and stage WP results" aria-hidden="true"><span style="--x:630px;--y:221px;--length:18.828px;--angle:90deg"></span><span style="--x:630px;--y:239.828px;--length:390px;--angle:0deg"></span><span style="--x:1020px;--y:239.828px;--length:403.172px;--angle:90deg"></span><span style="--x:1020px;--y:643px;--length:330px;--angle:180deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="cr" data-overview-to="matrix" data-overview-label="criteria mapping, where used" aria-hidden="true"><span style="--x:950px;--y:221px;--length:370.552px;--angle:90deg"></span><span style="--x:950px;--y:591.552px;--length:300px;--angle:180deg"></span><span style="--x:650px;--y:591.552px;--length:13.448px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="tpTod" data-overview-to="matrix" data-overview-label="actual tests, evidence and limitations" aria-hidden="true"><span style="--x:422.5px;--y:566px;--length:18.828px;--angle:90deg"></span><span style="--x:422.5px;--y:584.828px;--length:127.5px;--angle:0deg"></span><span style="--x:550px;--y:584.828px;--length:20.172px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="tpToe" data-overview-to="matrix" data-overview-label="actual tests, evidence and limitations" aria-hidden="true"><span style="--x:752.5px;--y:566px;--length:12.103px;--angle:90deg"></span><span style="--x:752.5px;--y:578.103px;--length:127.5px;--angle:180deg"></span><span style="--x:625px;--y:578.103px;--length:26.897px;--angle:90deg"></span></div>
+              <div class="overview-annotations" aria-hidden="true"><span style="left:1008px;top:350px">Scope + stage results</span><span style="left:938px;top:400px">Criteria mapping</span></div>
+              <ul class="overview-nodes" aria-label="Documents"><li class="overview-node is-start" style="--x:450px;--y:30px"><a id="overview-ewp" data-overview-node="ewp" href="#doc-ewp"><span>Start here / EWP input</span><strong>Available Engagement Work Program</strong></a></li><li class="overview-node" style="--x:450px;--y:145px"><a id="overview-wp" data-overview-node="wp" href="#doc-wp"><span>Procedure / conceptual group</span><strong>Procedure work package</strong></a></li><li class="overview-node" style="--x:320px;--y:375px"><a id="overview-tod" data-overview-node="tod" href="#doc-tod"><span>Test of Design</span><strong>TOD workpaper</strong></a></li><li class="overview-node" style="--x:320px;--y:490px"><a id="overview-tpTod" data-overview-node="tpTod" href="#doc-tpTod"><span>Detailed testing</span><strong>TOD test papers</strong></a></li><li class="overview-node" style="--x:650px;--y:375px"><a id="overview-toe" data-overview-node="toe" href="#doc-toe"><span>Test of Operating Effectiveness</span><strong>TOE workpaper</strong></a></li><li class="overview-node" style="--x:650px;--y:490px"><a id="overview-tpToe" data-overview-node="tpToe" href="#doc-tpToe"><span>Detailed testing</span><strong>TOE test papers</strong></a></li><li class="overview-node" style="--x:485px;--y:605px"><a id="overview-matrix" data-overview-node="matrix" href="#doc-matrix"><span>Engagement / Markdown</span><strong>Testing Scope Matrix</strong></a></li><li class="overview-node" style="--x:320px;--y:720px"><a id="overview-weekly" data-overview-node="weekly" href="#doc-weekly"><span>First-release target / PPTX</span><strong>Weekly interim report</strong></a></li><li class="overview-node is-optional" style="--x:650px;--y:720px"><a id="overview-dashboard" data-overview-node="dashboard" href="#doc-dashboard"><span>Later / HTML</span><strong>Engagement dashboard</strong></a></li><li class="overview-node" style="--x:40px;--y:30px"><a id="overview-ecr" data-overview-node="ecr" href="#doc-ecr"><span>Approved basis</span><strong>Controls &amp; requirements</strong></a></li><li class="overview-node" style="--x:40px;--y:145px"><a id="overview-evidence" data-overview-node="evidence" href="#doc-evidence"><span>Engagement</span><strong>Evidence Vault</strong></a></li><li class="overview-node" style="--x:40px;--y:260px"><a id="overview-sr" data-overview-node="sr" href="#doc-sr"><span>Engagement</span><strong>Source Register</strong></a></li><li class="overview-node" style="--x:40px;--y:375px"><a id="overview-ewpSr" data-overview-node="ewpSr" href="#doc-ewpSr"><span>Procedure / EWPx</span><strong>Procedure Source Register</strong></a></li><li class="overview-node is-optional" style="--x:800px;--y:145px"><a id="overview-cr" data-overview-node="cr" href="#doc-cr"><span>Optional / EWPx</span><strong>Criteria Register</strong></a></li></ul>
+            </div>
+          </div>
+          <ul class="sr-only" aria-label="Document relationships"><li>Controls &amp; requirements: informs → Available Engagement Work Program.</li><li>Procedure work package: separate stage documentation → TOD workpaper.</li><li>Procedure work package: separate stage documentation → TOE workpaper.</li><li>TOD workpaper: informs → TOD test papers.</li><li>TOE workpaper: informs → TOE test papers.</li><li>Evidence Vault: informs → Source Register.</li><li>Evidence Vault: informs → Procedure Source Register.</li><li>Source Register: feeds → Procedure Source Register.</li><li>Procedure Source Register: supports → TOD workpaper.</li><li>Procedure Source Register: supports → TOE workpaper.</li><li>Criteria Register: informs → TOD workpaper.</li><li>Criteria Register: informs → TOE workpaper.</li><li>Testing Scope Matrix: shared reporting basis → Engagement dashboard.</li><li>Testing Scope Matrix: shared reporting basis → Weekly interim report.</li><li>Available Engagement Work Program: prepare Drafts; auditor adopts procedures → Procedure work package.</li><li>Controls &amp; requirements: informs → Criteria Register.</li><li>Procedure work package: adopted current scope and stage WP results → Testing Scope Matrix.</li><li>Criteria Register: criteria mapping, where used → Testing Scope Matrix.</li><li>TOD test papers: actual tests, evidence and limitations → Testing Scope Matrix.</li><li>TOE test papers: actual tests, evidence and limitations → Testing Scope Matrix.</li></ul>
+        </section>
         <div class="doc-lanes">
           <section class="doc-lane" aria-labelledby="doc-definition-title">
             <h4 id="doc-definition-title"><span>01</span>Definition</h4>
@@ -140,14 +183,14 @@
 </div></details>
               <span class="doc-connector" aria-hidden="true">informs →</span>
               <details class="doc-record" name="aeos-document" id="doc-ewp" data-flow-node="ewp" data-flow-neighbours="ecr wp">
-<summary><span class="doc-kind">EWP</span><strong>Available Engagement Work Program</strong><span class="doc-note">The starting scope for the engagement.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<summary><span class="doc-kind">Start here / EWP</span><strong>Available Engagement Work Program</strong><span class="doc-note">Supply the available EWP; adopt the prepared stage procedures before testing.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
 <div class="doc-links doc-tree" role="group" aria-label="Document relationships for Available Engagement Work Program">
 <ul class="doc-tree-parents" aria-label="Input documents">
 <li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span class="sr-only">informs</span></li>
 </ul>
 <div class="doc-tree-current" data-tree-current="ewp"><span class="sr-only">Selected document: </span><strong>Available Engagement Work Program</strong></div>
 <ul class="doc-tree-children" aria-label="Output documents">
-<li data-edge-from="ewp" data-edge-to="wp" data-edge-label="defines procedure scope"><a href="#doc-wp">Procedure work package</a><span class="sr-only">defines procedure scope</span></li>
+<li data-edge-from="ewp" data-edge-to="wp" data-edge-label="prepare Drafts; auditor adopts procedures"><a href="#doc-wp">Procedure work package</a><span class="sr-only">prepare Drafts; auditor adopts procedures</span></li>
 </ul>
 </div></details>
             </div>
@@ -215,13 +258,13 @@
 <summary><span class="doc-kind">Procedure / EWPx</span><strong>Procedure work package</strong><span class="doc-note">Conceptual grouping of the procedure’s records.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
 <div class="doc-links doc-tree" role="group" aria-label="Document relationships for Procedure work package">
 <ul class="doc-tree-parents" aria-label="Input documents">
-<li class="doc-input"><a href="#doc-ewp">Available Engagement Work Program</a><span class="sr-only">defines procedure scope</span></li>
+<li class="doc-input"><a href="#doc-ewp">Available Engagement Work Program</a><span class="sr-only">prepare Drafts; auditor adopts procedures</span></li>
 </ul>
 <div class="doc-tree-current" data-tree-current="wp"><span class="sr-only">Selected document: </span><strong>Procedure work package</strong></div>
 <ul class="doc-tree-children" aria-label="Output documents">
 <li data-edge-from="wp" data-edge-to="tod" data-edge-label="separate stage documentation"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">separate stage documentation</span></li>
 <li data-edge-from="wp" data-edge-to="toe" data-edge-label="separate stage documentation"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">separate stage documentation</span></li>
-<li data-edge-from="wp" data-edge-to="matrix" data-edge-label="approved EWP scope and stage WP results"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">approved scope and stage workpaper results</span></li>
+<li data-edge-from="wp" data-edge-to="matrix" data-edge-label="adopted current scope and stage WP results"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">adopted current scope and stage workpaper results</span></li>
 </ul>
 </div></details>
                 <p class="doc-stage-label">Separate stage documentation</p>
@@ -293,7 +336,7 @@
 <summary><span class="doc-kind">Engagement / Markdown</span><strong>Testing Scope Matrix</strong><span class="doc-note">Scoped and untested work, stage results and material limits.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
 <div class="doc-links doc-tree" role="group" aria-label="Document relationships for Testing Scope Matrix">
 <ul class="doc-tree-parents" aria-label="Input documents">
-<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">approved scope and stage workpaper results</span></li>
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">adopted current scope and stage workpaper results</span></li>
 <li class="doc-input"><a href="#doc-cr">Criteria Register</a><span class="sr-only">criteria mapping, where used</span></li>
 <li class="doc-input"><a href="#doc-tpTod">TOD test papers</a><span class="sr-only">actual tests, evidence and limitations</span></li>
 <li class="doc-input"><a href="#doc-tpToe">TOE test papers</a><span class="sr-only">actual tests, evidence and limitations</span></li>

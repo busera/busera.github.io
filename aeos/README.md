@@ -1,6 +1,10 @@
 # AEOS introduction website
 
-## Current unpublished draft, startup process and complete document overview
+## Current publication in progress, startup process and complete document overview
+
+Owner approved "Commit and publish" for the integrated startup preview and inherited overview. Reviewed checkpoint `22117f51727849d80833fee6df3ee1c0dda533b9` preserves both drafts and their evidence. Direct PA promotes the exact accepted HTML/CSS with eight resource/link relocations, no redesign or model/dependency changes. [Prior source/served reference and contracts](../_backups/aeos-before-startup-overview-2026-11-29/README.md) are preserved. Existing legacy Pages main:/ route is unchanged. Publication tests and live exact-source deployment/readback remain pending; [evidence](../docs/evidence/aeos-startup-overview-publication-2026-11-29/before.json) owns the baseline. No product implementation, profile/landing copy, shared theme/script, licence, credential or Pages configuration change. The draft records below are frozen historical evidence. Next action: exact-source deployment and live acceptance.
+
+## Historical draft, startup process and complete document overview
 
 [Start the audit](../previews/aeos-startup-flow/reference.html#startup-process) now visualizes the owner-supplied first process: **Initialize AEOS → Set up audit details → Prepare TOD and TOE workpapers**. It appears above the complete relationship graph, and the existing Stage 01 lifecycle link opens it. Step 3 emphasizes the available EWP and branches to separate Draft TOD/TOE outputs. The auditor adopts the prepared procedures before testing and retains the original EWP. This is labelled planned Audit setup, grounded in the current committed URS preparation section at `14774a98566203e2763f31a6656d6d8e3b1f7ea7`.
 
