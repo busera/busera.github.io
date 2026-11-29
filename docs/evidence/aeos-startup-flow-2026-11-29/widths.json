@@ -1,0 +1,257 @@
+[
+  {
+    "width": 1440,
+    "pageOverflow": false,
+    "steps": [
+      {
+        "key": "initialize",
+        "x": 160,
+        "y": 2824.6875,
+        "width": 352,
+        "height": 314.984375,
+        "contentTextContained": true,
+        "scrollWidth": 378,
+        "clientWidth": 350,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "details",
+        "x": 544,
+        "y": 2824.6875,
+        "width": 352,
+        "height": 314.984375,
+        "contentTextContained": true,
+        "scrollWidth": 378,
+        "clientWidth": 350,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "papers",
+        "x": 928,
+        "y": 2824.6875,
+        "width": 352,
+        "height": 314.984375,
+        "contentTextContained": true,
+        "scrollWidth": 350,
+        "clientWidth": 350,
+        "arrow": "none"
+      }
+    ],
+    "papers": [
+      {
+        "href": "#doc-tod",
+        "height": 90
+      },
+      {
+        "href": "#doc-toe",
+        "height": 90
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20
+  },
+  {
+    "width": 1024,
+    "pageOverflow": false,
+    "steps": [
+      {
+        "key": "initialize",
+        "x": 92,
+        "y": -591.71875,
+        "width": 258.65625,
+        "height": 386.9375,
+        "contentTextContained": true,
+        "scrollWidth": 285,
+        "clientWidth": 257,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "details",
+        "x": 382.65625,
+        "y": -591.71875,
+        "width": 258.671875,
+        "height": 386.9375,
+        "contentTextContained": true,
+        "scrollWidth": 285,
+        "clientWidth": 257,
+        "arrow": "\"\u2192\""
+      },
+      {
+        "key": "papers",
+        "x": 673.328125,
+        "y": -591.71875,
+        "width": 258.65625,
+        "height": 386.9375,
+        "contentTextContained": true,
+        "scrollWidth": 257,
+        "clientWidth": 257,
+        "arrow": "none"
+      }
+    ],
+    "papers": [
+      {
+        "href": "#doc-tod",
+        "height": 114.765625
+      },
+      {
+        "href": "#doc-toe",
+        "height": 114.765625
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20
+  },
+  {
+    "width": 768,
+    "pageOverflow": false,
+    "steps": [
+      {
+        "key": "initialize",
+        "x": 75,
+        "y": 492.84375,
+        "width": 618,
+        "height": 201.375,
+        "contentTextContained": true,
+        "scrollWidth": 616,
+        "clientWidth": 616,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "details",
+        "x": 75,
+        "y": 724.21875,
+        "width": 618,
+        "height": 201.375,
+        "contentTextContained": true,
+        "scrollWidth": 616,
+        "clientWidth": 616,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "papers",
+        "x": 75,
+        "y": 955.59375,
+        "width": 618,
+        "height": 287.1875,
+        "contentTextContained": true,
+        "scrollWidth": 616,
+        "clientWidth": 616,
+        "arrow": "none"
+      }
+    ],
+    "papers": [
+      {
+        "href": "#doc-tod",
+        "height": 90
+      },
+      {
+        "href": "#doc-toe",
+        "height": 90
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20
+  },
+  {
+    "width": 390,
+    "pageOverflow": false,
+    "steps": [
+      {
+        "key": "initialize",
+        "x": 58,
+        "y": 3959.921875,
+        "width": 274,
+        "height": 225.171875,
+        "contentTextContained": true,
+        "scrollWidth": 272,
+        "clientWidth": 272,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "details",
+        "x": 58,
+        "y": 4215.09375,
+        "width": 274,
+        "height": 225.171875,
+        "contentTextContained": true,
+        "scrollWidth": 272,
+        "clientWidth": 272,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "papers",
+        "x": 58,
+        "y": 4470.265625,
+        "width": 274,
+        "height": 462.171875,
+        "contentTextContained": true,
+        "scrollWidth": 272,
+        "clientWidth": 272,
+        "arrow": "none"
+      }
+    ],
+    "papers": [
+      {
+        "href": "#doc-tod",
+        "height": 90
+      },
+      {
+        "href": "#doc-toe",
+        "height": 90
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20
+  },
+  {
+    "width": 320,
+    "pageOverflow": false,
+    "steps": [
+      {
+        "key": "initialize",
+        "x": 58,
+        "y": -169.59375,
+        "width": 204,
+        "height": 225.171875,
+        "contentTextContained": true,
+        "scrollWidth": 202,
+        "clientWidth": 202,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "details",
+        "x": 58,
+        "y": 85.578125,
+        "width": 204,
+        "height": 268.15625,
+        "contentTextContained": true,
+        "scrollWidth": 202,
+        "clientWidth": 202,
+        "arrow": "\"\u2193\""
+      },
+      {
+        "key": "papers",
+        "x": 58,
+        "y": 383.734375,
+        "width": 204,
+        "height": 485.96875,
+        "contentTextContained": true,
+        "scrollWidth": 202,
+        "clientWidth": 202,
+        "arrow": "none"
+      }
+    ],
+    "papers": [
+      {
+        "href": "#doc-tod",
+        "height": 90
+      },
+      {
+        "href": "#doc-toe",
+        "height": 90
+      }
+    ],
+    "graphNodes": 14,
+    "edges": 20
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "baseline": "095642a3f537c87b8a9074e451849831dcad912a",
+  "branch": "draft/aeos-document-overview",
+  "source_commit": "14774a98566203e2763f31a6656d6d8e3b1f7ea7",
+  "requested_delta": "Add and visualize Initialize AEOS, Set up audit details, Prepare TOD and TOE workpapers before the existing complete map.",
+  "builder_route": "Direct PA native HTML/CSS and focused contracts. Bounded three-step addition; Pi/Codex overhead unnecessary. No external builder or new processing route.",
+  "state": "Local implementation complete; owner review/publication pending",
+  "tests": {
+    "tests": 10,
+    "pass": 10,
+    "fail": 0
+  },
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "step_geometry_checks": 15,
+  "arrows": "Rightward at 1440/1024, downward at 768/390/320; independent TOD/TOE branches retained",
+  "min_output_link_height": 90,
+  "links_tested": 2,
+  "native_keyboard_enter": true,
+  "same_fragment_reopen": true,
+  "no_js": {
+    "steps": 3,
+    "outputs": 2,
+    "graphNodes": 14,
+    "motionHidden": true,
+    "pageOverflow": false,
+    "HTTPResources": 0
+  },
+  "script_restored": true,
+  "entry_link": {
+    "first_lifecycle_link": "#startup-process",
+    "step_count": 3,
+    "passed": true,
+    "last_delta": "Only the existing Stage 01 href changed after visual checks. Content/layout/CSS unchanged."
+  },
+  "visual_review": [
+    "startup-desktop-final.png",
+    "startup-papers-390.png",
+    "startup-papers-320.png"
+  ],
+  "probe_corrections": [
+    "An initial scrollWidth assertion included intentional between-card connector arrows; actual text Range bounds were measured instead, no CSS/content change.",
+    "The first desktop capture showed another scroll position. Final desktop capture explicitly contains the whole startup strip; no content/layout change."
+  ],
+  "prior_graph_verification_reused_by_identity": true,
+  "preserved_prior_draft_members": 34,
+  "preserved_tracked_files": 416,
+  "modified_tracked_files": [
+    "aeos/README.md"
+  ],
+  "artifact_sha256": {
+    "previews/aeos-startup-flow/README.md": "4d1f31d44aa9acee4c22a7ba1617f73d30602f3e40ebbf839d500515294ae63c",
+    "previews/aeos-startup-flow/reference.html": "3444aa44f48b55b524ff3912de744a711d19a6b4fda42c532a1f522dd1ceffaa",
+    "previews/aeos-startup-flow/startup-flow.css": "ccf6d960cef100e5dbdb6a38b874b794c40ff124b8a56cdbddfabd712c011217"
+  },
+  "evidence_sha256": {
+    "before.json": "d739bcc27f1b06edb7b3f12143fdb5e4507c20c58419e05611b5e9d83c718f5f",
+    "browser-cleanup.json": "94ef70b5c203b572e757ba372442716fa1765e8536e28bcee08d2daff6d5d7b3",
+    "desktop-capture.json": "221414b02667723638e9d4a7538c2c1d8acb735aef10b42daf7922eb9bef0c94",
+    "entry-link.json": "3bab9f8f696b6ba5a633799e3c5a1404a932423c965d517feff30f567732afb0",
+    "final-focused-tests.tap": "7705752dd3cee5d3b63ebf8a07a7c9baefd8367d1b06982e3a8c9f4473b1f631",
+    "focused-tests.tap": "62200127d70346f1a91fd4dee9c7d8dc1dff7e6e595790252d30254d2952fd8a",
+    "interactions.json": "54bc578334c929c49cc1114febdaf3a204d245cc9d19627388a8fb62ffe936b4",
+    "prior-aeos-README.md": "753777222e307369e5ac1f504b2c0b7b94aca0aada781913a9df40f64dbb88e3",
+    "probe-correction.json": "335d68ba5ed8e6b422b4cf92e0af0673fc053a59e681143dd15866b43f107433",
+    "source-preparation.md": "4cd43e9c20eb37655c3937b47a8ea93cf220de7bcecf586193819bbe4e8358d0",
+    "startup-1440.png": "782e5a0bc5723e411857424d4d9fa30ee8933d7fb2f210ae049f3c137ba830b9",
+    "startup-320.png": "a2eb97b2e9abc104785676c858ecf4f8451b3be1c7d6780aab498c29dc2e18c0",
+    "startup-390.png": "abde6b74e51cb916a54020508280cb9ad21ef3dcb945aa1a0fe9d66f89e23290",
+    "startup-desktop-final.png": "f18cab9fe094991af90b108c995ffe45adfd2a9919a918b09dd20091818097be",
+    "startup-papers-320.png": "ffde4721b5d5226aad0bbfd7bb0930b0386f770c1615c3718dba51bc21e86f95",
+    "startup-papers-390.png": "1490145a71ed5ecb6d58f45410250f1850fa01df242c1d4dbfa1d72ff15e5185",
+    "widths.json": "17820f6bcace473659d8eaa4b43cd66f25db35c3cdca564bb7c7f36268f13830"
+  },
+  "publication": "not attempted",
+  "commit": "not attempted",
+  "limits": "Presentation/source checks only, no product initialization, paper preparation, runtime or physical-device acceptance. Planned Audit setup, applicable stages and auditor adoption remain explicit."
+}

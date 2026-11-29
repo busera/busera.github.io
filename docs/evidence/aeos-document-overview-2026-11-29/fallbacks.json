@@ -1,0 +1,16 @@
+{
+  "no_js": {
+    "nodes": 14,
+    "edges": 20,
+    "motionHidden": true,
+    "highlightAbsent": true,
+    "pageOverflow": false,
+    "HTTPResources": 0
+  },
+  "native_ewp_open": true,
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true
+  },
+  "overrides_restored": true
+}

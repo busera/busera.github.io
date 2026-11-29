@@ -1,0 +1,25 @@
+{
+  "box": {
+    "x": 752.5,
+    "y": 555.359375
+  },
+  "trace": [
+    {
+      "source": "wp",
+      "target": "tod"
+    },
+    {
+      "source": "wp",
+      "target": "toe"
+    },
+    {
+      "source": "ewp",
+      "target": "wp"
+    },
+    {
+      "source": "wp",
+      "target": "matrix"
+    }
+  ],
+  "probe_correction": "Earlier hover target was outside viewport after fragment scroll. Explicit scrollIntoView and two focused frames establish on-screen coordinates; CSS unchanged."
+}

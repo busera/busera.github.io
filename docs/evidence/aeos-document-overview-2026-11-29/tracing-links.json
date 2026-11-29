@@ -1,0 +1,108 @@
+{
+  "keyboard_trace_wp": [
+    {
+      "source": "wp",
+      "target": "tod"
+    },
+    {
+      "source": "wp",
+      "target": "toe"
+    },
+    {
+      "source": "ewp",
+      "target": "wp"
+    },
+    {
+      "source": "wp",
+      "target": "matrix"
+    }
+  ],
+  "keyboard_focus_native": true,
+  "links": [
+    {
+      "key": "ewp",
+      "opened": [
+        "ewp"
+      ]
+    },
+    {
+      "key": "wp",
+      "opened": [
+        "wp"
+      ]
+    },
+    {
+      "key": "tod",
+      "opened": [
+        "tod"
+      ]
+    },
+    {
+      "key": "tpTod",
+      "opened": [
+        "tpTod"
+      ]
+    },
+    {
+      "key": "toe",
+      "opened": [
+        "toe"
+      ]
+    },
+    {
+      "key": "tpToe",
+      "opened": [
+        "tpToe"
+      ]
+    },
+    {
+      "key": "matrix",
+      "opened": [
+        "matrix"
+      ]
+    },
+    {
+      "key": "weekly",
+      "opened": [
+        "weekly"
+      ]
+    },
+    {
+      "key": "dashboard",
+      "opened": [
+        "dashboard"
+      ]
+    },
+    {
+      "key": "ecr",
+      "opened": [
+        "ecr"
+      ]
+    },
+    {
+      "key": "evidence",
+      "opened": [
+        "evidence"
+      ]
+    },
+    {
+      "key": "sr",
+      "opened": [
+        "sr"
+      ]
+    },
+    {
+      "key": "ewpSr",
+      "opened": [
+        "ewpSr"
+      ]
+    },
+    {
+      "key": "cr",
+      "opened": [
+        "cr"
+      ]
+    }
+  ],
+  "same_fragment_reopen": true
+}

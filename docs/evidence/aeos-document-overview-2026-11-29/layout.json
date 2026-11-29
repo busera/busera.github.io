@@ -1,0 +1,514 @@
+{
+  "canvas": {
+    "width": 1040,
+    "height": 820
+  },
+  "nodes": {
+    "ewp": {
+      "x": 450,
+      "y": 30.0,
+      "width": 205,
+      "height": 76
+    },
+    "wp": {
+      "x": 450,
+      "y": 145.0,
+      "width": 205,
+      "height": 76
+    },
+    "tod": {
+      "x": 320,
+      "y": 375.0,
+      "width": 205,
+      "height": 76
+    },
+    "tpTod": {
+      "x": 320,
+      "y": 490.0,
+      "width": 205,
+      "height": 76
+    },
+    "toe": {
+      "x": 650,
+      "y": 375.0,
+      "width": 205,
+      "height": 76
+    },
+    "tpToe": {
+      "x": 650,
+      "y": 490.0,
+      "width": 205,
+      "height": 76
+    },
+    "matrix": {
+      "x": 485,
+      "y": 605.0,
+      "width": 205,
+      "height": 76
+    },
+    "weekly": {
+      "x": 320,
+      "y": 720.0,
+      "width": 205,
+      "height": 76
+    },
+    "dashboard": {
+      "x": 650,
+      "y": 720.0,
+      "width": 205,
+      "height": 76
+    },
+    "ecr": {
+      "x": 40,
+      "y": 30.0,
+      "width": 205,
+      "height": 76
+    },
+    "evidence": {
+      "x": 40,
+      "y": 145.0,
+      "width": 205,
+      "height": 76
+    },
+    "sr": {
+      "x": 40,
+      "y": 260.0,
+      "width": 205,
+      "height": 76
+    },
+    "ewpSr": {
+      "x": 40,
+      "y": 375.0,
+      "width": 205,
+      "height": 76
+    },
+    "cr": {
+      "x": 800,
+      "y": 145.0,
+      "width": 205,
+      "height": 76
+    }
+  },
+  "edges": [
+    {
+      "source": "ecr",
+      "label": "informs",
+      "target": "ewp",
+      "points": [
+        [
+          245,
+          68.0
+        ],
+        [
+          450,
+          68.0
+        ]
+      ]
+    },
+    {
+      "source": "wp",
+      "label": "separate stage documentation",
+      "target": "tod",
+      "points": [
+        [
+          520,
+          221.0
+        ],
+        [
+          520,
+          309.565
+        ],
+        [
+          422.5,
+          309.565
+        ],
+        [
+          422.5,
+          375.0
+        ]
+      ]
+    },
+    {
+      "source": "wp",
+      "label": "separate stage documentation",
+      "target": "toe",
+      "points": [
+        [
+          585,
+          221.0
+        ],
+        [
+          585,
+          276.522
+        ],
+        [
+          752.5,
+          276.522
+        ],
+        [
+          752.5,
+          375.0
+        ]
+      ]
+    },
+    {
+      "source": "tod",
+      "label": "informs",
+      "target": "tpTod",
+      "points": [
+        [
+          422.5,
+          451.0
+        ],
+        [
+          422.5,
+          490.0
+        ]
+      ]
+    },
+    {
+      "source": "toe",
+      "label": "informs",
+      "target": "tpToe",
+      "points": [
+        [
+          752.5,
+          451.0
+        ],
+        [
+          752.5,
+          490.0
+        ]
+      ]
+    },
+    {
+      "source": "evidence",
+      "label": "informs",
+      "target": "sr",
+      "points": [
+        [
+          142.5,
+          221.0
+        ],
+        [
+          142.5,
+          260.0
+        ]
+      ]
+    },
+    {
+      "source": "evidence",
+      "label": "informs",
+      "target": "ewpSr",
+      "points": [
+        [
+          245,
+          183.0
+        ],
+        [
+          285,
+          183.0
+        ],
+        [
+          285,
+          413.0
+        ],
+        [
+          245,
+          413.0
+        ]
+      ]
+    },
+    {
+      "source": "sr",
+      "label": "feeds",
+      "target": "ewpSr",
+      "points": [
+        [
+          142.5,
+          336.0
+        ],
+        [
+          142.5,
+          375.0
+        ]
+      ]
+    },
+    {
+      "source": "ewpSr",
+      "label": "supports",
+      "target": "tod",
+      "points": [
+        [
+          245,
+          396.478
+        ],
+        [
+          320,
+          396.478
+        ]
+      ]
+    },
+    {
+      "source": "ewpSr",
+      "label": "supports",
+      "target": "toe",
+      "points": [
+        [
+          245,
+          432.826
+        ],
+        [
+          275,
+          432.826
+        ],
+        [
+          275,
+          469.828
+        ],
+        [
+          620,
+          469.828
+        ],
+        [
+          620,
+          432.826
+        ],
+        [
+          650,
+          432.826
+        ]
+      ]
+    },
+    {
+      "source": "cr",
+      "label": "informs",
+      "target": "tod",
+      "points": [
+        [
+          800,
+          183.0
+        ],
+        [
+          770,
+          183.0
+        ],
+        [
+          770,
+          341.379
+        ],
+        [
+          480,
+          341.379
+        ],
+        [
+          480,
+          375.0
+        ]
+      ]
+    },
+    {
+      "source": "cr",
+      "label": "informs",
+      "target": "toe",
+      "points": [
+        [
+          902.5,
+          221.0
+        ],
+        [
+          902.5,
+          326.087
+        ],
+        [
+          800,
+          326.087
+        ],
+        [
+          800,
+          375.0
+        ]
+      ]
+    },
+    {
+      "source": "matrix",
+      "label": "shared reporting basis",
+      "target": "dashboard",
+      "points": [
+        [
+          625,
+          681.0
+        ],
+        [
+          625,
+          699.828
+        ],
+        [
+          752.5,
+          699.828
+        ],
+        [
+          752.5,
+          720.0
+        ]
+      ]
+    },
+    {
+      "source": "matrix",
+      "label": "shared reporting basis",
+      "target": "weekly",
+      "points": [
+        [
+          550,
+          681.0
+        ],
+        [
+          550,
+          699.828
+        ],
+        [
+          422.5,
+          699.828
+        ],
+        [
+          422.5,
+          720.0
+        ]
+      ]
+    },
+    {
+      "source": "ewp",
+      "label": "prepare Drafts; auditor adopts procedures",
+      "target": "wp",
+      "points": [
+        [
+          552.5,
+          106.0
+        ],
+        [
+          552.5,
+          145.0
+        ]
+      ]
+    },
+    {
+      "source": "ecr",
+      "label": "informs",
+      "target": "cr",
+      "points": [
+        [
+          142.5,
+          106.0
+        ],
+        [
+          142.5,
+          124.688
+        ],
+        [
+          902.5,
+          124.688
+        ],
+        [
+          902.5,
+          145.0
+        ]
+      ]
+    },
+    {
+      "source": "wp",
+      "label": "adopted current scope and stage WP results",
+      "target": "matrix",
+      "points": [
+        [
+          630,
+          221.0
+        ],
+        [
+          630,
+          239.828
+        ],
+        [
+          1020,
+          239.828
+        ],
+        [
+          1020,
+          643.0
+        ],
+        [
+          690,
+          643.0
+        ]
+      ]
+    },
+    {
+      "source": "cr",
+      "label": "criteria mapping, where used",
+      "target": "matrix",
+      "points": [
+        [
+          950,
+          221.0
+        ],
+        [
+          950,
+          591.552
+        ],
+        [
+          650,
+          591.552
+        ],
+        [
+          650,
+          605.0
+        ]
+      ]
+    },
+    {
+      "source": "tpTod",
+      "label": "actual tests, evidence and limitations",
+      "target": "matrix",
+      "points": [
+        [
+          422.5,
+          566.0
+        ],
+        [
+          422.5,
+          584.828
+        ],
+        [
+          550,
+          584.828
+        ],
+        [
+          550,
+          605.0
+        ]
+      ]
+    },
+    {
+      "source": "tpToe",
+      "label": "actual tests, evidence and limitations",
+      "target": "matrix",
+      "points": [
+        [
+          752.5,
+          566.0
+        ],
+        [
+          752.5,
+          578.103
+        ],
+        [
+          625,
+          578.103
+        ],
+        [
+          625,
+          605.0
+        ]
+      ]
+    }
+  ]
+}

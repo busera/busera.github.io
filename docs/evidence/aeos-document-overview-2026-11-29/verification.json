@@ -1,0 +1,150 @@
+{
+  "baseline": "095642a3f537c87b8a9074e451849831dcad912a",
+  "branch": "draft/aeos-document-overview",
+  "product_source_commit": "6a665cbabd2dace1bb9279d311dc8da64a0e7d3f",
+  "surface": "Learn/explainer, complete relationship overview above existing per-card trees",
+  "scope": "Added local sibling; available EWP emphasis plus two current source relationship meanings. No production or product implementation changes.",
+  "builder_route": "Direct PA native HTML/CSS, bounded static graph and focused tests; Pi/Codex overhead not justified. One follow-on tracing/label refinement on same route.",
+  "model": {
+    "nodes": 14,
+    "directed_edges": 20,
+    "edge_pairs_unchanged": true,
+    "labels_updated": [
+      {
+        "source": "ewp",
+        "target": "wp",
+        "old": "defines procedure scope",
+        "new": "prepare Drafts; auditor adopts procedures"
+      },
+      {
+        "source": "wp",
+        "target": "matrix",
+        "old": "approved EWP scope and stage WP results",
+        "new": "adopted current scope and stage WP results"
+      }
+    ]
+  },
+  "tests": {
+    "tests": 15,
+    "pass": 15,
+    "fail": 0
+  },
+  "actual_connector_segments_bound_to_layout": true,
+  "no_route_through_document_boxes": true,
+  "rendered_node_geometry_checks": 70,
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "native_overview_links_tested": 14,
+  "same_fragment_reopen": true,
+  "hover_trace_wp_edges": 4,
+  "keyboard_trace_native": true,
+  "pan_and_start_link": {
+    "start_link": [
+      {
+        "width": 390,
+        "viewportWidth": 306,
+        "scrollLeft": 408,
+        "nodeLeft": 92,
+        "nodeRight": 297,
+        "regionLeft": 41,
+        "regionRight": 349,
+        "ewpVisible": true,
+        "hash": "#overview-ewp"
+      },
+      {
+        "width": 320,
+        "viewportWidth": 236,
+        "scrollLeft": 434,
+        "nodeLeft": 66,
+        "nodeRight": 271,
+        "regionLeft": 41,
+        "regionRight": 279,
+        "ewpVisible": true,
+        "hash": "#overview-ewp"
+      }
+    ],
+    "keyboard_scroll_before": 0,
+    "keyboard_scroll_after": 40
+  },
+  "fallbacks": {
+    "no_js": {
+      "nodes": 14,
+      "edges": 20,
+      "motionHidden": true,
+      "highlightAbsent": true,
+      "pageOverflow": false,
+      "HTTPResources": 0
+    },
+    "native_ewp_open": true,
+    "reduced_motion": {
+      "mode": "off",
+      "disabled": true
+    },
+    "overrides_restored": true
+  },
+  "visual_review": {
+    "refinements": 1,
+    "first_pass_issue": "Long crossing reporting/criteria routes hard to follow despite correct endpoints.",
+    "refinement": "Two route labels and native CSS hover/focus tracing; exact graph retained.",
+    "final": "Full map legible and EWP clearly the starting input. Long right-side routes remain dense; tracing makes selected connections clear. No node overlap or internal text clipping observed.",
+    "screenshots": [
+      "overview-refined-complete-1440.png",
+      "overview-trace-wp-1440.png",
+      "overview-refined-start-390.png",
+      "overview-refined-start-320.png"
+    ]
+  },
+  "probe_corrections": [
+    "Stale about:blank target was reopened at the exact preview URL before further checks.",
+    "A hover probe used offscreen coordinates after fragment scroll; explicit scrollIntoView plus two visible frames corrected it without CSS changes.",
+    "Five-width geometry completed before an unnecessary exact 125px scroll-offset assertion failed. Full-map capture used a taller viewport without rerunning passed width checks."
+  ],
+  "preserved_baseline_files": 416,
+  "modified_baseline_files": [
+    "aeos/README.md"
+  ],
+  "artifact_sha256": {
+    "previews/aeos-document-overview/README.md": "5c234490f7d1973b18acf77f440d6719eb82655d0fcdfb601757fe78371a2d62",
+    "previews/aeos-document-overview/document-overview.css": "2044cda06babb240659cfaf22a7ca567c50e4fc65551bb4eee3714ca58eda887",
+    "previews/aeos-document-overview/reference.html": "bab2b17ca25b60f9d2f8d0c1dd8e8a65780db41340fe4569b0797b8f1afef97c"
+  },
+  "evidence_sha256": {
+    "before.json": "b47fa663fc3a08244f40319f1b8c639399b64c9de8b0f79d5f049c9795566009",
+    "browser-cleanup.json": "923e7bedab5f779cc4514c991a56ae968e07e19a955509d478e0b2e36df54455",
+    "fallbacks.json": "517181b5d2eeb719ddfe26f5eb91370e077dddc81f7638b5dfe40987168093a8",
+    "final-capture.json": "922dceb0925c15187568a8c50342706d65ca936fc30c69ac3a9750b5f82dab13",
+    "final-focused-tests.tap": "04d63a7901bb1741ba5bb84280203c7fea51f2fd1fad7d5df5788bda8ef04da8",
+    "first-layout.css": "b4d245d5902483e43ad970702464f339a1b4901fc861a45e394ed2fa2652279b",
+    "first-layout.html": "0d1806216b091c395d506d3a834e2731895f74d6818deb730fc7969f146016bb",
+    "focused-tests.tap": "70440c75bfdd077481b2d5f146e6f0247f15f8e1a13f3eb9213d58514ef31392",
+    "hover-trace.json": "9fcfbd74c1cc83e7d981d31cca4de5cd0c68bebeeda164bc10e4606a0f70dbeb",
+    "layout.json": "478797c33bdf1af6c8f766cbea748b2b6e1b3458982e8310bca41e36d31bf1bc",
+    "no-js.json": "84ecbd404d8f0a446b560dbc99799651ee03c18a1272445db2376f050089c665",
+    "overview-complete-1440.png": "15d74694d464396a87c9eecb87e37fc649e554bd6690b9c5d42e8acba0a5763a",
+    "overview-first-1440.png": "d5787fe22abb610aa06fb3d711a6e8b296a14f09bac2a4232b3fc47853148c50",
+    "overview-first-320.png": "5658a3470e07d16fb29b7391e5efd09b8d2d44e4dbb9db7885e01ad6ffd5c489",
+    "overview-first-390.png": "7ad55df142db3b1633b72bd425247490e7cc9de99d9e123afb731b9f7025d047",
+    "overview-refined-1440.png": "9ebe16d2b986213ad7da51c3fcff0f57d53c8d89e1fca8d4522fc61378bbb169",
+    "overview-refined-complete-1440.png": "93c9268a36412e26e3bc7727da7432ada9ec7eb39f72cbb8efa3fc7ede3fd776",
+    "overview-refined-start-320.png": "abd73b8c1a0962dca1255c0184bd75bc4c82d183d7385bb0a4eb441981e2cf5f",
+    "overview-refined-start-390.png": "165e0b12c1c77ae83472d5d91a08858562af0ff5519f7a2f33d6f6315621dc86",
+    "overview-start-320.png": "f79c3490977229b95f929797524a38cfd76d32e9bf939b05a01ab8d5790f6588",
+    "overview-start-390.png": "4f9fc29bcf182d24a274d0597aad9956e046bb9508f0446a3d7a6a16fe4e2f1c",
+    "overview-trace-wp-1440.png": "13b26e7ecbe1930a4e39e8325fcb79a042b25bfc34e860c386480d9bbcdcb282",
+    "pan-navigation.json": "ea1a2bf40267dbbd9ddd3d51bd8caa8b308953776faec6d33feaea3f2ffc252d",
+    "refinement.json": "0b6f8c31fae9583027d0169fa829676357a69d1ee15fbaae76db6924a21687ce",
+    "source-flow.mmd": "30ff5b98f59e212a892ce1d0a63ebcc4451b42343ee93f0fb2cce0fd1263361d",
+    "source-map.json": "52ade6c5b9166b1646978c136dc5dd8b901045a9d136678e046efd6311f6bdb0",
+    "tracing-links.json": "a230c5efe9edafeb80827a85f06685053f74579d4416fb4fa0b33e6c92333881",
+    "widths-first.json": "9b88d0fb4ae042f2c0a042277280e9b3be5d66c62cddea9e12e7a60f9728a3f3",
+    "widths.json": "e76a48857c185eb39c5af280add5c0c036e038bb72c3ba210751eb6fe6cb2934"
+  },
+  "publication": "not attempted",
+  "commit": "not attempted",
+  "limitations": "Physical-device/older-browser usability unqualified. Complete map deliberately pans on narrow screens and remains dense; individual paths can be traced. Product capability/availability not accepted by this website draft."
+}

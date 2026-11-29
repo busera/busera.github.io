@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: Complete overview and detailed cards retain the same fourteen identities and twenty current relationships
+ok 1 - Complete overview and detailed cards retain the same fourteen identities and twenty current relationships
+  ---
+  duration_ms: 1.664375
+  type: 'test'
+  ...
+# Subtest: Every connector joins its actual source and target without crossing a third document box
+ok 2 - Every connector joins its actual source and target without crossing a third document box
+  ---
+  duration_ms: 1.396708
+  type: 'test'
+  ...
+# Subtest: EWP is the visible entry point while auditor retention, adoption and release qualifications stay explicit
+ok 3 - EWP is the visible entry point while auditor retention, adoption and release qualifications stay explicit
+  ---
+  duration_ms: 0.241417
+  type: 'test'
+  ...
+# Subtest: Existing reference content is unchanged apart from the overview, entry-point emphasis and two current source meanings
+ok 4 - Existing reference content is unchanged apart from the overview, entry-point emphasis and two current source meanings
+  ---
+  duration_ms: 0.969
+  type: 'test'
+  ...
+# Subtest: Overview remains native linked HTML/CSS with accessible relationship text and valid original anchors
+ok 5 - Overview remains native linked HTML/CSS with accessible relationship text and valid original anchors
+  ---
+  duration_ms: 5.2705
+  type: 'test'
+  ...
+# Subtest: Production pages, shared assets and earlier previews/evidence retain all baseline bytes
+ok 6 - Production pages, shared assets and earlier previews/evidence retain all baseline bytes
+  ---
+  duration_ms: 124.377709
+  type: 'test'
+  ...
+# Subtest: Startup process has the owner three-step sequence before the complete relationship map
+ok 7 - Startup process has the owner three-step sequence before the complete relationship map
+  ---
+  duration_ms: 0.749417
+  type: 'test'
+  ...
+# Subtest: The complete graph, earlier trees and reference remainder are exact copies of the prior draft
+ok 8 - The complete graph, earlier trees and reference remainder are exact copies of the prior draft
+  ---
+  duration_ms: 0.320291
+  type: 'test'
+  ...
+# Subtest: Sequence uses native HTML/CSS, valid anchors and responsive arrows without new scripts or assets
+ok 9 - Sequence uses native HTML/CSS, valid anchors and responsive arrows without new scripts or assets
+  ---
+  duration_ms: 5.73075
+  type: 'test'
+  ...
+# Subtest: All prior tracked source and reviewed uncommitted overview artifacts remain untouched
+ok 10 - All prior tracked source and reviewed uncommitted overview artifacts remain untouched
+  ---
+  duration_ms: 136.463833
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 257.426

@@ -1,0 +1,5 @@
+{
+  "initial_assertion": "scrollWidth > clientWidth was called text overflow on step cards.",
+  "diagnosis": "The rightward CSS connector is intentionally outside the card, inside its grid gap. Actual text Range bounds remain inside each card.",
+  "correction": "Measure real text ranges, page containment and link height. No CSS/content change."
+}

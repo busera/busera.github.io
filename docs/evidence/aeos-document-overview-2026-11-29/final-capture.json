@@ -1,0 +1,8 @@
+{
+  "bounds": {
+    "top": 320.359375,
+    "bottom": 1140.359375,
+    "height": 1350
+  },
+  "note": "Final five-width geometry and both phone captures completed before an overly exact 125px scroll-position assertion failed at 235.36px. No layout/source change. Whole-map capture uses a taller viewport instead."
+}

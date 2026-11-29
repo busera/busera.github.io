@@ -1,0 +1,28 @@
+{
+  "start_link": [
+    {
+      "width": 390,
+      "viewportWidth": 306,
+      "scrollLeft": 408,
+      "nodeLeft": 92,
+      "nodeRight": 297,
+      "regionLeft": 41,
+      "regionRight": 349,
+      "ewpVisible": true,
+      "hash": "#overview-ewp"
+    },
+    {
+      "width": 320,
+      "viewportWidth": 236,
+      "scrollLeft": 434,
+      "nodeLeft": 66,
+      "nodeRight": 271,
+      "regionLeft": 41,
+      "regionRight": 279,
+      "ewpVisible": true,
+      "hash": "#overview-ewp"
+    }
+  ],
+  "keyboard_scroll_before": 0,
+  "keyboard_scroll_after": 40
+}

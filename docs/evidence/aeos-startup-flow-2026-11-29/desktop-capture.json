@@ -1,0 +1,13 @@
+{
+  "bounds": {
+    "top": 394.296875,
+    "bottom": 960.0625,
+    "height": 1100,
+    "steps": [
+      "Initialize AEOS",
+      "Set up audit details",
+      "Prepare TOD and TOE workpapers"
+    ]
+  },
+  "note": "The earlier desktop capture showed the lower relationship graph after scroll state changed. The startup strip is explicitly centered and fully contained in this capture; no content or CSS changed."
+}

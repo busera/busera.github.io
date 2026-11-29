@@ -1,0 +1,37 @@
+/* Authored HTML/CSS map. Coordinates represent document relationships. */
+.doc-overview { margin: 28px 0 36px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); scroll-margin-top: 145px; }
+.overview-intro { max-width: 740px; }
+.overview-intro h4 { margin: 8px 0 14px; color: var(--ink); font: 500 clamp(24px, 3vw, 32px)/1.2 var(--sans); letter-spacing: -.025em; }
+.overview-intro p { font: 15px/1.8 var(--sans); }
+.overview-start-link { display: inline-flex; gap: 14px; align-items: center; min-height: 44px; color: var(--blue-dark); font: 600 14px var(--sans); text-decoration: none; }
+.overview-key { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 20px 0 12px; color: var(--body); font: 12px/1.6 var(--sans); }
+.overview-key > span { display: flex; align-items: center; gap: 9px; }
+.overview-key i { width: 25px; border-top: 2px solid var(--blue); }
+.overview-key .key-context { border-color: var(--body); }
+.overview-key .key-optional { border-top-style: dashed; }
+.overview-pan-hint { margin: 0 0 14px; color: var(--body); font: 13px/1.7 var(--sans); }
+.overview-scroll { overflow: auto; padding: 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--canvas); }
+.overview-canvas { position: relative; isolation: isolate; width: 1040px; height: 820px; margin: 0 auto; }
+.overview-nodes { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; }
+.overview-node { position: absolute; left: var(--x); top: var(--y); width: 205px; height: 76px; margin: 0; padding: 0; }
+.overview-node > a { box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 100%; height: 100%; padding: 8px 12px; border: 1px solid var(--line); border-radius: 5px; background: var(--canvas); color: var(--ink); text-decoration: none; scroll-margin: 160px 24px; }
+.overview-node > a > span { color: var(--blue); font: 10px/1.3 var(--mono); }
+.overview-node > a > strong { font: 600 14px/1.3 var(--sans); }
+.overview-node.is-start > a { border-color: var(--blue); background: var(--blue); color: white; box-shadow: 0 4px 20px -12px var(--blue); }
+.overview-node.is-start > a > span { color: white; }
+.overview-node.is-optional > a { border-style: dashed; }
+.overview-node > a:hover { border-color: var(--blue); background: var(--pale); color: var(--ink); }
+.overview-node.is-start > a:hover > span { color: var(--blue); }
+.overview-node > a:focus-visible, .overview-start-link:focus-visible, .overview-scroll:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+.overview-edge { position: absolute; inset: 0; color: var(--body); pointer-events: none; }
+.overview-edge.is-core, .overview-edge.is-optional { color: var(--blue); }
+.overview-edge > span { position: absolute; left: var(--x); top: calc(var(--y) - 1px); width: var(--length); height: 2px; background: currentColor; transform-origin: 0 50%; transform: rotate(var(--angle)); box-shadow: 0 0 0 2px var(--canvas); }
+.overview-edge.is-optional > span { background: repeating-linear-gradient(to right, currentColor 0, currentColor 5px, transparent 5px, transparent 9px); }
+.overview-edge > span:last-child::after { content: ''; position: absolute; left: calc(100% - 6px); top: -4px; border-top: 5px solid transparent; border-bottom: 5px solid transparent; border-left: 7px solid currentColor; }
+.doc-map #doc-ewp { border-color: var(--blue); background: var(--pale); }
+@media (max-width: 700px) {
+  .doc-overview { margin-top: 24px; padding-top: 24px; }
+  .overview-intro p { font-size: 14px; }
+  .overview-key { gap: 10px 18px; font-size: 13px; }
+  .overview-scroll { padding: 8px; }
+}
