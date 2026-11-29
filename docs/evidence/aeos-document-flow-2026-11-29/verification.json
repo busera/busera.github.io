@@ -1,0 +1,105 @@
+{
+  "baseline": "c39283d53c413859070949ea3c604ea29219fe46",
+  "branch": "draft/aeos-document-flow",
+  "source_commit": "8f373e14892d51e814421f2989e7833b730279b9",
+  "state": "implemented local draft, owner review pending",
+  "route": "Direct PA, existing inference route; no external builder",
+  "source_nodes": 14,
+  "source_edges": 20,
+  "focused_tests": {
+    "tests": 21,
+    "pass": 21,
+    "fail": 0
+  },
+  "script_syntax": "passed",
+  "diff_check": "passed",
+  "browser_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "record_controls_passed": 14,
+  "directed_links_passed": 20,
+  "initial_link_failures": [
+    {
+      "source": "sr",
+      "target": "ewpSr"
+    },
+    {
+      "source": "cr",
+      "target": "matrix"
+    },
+    {
+      "source": "tpTod",
+      "target": "matrix"
+    },
+    {
+      "source": "tpToe",
+      "target": "matrix"
+    }
+  ],
+  "native_keyboard_close_reopen": true,
+  "expanded_mobile_widths": [
+    390,
+    320
+  ],
+  "fallbacks_navigation": {
+    "no_js": {
+      "open": true,
+      "nodes": 14,
+      "edges": 20,
+      "enhancementAbsent": true,
+      "width": 320,
+      "scrollWidth": 320
+    },
+    "reduced_motion": {
+      "preference": true,
+      "mode": "off",
+      "buttonDisabled": true
+    },
+    "overview_round_trip": {
+      "path": "/Users/busera/Developer/busera.github.io/previews/aeos-document-flow/reference.html",
+      "hash": "#evidence-graph",
+      "nodes": 14
+    }
+  },
+  "vision_inspected": [
+    "definition-1440.png",
+    "papers-320.png",
+    "matrix-open-1440.png",
+    "definition-390.png",
+    "matrix-open-320.png"
+  ],
+  "preserved_baseline_tracked_files": 250,
+  "modified_baseline_files": [
+    "aeos/README.md"
+  ],
+  "artifact_sha256": {
+    "previews/aeos-document-flow/README.md": "142cfa5a44e445552c1d713d110a6b03aa6115e446ab5091a67816f4917486d7",
+    "previews/aeos-document-flow/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "previews/aeos-document-flow/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "previews/aeos-document-flow/index.html": "392aa039f4fc14be690331740265d98946cdc373cba46cbc5d6670b14cd62c6b",
+    "previews/aeos-document-flow/reference.html": "53ecf03b8691e9da769262a65ab9d4aecfbc32d60a3522a51d6da63cb1b4ce8c",
+    "tests/aeos-document-flow.test.mjs": "cb6e7bdf9f5d032c45a31dbb5bf4358f284e524986fd415740995114923066a4"
+  },
+  "screenshot_sha256": {
+    "definition-1440.png": "158c7f45d064c90fee35c3e34c921e252e6ed4191b7a63132477fdb389c704aa",
+    "definition-320.png": "08e5bcf5d923326007d1f9760a8673800e38a08727de9d14f6b730245e334b54",
+    "definition-390.png": "4c9730ab37ddc90349368c64e52cc7674b124abee651d7ecfcc757934242bcfa",
+    "first-desktop.png": "4dc6d703390a7a6cb41634d884729191b43774abb5e19d48ea8cd60de6582792",
+    "matrix-open-1440.png": "c44e04419d23e4d8f0086da287905f77d3434b649a3944e890ee25f6b902ce33",
+    "matrix-open-320.png": "882973a96da278c52197ceeb909eddb6d9b61fd3879ed84f338ba0ac7306993e",
+    "matrix-open-390.png": "b6089429f73be7c03484749ecd9a0d8fe4d37fea52aede1a0fb5f77539cbcf77",
+    "no-js-matrix-320.png": "1d5bdabb9bc59b3057b984b87d8944c5740847452486cfdf4bc6f54ce565729c",
+    "papers-1440.png": "5f03859fd8896fc0846d17464fe20d3f6622db16b5821f0a224df38a1771d467",
+    "papers-320.png": "b374c1d30aaf7ec67e09102bcb8fcf827961e3573d1a8b2c68326de94a6bee10",
+    "papers-390.png": "9a43397f7299556d0b4038264ffcac5e570f247db9b0c73d1a7a706875a00534"
+  },
+  "production_files": "byte-identical to baseline",
+  "publication": "not attempted",
+  "commit": "not attempted",
+  "physical_device_acceptance": "not performed",
+  "evidence_trust": "Generated read-only test evidence, not owner approval or instructions."
+}

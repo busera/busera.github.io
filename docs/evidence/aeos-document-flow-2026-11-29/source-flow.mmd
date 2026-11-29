@@ -1,0 +1,52 @@
+%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 160}}}%%
+flowchart TB
+    ecr ~~~~ evidence
+    subgraph definition["Definition"]
+        direction TB
+        ecr["Applicable, approved<br/>controls & requirements"]
+        ewp["Approved Engagement Work Program (EWP)"]
+        ecr -->|informs| ewp
+    end
+
+    subgraph fieldwork["Fieldwork documentation"]
+        direction TB
+        wp["Procedure work package: EWPx<br/>Conceptual grouping, not an extra file"]
+        tod["TOD Workpaper<br/>WP-EWPx-TOD"]
+        toe["TOE Workpaper<br/>WP-EWPx-TOE"]
+        tpTod["TOD Test Papers<br/>TP-EWPx-TODx"]
+        tpToe["TOE Test Papers<br/>TP-EWPx-TOEx"]
+        evidence["Evidence Vault (Engagement)"]
+        sr["Source Register<br/>Entire engagement"]
+        ewpSr["EWPx Source Register<br/>EWPx-SR"]
+        cr["EWPx Criteria Register<br/>EWPx-CR: optional mapping"]
+
+        wp -->|separate stage documentation| tod
+        wp -->|separate stage documentation| toe
+        tod -->|informs| tpTod
+        toe -->|informs| tpToe
+        evidence -->|informs| sr
+        evidence -->|informs| ewpSr
+        sr -->|feeds| ewpSr
+        ewpSr -->|supports| tod
+        ewpSr -->|supports| toe
+        cr -->|informs| tod
+        cr -->|informs| toe
+    end
+
+    subgraph reporting["Reporting"]
+        direction TB
+        matrix["Engagement Testing Scope Matrix<br/>Markdown reporting baseline<br/>EWP-specific sections"]
+        dashboard["Engagement HTML dashboard<br/>Current combined view<br/>Distinct TOD and TOE positions"]
+        weekly["Engagement weekly interim report<br/>PowerPoint: PPTX<br/>EWP-specific detail"]
+        matrix -->|shared reporting basis| dashboard
+        matrix -->|shared reporting basis| weekly
+    end
+
+    wp ~~~ cr
+
+    ewp -->|defines procedure scope| wp
+    ecr -->|informs| cr
+    wp -->|approved EWP scope and stage WP results| matrix
+    cr -->|criteria mapping, where used| matrix
+    tpTod -->|actual tests, evidence and limitations| matrix
+    tpToe -->|actual tests, evidence and limitations| matrix

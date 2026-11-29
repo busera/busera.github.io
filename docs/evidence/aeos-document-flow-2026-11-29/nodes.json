@@ -1,0 +1,236 @@
+[
+  {
+    "selected": [
+      "ecr"
+    ],
+    "related": [
+      "cr",
+      "ewp"
+    ],
+    "expected": [
+      "cr",
+      "ewp"
+    ],
+    "status": "Controls & requirements: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "ewp"
+    ],
+    "related": [
+      "ecr",
+      "wp"
+    ],
+    "expected": [
+      "ecr",
+      "wp"
+    ],
+    "status": "Available Engagement Work Program: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "evidence"
+    ],
+    "related": [
+      "ewpSr",
+      "sr"
+    ],
+    "expected": [
+      "ewpSr",
+      "sr"
+    ],
+    "status": "Evidence Vault: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "sr"
+    ],
+    "related": [
+      "evidence",
+      "ewpSr"
+    ],
+    "expected": [
+      "evidence",
+      "ewpSr"
+    ],
+    "status": "Source Register: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "ewpSr"
+    ],
+    "related": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "status": "Procedure Source Register: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "cr"
+    ],
+    "related": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "status": "Criteria Register: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "wp"
+    ],
+    "related": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "status": "Procedure work package: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "tod"
+    ],
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "status": "TOD workpaper: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "tpTod"
+    ],
+    "related": [
+      "matrix",
+      "tod"
+    ],
+    "expected": [
+      "matrix",
+      "tod"
+    ],
+    "status": "TOD test papers: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "toe"
+    ],
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "status": "TOE workpaper: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "tpToe"
+    ],
+    "related": [
+      "matrix",
+      "toe"
+    ],
+    "expected": [
+      "matrix",
+      "toe"
+    ],
+    "status": "TOE test papers: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "matrix"
+    ],
+    "related": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "status": "Testing Scope Matrix: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "weekly"
+    ],
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "status": "Weekly interim report: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  },
+  {
+    "selected": [
+      "dashboard"
+    ],
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "status": "Engagement dashboard: linked records are highlighted. Follow a link to explore that record.",
+    "minLinkHeight": 44
+  }
+]

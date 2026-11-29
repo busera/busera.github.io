@@ -1,0 +1,20 @@
+{
+  "no_js": {
+    "open": true,
+    "nodes": 14,
+    "edges": 20,
+    "enhancementAbsent": true,
+    "width": 320,
+    "scrollWidth": 320
+  },
+  "reduced_motion": {
+    "preference": true,
+    "mode": "off",
+    "buttonDisabled": true
+  },
+  "overview_round_trip": {
+    "path": "/Users/busera/Developer/busera.github.io/previews/aeos-document-flow/reference.html",
+    "hash": "#evidence-graph",
+    "nodes": 14
+  }
+}

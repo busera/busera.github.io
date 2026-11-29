@@ -1,6 +1,16 @@
 # AEOS introduction website
 
-## Current publication — affirmative product copy
+## Current unpublished draft — the adopted document flow
+
+Owner requested visualising and integrating the document flow he created. Review entry: [document flow](../previews/aeos-document-flow/reference.html#evidence-graph), with an [integrated overview](../previews/aeos-document-flow/index.html). The isolated draft on `draft/aeos-document-flow` is based on `c39283d`; the published pages remain unchanged. The [preview guide](../previews/aeos-document-flow/README.md) owns the bounded source mapping, presentation choices, exclusions and review order.
+
+The adopted URS flow at product commit `8f373e14892d51e814421f2989e7833b730279b9` replaces the generic example graph in the preview. All fourteen document nodes and twenty directed relationships are retained across Definition, Fieldwork documentation and Reporting. Native record disclosures expose incoming/outgoing relationships; progressive enhancement highlights connected records. Separate TOD/TOE papers, engagement/procedure Source Registers, optional Criteria Register and the shared Markdown Testing Scope Matrix remain distinct. Weekly PPTX is a first-release target; HTML is later. Public naming remains AEOS and the EWP input retains the owner's available wording.
+
+Direct PA was selected for bounded native presentation, exact source mapping and focused test work; Pi/Codex handoff overhead offered no benefit. One follow-on direct PA link-listener correction resolves same-fragment navigation leaving a record closed. No external builder, dependency, model, service, configuration, licence, product-source or publication change is involved. Existing theme tokens, production assets, reference remainder, earlier previews and historical evidence are preserved against the baseline. Unrelated product work is untouched.
+
+Twenty-one focused checks and script syntax pass. Actual Chromium checks cover five widths, fourteen record disclosures, twenty directed links, native keyboard close/reopen, expanded phone disclosures, no-JS, reduced motion and the overview/reference round trip. Desktop and both phone-width screenshots were inspected. The initial link failures and corrected results remain in the [evidence](../docs/evidence/aeos-document-flow-2026-11-29/verification.json). This is an uncommitted, unpublished local draft, with owner review and any later publication decision still open. Next action: inspect the Procedure Source Register and Testing Scope Matrix, then follow their links. No physical-device or broader product acceptance is claimed.
+
+## Historical publication — affirmative product copy
 
 Owner requested removing descriptions of what the product is not, including the Graphify-view disclaimer, then authorised “clean, commit, publish”. The landing and full reference now state the product, workflow and responsibilities affirmatively. FAQs, diagram notes, footers, methods/tools copy and the first animated caption are included. The example's unresolved approval timing, development status, evidence limits, exact-revision review and auditor-owned sign-off/communication remain explicit. Frozen previews, historical evidence and archived pages remain unchanged.
 

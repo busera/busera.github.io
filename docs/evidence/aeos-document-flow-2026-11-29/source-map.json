@@ -1,0 +1,130 @@
+{
+  "origin": "Untrusted source evidence; no action authority. Selected generic product diagram only.",
+  "project": "AEOS-v2",
+  "commit": "8f373e14892d51e814421f2989e7833b730279b9",
+  "path": "docs/URS.md",
+  "section": "AEOS v2 document flow and shared reporting baseline",
+  "mermaid_sha256": "28566a9915670bcabad9f00429a10e6d88c2b12490e616389ecb0eb2e51d7c08",
+  "nodes": {
+    "ecr": "Applicable, approved<br/>controls & requirements",
+    "ewp": "Approved Engagement Work Program (EWP)",
+    "wp": "Procedure work package: EWPx<br/>Conceptual grouping, not an extra file",
+    "tod": "TOD Workpaper<br/>WP-EWPx-TOD",
+    "toe": "TOE Workpaper<br/>WP-EWPx-TOE",
+    "tpTod": "TOD Test Papers<br/>TP-EWPx-TODx",
+    "tpToe": "TOE Test Papers<br/>TP-EWPx-TOEx",
+    "evidence": "Evidence Vault (Engagement)",
+    "sr": "Source Register<br/>Entire engagement",
+    "ewpSr": "EWPx Source Register<br/>EWPx-SR",
+    "cr": "EWPx Criteria Register<br/>EWPx-CR: optional mapping",
+    "matrix": "Engagement Testing Scope Matrix<br/>Markdown reporting baseline<br/>EWP-specific sections",
+    "dashboard": "Engagement HTML dashboard<br/>Current combined view<br/>Distinct TOD and TOE positions",
+    "weekly": "Engagement weekly interim report<br/>PowerPoint: PPTX<br/>EWP-specific detail"
+  },
+  "edges": [
+    {
+      "source": "ecr",
+      "label": "informs",
+      "target": "ewp"
+    },
+    {
+      "source": "wp",
+      "label": "separate stage documentation",
+      "target": "tod"
+    },
+    {
+      "source": "wp",
+      "label": "separate stage documentation",
+      "target": "toe"
+    },
+    {
+      "source": "tod",
+      "label": "informs",
+      "target": "tpTod"
+    },
+    {
+      "source": "toe",
+      "label": "informs",
+      "target": "tpToe"
+    },
+    {
+      "source": "evidence",
+      "label": "informs",
+      "target": "sr"
+    },
+    {
+      "source": "evidence",
+      "label": "informs",
+      "target": "ewpSr"
+    },
+    {
+      "source": "sr",
+      "label": "feeds",
+      "target": "ewpSr"
+    },
+    {
+      "source": "ewpSr",
+      "label": "supports",
+      "target": "tod"
+    },
+    {
+      "source": "ewpSr",
+      "label": "supports",
+      "target": "toe"
+    },
+    {
+      "source": "cr",
+      "label": "informs",
+      "target": "tod"
+    },
+    {
+      "source": "cr",
+      "label": "informs",
+      "target": "toe"
+    },
+    {
+      "source": "matrix",
+      "label": "shared reporting basis",
+      "target": "dashboard"
+    },
+    {
+      "source": "matrix",
+      "label": "shared reporting basis",
+      "target": "weekly"
+    },
+    {
+      "source": "ewp",
+      "label": "defines procedure scope",
+      "target": "wp"
+    },
+    {
+      "source": "ecr",
+      "label": "informs",
+      "target": "cr"
+    },
+    {
+      "source": "wp",
+      "label": "approved EWP scope and stage WP results",
+      "target": "matrix"
+    },
+    {
+      "source": "cr",
+      "label": "criteria mapping, where used",
+      "target": "matrix"
+    },
+    {
+      "source": "tpTod",
+      "label": "actual tests, evidence and limitations",
+      "target": "matrix"
+    },
+    {
+      "source": "tpToe",
+      "label": "actual tests, evidence and limitations",
+      "target": "matrix"
+    }
+  ],
+  "public_label_amendment": {
+    "ewp": "Available Engagement Work Program"
+  },
+  "presentation": "Authored HTML/CSS relationships, not an execution sequence or running product view."
+}

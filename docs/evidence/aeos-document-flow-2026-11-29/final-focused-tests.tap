@@ -1,0 +1,29 @@
+✔ Pinned owner diagram preserves its 14 nodes and 20 material directed edges (1.630041ms)
+✔ Every record has reciprocal input links and the exact connected-node set (0.734ms)
+✔ Reference remainder and overview remain exact baseline copies with declared integration paths (0.689458ms)
+✔ Draft retains local resources, valid links, unique IDs and public AEOS naming (3.778542ms)
+✔ Diagram adds native disclosures and progressive enhancement without new services or motion (0.395375ms)
+✔ Production, shared assets, frozen previews and historical evidence remain byte-identical (50.963334ms)
+✔ Published main preserves the accepted white edition except for removed comparison chrome (1.586041ms)
+✔ Published and all retained versions have valid local resources and fragments (2.384958ms)
+✔ Main and companion have matching image sources and figure captions (0.5145ms)
+✔ Pre-copy landing preserves the reviewed prototype and declared publication amendments (2.58625ms)
+✔ Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input (1.004209ms)
+✔ Visual production entry retains explorer, scroll stages, native details and real full reference (0.186ms)
+✔ Reference visual draft preserves the complete existing main content and original anchors (2.599875ms)
+✔ Three explanatory maps expose the lifecycle, source-use branches and controlled review loop (0.158125ms)
+✔ Reference draft retains white/blue tokens, safe local assets, valid IDs and native disclosures (1.365375ms)
+✔ Exact prior landing/reference backups and unchanged shared assets retain the prior publication bytes (1.161208ms)
+✔ Pre-copy full reference preserves the approved named draft with only three relocated URLs (0.939667ms)
+✔ Archived reference preserves the prior draft with only declared publication amendments (1.76375ms)
+✔ V2 is unlisted and noindex without changing the existing AEOS or profile entry (1.9965ms)
+✔ AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references (0.911667ms)
+✔ V2 retains principles first, planned features and two native disclosures (0.196625ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 177.974625

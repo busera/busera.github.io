@@ -1,0 +1,16 @@
+{
+  "links_passed": 20,
+  "native_keyboard_close_reopen": true,
+  "expanded_mobile": [
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "minLinkHeight": 44
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "minLinkHeight": 44
+    }
+  ]
+}

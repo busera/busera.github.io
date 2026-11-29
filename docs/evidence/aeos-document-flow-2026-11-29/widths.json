@@ -1,0 +1,72 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "background": "rgb(255, 255, 255)",
+    "nodes": 14,
+    "edges": 20,
+    "minControlHeight": 44,
+    "lanes": [
+      "01\nDefinition",
+      "02\nFieldwork documentation",
+      "03\nReporting"
+    ],
+    "externalDisplayRequests": []
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "background": "rgb(255, 255, 255)",
+    "nodes": 14,
+    "edges": 20,
+    "minControlHeight": 44,
+    "lanes": [
+      "01\nDefinition",
+      "02\nFieldwork documentation",
+      "03\nReporting"
+    ],
+    "externalDisplayRequests": []
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "background": "rgb(255, 255, 255)",
+    "nodes": 14,
+    "edges": 20,
+    "minControlHeight": 44,
+    "lanes": [
+      "01\nDefinition",
+      "02\nFieldwork documentation",
+      "03\nReporting"
+    ],
+    "externalDisplayRequests": []
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "background": "rgb(255, 255, 255)",
+    "nodes": 14,
+    "edges": 20,
+    "minControlHeight": 44,
+    "lanes": [
+      "01\nDefinition",
+      "02\nFieldwork documentation",
+      "03\nReporting"
+    ],
+    "externalDisplayRequests": []
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "background": "rgb(255, 255, 255)",
+    "nodes": 14,
+    "edges": 20,
+    "minControlHeight": 44,
+    "lanes": [
+      "01\nDefinition",
+      "02\nFieldwork documentation",
+      "03\nReporting"
+    ],
+    "externalDisplayRequests": []
+  }
+]
