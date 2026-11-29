@@ -1,0 +1,24 @@
+{
+  "baseline": "d2119f0fbf34e2b8a06ca219fa0b110e53c7e78f",
+  "source_commit": "1f4981032160d48183992a326eb410c5cacc2166",
+  "delta": "Exact hero phrase AI audit discovery. -> AI audit planning.; nothing else in served HTML changed.",
+  "route": "Direct PA, literal copy and focused assertion; no builder/dependency/API changes.",
+  "publication_authority": "Ongoing owner-approved page publication, same route and scope; explicit follow-on headline correction.",
+  "deployment": {
+    "conclusion": "success",
+    "headSha": "1f4981032160d48183992a326eb410c5cacc2166",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46296165725"
+  },
+  "live_sha256": "832b83a88816d7a5aab691e7a58d8943aef707ab38624f65c2da264f7bef9382",
+  "focused_tests": {
+    "tests": 5,
+    "passed": 5
+  },
+  "layout": "Five light-theme widths 1440/1024/768/390/320; exact new H1, no horizontal overflow. All three 1440/390/320 hero screenshots visually inspected: no clipping, overlap or unreadability.",
+  "preservation": "Exact baseline-to-live one-phrase byte comparison; frozen preview and theme/scripts/URLs untouched. Only owning HTML and focused parity test changed in source commit.",
+  "assurance_reuse": "Prior theme, native controls, fallback and complete-page checks retained by unchanged assets/mechanics; no unrelated repeated sweeps.",
+  "limits": "No physical-device or complete accessibility qualification; page remains unlisted, not private.",
+  "probe_note": "First precommit Python cell lacked imports in a fresh kernel and failed before I/O/mutation; initialized imports once. No product defect.",
+  "closure": "Documentation/evidence only; verify final deployment and clean synchronized main after push."
+}

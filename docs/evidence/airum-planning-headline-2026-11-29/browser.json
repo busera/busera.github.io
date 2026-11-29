@@ -1,0 +1,49 @@
+{
+  "states": [
+    {
+      "heading": "Prepare your next AI audit planning.",
+      "h1": 1,
+      "overflow": false,
+      "theme": "light",
+      "visibility": "visible",
+      "width": 1440
+    },
+    {
+      "heading": "Prepare your next AI audit planning.",
+      "h1": 1,
+      "overflow": false,
+      "theme": "light",
+      "visibility": "visible",
+      "width": 1024
+    },
+    {
+      "heading": "Prepare your next AI audit planning.",
+      "h1": 1,
+      "overflow": false,
+      "theme": "light",
+      "visibility": "visible",
+      "width": 768
+    },
+    {
+      "heading": "Prepare your next AI audit planning.",
+      "h1": 1,
+      "overflow": false,
+      "theme": "light",
+      "visibility": "visible",
+      "width": 390
+    },
+    {
+      "heading": "Prepare your next AI audit planning.",
+      "h1": 1,
+      "overflow": false,
+      "theme": "light",
+      "visibility": "visible",
+      "width": 320
+    }
+  ],
+  "screenshots": [
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-planning-headline-2026-11-29/hero-1440.png",
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-planning-headline-2026-11-29/hero-390.png",
+    "/Users/busera/Developer/busera.github.io/docs/evidence/airum-planning-headline-2026-11-29/hero-320.png"
+  ]
+}
