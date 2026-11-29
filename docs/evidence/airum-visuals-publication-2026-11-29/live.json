@@ -1,0 +1,69 @@
+{
+  "source_commit": "a170cec37173ebde448d0fa19d0f75fdf46b655c",
+  "resources": [
+    {
+      "path": "airum/index.html",
+      "sha256": "1e2d5e7427bc8087ca3cb507596716a7c8d73bbcf6b5c8e3b6ec7b14ab4b31ed"
+    },
+    {
+      "path": "airum/visuals.css",
+      "sha256": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755"
+    },
+    {
+      "path": "airum/airum.css",
+      "sha256": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47"
+    },
+    {
+      "path": "airum/script.js",
+      "sha256": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c"
+    },
+    {
+      "path": "aeos/v2/styles.css",
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059"
+    },
+    {
+      "path": "aeos/v2/theme.css",
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997"
+    },
+    {
+      "path": "aeos/v2/theme.js",
+      "sha256": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906"
+    },
+    {
+      "path": "images/favicon.ico",
+      "sha256": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+    }
+  ],
+  "unaffected_routes": [
+    {
+      "requested": "https://busera.github.io/",
+      "resolved": "https://busera.github.io/",
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b"
+    },
+    {
+      "requested": "https://busera.github.io/aeos/",
+      "resolved": "https://busera.github.io/aeos/",
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d"
+    },
+    {
+      "requested": "https://busera.github.io/aeos/v2/",
+      "resolved": "https://busera.github.io/aeos/v2/",
+      "sha256": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f"
+    },
+    {
+      "requested": "https://busera.github.io/aeos/v2/reference.html",
+      "resolved": "https://busera.github.io/aeos/v2/reference.html",
+      "sha256": "7d940f1f6b9969c96de28f4514994811cfdf56ed7d37e94069c68fd6b1aa7274"
+    },
+    {
+      "requested": "https://demo.airum.ai/",
+      "resolved": "https://demo.airum.ai/",
+      "sha256": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5"
+    },
+    {
+      "requested": "https://demo.airum.ai/explore/",
+      "resolved": "https://demo.airum.ai/explore/",
+      "sha256": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3"
+    }
+  ]
+}

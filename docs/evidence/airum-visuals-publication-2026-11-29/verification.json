@@ -1,0 +1,139 @@
+{
+  "publication": "verified",
+  "product_commit": "a170cec37173ebde448d0fa19d0f75fdf46b655c",
+  "reviewed_checkpoint": "9d4c04aff2a0cc9a1a9c211d2f27c22d06584db7",
+  "deployment": {
+    "conclusion": "success",
+    "headSha": "a170cec37173ebde448d0fa19d0f75fdf46b655c",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46301607290"
+  },
+  "pages_build": {
+    "commit": "a170cec37173ebde448d0fa19d0f75fdf46b655c",
+    "error": {
+      "message": null
+    },
+    "status": "built"
+  },
+  "build_annotations": [
+    {
+      "annotation_level": "warning",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+      "title": ""
+    }
+  ],
+  "verification": {
+    "focused_contracts": {
+      "tests": 10,
+      "pass": 10,
+      "fail": 0
+    },
+    "live_resources": 8,
+    "unchanged_routes": 6,
+    "unchanged_baseline_files": 656,
+    "declared_baseline_changes": [
+      "airum/README.md",
+      "airum/index.html",
+      "tests/airum-product-page.test.mjs"
+    ],
+    "browser_checks": {
+      "keyboard_theme": {
+        "theme": "dark",
+        "search": "?theme=dark",
+        "pressed": "true"
+      },
+      "native_disclosure": "Opened and closed the tools summary; own state verified.",
+      "existing_demo_link": {
+        "url": "https://demo.airum.ai/explore/",
+        "title": "\ud83d\udc34 AIRUM - exploration and selection demo"
+      },
+      "native_back": {
+        "path": "/airum/",
+        "theme": "dark",
+        "visuals": 3
+      },
+      "no_js_dark": {
+        "visuals": 3,
+        "nodes": 13,
+        "hidden": true,
+        "canvas": "rgb(17, 26, 35)",
+        "overflow": false
+      },
+      "reduced_motion": {
+        "motion": "off",
+        "disabled": true,
+        "scroll": "auto"
+      },
+      "restored": {
+        "enhanced": true,
+        "reduced": false
+      },
+      "cleanup": {
+        "task_tabs_closed": 1,
+        "absence_verified": true
+      }
+    },
+    "live_layout_states": [
+      {
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "overflow": false,
+        "h1": "Prepare your next AI audit planning.",
+        "figures": [
+          "method",
+          "audit-use",
+          "review"
+        ],
+        "nodes": 13,
+        "outside": true,
+        "robots": "noindex, nofollow",
+        "foreign": [],
+        "width": 1440
+      },
+      {
+        "theme": "dark",
+        "canvas": "rgb(17, 26, 35)",
+        "overflow": false,
+        "h1": "Prepare your next AI audit planning.",
+        "figures": [
+          "method",
+          "audit-use",
+          "review"
+        ],
+        "nodes": 13,
+        "outside": true,
+        "robots": "noindex, nofollow",
+        "foreign": [],
+        "width": 320
+      }
+    ],
+    "live_visual_review": {
+      "captures": [
+        "live-method-light-1440.png",
+        "live-review-dark-320.png"
+      ],
+      "result": "Both inspected: readable text and aligned/separate relationships; no clipping or overlap. Ordinary viewport cropping is not a defect."
+    }
+  },
+  "reuse": {
+    "draft_record": "../airum-visuals-2026-11-29/verification.json",
+    "identity": "Exact reviewed HTML with resource relocation and byte-identical visuals.css; original theme/scripts unchanged.",
+    "scope": "Full ten-state light/dark five-width geometry matrix and six inspected diagrams retained; not rerun live."
+  },
+  "closure": "README/evidence only; product identity asserted against source commit. Final closure SHA/run and synchronized clean Git are verified after this record commit, not self-pinned here.",
+  "limits": [
+    "No physical-device or complete accessibility acceptance.",
+    "Authored diagrams explain existing method, not a live decision/inference engine.",
+    "Unresolved menu-link request excluded.",
+    "Unlisted, not private; noindex is not access control."
+  ],
+  "evidence_sha256": {
+    "browser-checks.json": "90f34b35d528367dcf8b1a5a89ecf48ebc199d8880d8582c923f2c6caa177b4f",
+    "browser-layout.json": "4478f2d8eeb6e2b03f4ea651390f2b0167cfe5c99d01104eedddc9764062ebfe",
+    "candidate.json": "fbfc59b40c62ca81a8e961777e70e6236b7c6a8e9617b7883c5f66b7b6c1db48",
+    "live.json": "13b7519aa9c2c24d860e83da4f135eedd26dab6a5a9c5ee88227fb48d193c775",
+    "live-method-light-1440.png": "8da71bb852a32c8480ac3aca2a8325c40f7ac60dcfcfdf1c06ed4191ee849fb0",
+    "checks.txt": "5f0386caf67ce7045be681a5cec7fec9f554617a420a2bfa3a6bf6b3d4f0c814",
+    "live-review-dark-320.png": "899e5a3480c7be80b69998603bb999095fef66240be36acf1edd45e5d1ddde6f"
+  }
+}

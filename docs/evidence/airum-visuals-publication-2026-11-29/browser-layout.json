@@ -1,0 +1,41 @@
+{
+  "states": [
+    {
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "h1": "Prepare your next AI audit planning.",
+      "figures": [
+        "method",
+        "audit-use",
+        "review"
+      ],
+      "nodes": 13,
+      "outside": true,
+      "robots": "noindex, nofollow",
+      "foreign": [],
+      "width": 1440
+    },
+    {
+      "theme": "dark",
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "h1": "Prepare your next AI audit planning.",
+      "figures": [
+        "method",
+        "audit-use",
+        "review"
+      ],
+      "nodes": 13,
+      "outside": true,
+      "robots": "noindex, nofollow",
+      "foreign": [],
+      "width": 320
+    }
+  ],
+  "screenshots": [
+    "live-method-light-1440.png",
+    "live-review-dark-320.png"
+  ],
+  "reuse": "Full ten-state geometry matrix and six visual reviews retained by exact preview/CSS identity."
+}

@@ -1,8 +1,10 @@
 # AIRUM website
 
-## Visualization publication candidate
+## Published visualizations
 
-Owner approved **commit and publish** for the reviewed visualizations at checkpoint `9d4c04aff2a0cc9a1a9c211d2f27c22d06584db7`. Direct PA promotes the exact HTML with resource relocation and byte-identical diagram CSS to `https://busera.github.io/airum/` through the existing legacy Pages `main:/` route. No redesign, theme/script/data change or menu-link addition. The [prior source](../_backups/airum-before-visuals-2026-11-29/README.md) is retained for recovery. Deployment/live verification are pending.
+Published at **https://busera.github.io/airum/**. Owner approved the three reviewed visualizations at checkpoint `9d4c04aff2a0cc9a1a9c211d2f27c22d06584db7`; source commit `a170cec37173ebde448d0fa19d0f75fdf46b655c` deployed successfully through the existing legacy Pages `main:/` route. Direct PA promoted the exact HTML with resource relocation and byte-identical diagram CSS. [Publication verification](../docs/evidence/airum-visuals-publication-2026-11-29/verification.json) owns the run, live hashes, focused browser readback and identity-based reuse of the full preview review. The [prior source](../_backups/airum-before-visuals-2026-11-29/README.md) remains recoverable; no restoration performed.
+
+Source convergence, five parallel audit uses and evidence feedback with a separate auditor decision owner are now visible on the live page. Existing theme, scripts, copy, links, data and neighbouring sites are unchanged. The unresolved menu-link request remains excluded. Ten focused contracts and actual live controls/fallback checks pass; no physical-device or full accessibility acceptance is claimed. This closure changes documentation/evidence only, not the verified product. Optional visual owner review follows the historical shortlist below; no additional owner code review recommended. Next action: use the live page. It remains unlisted, not private; noindex is not access control.
 
 ## Historical visualization draft
 
