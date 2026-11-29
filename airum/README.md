@@ -1,6 +1,10 @@
 # AIRUM website
 
-## Current local draft
+## Current publication candidate
+
+Owner approved **commit and publish** for the reviewed page at checkpoint `e41627de4d10f34165520ec826ea96532e5f3d2c`. The new route is `https://busera.github.io/airum/`. Direct PA promotes the exact reviewed HTML with four resource-path relocations and identical local CSS/JS; shared AEOS theme/fonts remain unchanged. No redesign, dataset/scoring implementation, existing demo, profile, licence or Pages-setting change. Existing legacy Pages `main:/` remains the deployment route. [Publication evidence](../docs/evidence/airum-product-publication-2026-11-29/before.json) owns baselines and scope. Deployment/live verification are pending.
+
+## Historical local draft
 
 [Open the AIRUM page](../previews/airum-product/index.html). This is a new, unpublished product explainer using the accepted AEOS typography, white/blue layout, dark theme, native disclosures, explorer panels and scroll-linked workflow. It leaves the existing AIRUM demonstration, profile and AEOS pages untouched.
 

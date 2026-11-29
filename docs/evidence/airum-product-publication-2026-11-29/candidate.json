@@ -1,0 +1,19 @@
+{
+  "checkpoint": "e41627de4d10f34165520ec826ea96532e5f3d2c",
+  "resources_sha256": {
+    "airum/index.html": "2405229a68026164fd81e29d8e433d32ca69c2bab0a55cc4ee44082366938ba2",
+    "airum/airum.css": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47",
+    "airum/script.js": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/theme.js": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "focused_tests": {
+    "tests": 5,
+    "pass": 5,
+    "fail": 0
+  },
+  "promotion": "Exact accepted page with four resource-path relocations; local CSS/script byte-identical. Shared theme and other pages unchanged.",
+  "prior_review_reuse": "Draft source/captures, all-panel/disclosure/stage checks and source-boundary review reused by canonical promotion identity."
+}

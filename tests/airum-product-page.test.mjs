@@ -64,3 +64,15 @@ test('Every tracked baseline file, including AEOS, profile and historical eviden
   const before = JSON.parse(read('docs/evidence/airum-product-page-2026-11-29/before.json'));
   for (const [file, sha] of Object.entries(before.tracked_sha256)) assert.equal(digest(file), sha, file);
 });
+
+test('Published AIRUM equals the reviewed page with only resource relocation and identical CSS/JS', () => {
+  assert.equal(read('airum/index.html'), page.replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico'));
+  for (const name of ['airum.css', 'script.js']) assert.equal(read(`airum/${name}`), read(`${folder}/${name}`), name);
+  for (const [, ref] of read('airum/index.html').matchAll(/(?:href|src)="([^"]+)"/g)) {
+    if (/^https?:/.test(ref)) continue;
+    const [file, fragment] = ref.split('#');
+    const target = resolve(root, 'airum', file || 'index.html');
+    assert.ok(existsSync(target), ref);
+    if (fragment) assert.ok(readFileSync(target, 'utf8').includes(`id="${fragment}"`), ref);
+  }
+});
