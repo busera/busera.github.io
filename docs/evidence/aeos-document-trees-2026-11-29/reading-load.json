@@ -1,0 +1,119 @@
+{
+  "scope": "Visible-label text proxy in all 14 expanded relationship bodies; joins block labels and excludes sr-only descriptions. Not page-wide reading or product-benefit evidence.",
+  "before": [
+    {
+      "record": "ecr",
+      "words": 10
+    },
+    {
+      "record": "ewp",
+      "words": 16
+    },
+    {
+      "record": "evidence",
+      "words": 9
+    },
+    {
+      "record": "sr",
+      "words": 13
+    },
+    {
+      "record": "ewpSr",
+      "words": 18
+    },
+    {
+      "record": "cr",
+      "words": 23
+    },
+    {
+      "record": "wp",
+      "words": 32
+    },
+    {
+      "record": "tod",
+      "words": 23
+    },
+    {
+      "record": "tpTod",
+      "words": 17
+    },
+    {
+      "record": "toe",
+      "words": 23
+    },
+    {
+      "record": "tpToe",
+      "words": 17
+    },
+    {
+      "record": "matrix",
+      "words": 48
+    },
+    {
+      "record": "weekly",
+      "words": 10
+    },
+    {
+      "record": "dashboard",
+      "words": 10
+    }
+  ],
+  "after": [
+    {
+      "record": "ecr",
+      "words": 9
+    },
+    {
+      "record": "ewp",
+      "words": 10
+    },
+    {
+      "record": "evidence",
+      "words": 7
+    },
+    {
+      "record": "sr",
+      "words": 7
+    },
+    {
+      "record": "ewpSr",
+      "words": 11
+    },
+    {
+      "record": "cr",
+      "words": 12
+    },
+    {
+      "record": "wp",
+      "words": 14
+    },
+    {
+      "record": "tod",
+      "words": 13
+    },
+    {
+      "record": "tpTod",
+      "words": 8
+    },
+    {
+      "record": "toe",
+      "words": 13
+    },
+    {
+      "record": "tpToe",
+      "words": 8
+    },
+    {
+      "record": "matrix",
+      "words": 19
+    },
+    {
+      "record": "weekly",
+      "words": 6
+    },
+    {
+      "record": "dashboard",
+      "words": 5
+    }
+  ]
+}

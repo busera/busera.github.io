@@ -1,0 +1,77 @@
+{
+  "baseline": "7c837c5a474f24b5a7463277e43b55ebf34b9dfe",
+  "branch": "draft/aeos-document-trees",
+  "state": "implemented local preview, owner review pending",
+  "route": "Direct PA, bounded markup/CSS and one measured cosmetic refinement; no external builder",
+  "source_records": 14,
+  "source_directed_edges": 20,
+  "reciprocal_input_links": 20,
+  "focused_tests": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  "expanded_tree_width_checks": 70,
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "all_tree_link_min_height_px": 44,
+  "input_rails_start_at_first_branch": true,
+  "link_instances_tested": 40,
+  "output_links": 20,
+  "input_links": 20,
+  "native_keyboard": true,
+  "navigation_targets_clicked": 14,
+  "no_js": {
+    "open": true,
+    "current": "matrix",
+    "treeNodes": 7,
+    "overflow": false,
+    "highlightAbsent": true
+  },
+  "reduced_motion": {
+    "mode": "off",
+    "disabled": true
+  },
+  "overrides_restored": true,
+  "reading_load": {
+    "scope": "Visible-label text proxy in all 14 expanded relationship bodies; joins block labels and excludes sr-only descriptions. Not page-wide reading or product-benefit evidence.",
+    "before_words": 269,
+    "after_words": 142,
+    "reduction_pct": 47.2
+  },
+  "visual_inspection": [
+    "first-matrix-1440.png",
+    "matrix-tree-1440.png",
+    "matrix-tree-390.png",
+    "source-tree-320.png"
+  ],
+  "initial_visual_refinement": "Measured 22px collector above first input branch, trimmed in one scoped CSS refinement. No overlap or changed edge was claimed.",
+  "final_convenience_probe": "A stale about:blank target caused a null DOM read. Reopening the exact preview completed with white canvas, 14 records/trees and zero HTTP resource entries. No product changes.",
+  "production_files": "unchanged",
+  "preserved_baseline_files": 372,
+  "modified_baseline_files": [
+    "aeos/README.md"
+  ],
+  "artifact_sha256": {
+    "previews/aeos-document-trees/README.md": "d766227a7c61ec50fa758b2fbd8580afec6629d52399d76312f5486cbac28ddb",
+    "previews/aeos-document-trees/document-trees.css": "5c6df17850e0c888f9ea18e2bdfbc947be6494cb71788eb4108752f750212273",
+    "previews/aeos-document-trees/reference.html": "6fc1e3ca38b5af7f37be0bd8c455f84958645411e2a9e70d90b7773faf766091"
+  },
+  "screenshot_sha256": {
+    "first-matrix-1440.png": "f44feea70b514475140d0922105387ba8238b0a2861057fb489b9e80ca3b5a28",
+    "matrix-tree-1440.png": "fb75f57a3234abbc451150f761c0d8d1eb5b9f82c4d18dc989e40152359ad312",
+    "matrix-tree-320.png": "a1d48dd774a04c1c3f81d36d0f6d53d8a22fad47a11453fffd84850b2c55289b",
+    "matrix-tree-390.png": "07a0336515b24c371a24ae871aaeb4084e90c3e89ca42a37c37fc93677337407",
+    "no-js-tree-320.png": "da188fbfcedf0c763051b7b226491b882208fd6ce494cacf988790543170d550",
+    "source-tree-1440.png": "693763a9bffcc8293d47a28de2bdaf939dcd87916deb83abbefe0104b9ed40ef",
+    "source-tree-320.png": "36b48bffe2515c8dac670419c533a07beeb949f92a0cfc70f90f7283985c2247"
+  },
+  "publication": "not attempted",
+  "commit": "not attempted",
+  "limits": "Virtual-browser presentation checks, not physical-device or product-capability acceptance. Source model and native script are unchanged."
+}

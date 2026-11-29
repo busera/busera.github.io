@@ -1,0 +1,1452 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "ecr"
+    ],
+    "current": "ecr",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewp"
+    ],
+    "expected": [
+      "cr",
+      "ewp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "ewp"
+    ],
+    "current": "ewp",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "wp"
+    ],
+    "expected": [
+      "ecr",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "evidence"
+    ],
+    "current": "evidence",
+    "minLinkHeight": 44,
+    "related": [
+      "ewpSr",
+      "sr"
+    ],
+    "expected": [
+      "ewpSr",
+      "sr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "sr"
+    ],
+    "current": "sr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "ewpSr"
+    ],
+    "expected": [
+      "evidence",
+      "ewpSr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "ewpSr"
+    ],
+    "current": "ewpSr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "cr"
+    ],
+    "current": "cr",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "wp"
+    ],
+    "current": "wp",
+    "minLinkHeight": 44,
+    "related": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "tod"
+    ],
+    "current": "tod",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "tpTod"
+    ],
+    "current": "tpTod",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "tod"
+    ],
+    "expected": [
+      "matrix",
+      "tod"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "toe"
+    ],
+    "current": "toe",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "tpToe"
+    ],
+    "current": "tpToe",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "toe"
+    ],
+    "expected": [
+      "matrix",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "matrix"
+    ],
+    "current": "matrix",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "weekly"
+    ],
+    "current": "weekly",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "selected": [
+      "dashboard"
+    ],
+    "current": "dashboard",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "ecr"
+    ],
+    "current": "ecr",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewp"
+    ],
+    "expected": [
+      "cr",
+      "ewp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "ewp"
+    ],
+    "current": "ewp",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "wp"
+    ],
+    "expected": [
+      "ecr",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "evidence"
+    ],
+    "current": "evidence",
+    "minLinkHeight": 44,
+    "related": [
+      "ewpSr",
+      "sr"
+    ],
+    "expected": [
+      "ewpSr",
+      "sr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "sr"
+    ],
+    "current": "sr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "ewpSr"
+    ],
+    "expected": [
+      "evidence",
+      "ewpSr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "ewpSr"
+    ],
+    "current": "ewpSr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "cr"
+    ],
+    "current": "cr",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "wp"
+    ],
+    "current": "wp",
+    "minLinkHeight": 44,
+    "related": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "tod"
+    ],
+    "current": "tod",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "tpTod"
+    ],
+    "current": "tpTod",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "tod"
+    ],
+    "expected": [
+      "matrix",
+      "tod"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "toe"
+    ],
+    "current": "toe",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "tpToe"
+    ],
+    "current": "tpToe",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "toe"
+    ],
+    "expected": [
+      "matrix",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "matrix"
+    ],
+    "current": "matrix",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "weekly"
+    ],
+    "current": "weekly",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 1024,
+    "scrollWidth": 1024,
+    "selected": [
+      "dashboard"
+    ],
+    "current": "dashboard",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "ecr"
+    ],
+    "current": "ecr",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewp"
+    ],
+    "expected": [
+      "cr",
+      "ewp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "ewp"
+    ],
+    "current": "ewp",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "wp"
+    ],
+    "expected": [
+      "ecr",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "evidence"
+    ],
+    "current": "evidence",
+    "minLinkHeight": 44,
+    "related": [
+      "ewpSr",
+      "sr"
+    ],
+    "expected": [
+      "ewpSr",
+      "sr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "sr"
+    ],
+    "current": "sr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "ewpSr"
+    ],
+    "expected": [
+      "evidence",
+      "ewpSr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "ewpSr"
+    ],
+    "current": "ewpSr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "cr"
+    ],
+    "current": "cr",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "wp"
+    ],
+    "current": "wp",
+    "minLinkHeight": 44,
+    "related": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "tod"
+    ],
+    "current": "tod",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "tpTod"
+    ],
+    "current": "tpTod",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "tod"
+    ],
+    "expected": [
+      "matrix",
+      "tod"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "toe"
+    ],
+    "current": "toe",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "tpToe"
+    ],
+    "current": "tpToe",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "toe"
+    ],
+    "expected": [
+      "matrix",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "matrix"
+    ],
+    "current": "matrix",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "weekly"
+    ],
+    "current": "weekly",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "selected": [
+      "dashboard"
+    ],
+    "current": "dashboard",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "ecr"
+    ],
+    "current": "ecr",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewp"
+    ],
+    "expected": [
+      "cr",
+      "ewp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "ewp"
+    ],
+    "current": "ewp",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "wp"
+    ],
+    "expected": [
+      "ecr",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "evidence"
+    ],
+    "current": "evidence",
+    "minLinkHeight": 44,
+    "related": [
+      "ewpSr",
+      "sr"
+    ],
+    "expected": [
+      "ewpSr",
+      "sr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "sr"
+    ],
+    "current": "sr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "ewpSr"
+    ],
+    "expected": [
+      "evidence",
+      "ewpSr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "ewpSr"
+    ],
+    "current": "ewpSr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "cr"
+    ],
+    "current": "cr",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "wp"
+    ],
+    "current": "wp",
+    "minLinkHeight": 44,
+    "related": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "tod"
+    ],
+    "current": "tod",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "tpTod"
+    ],
+    "current": "tpTod",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "tod"
+    ],
+    "expected": [
+      "matrix",
+      "tod"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "toe"
+    ],
+    "current": "toe",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "tpToe"
+    ],
+    "current": "tpToe",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "toe"
+    ],
+    "expected": [
+      "matrix",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "matrix"
+    ],
+    "current": "matrix",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "weekly"
+    ],
+    "current": "weekly",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "selected": [
+      "dashboard"
+    ],
+    "current": "dashboard",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "ecr"
+    ],
+    "current": "ecr",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewp"
+    ],
+    "expected": [
+      "cr",
+      "ewp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "ewp"
+    ],
+    "current": "ewp",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "wp"
+    ],
+    "expected": [
+      "ecr",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "evidence"
+    ],
+    "current": "evidence",
+    "minLinkHeight": 44,
+    "related": [
+      "ewpSr",
+      "sr"
+    ],
+    "expected": [
+      "ewpSr",
+      "sr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "sr"
+    ],
+    "current": "sr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "ewpSr"
+    ],
+    "expected": [
+      "evidence",
+      "ewpSr"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "ewpSr"
+    ],
+    "current": "ewpSr",
+    "minLinkHeight": 44,
+    "related": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "evidence",
+      "sr",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "cr"
+    ],
+    "current": "cr",
+    "minLinkHeight": 44,
+    "related": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ecr",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "wp"
+    ],
+    "current": "wp",
+    "minLinkHeight": 44,
+    "related": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "expected": [
+      "ewp",
+      "matrix",
+      "tod",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "tod"
+    ],
+    "current": "tod",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpTod",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "tpTod"
+    ],
+    "current": "tpTod",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "tod"
+    ],
+    "expected": [
+      "matrix",
+      "tod"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "toe"
+    ],
+    "current": "toe",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "ewpSr",
+      "tpToe",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "tpToe"
+    ],
+    "current": "tpToe",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix",
+      "toe"
+    ],
+    "expected": [
+      "matrix",
+      "toe"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "matrix"
+    ],
+    "current": "matrix",
+    "minLinkHeight": 44,
+    "related": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "expected": [
+      "cr",
+      "dashboard",
+      "tpTod",
+      "tpToe",
+      "weekly",
+      "wp"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "weekly"
+    ],
+    "current": "weekly",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "selected": [
+      "dashboard"
+    ],
+    "current": "dashboard",
+    "minLinkHeight": 44,
+    "related": [
+      "matrix"
+    ],
+    "expected": [
+      "matrix"
+    ],
+    "meaningHidden": true,
+    "railStartsAtFirstBranch": true
+  }
+]

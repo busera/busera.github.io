@@ -1,6 +1,12 @@
 # AEOS introduction website
 
-## Current publication — how features support each principle
+## Current unpublished draft — visual trees inside document cards
+
+Owner selected visual trees inside the document cards, keeping the overall diagram. [Open the matrix tree](../previews/aeos-document-trees/reference.html#doc-matrix), then the [procedure source-register tree](../previews/aeos-document-trees/reference.html#doc-ewpSr). On `draft/aeos-document-trees`, baseline `7c837c5`, each existing card now collects its input documents into a highlighted current document and branches to its output documents. Prose relationship headings are replaced by boxes and arrows; short document links remain visible, while exact meanings remain accessible and verifiable. The fourteen records and twenty directed source relationships are unchanged. [Preview guide](../previews/aeos-document-trees/README.md) owns the bounded layout/source explanation and review order.
+
+Direct PA implemented deterministic markup and scoped CSS, plus one measured input-rail refinement. No new JS, renderer, dependency, model or processing route. Production pages, theme, original graph, product source, prior previews and evidence retain baseline bytes. Fifteen focused checks, all fourteen expanded trees at five widths, all forty incoming/outgoing link instances, native keyboard, fourteen unique navigation targets, no-JS and reduced motion pass. Final desktop and both phone-width trees were inspected. Visible-label text in the fourteen expanded relationship bodies drops from 269 to 142 words, a 47.2% proxy reduction, with accessible meanings preserved. [Evidence](../docs/evidence/aeos-document-trees-2026-11-29/verification.json). No commit or publication. Next action: owner review, then separate publication approval.
+
+## Published baseline — how features support each principle
 
 The three-core/seven-supporting hierarchy is already published. The remaining part of the owner's reiterated recommendation is now also published: each of the ten principles in the full reference has a concise feature explanation and links to the relevant capability, method, operating contract or record flow. The descriptions explicitly explain planned design and intended contribution. Source: the committed URS complementary-principle and feature/contribution maps at `9c0ab34a68b505484a45017bb42b569d29706be5`; unrelated dirty product URS work is untouched.
 
