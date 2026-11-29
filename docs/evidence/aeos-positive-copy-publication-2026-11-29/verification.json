@@ -1,0 +1,62 @@
+{
+  "product_source": "e91968170f11f85a554cfc28065d66198e2ab7f9",
+  "product_deployment": {
+    "id": 46206539791,
+    "head_sha": "e91968170f11f85a554cfc28065d66198e2ab7f9",
+    "path": "dynamic/pages/pages-build-deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/busera/busera.github.io/actions/runs/46206539791"
+  },
+  "status": "publication verified; documentation-only closure follows",
+  "tests": {
+    "argv": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests/aeos-positive-copy.test.mjs",
+      "tests/aeos-v2-reference-visual.test.mjs",
+      "tests/aeos-v2-publication-visual.test.mjs",
+      "tests/aeos-v2.test.mjs",
+      "tests/aeos-publication.test.mjs"
+    ],
+    "tests": 19,
+    "pass": 19,
+    "fail": 0
+  },
+  "product_sha256": {
+    "aeos/v2/index.html": "f60f6d2b9a908a914b24e4b0ea86a2d37caf31cfb06a30e0450bf5e6d7b6fb15",
+    "aeos/v2/reference.html": "6bedb37a43d8932a9e515d69e5375ea9cd01a659865f0e1a4f95afcf9703cdc9",
+    "aeos/v2/script.js": "bb6d52fe4ab7034491e7e670ca25b7f799870bc38787e7c4b1e90b113707a7db",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b"
+  },
+  "served_resources": 7,
+  "retained_live_surfaces": [
+    "/",
+    "/aeos/",
+    "/aeos/studio/white.html"
+  ],
+  "browser_width_observations": 10,
+  "explorer_states": 4,
+  "caption_round_trip": [
+    "0",
+    "1",
+    "0"
+  ],
+  "evidence_sha256": {
+    "README.md": "27e2cea7ed3c0ba1552c189b5f56aae49bc0b36e9d48f9c764f8dd1db6ef80cc",
+    "before.json": "2586cef8751402afb6307f1db1bb52657e06512690511d0585a2977ac641493e",
+    "browser.json": "ed50948f8c9d9a02ace19448e46c6a8950eba75206cb1c16540b0c569df4fe6e",
+    "candidate.json": "d683cce93da22ba483f097a6f754d6c3c678ff8a59016fa74b84f52d4123ce7a",
+    "deployment.json": "187d51afc9a5a8b6f49ddb82205431e8d0cfe34d98b4e6c9c061d076630c1485",
+    "focused-tests.tap": "3e3363954b00313882ce91a4e15c7a9d1a8d749a8bcdd0bd9a17019d14e1833e",
+    "live-graph-1440.png": "afe0b0aedc61bd1d06af9550703b3f426134e281457d6a933c4a7c4fa8f4c560",
+    "live-graph-320.png": "5d82baec44f76b6a0eda579a2f0f6ddc50c7801c876c295263e6b65807d81f55",
+    "live-graph-390.png": "3bae0f76b823f0623ef2ae606fade675a290bcda35a5a004e3495a0efd7b4f59",
+    "live.json": "ed3ceca63d07a6e14903b72124c79386059bd914a8704b1924a750966b051c8f"
+  },
+  "acceptance": "approved affirmative copy served; design/function and material qualifications retained",
+  "closure": "verify records-only commit deployment and unchanged resources after push without self-HEAD pin"
+}

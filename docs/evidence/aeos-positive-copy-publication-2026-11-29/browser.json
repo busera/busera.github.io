@@ -1,0 +1,184 @@
+{
+  "widths": [
+    {
+      "page": "landing",
+      "width": 1440,
+      "scroll": 1440,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "landing",
+      "width": 1024,
+      "scroll": 1024,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "landing",
+      "width": 768,
+      "scroll": 768,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "landing",
+      "width": 390,
+      "scroll": 390,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "landing",
+      "width": 320,
+      "scroll": 320,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "reference",
+      "width": 1440,
+      "scroll": 1440,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "reference",
+      "width": 1024,
+      "scroll": 1024,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "reference",
+      "width": 768,
+      "scroll": 768,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "reference",
+      "width": 390,
+      "scroll": 390,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    },
+    {
+      "page": "reference",
+      "width": 320,
+      "scroll": 320,
+      "canvas": "rgb(255, 255, 255)",
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "canary": 5,
+      "negativeWords": [],
+      "development": true,
+      "missing": [],
+      "small": []
+    }
+  ],
+  "explorer": [
+    {
+      "visible": [
+        "panel-evidence"
+      ],
+      "pressed": [
+        "evidence"
+      ]
+    },
+    {
+      "visible": [
+        "panel-testing"
+      ],
+      "pressed": [
+        "testing"
+      ]
+    },
+    {
+      "visible": [
+        "panel-papers"
+      ],
+      "pressed": [
+        "papers"
+      ]
+    },
+    {
+      "visible": [
+        "panel-review"
+      ],
+      "pressed": [
+        "review"
+      ]
+    }
+  ],
+  "caption_round_trip": [
+    {
+      "active": "0",
+      "caption": "The available Engagement Work Program provides the starting context. Evidence and performed work support the answer."
+    },
+    {
+      "active": "1",
+      "caption": "A registered source has an identity. Its relevance and actual reading still need to be established."
+    },
+    {
+      "active": "0",
+      "caption": "The available Engagement Work Program provides the starting context. Evidence and performed work support the answer."
+    }
+  ],
+  "inbound_reference_link": "actual click succeeded",
+  "evidence_reuse": "Original exact markup/script-control parity and adequate prior motion/no-JS/diagram checks retained; this wave rechecks deployed copy/layout and changed caption."
+}
