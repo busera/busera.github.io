@@ -1,8 +1,8 @@
 # AIRUM website
 
-## Introduction menu publication candidate
+## Published introduction menu
 
-Owner approved adding and publishing **AIRUM introduction** immediately after **Explore further**, reusing the existing introduction destination, `https://busera.github.io/AIRUM-public-demo/`, which redirects to `https://demo.airum.ai/`. The only product delta is one menu anchor. Direct PA handles the HTML and affected parity assertions; the theme, scripts, diagrams, content and other sites remain unchanged. Eleven focused checks pass, with desktop/phone menu geometry and the keyboard-driven destination/back journey checked; the 320px capture was inspected without clipping or overlap. [Menu evidence](../docs/evidence/airum-menu-2026-11-29/before.json) pins the baseline and exact prior source snapshot. Deployment/live verification are pending.
+**AIRUM introduction** is live immediately after **Explore further** at **https://busera.github.io/airum/**. It reuses the existing introduction destination, `https://busera.github.io/AIRUM-public-demo/`, which redirects to `https://demo.airum.ai/`. Owner approved the addition and publication. Product commit `21807ffc228a67242e42b66b10a39e9fccc37aa3` changes one menu anchor; theme, scripts, diagrams, content and other sites are unchanged. Direct PA updated the affected parity assertions. [Menu verification](../docs/evidence/airum-menu-2026-11-29/verification.json) records eleven passing contracts, desktop/phone fit, inspected 320px capture, exact live resources and the keyboard destination/back journey. The baseline and exact prior source snapshot remain pinned in [before.json](../docs/evidence/airum-menu-2026-11-29/before.json). The closure is documentation/evidence only. No additional code review recommended; next action is to use the live menu. The page remains unlisted, not private.
 
 ## Historical visualization publication
 

@@ -1,0 +1,65 @@
+{
+  "publication": "verified",
+  "product_commit": "21807ffc228a67242e42b66b10a39e9fccc37aa3",
+  "baseline": "f1ada18560e9d4962e16a8f4b4a85e1ef991f978",
+  "deployment": {
+    "run_id": 46303557696,
+    "conclusion": "success",
+    "head_sha": "21807ffc228a67242e42b66b10a39e9fccc37aa3",
+    "pages_build_commit": "21807ffc228a67242e42b66b10a39e9fccc37aa3",
+    "pages_build_status": "built"
+  },
+  "change": "AIRUM introduction immediately after Explore further; existing destination reused. One anchor is the whole product delta.",
+  "source_sha256": {
+    "airum/index.html": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380",
+    "airum/visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+    "airum/airum.css": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47",
+    "airum/script.js": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/theme.js": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "exact_live_resources": [
+    "airum/index.html",
+    "airum/visuals.css",
+    "airum/airum.css",
+    "airum/script.js",
+    "aeos/v2/styles.css",
+    "aeos/v2/theme.css",
+    "aeos/v2/theme.js",
+    "images/favicon.ico"
+  ],
+  "focused_tests": {
+    "tests": 11,
+    "pass": 11,
+    "fail": 0
+  },
+  "preview_browser": "browser.json",
+  "visual_review": "menu-dark-320.png inspected: correct order, readable, no clipping/overlap.",
+  "live_browser": {
+    "menu_order": "Verified in normal served HTML and at 320px in browser.",
+    "keyboard_theme": "Light to dark via native Enter.",
+    "keyboard_destination": "https://demo.airum.ai/; AIRUM title asserted.",
+    "native_back_reload": "/airum/ and dark theme retained after cache-bypassing reload.",
+    "native_disclosure": "Tools summary opened and closed.",
+    "no_js": "New menu label, hidden script-only theme control, all three diagrams and no overflow asserted.",
+    "reduced_motion": "Disabled motion control and auto scroll asserted; overrides cleared.",
+    "cleanup": "Immediate target-absence assertion after successful close failed; subsequent Target.getTargets readback confirmed no AIRUM task page remains. Product assertions completed before cleanup.",
+    "record_limit": "Browser batch did not reach its JSON save due to cleanup assertion. Results above reconcile the executed assertions and subsequent target readback; no behavioral replay or product change."
+  },
+  "preservation": "Theme, scripts, diagrams and other site sources unchanged. Exact prior HTML retained in snapshot pinned by before.json.",
+  "reuse": "Prior full visual matrix reused by unchanged CSS/JS/content identity; only changed menu fit and link were exercised.",
+  "closure": "README/evidence only; final closure deployment and clean remote synchronization verified after commit without self-pinning its SHA.",
+  "limits": [
+    "Unlisted, not private.",
+    "No physical-device or complete accessibility acceptance claimed."
+  ],
+  "evidence_sha256": {
+    "before.json": "e0557a3224040fd7892fb7dcad7f75e6ba3ee6be1b662e30c835ec1e7c708fa3",
+    "candidate.json": "2b912a57e5b2aa8905dbe4bc7d35b6e15baf144c244d93c7e00f1b284f66d7cd",
+    "menu-dark-320.png": "c4270eb2c16bccd5bc0351f615ba408362a477552e9bbdda124f8ecbd5266b54",
+    "checks.txt": "0d6d49dd39aaa759f87a9adada23cb07e501bf2c65517469a9f2302c9e18e222",
+    "browser.json": "aeb2c397f01eca8ef7557603d74a07fb903725ea14b69fd13e7bc6ba496e20d5"
+  }
+}
