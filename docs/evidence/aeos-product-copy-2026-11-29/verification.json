@@ -1,0 +1,51 @@
+{
+  "baseline": "a3d76f890588de5bb680dc49597f3182155a29c8",
+  "branch": "draft/aeos-product-copy",
+  "delta": "Remove repeated development/preview status commentary and use direct product copy; preserve single Example engagement marker, audit qualifications and roadmap distinctions.",
+  "tests": {
+    "tests": 3,
+    "pass": 3,
+    "fail": 0
+  },
+  "rendered_page_theme_width_states": 20,
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "navigation": {
+    "linked_round_trip_dark": true,
+    "example_label": "Example engagement",
+    "FAQ": "How do I start?",
+    "same_theme_and_menu": true
+  },
+  "visual_inspection": [
+    "index-light-1440.png",
+    "index-light-390.png",
+    "index-light-320.png",
+    "reference-light-1440.png",
+    "roadmap-faq-dark-1440.png"
+  ],
+  "reused_unchanged_evidence": "Existing light/dark theme controller, native disclosures and document relationships/geometry use unchanged shared assets and original IDs. No full workflow replay.",
+  "preserved_tracked_files": 566,
+  "modified_tracked_files": [
+    "aeos/README.md"
+  ],
+  "artifact_sha256": {
+    "previews/aeos-product-copy/README.md": "c166f85ced9fef0394df467afc6512a1f34c7c8759b065803a55c6cf334497c3",
+    "previews/aeos-product-copy/index.html": "347b490b5b7dd04455cd2871c02636ea5f520b3c919a344b20d46b60cf001b18",
+    "previews/aeos-product-copy/reference.html": "8a4ed59f60460382d2e9a6c4aa7289a902fb3e8a34717ec37b2a6711ef46bf26"
+  },
+  "source_boundary": "Current v2 PROJECT_STATE/CONTINUE show rc.6 technical candidate and owner testing, not final release acceptance. Public copy removes repeated readiness commentary without adding live-release or production-ready claims. Illustrative records retain one Example engagement label; future extensions remain in Roadmap. Product checkout read-only.",
+  "probe_correction": "Initial copy guard expected single occurrences; two document-kind labels occur in both card summaries and tree-current nodes. Both instances intentionally changed; landing already complete was not replayed. No production file changed.",
+  "browser_cleanup": "task page closed; absence verified",
+  "commit": "not attempted",
+  "publication": "not attempted",
+  "limits": [
+    "No product-release, production-readiness or availability claim added.",
+    "Single example label retained; future-only options remain roadmap-scoped.",
+    "No product source, runtime or qualification changes."
+  ]
+}

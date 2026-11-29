@@ -1,0 +1,8 @@
+{
+  "source_replacements": {
+    "index.html": 16,
+    "reference.html": 38
+  },
+  "probe_correction": "Initial copy guard expected single occurrences; two document-kind labels occur in both card summaries and tree-current nodes. Both instances intentionally changed; landing already complete was not replayed. No production file changed.",
+  "route": "Direct PA remains appropriate for the diagnosed copy-guard correction and focused tests; no delegation."
+}

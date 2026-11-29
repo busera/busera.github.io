@@ -1,6 +1,12 @@
 # AEOS introduction website
 
-## Current publication, dark-mode menus and full reference
+## Current unpublished draft, product-led copy
+
+[Open the overview](../previews/aeos-product-copy/index.html) or [full reference](../previews/aeos-product-copy/reference.html). Repeated development/planned/fictional labels are removed from heroes, metadata, diagram captions, footer and FAQ. Direct product copy replaces the commentary; one **Example engagement** marker identifies the authored sample. Professional evidence limits, Draft papers and auditor decisions remain intact, and genuine future-only options stay in the roadmap. No claim of a validated release, production readiness or general availability is introduced. Current v2 candidate/owner-testing state remains in its product authority, unchanged.
+
+Direct PA made an added copy-only sibling on `draft/aeos-product-copy`, baseline `a3d76f8`, preserving production, themes/scripts and all prior artifacts. Three focused contracts and twenty page/theme/width states pass; desktop/phone copy and roadmap captures were inspected, and dark-mode linked navigation works. [Guide](../previews/aeos-product-copy/README.md) and [evidence](../docs/evidence/aeos-product-copy-2026-11-29/verification.json) own exact edits and limits. Uncommitted and unpublished; next action is owner copy review, then a separate publication decision.
+
+## Published baseline, dark-mode menus and full reference
 
 Owner approved **Commit and publish** for the reviewed linked pair. Product source `c553e60e0c481933e11d4b70ae3f7f294ee17cab` passed exact-source Pages run `46282682629`. [Open AEOS](https://busera.github.io/aeos/v2/) or [the full reference](https://busera.github.io/aeos/v2/reference.html). Both menus have a keyboard-accessible moon toggle beside Motion, with coordinated dark cards/diagrams/trees. **Full Reference** follows **Explore further** on the overview. System default and URL-carried manual choice work across navigation/reload without cookies or browser storage.
 
