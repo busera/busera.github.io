@@ -1,0 +1,49 @@
+{
+  "baseline": "8c073fc258686766329a2fe42856521d2653daca",
+  "branch": "draft/aeos-full-reference-menu",
+  "delta": "One Full Reference anchor after Explore further; one scroll-tracker fragment-only selector.",
+  "tests": {
+    "pass": 3,
+    "fail": 0,
+    "script_syntax": "pass"
+  },
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "menu_link_bounds_checked": 25,
+  "navigation": {
+    "active_in_page_link": [
+      "Explore further"
+    ],
+    "full_reference_excluded_from_scroll_tracking": true,
+    "native_keyboard_destination": "file:///Users/busera/Developer/busera.github.io/aeos/v2/reference.html",
+    "startup_and_overview_present": true
+  },
+  "clicks": {
+    "desktop_click": true,
+    "no_js_click": true,
+    "script_override_restored": true
+  },
+  "visual_inspection": [
+    "menu-1440.png",
+    "menu-390.png",
+    "menu-320.png"
+  ],
+  "mobile_note": "At 320px Explore further and Full Reference wrap to two lines; no overlap or clipping.",
+  "preserved_tracked_files": 497,
+  "modified_tracked_files": [
+    "aeos/README.md"
+  ],
+  "artifact_sha256": {
+    "previews/aeos-full-reference-menu/README.md": "4061fba5ebeb0f67df83918c512fbe4f0a01fe5b3d16a3125e008d5ba8b280ae",
+    "previews/aeos-full-reference-menu/index.html": "19524e966572fa9393af3135a694072f7135ec9b4f17a21da0d7c1476edd898c",
+    "previews/aeos-full-reference-menu/script.js": "83bf00e9e1716eb17579edab26a715f7646c82f2e22f9fc63dd67944e6ca9c96"
+  },
+  "publication": "not attempted",
+  "commit": "not attempted",
+  "limits": "Local added preview only. Existing reference and its back link are untouched. No physical-device qualification."
+}

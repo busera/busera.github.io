@@ -1,0 +1,52 @@
+{
+  "explorer_views": [
+    {
+      "pressed": [
+        "panel-evidence"
+      ],
+      "visible": [
+        "panel-evidence"
+      ],
+      "theme": "dark"
+    },
+    {
+      "pressed": [
+        "panel-testing"
+      ],
+      "visible": [
+        "panel-testing"
+      ],
+      "theme": "dark"
+    },
+    {
+      "pressed": [
+        "panel-papers"
+      ],
+      "visible": [
+        "panel-papers"
+      ],
+      "theme": "dark"
+    },
+    {
+      "pressed": [
+        "panel-review"
+      ],
+      "visible": [
+        "panel-review"
+      ],
+      "theme": "dark"
+    }
+  ],
+  "existing_active_navigation": true,
+  "open_record": {
+    "open": [
+      "doc-ewp"
+    ],
+    "summaryBackground": "rgb(36, 102, 138)",
+    "summaryColor": "rgb(255, 255, 255)",
+    "treeLinks": 2,
+    "treeBackground": "rgb(17, 26, 35)",
+    "treeColor": "rgb(181, 222, 245)"
+  },
+  "probe_correction": "Native named disclosures are exclusive. Previous expansion loop left one open, as recorded in reference-dark-contrast.json. No product defect or CSS change; this check explicitly opens and captures EWP."
+}

@@ -1,0 +1,207 @@
+[
+  {
+    "width": 1440,
+    "overflow": false,
+    "links": [
+      {
+        "label": "Principles",
+        "href": "#principles",
+        "left": 858.875,
+        "right": 915.765625,
+        "height": 44
+      },
+      {
+        "label": "Workflow",
+        "href": "#workflow",
+        "left": 937.765625,
+        "right": 993.90625,
+        "height": 44
+      },
+      {
+        "label": "Workspace",
+        "href": "#workspace",
+        "left": 1015.90625,
+        "right": 1082.15625,
+        "height": 44
+      },
+      {
+        "label": "Explore further",
+        "href": "#details",
+        "left": 1104.15625,
+        "right": 1192.484375,
+        "height": 44
+      },
+      {
+        "label": "Full Reference",
+        "href": "../../aeos/v2/reference.html",
+        "left": 1214.484375,
+        "right": 1298.3125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "overflow": false,
+    "links": [
+      {
+        "label": "Principles",
+        "href": "#principles",
+        "left": 450.875,
+        "right": 507.765625,
+        "height": 44
+      },
+      {
+        "label": "Workflow",
+        "href": "#workflow",
+        "left": 529.765625,
+        "right": 585.90625,
+        "height": 44
+      },
+      {
+        "label": "Workspace",
+        "href": "#workspace",
+        "left": 607.90625,
+        "right": 674.15625,
+        "height": 44
+      },
+      {
+        "label": "Explore further",
+        "href": "#details",
+        "left": 696.15625,
+        "right": 784.484375,
+        "height": 44
+      },
+      {
+        "label": "Full Reference",
+        "href": "../../aeos/v2/reference.html",
+        "left": 806.484375,
+        "right": 890.3125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "overflow": false,
+    "links": [
+      {
+        "label": "Principles",
+        "href": "#principles",
+        "left": 285.9375,
+        "right": 334.078125,
+        "height": 44
+      },
+      {
+        "label": "Workflow",
+        "href": "#workflow",
+        "left": 351.078125,
+        "right": 398.578125,
+        "height": 44
+      },
+      {
+        "label": "Workspace",
+        "href": "#workspace",
+        "left": 415.578125,
+        "right": 471.640625,
+        "height": 44
+      },
+      {
+        "label": "Explore further",
+        "href": "#details",
+        "left": 488.640625,
+        "right": 563.375,
+        "height": 44
+      },
+      {
+        "label": "Full Reference",
+        "href": "../../aeos/v2/reference.html",
+        "left": 580.375,
+        "right": 651.3125,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "links": [
+      {
+        "label": "Principles",
+        "href": "#principles",
+        "left": 20,
+        "right": 63.765625,
+        "height": 44
+      },
+      {
+        "label": "Workflow",
+        "href": "#workflow",
+        "left": 83.671875,
+        "right": 126.859375,
+        "height": 44
+      },
+      {
+        "label": "Workspace",
+        "href": "#workspace",
+        "left": 146.78125,
+        "right": 197.75,
+        "height": 44
+      },
+      {
+        "label": "Explore further",
+        "href": "#details",
+        "left": 217.65625,
+        "right": 285.609375,
+        "height": 44
+      },
+      {
+        "label": "Full Reference",
+        "href": "../../aeos/v2/reference.html",
+        "left": 305.515625,
+        "right": 370,
+        "height": 44
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "overflow": false,
+    "links": [
+      {
+        "label": "Principles",
+        "href": "#principles",
+        "left": 20,
+        "right": 63.765625,
+        "height": 44
+      },
+      {
+        "label": "Workflow",
+        "href": "#workflow",
+        "left": 68.765625,
+        "right": 111.953125,
+        "height": 44
+      },
+      {
+        "label": "Workspace",
+        "href": "#workspace",
+        "left": 116.953125,
+        "right": 167.921875,
+        "height": 44
+      },
+      {
+        "label": "Explore further",
+        "href": "#details",
+        "left": 172.921875,
+        "right": 235.5625,
+        "height": 44
+      },
+      {
+        "label": "Full Reference",
+        "href": "../../aeos/v2/reference.html",
+        "left": 240.5625,
+        "right": 300,
+        "height": 44
+      }
+    ]
+  }
+]

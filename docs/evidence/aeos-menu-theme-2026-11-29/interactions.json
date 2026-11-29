@@ -1,0 +1,24 @@
+{
+  "native_keyboard_toggle": true,
+  "overview_reference_round_trip_dark": true,
+  "reload_retains_manual": true,
+  "OS_live_default_and_manual_override": true,
+  "print_light": true,
+  "reduced_motion_unchanged": true,
+  "no_js_OS_dark_pages": [
+    {
+      "page": "/Users/busera/Developer/busera.github.io/previews/aeos-menu-theme/index.html",
+      "canvas": "rgb(17, 26, 35)",
+      "toggleHidden": true,
+      "overflow": false
+    },
+    {
+      "page": "/Users/busera/Developer/busera.github.io/previews/aeos-menu-theme/reference.html",
+      "canvas": "rgb(17, 26, 35)",
+      "toggleHidden": true,
+      "overflow": false
+    }
+  ],
+  "contrast_checked": 501,
+  "contrast_failures": 0
+}

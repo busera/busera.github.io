@@ -1,0 +1,133 @@
+{
+  "baseline": "8c073fc258686766329a2fe42856521d2653daca",
+  "branch": "draft/aeos-full-reference-menu",
+  "delta": "Same accessible theme switch on the two current AEOS menus, including inherited Full Reference navigation; coordinated palette only.",
+  "route": "Direct PA: bounded native presentation change; Pi/Codex orchestration overhead unnecessary, no external builder disclosure.",
+  "tests": {
+    "tests": 8,
+    "pass": 8,
+    "fail": 0
+  },
+  "page_theme_width_states": 20,
+  "widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "interactions": {
+    "native_keyboard_toggle": true,
+    "overview_reference_round_trip_dark": true,
+    "reload_retains_manual": true,
+    "OS_live_default_and_manual_override": true,
+    "print_light": true,
+    "reduced_motion_unchanged": true,
+    "no_js_OS_dark_pages": [
+      {
+        "page": "/Users/busera/Developer/busera.github.io/previews/aeos-menu-theme/index.html",
+        "canvas": "rgb(17, 26, 35)",
+        "toggleHidden": true,
+        "overflow": false
+      },
+      {
+        "page": "/Users/busera/Developer/busera.github.io/previews/aeos-menu-theme/reference.html",
+        "canvas": "rgb(17, 26, 35)",
+        "toggleHidden": true,
+        "overflow": false
+      }
+    ],
+    "contrast_checked": 501,
+    "contrast_failures": 0
+  },
+  "representative_states": {
+    "explorer_views": [
+      {
+        "pressed": [
+          "panel-evidence"
+        ],
+        "visible": [
+          "panel-evidence"
+        ],
+        "theme": "dark"
+      },
+      {
+        "pressed": [
+          "panel-testing"
+        ],
+        "visible": [
+          "panel-testing"
+        ],
+        "theme": "dark"
+      },
+      {
+        "pressed": [
+          "panel-papers"
+        ],
+        "visible": [
+          "panel-papers"
+        ],
+        "theme": "dark"
+      },
+      {
+        "pressed": [
+          "panel-review"
+        ],
+        "visible": [
+          "panel-review"
+        ],
+        "theme": "dark"
+      }
+    ],
+    "existing_active_navigation": true,
+    "open_record": {
+      "open": [
+        "doc-ewp"
+      ],
+      "summaryBackground": "rgb(36, 102, 138)",
+      "summaryColor": "rgb(255, 255, 255)",
+      "treeLinks": 2,
+      "treeBackground": "rgb(17, 26, 35)",
+      "treeColor": "rgb(181, 222, 245)"
+    },
+    "probe_correction": "Native named disclosures are exclusive. Previous expansion loop left one open, as recorded in reference-dark-contrast.json. No product defect or CSS change; this check explicitly opens and captures EWP."
+  },
+  "reference_text_contrast": {
+    "checked": 501,
+    "minimum": 6.282614085218064,
+    "failures": [],
+    "expanded": 1
+  },
+  "visual_inspection": [
+    "index-dark-1440.png",
+    "reference-dark-1440.png",
+    "index-dark-320.png",
+    "index-dark-390.png",
+    "reference-dark-320.png",
+    "reference-dark-390.png",
+    "overview-dark-1440.png",
+    "records-dark-1440.png",
+    "ewp-open-dark-1440.png"
+  ],
+  "visual_notes": "Preserved inherited typography/EWP emphasis and diagram geometry. Optional suggestions for stronger borders/small labels are not reported as measured contrast defects; checked text minimum 6.28:1. Native named accordion is exclusive; one open record, not all fourteen. EWP explicitly recaptured open.",
+  "preserved_prior_files": 510,
+  "modified_prior_files": [
+    "aeos/README.md"
+  ],
+  "artifact_sha256": {
+    "previews/aeos-menu-theme/README.md": "1b27634cf59b1a96b18b5d24ccaeb9d2eb316f77a44f77b56fc06941b7ec02f1",
+    "previews/aeos-menu-theme/index.html": "272f4c3ab86d858a50a3348fd1a6be7cf790ea4e46846802541ac5197224e50e",
+    "previews/aeos-menu-theme/reference.html": "5d31c3709c19972264109db691c243f927e592d220b19be2e7d8898538b2bb05",
+    "previews/aeos-menu-theme/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "previews/aeos-menu-theme/theme.js": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906"
+  },
+  "publication": "not attempted",
+  "commit": "not attempted",
+  "task_browser_page_cleanup": "closed; absence verified",
+  "limits": [
+    "Local linked preview; production and older editions untouched.",
+    "No physical-device acceptance or complete accessibility certification.",
+    "CSS no-JS fallback follows OS, not a URL preference; hidden control has no dead action.",
+    "Offline history restriction is covered by a unit fixture; normal local browser replaceState/reload was exercised."
+  ]
+}

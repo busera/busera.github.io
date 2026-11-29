@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: Main menu adds Full Reference immediately after Explore further and targets the real reference
+ok 1 - Main menu adds Full Reference immediately after Explore further and targets the real reference
+  ---
+  duration_ms: 0.839583
+  type: 'test'
+  ...
+# Subtest: Scroll tracker changes only its selector so other-page links are not interpreted as sections
+ok 2 - Scroll tracker changes only its selector so other-page links are not interpreted as sections
+  ---
+  duration_ms: 0.175542
+  type: 'test'
+  ...
+# Subtest: All published pages, theme, scripts, reference and historical artifacts retain baseline bytes
+ok 3 - All published pages, theme, scripts, reference and historical artifacts retain baseline bytes
+  ---
+  duration_ms: 28.878084
+  type: 'test'
+  ...
+# Subtest: Both menus have exactly one accessible shared theme toggle, with content/IDs unchanged
+ok 4 - Both menus have exactly one accessible shared theme toggle, with content/IDs unchanged
+  ---
+  duration_ms: 1.953708
+  type: 'test'
+  ...
+# Subtest: System default, manual override and cross-page URL state work without storage
+ok 5 - System default, manual override and cross-page URL state work without storage
+  ---
+  duration_ms: 1.3165
+  type: 'test'
+  ...
+# Subtest: Invalid URL preference follows OS, updates live, and restores state on history/pageshow
+ok 6 - Invalid URL preference follows OS, updates live, and restores state on history/pageshow
+  ---
+  duration_ms: 0.716625
+  type: 'test'
+  ...
+# Subtest: Dark tokens cover native no-JS fallback, fixed-white cards and filled-action contrast
+ok 7 - Dark tokens cover native no-JS fallback, fixed-white cards and filled-action contrast
+  ---
+  duration_ms: 0.280583
+  type: 'test'
+  ...
+# Subtest: All earlier published and draft artifacts remain byte-identical except current handoff
+ok 8 - All earlier published and draft artifacts remain byte-identical except current handoff
+  ---
+  duration_ms: 25.875375
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 147.804584

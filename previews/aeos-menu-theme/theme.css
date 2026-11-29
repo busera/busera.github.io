@@ -1,0 +1,51 @@
+/* Shared presentation layer for both AEOS menus; accepted light layout retained. */
+:root { --accent-fill: #21658c; --accent-hover: #174d6c; --on-accent: #ffffff; }
+.header-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; padding: 10px; color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 4px; }
+.theme-toggle svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.theme-toggle:hover, .theme-toggle[aria-pressed='true'] { color: var(--blue); border-color: var(--blue); background: var(--pale); }
+/* Replace fixed-white surfaces, not their geometry or content. */
+.skip, .story-visual, .doc-symbol, .secondary, .node-step, .graph-card, .ref-review-steps li { background: var(--canvas); }
+.secondary:hover { background: var(--pale); }
+.primary, .on-dark, .doc-record[open] > summary, .startup-paper-step .startup-number { background: var(--accent-fill); color: var(--on-accent); }
+.primary:hover { background: var(--accent-hover); }
+.overview-node.is-start > a:not(:hover) { background: var(--accent-fill); color: var(--on-accent); }
+.overview-node.is-start > a:not(:hover) > span, .doc-record[open] > summary > * { color: var(--on-accent); }
+@media screen {
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --canvas: #111a23;
+    --ink: #eef4f8;
+    --body: #c5d1dc;
+    --muted: #a3b4c4;
+    --blue: #87c8ed;
+    --blue-dark: #b5def5;
+    --pale: #1d3545;
+    --soft: #182633;
+    --line: #405367;
+    --accent-fill: #24668a;
+    --accent-hover: #2f769e;
+  }
+}
+/* Native dark fallback when scripts are unavailable. Explicit light always wins. */
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --canvas: #111a23;
+    --ink: #eef4f8;
+    --body: #c5d1dc;
+    --muted: #a3b4c4;
+    --blue: #87c8ed;
+    --blue-dark: #b5def5;
+    --pale: #1d3545;
+    --soft: #182633;
+    --line: #405367;
+    --accent-fill: #24668a;
+    --accent-hover: #2f769e;
+  }
+}
+@media (max-width: 600px) {
+  .header-controls { margin-left: auto; }
+  .header-controls .motion-button { margin-left: 0; }
+}
+@media print { .header-controls { display: none; } }
