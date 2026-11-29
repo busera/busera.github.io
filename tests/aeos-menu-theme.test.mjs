@@ -118,11 +118,12 @@ test('All earlier published and draft artifacts remain byte-identical except cur
   for (const [file, sha] of Object.entries(before.prior_sha256)) {
     if (file === 'aeos/README.md') continue;
     const published = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json')).backup;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, published[file]?.backup || file))).digest('hex'), sha, file);
+    const copy = JSON.parse(read('docs/evidence/aeos-product-copy-publication-2026-11-29/before.json')).backup;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, published[file]?.backup || copy[file]?.backup || file))).digest('hex'), sha, file);
   }
 });
 
-test('Published menus/theme equal the reviewed linked pair with only canonical resource relocations', () => {
+test('Pre-copy menus preserve the reviewed linked pair; current theme and scripts remain identical', () => {
   for (const name of ['index.html', 'reference.html']) {
     let expected = read(`${folder}/${name}`);
     if (name === 'index.html') expected = expected.replace('href="../../aeos/v2/styles.css"', 'href="styles.css"')
@@ -131,13 +132,14 @@ test('Published menus/theme equal the reviewed linked pair with only canonical r
       for (const sheet of ['styles', 'reference', 'document-flow', 'document-trees', 'document-overview', 'startup-flow']) expected = expected.replace(`href="../../aeos/v2/${sheet}.css"`, `href="${sheet}.css"`);
       for (const file of ['reference-script', 'document-flow']) expected = expected.replace(`src="../../aeos/v2/${file}.js"`, `src="${file}.js"`);
     }
-    assert.equal(read(`aeos/v2/${name}`), expected);
+    assert.equal(read(`_backups/aeos-before-product-copy-2026-11-29/aeos/v2/${name}`), expected);
   }
   for (const name of ['theme.css', 'theme.js']) assert.equal(read(`aeos/v2/${name}`), read(`${folder}/${name}`));
   assert.equal(read('aeos/v2/script.js'), read('previews/aeos-full-reference-menu/script.js'));
   const before = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json'));
   for (const [file, sha] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, before.backup[file]?.backup || file))).digest('hex'), sha, file);
+    const copy = JSON.parse(read('docs/evidence/aeos-product-copy-publication-2026-11-29/before.json')).backup;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, before.backup[file]?.backup || copy[file]?.backup || file))).digest('hex'), sha, file);
   }
 });

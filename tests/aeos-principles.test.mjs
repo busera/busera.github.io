@@ -35,14 +35,14 @@ test('Approved shadow, reporting formats and closure remain alongside the restor
   assert.ok(landing.includes(`style="box-shadow: ${shadow};"`));
   const reporting = reference.match(/<li id="support-step-6">([\s\S]*?)<\/li>/)[1];
   for (const phrase of ['HTML dashboards', 'PowerPoint (PPTX) presentations', 'all relevant test papers (TPs) and workpapers (WPs)', 'Word (DOCX)']) assert.ok(reporting.includes(phrase), phrase);
-  assert.match(reference, /First-release target \/ PPTX/);
-  assert.match(reference, /Later \/ HTML/);
-  assert.match(reference, /integrated first release remains in development/);
+  assert.match(reference, /Weekly reporting \/ PPTX/);
+  assert.match(reference, /Roadmap \/ HTML/);
+  assert.doesNotMatch(reference, /in development|production.ready|generally available/i);
   assert.equal([...reference.matchAll(/data-flow-node="/g)].length, 14);
   assert.equal([...reference.matchAll(/data-edge-from="/g)].length, 20);
 });
 
-test('Full reference maps every core and supporting principle to linked planned features', () => {
+test('Full reference maps every core and supporting principle to linked workflow features', () => {
   const reference = read('aeos/v2/reference.html');
   const section = reference.match(/<section\b[^>]*\bid="principles"[^>]*>([\s\S]*?)<\/section>/)[1];
   const principles = [...section.matchAll(/data-(?:core|supporting)-principle="([^"]+)"/g)].map(m => m[1]);
@@ -56,5 +56,5 @@ test('Full reference maps every core and supporting principle to linked planned 
     for (const id of links) assert.ok(reference.includes(`id="${id}"`), `${principle}: ${id}`);
     assert.match(html, /Supporting features\./);
   }
-  assert.match(section, /feature links below explain the planned design and its intended contribution/);
+  assert.match(section, /feature links below connect each principle to the workflow it guides/);
 });

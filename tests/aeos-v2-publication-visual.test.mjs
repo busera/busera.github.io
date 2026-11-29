@@ -38,7 +38,8 @@ test('Both live v2 pages are unlisted, qualified and free of the rejected slogan
     assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
     assert.doesNotMatch(html.replace(/<[^>]*>/g, ' '), /Audit work, connected|Judgment, still yours|approved (?:EWP|Engagement Work Program)/);
     assert.match(html, /available Engagement Work Program/);
-    assert.match(html, /integrated release (?:is|remains) in development/);
+    assert.match(html, /Roadmap extensions/);
+    assert.doesNotMatch(html, /in development|production.ready|generally available/i);
     assert.doesNotMatch(html.replace(/(?:href|src)="[^"]*"/g, ''), /\bv2\b/i);
     assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
@@ -57,8 +58,7 @@ test('Visual production entry retains explorer, scroll stages, native details an
   assert.equal([...page.matchAll(/<details\b/g)].length, 8);
   assert.match(page, /href="reference.html"/);
   assert.doesNotMatch(page, /Local visual prototype|design preview|visual study|<iframe\b/);
-  assert.match(page, /Illustrative view/);
-  assert.match(page, /Fictional example · planned workflow/);
-  assert.match(page, /AEOS is in development/);
+  assert.equal((page.match(/Example engagement/g) || []).length, 1);
+  assert.doesNotMatch(page, /Fictional example|planned workflow|planned flow/i);
   assert.match(page, /Independent personal project by Andre Buser/);
 });

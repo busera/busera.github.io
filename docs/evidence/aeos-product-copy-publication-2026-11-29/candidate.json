@@ -1,0 +1,27 @@
+{
+  "checkpoint": "90f410a2df71b966a29a78f67b3afbcdf4be90bc",
+  "source_resources_sha256": {
+    "aeos/v2/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "aeos/v2/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "aeos/v2/document-overview.css": "2044cda06babb240659cfaf22a7ca567c50e4fc65551bb4eee3714ca58eda887",
+    "aeos/v2/document-trees.css": "5c6df17850e0c888f9ea18e2bdfbc947be6494cb71788eb4108752f750212273",
+    "aeos/v2/index.html": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference.html": "7d940f1f6b9969c96de28f4514994811cfdf56ed7d37e94069c68fd6b1aa7274",
+    "aeos/v2/script.js": "83bf00e9e1716eb17579edab26a715f7646c82f2e22f9fc63dd67944e6ca9c96",
+    "aeos/v2/startup-flow.css": "ccf6d960cef100e5dbdb6a38b874b794c40ff124b8a56cdbddfabd712c011217",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/theme.js": "7719d25a44ae4c32392a923836aef9a19bd282c04abce289a5102325454b1906",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+  },
+  "focused_tests": {
+    "tests": 47,
+    "pass": 47,
+    "fail": 0
+  },
+  "unchanged_tracked_files": 573,
+  "scope": "Only two canonical HTML pages, affected contracts, handoff and exact backups/evidence. No theme/script/product implementation changes.",
+  "review_reuse": "Reviewed preview HTML with only asset-path relocation; identical theme/scripts; prior graph/disclosure/contrast evidence reused by identity."
+}

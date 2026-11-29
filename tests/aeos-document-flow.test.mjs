@@ -109,7 +109,8 @@ test('Prior entries and contracts are preserved; shared assets and historical ev
   for (const [file, expected] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
     const published = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json')).backup;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file] || published[file]?.backup || file))).digest('hex'), expected, file);
+    const copy = JSON.parse(read('docs/evidence/aeos-product-copy-publication-2026-11-29/before.json')).backup;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file] || published[file]?.backup || copy[file]?.backup || file))).digest('hex'), expected, file);
   }
 });
 

@@ -34,6 +34,7 @@ test('All published pages, theme, scripts, reference and historical artifacts re
   for (const [file, sha] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
     const published = JSON.parse(read('docs/evidence/aeos-menu-theme-publication-2026-11-29/before.json')).backup;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, published[file]?.backup || file))).digest('hex'), sha, file);
+    const copy = JSON.parse(read('docs/evidence/aeos-product-copy-publication-2026-11-29/before.json')).backup;
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, published[file]?.backup || copy[file]?.backup || file))).digest('hex'), sha, file);
   }
 });

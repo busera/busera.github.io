@@ -1,0 +1,292 @@
+TAP version 13
+# Subtest: Pinned owner diagram preserves its 14 nodes and 20 material directed edges
+ok 1 - Pinned owner diagram preserves its 14 nodes and 20 material directed edges
+  ---
+  duration_ms: 1.79
+  type: 'test'
+  ...
+# Subtest: Every record has reciprocal input links and the exact connected-node set
+ok 2 - Every record has reciprocal input links and the exact connected-node set
+  ---
+  duration_ms: 0.396959
+  type: 'test'
+  ...
+# Subtest: Reference remainder and overview remain exact baseline copies with declared integration paths
+ok 3 - Reference remainder and overview remain exact baseline copies with declared integration paths
+  ---
+  duration_ms: 0.33675
+  type: 'test'
+  ...
+# Subtest: Draft retains local resources, valid links, unique IDs and public AEOS naming
+ok 4 - Draft retains local resources, valid links, unique IDs and public AEOS naming
+  ---
+  duration_ms: 4.679542
+  type: 'test'
+  ...
+# Subtest: Diagram adds native disclosures and progressive enhancement without new services or motion
+ok 5 - Diagram adds native disclosures and progressive enhancement without new services or motion
+  ---
+  duration_ms: 0.267875
+  type: 'test'
+  ...
+# Subtest: Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical
+ok 6 - Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical
+  ---
+  duration_ms: 84.779125
+  type: 'test'
+  ...
+# Subtest: Outside the separately tested principles, landing and pre-tree reference retain the draft and declared shadow/reporting amendments
+ok 7 - Outside the separately tested principles, landing and pre-tree reference retain the draft and declared shadow/reporting amendments
+  ---
+  duration_ms: 0.703833
+  type: 'test'
+  ...
+# Subtest: Complete overview and detailed cards retain the same fourteen identities and twenty current relationships
+ok 8 - Complete overview and detailed cards retain the same fourteen identities and twenty current relationships
+  ---
+  duration_ms: 1.74925
+  type: 'test'
+  ...
+# Subtest: Every connector joins its actual source and target without crossing a third document box
+ok 9 - Every connector joins its actual source and target without crossing a third document box
+  ---
+  duration_ms: 1.618
+  type: 'test'
+  ...
+# Subtest: EWP is the visible entry point while auditor retention, adoption and release qualifications stay explicit
+ok 10 - EWP is the visible entry point while auditor retention, adoption and release qualifications stay explicit
+  ---
+  duration_ms: 0.239042
+  type: 'test'
+  ...
+# Subtest: Existing reference content is unchanged apart from the overview, entry-point emphasis and two current source meanings
+ok 11 - Existing reference content is unchanged apart from the overview, entry-point emphasis and two current source meanings
+  ---
+  duration_ms: 0.554375
+  type: 'test'
+  ...
+# Subtest: Overview remains native linked HTML/CSS with accessible relationship text and valid original anchors
+ok 12 - Overview remains native linked HTML/CSS with accessible relationship text and valid original anchors
+  ---
+  duration_ms: 7.135916
+  type: 'test'
+  ...
+# Subtest: Prior reference/contracts and unchanged shared assets retain all baseline bytes
+ok 13 - Prior reference/contracts and unchanged shared assets retain all baseline bytes
+  ---
+  duration_ms: 130.933
+  type: 'test'
+  ...
+# Subtest: Every existing document has its own correctly ordered visual relationship tree
+ok 14 - Every existing document has its own correctly ordered visual relationship tree
+  ---
+  duration_ms: 1.037334
+  type: 'test'
+  ...
+# Subtest: All twenty directed relationships, reciprocal inputs and accessible meanings stay exact
+ok 15 - All twenty directed relationships, reciprocal inputs and accessible meanings stay exact
+  ---
+  duration_ms: 0.859875
+  type: 'test'
+  ...
+# Subtest: The rest of the full reference and every original summary remain unchanged
+ok 16 - The rest of the full reference and every original summary remain unchanged
+  ---
+  duration_ms: 0.484041
+  type: 'test'
+  ...
+# Subtest: Trees reuse native controls and local assets without another script or renderer
+ok 17 - Trees reuse native controls and local assets without another script or renderer
+  ---
+  duration_ms: 5.211125
+  type: 'test'
+  ...
+# Subtest: Prior reference and contracts are preserved while shared assets and earlier evidence retain baseline bytes
+ok 18 - Prior reference and contracts are preserved while shared assets and earlier evidence retain baseline bytes
+  ---
+  duration_ms: 120.139208
+  type: 'test'
+  ...
+# Subtest: Pre-overview published document trees retain their exact reviewed preview and six relocated paths
+ok 19 - Pre-overview published document trees retain their exact reviewed preview and six relocated paths
+  ---
+  duration_ms: 0.66875
+  type: 'test'
+  ...
+# Subtest: Main menu adds Full Reference immediately after Explore further and targets the real reference
+ok 20 - Main menu adds Full Reference immediately after Explore further and targets the real reference
+  ---
+  duration_ms: 0.8445
+  type: 'test'
+  ...
+# Subtest: Scroll tracker changes only its selector so other-page links are not interpreted as sections
+ok 21 - Scroll tracker changes only its selector so other-page links are not interpreted as sections
+  ---
+  duration_ms: 0.569708
+  type: 'test'
+  ...
+# Subtest: All published pages, theme, scripts, reference and historical artifacts retain baseline bytes
+ok 22 - All published pages, theme, scripts, reference and historical artifacts retain baseline bytes
+  ---
+  duration_ms: 154.555583
+  type: 'test'
+  ...
+# Subtest: Both menus have exactly one accessible shared theme toggle, with content/IDs unchanged
+ok 23 - Both menus have exactly one accessible shared theme toggle, with content/IDs unchanged
+  ---
+  duration_ms: 2.136209
+  type: 'test'
+  ...
+# Subtest: System default, manual override and cross-page URL state work without storage
+ok 24 - System default, manual override and cross-page URL state work without storage
+  ---
+  duration_ms: 1.270459
+  type: 'test'
+  ...
+# Subtest: Invalid URL preference follows OS, updates live, and restores state on history/pageshow
+ok 25 - Invalid URL preference follows OS, updates live, and restores state on history/pageshow
+  ---
+  duration_ms: 0.714042
+  type: 'test'
+  ...
+# Subtest: Dark tokens cover native no-JS fallback, fixed-white cards and filled-action contrast
+ok 26 - Dark tokens cover native no-JS fallback, fixed-white cards and filled-action contrast
+  ---
+  duration_ms: 0.37675
+  type: 'test'
+  ...
+# Subtest: All earlier published and draft artifacts remain byte-identical except current handoff
+ok 27 - All earlier published and draft artifacts remain byte-identical except current handoff
+  ---
+  duration_ms: 157.794042
+  type: 'test'
+  ...
+# Subtest: Pre-copy menus preserve the reviewed linked pair; current theme and scripts remain identical
+ok 28 - Pre-copy menus preserve the reviewed linked pair; current theme and scripts remain identical
+  ---
+  duration_ms: 80.97025
+  type: 'test'
+  ...
+# Subtest: Both pages expose the Charter three core foundations and seven supporting principles distinctly
+ok 29 - Both pages expose the Charter three core foundations and seven supporting principles distinctly
+  ---
+  duration_ms: 1.725416
+  type: 'test'
+  ...
+# Subtest: Approved shadow, reporting formats and closure remain alongside the restored hierarchy
+ok 30 - Approved shadow, reporting formats and closure remain alongside the restored hierarchy
+  ---
+  duration_ms: 0.637042
+  type: 'test'
+  ...
+# Subtest: Full reference maps every core and supporting principle to linked workflow features
+ok 31 - Full reference maps every core and supporting principle to linked workflow features
+  ---
+  duration_ms: 0.541167
+  type: 'test'
+  ...
+# Subtest: Both pages contain exactly the declared copy cleanup and resource relocations
+ok 32 - Both pages contain exactly the declared copy cleanup and resource relocations
+  ---
+  duration_ms: 10.774667
+  type: 'test'
+  ...
+# Subtest: Repeated readiness labels are gone without fictional release claims or loss of evidence boundaries
+ok 33 - Repeated readiness labels are gone without fictional release claims or loss of evidence boundaries
+  ---
+  duration_ms: 1.009459
+  type: 'test'
+  ...
+# Subtest: Prior pages/contracts remain in exact before-images; unchanged assets and frozen artifacts preserve baseline bytes
+ok 34 - Prior pages/contracts remain in exact before-images; unchanged assets and frozen artifacts preserve baseline bytes
+  ---
+  duration_ms: 40.009583
+  type: 'test'
+  ...
+# Subtest: Published pages equal the reviewed copy with only canonical resource relocations
+ok 35 - Published pages equal the reviewed copy with only canonical resource relocations
+  ---
+  duration_ms: 1.1055
+  type: 'test'
+  ...
+# Subtest: Startup process has the owner three-step sequence before the complete relationship map
+ok 36 - Startup process has the owner three-step sequence before the complete relationship map
+  ---
+  duration_ms: 0.933541
+  type: 'test'
+  ...
+# Subtest: The complete graph, earlier trees and reference remainder are exact copies of the prior draft
+ok 37 - The complete graph, earlier trees and reference remainder are exact copies of the prior draft
+  ---
+  duration_ms: 0.382375
+  type: 'test'
+  ...
+# Subtest: Sequence uses native HTML/CSS, valid anchors and responsive arrows without new scripts or assets
+ok 38 - Sequence uses native HTML/CSS, valid anchors and responsive arrows without new scripts or assets
+  ---
+  duration_ms: 8.163916
+  type: 'test'
+  ...
+# Subtest: Prior reference/contracts and frozen overview artifacts retain their reviewed bytes
+ok 39 - Prior reference/contracts and frozen overview artifacts retain their reviewed bytes
+  ---
+  duration_ms: 139.078958
+  type: 'test'
+  ...
+# Subtest: Pre-menu startup and overview equal the accepted integrated preview with exactly eight relocated resources/links
+ok 40 - Pre-menu startup and overview equal the accepted integrated preview with exactly eight relocated resources/links
+  ---
+  duration_ms: 0.592291
+  type: 'test'
+  ...
+# Subtest: Pre-copy landing preserves the reviewed prototype and declared publication amendments
+ok 41 - Pre-copy landing preserves the reviewed prototype and declared publication amendments
+  ---
+  duration_ms: 1.519791
+  type: 'test'
+  ...
+# Subtest: Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+ok 42 - Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input
+  ---
+  duration_ms: 1.457709
+  type: 'test'
+  ...
+# Subtest: Visual production entry retains explorer, scroll stages, native details and real full reference
+ok 43 - Visual production entry retains explorer, scroll stages, native details and real full reference
+  ---
+  duration_ms: 0.266333
+  type: 'test'
+  ...
+# Subtest: Archived reference preserves the prior draft with only declared publication amendments
+ok 44 - Archived reference preserves the prior draft with only declared publication amendments
+  ---
+  duration_ms: 1.493541
+  type: 'test'
+  ...
+# Subtest: V2 is unlisted and noindex without changing the existing AEOS or profile entry
+ok 45 - V2 is unlisted and noindex without changing the existing AEOS or profile entry
+  ---
+  duration_ms: 1.154625
+  type: 'test'
+  ...
+# Subtest: AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references
+ok 46 - AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references
+  ---
+  duration_ms: 1.059042
+  type: 'test'
+  ...
+# Subtest: V2 retains principles first, capabilities and the document-flow disclosures
+ok 47 - V2 retains principles first, capabilities and the document-flow disclosures
+  ---
+  duration_ms: 0.52275
+  type: 'test'
+  ...
+1..47
+# tests 47
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 375.037583

@@ -11,7 +11,7 @@ const edits = JSON.parse(read('docs/evidence/aeos-product-copy-2026-11-29/copy-e
 const ids = html => [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
 
 function expected(name) {
-  let text = read(`aeos/v2/${name}`);
+  let text = read(`_backups/aeos-before-product-copy-2026-11-29/aeos/v2/${name}`);
   for (const [old, replacement] of edits[name]) {
     const count = name === 'reference.html' && ['First-release target / PPTX', 'Later / HTML'].includes(old) ? 2 : 1;
     assert.equal(text.split(old).length - 1, count, old);
@@ -62,10 +62,22 @@ test('Repeated readiness labels are gone without fictional release claims or los
   assert.match(reference, /<dt>How do I start\?<\/dt>/);
 });
 
-test('Published pages, theme/scripts and every frozen artifact preserve baseline bytes', () => {
+test('Prior pages/contracts remain in exact before-images; unchanged assets and frozen artifacts preserve baseline bytes', () => {
   const before = JSON.parse(read('docs/evidence/aeos-product-copy-2026-11-29/before.json'));
+  const retained = JSON.parse(read('docs/evidence/aeos-product-copy-publication-2026-11-29/before.json')).backup;
   for (const [file, sha] of Object.entries(before.tracked_sha256)) {
     if (file === 'aeos/README.md') continue;
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, file))).digest('hex'), sha, file);
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, retained[file]?.backup || file))).digest('hex'), sha, file);
+  }
+});
+
+test('Published pages equal the reviewed copy with only canonical resource relocations', () => {
+  for (const name of Object.keys(edits)) {
+    const promoted = read(`${folder}/${name}`).replaceAll('href="../../aeos/v2/', 'href="').replaceAll('src="../../aeos/v2/', 'src="');
+    assert.equal(read(`aeos/v2/${name}`), promoted, name);
+  }
+  const before = JSON.parse(read('docs/evidence/aeos-product-copy-publication-2026-11-29/before.json'));
+  for (const [file, receipt] of Object.entries(before.backup)) {
+    assert.equal(createHash('sha256').update(readFileSync(resolve(root, receipt.backup))).digest('hex'), receipt.sha256, file);
   }
 });

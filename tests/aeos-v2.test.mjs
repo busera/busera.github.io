@@ -49,14 +49,15 @@ test('AEOS reference retains the reviewed white/blue stylesheet chain, unique ID
   assert.doesNotMatch(page, /<iframe\b|<img\b/);
 });
 
-test('V2 retains principles first, planned features and the document-flow disclosures', () => {
+test('V2 retains principles first, capabilities and the document-flow disclosures', () => {
   assert.ok(page.indexOf('id="principles"') < page.indexOf('id="support"'));
   assert.equal([...page.matchAll(/id="support-step-/g)].length, 6);
   assert.equal([...page.matchAll(/<details\b/g)].length, 16);
   assert.equal([...page.matchAll(/<summary\b/g)].length, 16);
   assert.equal([...page.matchAll(/data-flow-node="/g)].length, 14);
   assert.equal([...page.matchAll(/data-edge-from="/g)].length, 20);
-  assert.match(page, /integrated release is in development/);
+  assert.match(page, /Core workflow and roadmap/);
+  assert.doesNotMatch(page, /in development|production.ready|generally available/i);
   for (const id of ['principles', 'support', 'what-it-is', 'methods', 'setup', 'roadmap']) {
     assert.ok(page.includes(`id="${id}"`), id);
   }
