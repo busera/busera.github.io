@@ -1,0 +1,95 @@
+{
+  "product_source": "119a3f79637b1cf6f6ba67b74009bfabacf394c1",
+  "product_deployment": {
+    "id": 46204860023,
+    "head_sha": "119a3f79637b1cf6f6ba67b74009bfabacf394c1",
+    "path": "dynamic/pages/pages-build-deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/busera/busera.github.io/actions/runs/46204860023",
+    "created_at": "2026-11-29T00:07:25Z",
+    "updated_at": "2026-11-29T00:08:11Z"
+  },
+  "status": "published reference and public-name correction verified",
+  "tests": {
+    "argv": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests/aeos-v2-reference-visual.test.mjs",
+      "tests/aeos-v2-publication-visual.test.mjs",
+      "tests/aeos-v2.test.mjs",
+      "tests/aeos-publication.test.mjs"
+    ],
+    "tests": 15,
+    "pass": 15,
+    "fail": 0
+  },
+  "live_resource_count": 7,
+  "retained_live_surfaces": [
+    "/",
+    "/aeos/",
+    "/aeos/studio/white.html"
+  ],
+  "reference_widths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "actual_reference_anchors": 18,
+  "native_reference_disclosures": 2,
+  "active_navigation_states": 4,
+  "public_naming": {
+    "canary": true,
+    "bodyVersion": false,
+    "metaVersion": false
+  },
+  "no_js": {
+    "hidden": true,
+    "nodes": 8,
+    "review": 4,
+    "otherOrigin": 0
+  },
+  "system_reduced_motion": {
+    "mode": "off",
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "round_trip": "reference overview backlink \u2192 named landing \u2192 full reference link",
+  "product_sha256": {
+    "aeos/v2/index.html": "77033e08fe1d3dba0b51f3f10a0763796422e38050c0e52031221142663780b5",
+    "aeos/v2/reference.html": "ba4c805a93896dab59fd2f1c53e9dac9429582258a7752b210288e21ad17440c",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/script.js": "d03f8ce804febf4e21c05265e49116791a600ac67832bbb10bf96b727667bf7a",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b"
+  },
+  "evidence_sha256": {
+    "README.md": "4f9a7ccdae59c20c1913375acea20ebd3be183b40c17675abb34be868e7807d5",
+    "before.json": "3a2c00c947554a81c4bfee08aeda9a7a6de8953c98e10e91b06476067f7aec37",
+    "candidate.json": "29fe720f5309f0a412a999f1b23a28f5a9914d948757f5e1216bc5740da79401",
+    "deployment.json": "039c771faba27da8ea079f141dcdc8e2c54b6b0b1c908701659a1fd73a512491",
+    "fallbacks-links.json": "1204a2d1d0fdb30c683ae0476f5b6232533b0a808309f0bb0adc768cf64ff407",
+    "focused-tests.tap": "a57dd87b3813d2a1e3e9171fdcd89a5c6d83eb02d0991ff368589f2382c1874d",
+    "interactions.json": "b99d7ef1a6f30edb6a9c1eda00b89e7fe5a712176d3f5dcaa5b36413a6d91e66",
+    "live-evidence-graph-1440.png": "9ddfbe9d37414a59355fd4e4dc0018270d35b71462f06c08d93251e55d370f1a",
+    "live-evidence-graph-320.png": "4f6d2915ede1ecbc3cebe7fe9f272b84dcf6a1907b594b99e47a4a2cafd4931a",
+    "live-landing-320.png": "cb2d0c0858c26ea2dc16538c5644d3ce31a8d19b0dbe5da17ccd7343bf2fee22",
+    "live-reference-1440.png": "28ebad33a34944a73e769e1a7288253e87c8d757d10e19e67b3bb8c93c2dca9a",
+    "live-reference-320.png": "83352e7301728340d73a6a7abc38bf049797dc05746a0975532a8872ff9a4d3a",
+    "live-reference-390.png": "adb80ec07341741e827f117b12587192de91d0b26c93a03e769d832a9bc47ee5",
+    "live-review-flow-1440.png": "578ab264f756951fcdd89c69df280e14b7b62ad320bd29e751c09c8b84cba955",
+    "live-review-flow-320.png": "9a7670622e27452f974d61321a352747b1e5afe552feb819dbaa7038d4f26c02",
+    "live.json": "690e5a5c45e8ee2a8f840944c3134d0cb1963836da26229da7c72a1f2dddd2b1",
+    "widths.json": "d45e518b030b8d9b59251fbc0be887f81b166e5c44431528844868dab2270f82"
+  },
+  "closure": "records-only commit; exact run/served hashes and clean synchronized main checked after commit without recursive self-HEAD pin",
+  "limits": [
+    "Unlisted, not private",
+    "No licence/AI-policy change",
+    "No AEOS product-runtime acceptance",
+    "No physical-device or independent-agent review claim"
+  ]
+}

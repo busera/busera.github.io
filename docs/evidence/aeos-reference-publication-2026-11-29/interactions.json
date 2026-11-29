@@ -1,0 +1,46 @@
+{
+  "naming": {
+    "canary": true,
+    "bodyVersion": false,
+    "metaVersion": false
+  },
+  "naming_probe_note": "Final naming assertion uses escaping-free tokenization plus positive canaries, avoiding Python/JavaScript regex-boundary ambiguity in the initial width probe. Source unchanged.",
+  "clicked_anchors": [
+    "#principles",
+    "#what-it-is",
+    "#methods",
+    "#setup",
+    "#support-step-1",
+    "#support-step-2",
+    "#support-step-3",
+    "#support-step-4",
+    "#support-step-5",
+    "#support-step-6",
+    "#main",
+    "#principles",
+    "#support",
+    "#what-it-is",
+    "#review-flow",
+    "#methods",
+    "#setup",
+    "#roadmap"
+  ],
+  "details": [
+    {
+      "id": "controls",
+      "restored": false
+    },
+    {
+      "id": "requirements",
+      "restored": true
+    }
+  ],
+  "active_navigation": [
+    "#principles",
+    "#what-it-is",
+    "#methods",
+    "#setup"
+  ],
+  "keyboard_enter": "first lifecycle link activates correct fragment",
+  "manual_motion_off": true
+}

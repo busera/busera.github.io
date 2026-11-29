@@ -1,0 +1,137 @@
+[
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "canvas": "rgb(255, 255, 255)",
+    "blue": "#21658c",
+    "h1": 1,
+    "title": "\ud83d\udc34 AEOS | Product reference",
+    "brand": "AEOS",
+    "versionInCopy": false,
+    "versionInMeta": false,
+    "robots": "noindex, nofollow",
+    "mode": "on",
+    "missing": [],
+    "small": [],
+    "graphNodes": 8,
+    "reviewStages": 4,
+    "styles": [
+      {
+        "url": "https://busera.github.io/aeos/v2/styles.css",
+        "rules": 160
+      },
+      {
+        "url": "https://busera.github.io/aeos/v2/reference.css",
+        "rules": 130
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "scroll": 1024,
+    "canvas": "rgb(255, 255, 255)",
+    "blue": "#21658c",
+    "h1": 1,
+    "title": "\ud83d\udc34 AEOS | Product reference",
+    "brand": "AEOS",
+    "versionInCopy": false,
+    "versionInMeta": false,
+    "robots": "noindex, nofollow",
+    "mode": "on",
+    "missing": [],
+    "small": [],
+    "graphNodes": 8,
+    "reviewStages": 4,
+    "styles": [
+      {
+        "url": "https://busera.github.io/aeos/v2/styles.css",
+        "rules": 160
+      },
+      {
+        "url": "https://busera.github.io/aeos/v2/reference.css",
+        "rules": 130
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "canvas": "rgb(255, 255, 255)",
+    "blue": "#21658c",
+    "h1": 1,
+    "title": "\ud83d\udc34 AEOS | Product reference",
+    "brand": "AEOS",
+    "versionInCopy": false,
+    "versionInMeta": false,
+    "robots": "noindex, nofollow",
+    "mode": "on",
+    "missing": [],
+    "small": [],
+    "graphNodes": 8,
+    "reviewStages": 4,
+    "styles": [
+      {
+        "url": "https://busera.github.io/aeos/v2/styles.css",
+        "rules": 160
+      },
+      {
+        "url": "https://busera.github.io/aeos/v2/reference.css",
+        "rules": 130
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "canvas": "rgb(255, 255, 255)",
+    "blue": "#21658c",
+    "h1": 1,
+    "title": "\ud83d\udc34 AEOS | Product reference",
+    "brand": "AEOS",
+    "versionInCopy": false,
+    "versionInMeta": false,
+    "robots": "noindex, nofollow",
+    "mode": "on",
+    "missing": [],
+    "small": [],
+    "graphNodes": 8,
+    "reviewStages": 4,
+    "styles": [
+      {
+        "url": "https://busera.github.io/aeos/v2/styles.css",
+        "rules": 160
+      },
+      {
+        "url": "https://busera.github.io/aeos/v2/reference.css",
+        "rules": 130
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "canvas": "rgb(255, 255, 255)",
+    "blue": "#21658c",
+    "h1": 1,
+    "title": "\ud83d\udc34 AEOS | Product reference",
+    "brand": "AEOS",
+    "versionInCopy": false,
+    "versionInMeta": false,
+    "robots": "noindex, nofollow",
+    "mode": "on",
+    "missing": [],
+    "small": [],
+    "graphNodes": 8,
+    "reviewStages": 4,
+    "styles": [
+      {
+        "url": "https://busera.github.io/aeos/v2/styles.css",
+        "rules": 160
+      },
+      {
+        "url": "https://busera.github.io/aeos/v2/reference.css",
+        "rules": 130
+      }
+    ]
+  }
+]

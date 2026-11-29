@@ -1,0 +1,70 @@
+{
+  "system_reduced_motion": {
+    "mode": "off",
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "no_js": {
+    "hidden": true,
+    "nodes": 8,
+    "review": 4,
+    "otherOrigin": 0
+  },
+  "round_trip": "reference overview backlink \u2192 named landing \u2192 full reference link",
+  "landing": [
+    {
+      "url": "https://busera.github.io/aeos/v2/index.html",
+      "title": "\ud83d\udc34 AEOS | AI-augmented audit engagements",
+      "brand": "AEOS",
+      "version": false,
+      "scroll": 1440,
+      "width": 1440,
+      "enhanced": true,
+      "reference": "reference.html"
+    },
+    {
+      "url": "https://busera.github.io/aeos/v2/index.html",
+      "title": "\ud83d\udc34 AEOS | AI-augmented audit engagements",
+      "brand": "AEOS",
+      "version": false,
+      "scroll": 320,
+      "width": 320,
+      "enhanced": true,
+      "reference": "reference.html"
+    }
+  ],
+  "landing_explorer": [
+    {
+      "pressed": [
+        "evidence"
+      ],
+      "visible": [
+        "panel-evidence"
+      ]
+    },
+    {
+      "pressed": [
+        "testing"
+      ],
+      "visible": [
+        "panel-testing"
+      ]
+    },
+    {
+      "pressed": [
+        "papers"
+      ],
+      "visible": [
+        "panel-papers"
+      ]
+    },
+    {
+      "pressed": [
+        "review"
+      ],
+      "visible": [
+        "panel-review"
+      ]
+    }
+  ]
+}
