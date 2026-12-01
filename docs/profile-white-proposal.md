@@ -1,6 +1,10 @@
 # White portfolio proposal
 
-## Current handoff — Model Risk published
+## Current handoff — Model Risk centre-label spacing
+
+Owner requested more room for the engine image label. Direct PA is selected for promotion of verified source 48151b9 and the manifest pin assertion; the same deterministic, CSS-only scope does not benefit from Pi/Codex dispatch, and OpenCode remains parked. Only model-risk/model-risk-expansion.css changes at runtime: group spacing/inset, capsule height at narrower widths, caption leading and the corresponding first mobile connector. Wording, font sizes, HTML, car, shared theme, profile and other projects remain unchanged. Two source contracts and ten width/theme geometry states passed; source captures show readable labels without clipping. Reuse unchanged interaction/fallback evidence by exact byte identity. No dependency/API change or Context7 lookup is required. Existing owner publication approval covers this same-surface correction and unchanged Pages route; live readback and closure are pending.
+
+## Historical — Model Risk initial publication
 
 Owner accepted the standalone Tailscale preview, explicitly requested publishing/integrating it into the repository, and clarified "website I mean, online". **Published at https://busera.github.io/model-risk/** with the existing Model Risk profile link. Source `75759d11b876ac810d1405878b9369130ae6c4cf` passed exact-source Pages run `46605292067`; the build API confirms that source is built. [Publication verification](evidence/model-risk-publication-2026-12-01/verification.json) owns the live byte/DOM checks, identity-based reuse and limits. [Surface guide](../model-risk/README.md) is current.
 

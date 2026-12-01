@@ -10,10 +10,21 @@
 .model-graphs .expanded-network .network-harmful,
 .model-graphs .expanded-network .network-software { grid-row: 4; }
 .model-graphs .expanded-network .network-software { border-style: dashed; }
+/* Keep the full label comfortably inside the curved engine capsule. */
+.model-graphs .expanded-network .engine-orbit {
+  height: 320px;
+  padding: 24px 16px;
+  gap: 12px;
+}
+.model-graphs .expanded-network .core-footnote {
+  margin-top: 8px;
+  line-height: 1.6;
+}
 @media (max-width: 600px) {
   .model-risks .model-risk { scroll-margin-top: 112px; }
 }
 @media (max-width: 850px) {
+  .model-graphs .expanded-network .network-training::before { top: -183px; }
   .model-graphs .expanded-network .network-memory::before { bottom: -18px; }
   .model-graphs .expanded-network .network-software::before { bottom: 50%; }
 }

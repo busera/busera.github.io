@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "c1afdd637e8cb7fab818f2ebdb4b7ece79df18e8",
+  "source_commit": "48151b98e13afa517bace50acf73b326f1f7de8a",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Published; package-stage provenance is preserved here. Current publication state and verification are in README.md.",
   "html_edits": {
@@ -87,8 +87,8 @@
     },
     "model-risk-expansion.css": {
       "source": "three/model-risk-expansion.css",
-      "source_sha256": "436c073eb6c48c4e0142778b82d0f6b5df611c9b66d960116fcd58b60c303e78",
-      "sha256": "436c073eb6c48c4e0142778b82d0f6b5df611c9b66d960116fcd58b60c303e78"
+      "source_sha256": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d",
+      "sha256": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d"
     },
     "model-risks.css": {
       "source": "three/model-risks.css",
