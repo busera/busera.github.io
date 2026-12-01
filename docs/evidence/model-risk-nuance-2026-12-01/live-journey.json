@@ -1,0 +1,54 @@
+{
+  "journey": [
+    {
+      "path": "/model-risk/",
+      "risks": 9,
+      "theme": "light",
+      "sourcing": true
+    },
+    {
+      "keyboard_theme": {
+        "theme": "dark",
+        "urlTheme": "dark",
+        "pressed": "true"
+      }
+    },
+    {
+      "path": "/model-risk/car.html",
+      "theme": "dark",
+      "urlTheme": "dark",
+      "engine": true
+    },
+    {
+      "path": "/model-risk/index.html",
+      "theme": "dark",
+      "urlTheme": "dark",
+      "views": [
+        "both"
+      ]
+    },
+    {
+      "path": "/",
+      "hash": "#ai-and-audit"
+    }
+  ],
+  "example_views": [
+    {
+      "selected": "predictive",
+      "shown": 9,
+      "topics": 9
+    },
+    {
+      "selected": "llm",
+      "shown": 9,
+      "topics": 9
+    },
+    {
+      "selected": "both",
+      "shown": 18,
+      "topics": 9
+    }
+  ],
+  "adversarial_native_open_close": true,
+  "cache_bypassing_reload": true
+}

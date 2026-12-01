@@ -1,6 +1,12 @@
 # White portfolio proposal
 
-## Current handoff — shared product-website design reference
+## Current handoff — Model Risk model-family update
+
+The owner approved the model-family proposal and publication with "Please update and publish." Published at https://busera.github.io/model-risk/ in product 1d081248fe5ca3809bbb78b02e07b28e4b8b3c14, promoted from source 8ad12a7f3fac48d7d283c990f5a8596eced73ee1. Nine risk examples/map nodes have applicability tags and paired predictive-ML/LLM examples; accessible model selection changes examples without hiding risk topics. Context/use separates sourcing, available artifacts, licence permissions and operation. [The surface README](../model-risk/README.md) owns current detail, with [verification](evidence/model-risk-nuance-2026-12-01/verification.json).
+
+Direct PA selected for bounded source promotion/test pins and publication. Thirteen site contracts and 31 source contracts pass; source browser proof covers five widths/two themes, actual controls/links and fallbacks. Exact-source Pages run 46628851813 succeeded, the build API confirms product identity and 21 live resources match. Root profile, car and both AEOS v2 pages retain baseline live hashes. The actual linked journey, native theme/disclosure, example selection and no-JS/reduced-motion paths passed after deployment. No shared theme, dependency, API, model, privacy route or Pages-binding change. Source and served prior bytes are recoverable from the pinned baselines and scoped backup. The closure changes only records/evidence; its own deployment and clean synchronized Git are verified after committing. Optional owner inspection: #model-risks, especially objectives/deception and training-data exposure, then #model-sourcing. Safari/physical-device rendering is not claimed.
+
+## Historical — shared product-website design reference
 
 [DESIGN.md](../DESIGN.md) is finished at `f97e66600846e4402aa7a7e9013d6c2cc2713045` and was included in the subsequently owner-authorized AEOS typography/activation publication `0d50dca5fd794ef1906c9b8b72185059fb259f17`. [AEOS website README](../aeos/README.md) owns that adoption's routing, local-only archive and deployment evidence. The card still does not authorize unrelated retrofits; root profile and Model Risk are unchanged by this AEOS wave. Its `published:false` setting avoids a normal Jekyll design webpage, not public repository access.
 

@@ -1,0 +1,9 @@
+{
+  "task_owned_target_id": "77AEA507BC50D040A1BA2919B82C6FD2",
+  "url": "https://busera.github.io/model-risk/?theme=dark#model-risks",
+  "close_result": {
+    "success": true
+  },
+  "absence_verified": true,
+  "probe_note": "Initial cleanup hit a harness guard before the close; target list reconciled and exact owned page closed. Unrelated Settings page preserved."
+}

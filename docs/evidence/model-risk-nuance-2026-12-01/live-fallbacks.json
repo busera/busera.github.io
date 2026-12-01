@@ -1,0 +1,16 @@
+{
+  "no_js": {
+    "risks": 9,
+    "examples": 18,
+    "controls": "none",
+    "sourcing": true,
+    "overflow": false
+  },
+  "reduced_motion": {
+    "matches": true,
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "print_reuse": "Source print proof reused by exact CSS/script identity and declared HTML relocation only."
+}

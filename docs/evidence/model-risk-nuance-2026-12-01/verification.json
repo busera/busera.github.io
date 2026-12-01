@@ -1,13 +1,151 @@
 {
-  "phase": "tested candidate; deployment/readback pending",
+  "phase": "published and live-verified",
   "source_commit": "8ad12a7f3fac48d7d283c990f5a8596eced73ee1",
-  "candidate": "candidate.json",
-  "source_checks": "source-checks.json",
-  "scope": "scope.json",
-  "owner_approval": "Please update and publish.",
-  "publication_binding": "existing legacy main:/",
+  "product_commit": "1d081248fe5ca3809bbb78b02e07b28e4b8b3c14",
+  "product_run": {
+    "conclusion": "success",
+    "databaseId": 46628851813,
+    "headSha": "1d081248fe5ca3809bbb78b02e07b28e4b8b3c14",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46628851813"
+  },
+  "pages_build": {
+    "commit": "1d081248fe5ca3809bbb78b02e07b28e4b8b3c14",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "resources_verified": 21,
+  "unchanged_live_routes": [
+    "model-risk/car.html",
+    "aeos/v2/",
+    "aeos/v2/reference.html",
+    "/"
+  ],
+  "package_tests": {
+    "tests": 13,
+    "passed": 13,
+    "failed": 0
+  },
+  "source_tests": {
+    "tests": 31,
+    "passed": 31,
+    "failed": 0,
+    "command": "node --test three/model-nuance.test.mjs three/preview.test.mjs"
+  },
+  "source_width_theme_states": 10,
+  "reuse": {
+    "source_evidence_commit": "8ad12a7f3fac48d7d283c990f5a8596eced73ee1",
+    "source_record": "docs/evidence/three/model-nuance/verification.json",
+    "identity": "Every resource matches the source commit, except the previously declared path/backlink transforms. Layout, controls and fallback proofs are reused by that identity."
+  },
+  "live_journey": {
+    "journey": [
+      {
+        "path": "/model-risk/",
+        "risks": 9,
+        "theme": "light",
+        "sourcing": true
+      },
+      {
+        "keyboard_theme": {
+          "theme": "dark",
+          "urlTheme": "dark",
+          "pressed": "true"
+        }
+      },
+      {
+        "path": "/model-risk/car.html",
+        "theme": "dark",
+        "urlTheme": "dark",
+        "engine": true
+      },
+      {
+        "path": "/model-risk/index.html",
+        "theme": "dark",
+        "urlTheme": "dark",
+        "views": [
+          "both"
+        ]
+      },
+      {
+        "path": "/",
+        "hash": "#ai-and-audit"
+      }
+    ],
+    "example_views": [
+      {
+        "selected": "predictive",
+        "shown": 9,
+        "topics": 9
+      },
+      {
+        "selected": "llm",
+        "shown": 9,
+        "topics": 9
+      },
+      {
+        "selected": "both",
+        "shown": 18,
+        "topics": 9
+      }
+    ],
+    "adversarial_native_open_close": true,
+    "cache_bypassing_reload": true
+  },
+  "live_fallbacks": {
+    "no_js": {
+      "risks": 9,
+      "examples": 18,
+      "controls": "none",
+      "sourcing": true,
+      "overflow": false
+    },
+    "reduced_motion": {
+      "matches": true,
+      "motion": "off",
+      "disabled": true,
+      "scroll": "auto"
+    },
+    "print_reuse": "Source print proof reused by exact CSS/script identity and declared HTML relocation only."
+  },
+  "live_layout": {
+    "width": 320,
+    "overflow": false,
+    "nodes": 9,
+    "small": 0
+  },
+  "visual_review": {
+    "captures": [
+      "live-dark-320-risk-examples.png",
+      "live-dark-1440-sourcing.png"
+    ],
+    "result": "Parent inspected changed live regions; text readable and no clipping or overlap found. Not owner aesthetic or physical-device acceptance."
+  },
+  "cleanup": {
+    "browser": {
+      "task_owned_target_id": "77AEA507BC50D040A1BA2919B82C6FD2",
+      "url": "https://busera.github.io/model-risk/?theme=dark#model-risks",
+      "close_result": {
+        "success": true
+      },
+      "absence_verified": true,
+      "probe_note": "Initial cleanup hit a harness guard before the close; target list reconciled and exact owned page closed. Unrelated Settings page preserved."
+    },
+    "preview_session": "proc_d7a4e0a16ace",
+    "preview_port": 51844,
+    "no_listener": true
+  },
+  "build_annotations": [
+    {
+      "level": "warning",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    }
+  ],
   "limits": [
     "Safari and physical devices not exercised.",
     "No fresh web research or named-model licence/provider-policy verification."
-  ]
+  ],
+  "closure": "Documentation/evidence only. Its exact build, live hashes and clean synchronized Git are verified after this commit, not self-pinned."
 }
