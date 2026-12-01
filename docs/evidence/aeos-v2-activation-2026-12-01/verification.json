@@ -1,0 +1,168 @@
+{
+  "product_commit": "0d50dca5fd794ef1906c9b8b72185059fb259f17",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46622051294,
+    "headSha": "0d50dca5fd794ef1906c9b8b72185059fb259f17",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46622051294"
+  },
+  "pages_build": {
+    "commit": "0d50dca5fd794ef1906c9b8b72185059fb259f17",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "verified_resources": 21,
+  "unchanged_pages": 3,
+  "browser": {
+    "source": "0d50dca5fd794ef1906c9b8b72185059fb259f17",
+    "profile_entry": {
+      "path": "/aeos/v2/",
+      "theme": "light",
+      "title": "\ud83d\udc34 AEOS | AI-augmented audit engagements"
+    },
+    "keyboard_theme": {
+      "theme": "dark",
+      "query": "dark",
+      "pressed": "true"
+    },
+    "live_phone": {
+      "width": 320,
+      "overflow": false,
+      "body": "18px",
+      "nav": "14px",
+      "hero": "36px",
+      "title": "12px",
+      "tabs": "grid"
+    },
+    "to_reference": {
+      "path": "/aeos/v2/reference.html",
+      "theme": "dark"
+    },
+    "native_disclosure": "opened and restored",
+    "back_reload": {
+      "path": "/aeos/v2/index.html",
+      "theme": "dark",
+      "query": "dark"
+    },
+    "reduced_motion": {
+      "reduce": true,
+      "scroll": "auto"
+    },
+    "no_js": {
+      "canary": true,
+      "hiddenControls": "none",
+      "overflow": false
+    },
+    "restored": {
+      "enhanced": true,
+      "reduce": false
+    },
+    "retired_live_routes": [
+      {
+        "entry": "/aeos/",
+        "observed": {
+          "path": "/aeos/v2/reference.html",
+          "hash": "#setup",
+          "theme": "dark"
+        }
+      },
+      {
+        "entry": "/aeos/original.html",
+        "observed": {
+          "path": "/aeos/v2/reference.html",
+          "hash": "#setup",
+          "theme": "dark"
+        }
+      },
+      {
+        "entry": "/aeos/studio/",
+        "observed": {
+          "path": "/aeos/v2/reference.html",
+          "hash": "#setup",
+          "theme": "dark"
+        }
+      },
+      {
+        "entry": "/aeos/studio/initial.html",
+        "observed": {
+          "path": "/aeos/v2/reference.html",
+          "hash": "#setup",
+          "theme": "dark"
+        }
+      },
+      {
+        "entry": "/aeos/studio/white.html",
+        "observed": {
+          "path": "/aeos/v2/reference.html",
+          "hash": "#setup",
+          "theme": "dark"
+        }
+      }
+    ]
+  },
+  "local_reuse": {
+    "candidate_manifest": "candidate.json",
+    "record": "local-verification.json",
+    "identity": "Every served candidate resource hashes to committed product source; local layout/type matrix reused, live journey and changed-region captures added."
+  },
+  "tests": {
+    "summary": [
+      "\u2139 tests 101",
+      "\u2139 pass 90",
+      "\u2139 fail 11"
+    ],
+    "baseline_failure_count": 11,
+    "new_failures": []
+  },
+  "archive": {
+    "local_only": true,
+    "legacy_aeos_files": 39,
+    "additional_shared_icon_files": 1,
+    "verified_members": 48,
+    "source_matches_commit": "f97e66600846e4402aa7a7e9013d6c2cc2713045",
+    "manifest_sha256": "651fb5ce317737de5a13412528fd6947e8e3b8dad35a8e0d37e0b0f175a64dab",
+    "archive_manifest_public_status": 404,
+    "tracked_archive_files": []
+  },
+  "cleanup": {
+    "browser": {
+      "target_id": "8928E95742AD01F27F348938E7EDD90F",
+      "exact_url": "https://busera.github.io/aeos/v2/reference.html?theme=dark#setup",
+      "task_scope": "AEOS publication verification only",
+      "close_result": {
+        "success": true
+      },
+      "absence_confirmed": true
+    },
+    "preview_process": "proc_23addd548896",
+    "preview_stopped": true,
+    "port": 59596,
+    "no_listener": true
+  },
+  "annotations": [
+    {
+      "check": "build",
+      "level": "warning",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    }
+  ],
+  "live_visual_observations": {
+    "aeos-activation-live-phone-320.png": "Two-row tabs fit and larger type wraps without observed clipping or overlap.",
+    "aeos-activation-live-reference-1440.png": "Desktop headline, lifecycle cards and navigation fit with readable hierarchy."
+  },
+  "visual_scope": "Parent observation, not owner aesthetic acceptance.",
+  "limits": [
+    "Eleven pre-existing historical/snapshot-contract failures remain; not a clean whole-suite claim.",
+    "Chromium emulation only; no physical-device/Safari acceptance or full accessibility certification.",
+    "Retained noindex discourages indexing but current edition is linked from the profile; public, not private.",
+    "Old source remains in public Git history; local archive is not staged or published.",
+    "Previously published backup/preview evidence and shared legacy assets are unchanged; no bulk removal or history rewrite."
+  ],
+  "closure": {
+    "scope": "documentation/evidence only",
+    "verification": "Own run/build, candidate hashes and clean/synchronized Git are read back after this record is committed; closure identity is not self-pinned."
+  }
+}

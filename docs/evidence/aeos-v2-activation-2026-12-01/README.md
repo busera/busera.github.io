@@ -2,6 +2,12 @@
 
 [AEOS delivery record](../../../aeos/README.md) owns current publication status. [DESIGN.md](../../../DESIGN.md) is the accepted type/palette reference. This directory retains the local candidate and subsequent exact-source publication evidence, not a second task lifecycle.
 
+## Publication
+
+Product source `0d50dca5fd794ef1906c9b8b72185059fb259f17` passed Pages run `46622051294`; the Pages build API names that exact source and reports `built`. [Live identities](live.json) verifies all 21 candidate resources plus three unchanged pages. [Live browser checks](aeos-activation-live.json) covers the actual profile entry, phone typography, keyboard theme control, linked reference/back/reload, native disclosure, fallbacks and all five retired routes. [Archive boundary](archive-boundary.json) verifies the ignored archive is untracked and its public manifest URL returns 404. [Consolidated verification](verification.json) binds these artifacts and cleanup.
+
+The local width/visual matrix is reused by exact deployed HTML/CSS identity; new live captures inspect only the narrow overview and desktop reference. No product byte changes in the documentation closure. Its own run/build/hash/synchronization readback is performed after that commit, rather than self-pinning a commit in a file it changes. The nonblocking upstream Node-runtime deprecation annotation is recorded, not repaired in this wave.
+
 ## Local evidence
 
 - [Candidate identities](candidate.json) lists all 21 served resources and three unchanged live-page baselines. The shared design-card commit is included in this wave; it does not create a design webpage.

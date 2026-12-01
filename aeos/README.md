@@ -1,6 +1,18 @@
 # AEOS introduction website
 
-## Current candidate — v2 typography and activation
+## Current publication — v2 typography and activation
+
+[Open AEOS](https://busera.github.io/aeos/) now opens the active [v2 overview](https://busera.github.io/aeos/v2/); [the full reference](https://busera.github.io/aeos/v2/reference.html) uses the same DESIGN.md typography. Product source `0d50dca5fd794ef1906c9b8b72185059fb259f17` passed exact-source Pages run `46622051294`. All 21 served resources match that candidate; the root profile and both Model Risk pages retain their pre-publication hashes. Existing legacy Pages `main:/` is unchanged.
+
+Both pages have Model Risk-led font sizes, 14px phone navigation and a 12px auxiliary-text floor. Phone explorer tabs reflow into two rows; document-map labels have taller nodes at unchanged centres. Product wording, relationship identities, original palette/scripts, profile content and Model Risk are unchanged. DESIGN.md is finished and included in the publication, without a separate design webpage.
+
+All five retired AEOS entry URLs now open v2; known deep links retain their reference destinations and chosen theme. The old editions are preserved only in the git-ignored local project archive `_archive/aeos-legacy-2026-12-01/`, not as an online archive. Its 39 legacy AEOS files and shared icon match baseline Git; all 48 members retain recorded hashes. No archive file is tracked, and the public archive-manifest URL returns 404. Shared legacy assets, previous backup/preview evidence and public Git history remain intact. Restoration is a separate action.
+
+[Verification evidence](../docs/evidence/aeos-v2-activation-2026-12-01/README.md) binds local typography/layout checks, fourteen expanded records, map routes, exact live identities and the real profile-to-v2 journey, keyboard theme control, linked reference/back/reload, native disclosure and no-JS/reduced-motion fallbacks. The final AEOS-only run has 90 passing checks and the same eleven pre-existing historical/snapshot-contract failures, with no new failures. The task preview server is stopped and its port has no listener; the exact verification browser page was closed with absence readback. Closure edits are documentation/evidence only.
+
+Recommended owner review: inspect the larger reading text and two-row explorer tabs on a phone, then the document map and expanded EWP card in the full reference. These are optional visual/compatibility checks, not unmet automated gates. Chromium emulation is not physical-device/Safari acceptance or full accessibility certification. The retained noindex marker discourages indexing, but the active page is linked from the profile and is public, not private. A nonblocking GitHub Node-runtime deprecation warning remains outside this typography/activation scope.
+
+## Historical candidate — v2 typography and activation
 
 Local verification is complete; exact-source publication/readback is the remaining step. [Verification record](../docs/evidence/aeos-v2-activation-2026-12-01/README.md) contains the typography/layout, route, archive and test evidence. The final AEOS-only run has 90 passing checks and the same eleven pre-existing historical failures, with no new failures. The 39 retired AEOS files and one shared icon match baseline Git; all 48 archive members retain their recorded hashes.
 

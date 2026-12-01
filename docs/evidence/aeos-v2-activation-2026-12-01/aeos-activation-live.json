@@ -1,0 +1,87 @@
+{
+  "source": "0d50dca5fd794ef1906c9b8b72185059fb259f17",
+  "profile_entry": {
+    "path": "/aeos/v2/",
+    "theme": "light",
+    "title": "\ud83d\udc34 AEOS | AI-augmented audit engagements"
+  },
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "live_phone": {
+    "width": 320,
+    "overflow": false,
+    "body": "18px",
+    "nav": "14px",
+    "hero": "36px",
+    "title": "12px",
+    "tabs": "grid"
+  },
+  "to_reference": {
+    "path": "/aeos/v2/reference.html",
+    "theme": "dark"
+  },
+  "native_disclosure": "opened and restored",
+  "back_reload": {
+    "path": "/aeos/v2/index.html",
+    "theme": "dark",
+    "query": "dark"
+  },
+  "reduced_motion": {
+    "reduce": true,
+    "scroll": "auto"
+  },
+  "no_js": {
+    "canary": true,
+    "hiddenControls": "none",
+    "overflow": false
+  },
+  "restored": {
+    "enhanced": true,
+    "reduce": false
+  },
+  "retired_live_routes": [
+    {
+      "entry": "/aeos/",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/original.html",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/studio/",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/studio/initial.html",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/studio/white.html",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    }
+  ]
+}
