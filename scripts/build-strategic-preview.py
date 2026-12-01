@@ -3,9 +3,16 @@ Uses the installed Ruby YAML reader and Pandoc; does not install dependencies.
 Run from any cwd: python3 scripts/build-strategic-preview.py
 """
 from pathlib import Path
-import base64, hashlib, html, json, re, subprocess
+import argparse, base64, hashlib, html, json, re, subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--output-prefix', default='previews/profile-strategic', help='New preview/evidence prefix below previews/')
+parser.add_argument('--local-links', action='store_true', help='Use own-site relative links in this derived local review only')
+args=parser.parse_args()
+out=ROOT/(args.output_prefix+'.html')
+evidence_out=ROOT/(args.output_prefix+'-evidence.json')
+assert out.resolve().is_relative_to(ROOT/'previews') and evidence_out.resolve().is_relative_to(ROOT/'previews'), 'Review artifacts must stay under previews/'
 def read(p): return (ROOT/p).read_text()
 def yaml(p):
     return json.loads(subprocess.check_output(['ruby','-r','yaml','-r','json','-e','puts JSON.generate(YAML.load_file(ARGV[0]))',str(ROOT/p)]))
@@ -77,9 +84,12 @@ footer=template[template.index('    <section class="connect"'):]
 footer=re.sub(r'{% for link in site.additional_links %}.*?{% endfor %}',''.join('<a href="'+esc(link['url'])+'">'+esc(link['title'])+' ↗</a>' for link in cfg['additional_links']),footer)
 parts.append(expand(footer))
 result='\n'.join(parts)
+if args.local_links:
+    result=result.replace('href="https://busera.github.io/', 'href="/')
 assert '{{' not in result and '{%' not in result and '<script' not in result.lower()
-out=ROOT/'previews/profile-strategic.html';out.write_text(result)
+out.parent.mkdir(parents=True,exist_ok=True)
+out.write_text(result)
 paths=['_config.yml','index.md','profile-proposal.html','_layouts/profile-white.html','_includes/profile-white-item.html','assets/profile-white.css','scripts/build-strategic-preview.py']
-evidence={'kind':'derived offline preview, not native Jekyll compilation','source_sha256':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in paths},'sections':len(page['section_order']),'records':sum(len(s['content']) for s in cfg['content']),'preview_sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'publication':'not pushed or published; owner review required'}
-(ROOT/'previews/profile-strategic-evidence.json').write_text(json.dumps(evidence,indent=2)+'\n')
+evidence={'kind':'derived offline preview, not native Jekyll compilation','local_links':args.local_links,'source_sha256':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in paths},'sections':len(page['section_order']),'records':sum(len(s['content']) for s in cfg['content']),'preview_sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'publication':'not pushed or published; owner review required'}
+evidence_out.write_text(json.dumps(evidence,indent=2)+'\n')
 print(json.dumps(evidence,indent=2))

@@ -1,0 +1,12 @@
+/* Model-origin explanation; the car and shared theme stay unchanged. */
+.model-focus-page .intro-note p { font-size: 19px; line-height: 1.65; }
+.model-focus-page .scenario-controls { gap: 8px; flex-wrap: wrap; }
+.model-focus-page .scenario-controls button { min-height: 52px; font-size: 17px; }
+.model-focus-page .scenario-constant { font-size: 18px; line-height: 1.6; }
+.model-focus-page .comparison p, .model-focus-page .scenario-result p { font-size: 19px; line-height: 1.7; }
+.model-focus-page .scenario-result h4 { font-size: 18px; }
+@media (max-width: 700px) {
+  .model-focus-page .intro-note p, .model-focus-page .comparison p, .model-focus-page .scenario-result p { font-size: 18px; }
+  .model-focus-page .scenario-controls button { flex: 1 1 40%; font-size: 16px; }
+  .model-focus-page .scenario-result { grid-template-columns: 1fr; gap: 12px; }
+}

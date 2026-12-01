@@ -1,0 +1,325 @@
+{
+  "preview_kind": "Derived profile rendering, not native Jekyll; explainer files are packaged static HTML.",
+  "url": "http://127.0.0.1:63171/",
+  "states": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "items": [
+        {
+          "title": "AEOS",
+          "href": "/aeos/",
+          "height": 44
+        },
+        {
+          "title": "AIRUM",
+          "href": "/AIRUM-public-demo/",
+          "height": 44
+        },
+        {
+          "title": "Model Risk",
+          "href": "/model-risk/",
+          "height": 44
+        }
+      ],
+      "broken": 0,
+      "origins": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "items": [
+        {
+          "title": "AEOS",
+          "href": "/aeos/",
+          "height": 44
+        },
+        {
+          "title": "AIRUM",
+          "href": "/AIRUM-public-demo/",
+          "height": 44
+        },
+        {
+          "title": "Model Risk",
+          "href": "/model-risk/",
+          "height": 44
+        }
+      ],
+      "broken": 0,
+      "origins": []
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "items": [
+        {
+          "title": "AEOS",
+          "href": "/aeos/",
+          "height": 44
+        },
+        {
+          "title": "AIRUM",
+          "href": "/AIRUM-public-demo/",
+          "height": 44
+        },
+        {
+          "title": "Model Risk",
+          "href": "/model-risk/",
+          "height": 44
+        }
+      ],
+      "broken": 0,
+      "origins": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "items": [
+        {
+          "title": "AEOS",
+          "href": "/aeos/",
+          "height": 44
+        },
+        {
+          "title": "AIRUM",
+          "href": "/AIRUM-public-demo/",
+          "height": 44
+        },
+        {
+          "title": "Model Risk",
+          "href": "/model-risk/",
+          "height": 44
+        }
+      ],
+      "broken": 0,
+      "origins": []
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "items": [
+        {
+          "title": "AEOS",
+          "href": "/aeos/",
+          "height": 44
+        },
+        {
+          "title": "AIRUM",
+          "href": "/AIRUM-public-demo/",
+          "height": 44
+        },
+        {
+          "title": "Model Risk",
+          "href": "/model-risk/",
+          "height": 44
+        }
+      ],
+      "broken": 0,
+      "origins": []
+    }
+  ],
+  "captures": [
+    {
+      "path": "docs/evidence/model-risk-integration-2026-12-01/profile-model-risk-1440.png",
+      "width": 1440,
+      "sha256": "8c19c2f4c165c7a3ad8664354ffb9be38e048f758c27e66f99fafce463553264"
+    },
+    {
+      "path": "docs/evidence/model-risk-integration-2026-12-01/profile-model-risk-390.png",
+      "width": 390,
+      "sha256": "901bdfa205afa8dc4aee77046ca8d8edd1285ee29690afa28214fc47b6315acc"
+    },
+    {
+      "path": "docs/evidence/model-risk-integration-2026-12-01/profile-model-risk-320.png",
+      "width": 320,
+      "sha256": "0c2dd9ddb94af5f5b41258c6f98bce6fe650cd3499e62d9e3a24c92c7904f713"
+    },
+    {
+      "path": "docs/evidence/model-risk-integration-2026-12-01/profile-model-risk-entry-390.png",
+      "width": 390,
+      "scope": "complete new entry",
+      "sha256": "c6a5339aed02ab624e90106387c3cf140dd842438e8d1fe98246e13a30a6cd2f"
+    },
+    {
+      "path": "docs/evidence/model-risk-integration-2026-12-01/profile-model-risk-entry-320.png",
+      "width": 320,
+      "scope": "complete new entry",
+      "sha256": "c797a602e6c6d01b74ac36fb34b1196b8951bda3f565cc508d533ae95eb661d2"
+    }
+  ],
+  "publication": "not attempted",
+  "whitespace_check": {
+    "full_staged_exit": 2,
+    "inherited_only": true,
+    "verified_exact_source_lines": {"model-risk/car.html": [53, 61, 84], "model-risk/vendor/three.core.js": [50504]},
+    "derived_preview": "Whitespace-only line 622 also occurs in the frozen prior preview.",
+    "resolution": "Preserve the accepted source/library bytes. Run staged whitespace checking on all other files; package hashes and inverse reconstruction cover these preserved files. No Git configuration or approval protection changed."
+  },
+  "inbound": {
+    "path": "/model-risk/",
+    "risks": 8,
+    "nodes": 8
+  },
+  "probe_corrections": [
+    "Initial navigation probe had invalid nested selector quotes. Reconciled exact task tab, resumed only navigation with JSON-quoted selectors; width results preserved. Initial phone captures showed preceding items, so focused entry captures are still required. No product change."
+  ],
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark"
+  },
+  "native_disclosure": "software risk opened and closed",
+  "car": {
+    "path": "/model-risk/car.html",
+    "theme": "dark",
+    "canvas": true,
+    "status": "Loading the three-dimensional car…",
+    "controls": 12,
+    "origins": [
+      "http://127.0.0.1:63171"
+    ]
+  },
+  "engine_control": {
+    "pressed": "true",
+    "panelVisible": true
+  },
+  "reload_theme_preserved": true,
+  "roundtrip_return": {
+    "path": "/",
+    "hash": "#ai-and-audit",
+    "title": "Model Risk"
+  },
+  "no_js": {
+    "enhanced": false,
+    "risks": 8,
+    "overflow": false,
+    "themeControlHidden": true,
+    "backlink": "../#ai-and-audit"
+  },
+  "reduced_motion": {
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "emulation_restored": true,
+  "baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
+  "accepted_source": "c1afdd637e8cb7fab818f2ebdb4b7ece79df18e8",
+  "preservation": {
+    "edited_prior_paths": [
+      "_config.yml",
+      "docs/profile-white-proposal.md",
+      "scripts/build-strategic-preview.py",
+      "tests/profile-proposal.test.mjs"
+    ],
+    "untouched_tracked_files": 691,
+    "aeos_airum_biography_styles_historical_previews": "byte-identical"
+  },
+  "resources": {
+    "DEPENDENCIES.json": {
+      "status": 200,
+      "sha256": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9"
+    },
+    "app.js": {
+      "status": 200,
+      "sha256": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce"
+    },
+    "assets/reference.css": {
+      "status": 200,
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059"
+    },
+    "assets/theme.css": {
+      "status": 200,
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997"
+    },
+    "car.html": {
+      "status": 200,
+      "sha256": "d3866952dc0a4af5c981c4110319dc9727a974e85f2e8b346d7f4ccfc136057c"
+    },
+    "index.html": {
+      "status": 200,
+      "sha256": "22f8c6895b8fd71c4e154517a9a269c01de10ccbefaf4928db01ee4b794b9f2a"
+    },
+    "model-focus.css": {
+      "status": 200,
+      "sha256": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3"
+    },
+    "model-graphs.css": {
+      "status": 200,
+      "sha256": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379"
+    },
+    "model-risk-expansion.css": {
+      "status": 200,
+      "sha256": "436c073eb6c48c4e0142778b82d0f6b5df611c9b66d960116fcd58b60c303e78"
+    },
+    "model-risks.css": {
+      "status": 200,
+      "sha256": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7"
+    },
+    "page-controls.js": {
+      "status": 200,
+      "sha256": "a8e9e190e4f6291b1cd2a5fdc6499524c3a1f527c86804e50a8503d9ae6086ff"
+    },
+    "readability.css": {
+      "status": 200,
+      "sha256": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a"
+    },
+    "scene.css": {
+      "status": 200,
+      "sha256": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db"
+    },
+    "scene.js": {
+      "status": 200,
+      "sha256": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562"
+    },
+    "styles.css": {
+      "status": 200,
+      "sha256": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f"
+    },
+    "technical.css": {
+      "status": 200,
+      "sha256": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5"
+    },
+    "vendor/LICENSE": {
+      "status": 200,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "vendor/three.core.js": {
+      "status": 200,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    "vendor/three.module.js": {
+      "status": 200,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    }
+  },
+  "focused_tests": {
+    "command": "node --test tests/model-risk.test.mjs tests/profile-proposal.test.mjs",
+    "passed": 13,
+    "failed": 0
+  },
+  "preview_process": {
+    "session_id": "proc_5136890adfbe",
+    "pid": 12272,
+    "url": "http://127.0.0.1:63171/",
+    "root_mapping": "Serves the new derived preview at /; all other paths are actual packaged repository files. Not native Jekyll."
+  },
+  "visual_review": {
+    "scope": "Parent observation, not owner aesthetic acceptance.",
+    "inspected": [
+      "profile-model-risk-1440.png",
+      "profile-model-risk-entry-390.png",
+      "profile-model-risk-entry-320.png"
+    ],
+    "finding": "Matching sibling layout, legible complete new entry, no observed clipping/collision. Original whole-section phone captures showed preceding items and are not evidence of the full added entry."
+  },
+  "limits": [
+    "Unpublished. No remote request, push or Pages setting change.",
+    "Native Jekyll compilation unavailable locally; exact-source Pages compile remains a publication gate.",
+    "Safari and physical devices not tested.",
+    "Car canvas and one Engine control were checked; the unchanged source renderer matrix was reused, not repeated."
+  ]
+}

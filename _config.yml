@@ -86,6 +86,18 @@ content:
         description: |
           AIRUM helps translate broad AI risk taxonomies into inputs for risk-based audit planning. Auditors can explore a risk landscape, review source-backed examples and select relevant risks. The linked demonstration uses a reduced example dataset; the complete data core and detailed methodology are not included.
 
+      - layout: left
+        border: weak
+        title: Model Risk
+        sub_title: AI model risks, context and use
+        caption: December 2026
+        link: https://busera.github.io/model-risk/
+        link_text: Explore Model Risk
+        quote: >
+          Understand the risks that originate in an AI model and how its use changes the consequences.
+        description: |
+          An interactive guide to model reliability, alignment, harmful assistance, sensitive-data disclosure and software security. Visual maps connect model weaknesses to evaluation and use, while an optional car analogy explains the roles of the model, harness and safeguards.
+
   - title: Videos
     layout: list
     link: https://www.youtube.com/channel/UCeylEhSPTmVaLhWg3xsfbXg

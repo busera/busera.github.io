@@ -1,0 +1,17 @@
+{
+  "kind": "derived offline preview, not native Jekyll compilation",
+  "local_links": true,
+  "source_sha256": {
+    "_config.yml": "e67e34595d67cebe5b4d9723c0a31bf115c49080483903ea666ed8a0c9dd3450",
+    "index.md": "f0df54641d6d8cad5237cfc5e47fbe3fa679656e817dd711cb95786d1b342c7b",
+    "profile-proposal.html": "887720aa430b5a17b16302305acc36373c1c05ba20bbf7cbf2720ad199b494a6",
+    "_layouts/profile-white.html": "d2f8c192399a2a1f64cf2d213e635870b8783cea5d326b23c4927cc8aecf54c2",
+    "_includes/profile-white-item.html": "bd71cf58bb2f0c68479c5517c665d16516019ea5656a404903838c8ee7dacffe",
+    "assets/profile-white.css": "1e6880d7fd5b72d0dc2ba39d82c788d69b444b6dfd8f4623f158e7355c56b27e",
+    "scripts/build-strategic-preview.py": "d8aaffc28ac50b6bd0aeaad9fe3ab5acd68fea0e4a49d65dcd9fce6ce14a2324"
+  },
+  "sections": 9,
+  "records": 31,
+  "preview_sha256": "9ab0d4bc0d1f947d4b1dc9938ba436d9fe952f768681947aa30b3331baa592d1",
+  "publication": "not pushed or published; owner review required"
+}

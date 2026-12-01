@@ -1,0 +1,19 @@
+/* Main-page eight-node map. Historical figure styles and car stay unchanged. */
+.model-graphs .expanded-network { grid-template-rows: repeat(4, 1fr); }
+.model-graphs .expanded-network::before,
+.model-graphs .expanded-network::after {
+  top: calc((100% - 72px) / 8);
+  bottom: calc((100% - 72px) / 8);
+}
+.model-graphs .expanded-network .network-core { grid-row: 1 / 5; }
+.model-graphs .expanded-network .network-alignment { grid-row: 2; }
+.model-graphs .expanded-network .network-harmful,
+.model-graphs .expanded-network .network-software { grid-row: 4; }
+.model-graphs .expanded-network .network-software { border-style: dashed; }
+@media (max-width: 600px) {
+  .model-risks .model-risk { scroll-margin-top: 112px; }
+}
+@media (max-width: 850px) {
+  .model-graphs .expanded-network .network-memory::before { bottom: -18px; }
+  .model-graphs .expanded-network .network-software::before { bottom: 50%; }
+}

@@ -1,0 +1,53 @@
+/* Targeted readability for the selected technical-cutaway preview. */
+.car-lab { grid-template-columns: minmax(0, 1fr) 390px; }
+.component-controls button {
+  min-width: 0;
+  min-height: 64px;
+  padding: 13px 12px;
+  font-size: 18px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.component-controls button span { flex-shrink: 0; font-size: 14px; }
+.inspector { min-height: 0; padding: 28px; }
+.inspector .part-panel h3 { font-size: 36px; }
+.inspector .part-panel p,
+.inspector .part-panel dd { font-size: 19px; line-height: 1.7; }
+.inspector .part-panel dt,
+.inspector .part-panel p.eyebrow { font-size: 14px; line-height: 1.6; }
+.inspector .part-panel summary { min-height: 52px; font-size: 17px; line-height: 1.5; }
+.under-note { font-size: 19px; line-height: 1.7; color: var(--body); max-width: none; }
+.risk-thesis { gap: 20px 36px; padding-top: 55px; padding-bottom: 55px; }
+.risk-explanation { padding: 27px 30px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); }
+.risk-thesis .risk-explanation p { font-size: 19px !important; line-height: 1.7; color: var(--body); margin: 0; }
+.risk-thesis .risk-explanation p + p { margin-top: 20px; }
+@media (max-width: 1100px) {
+  .car-lab { grid-template-columns: minmax(0, 1fr) 360px; }
+}
+@media (max-width: 980px) {
+  .car-lab { grid-template-columns: minmax(0, 1fr); }
+  .inspector { grid-column: 1; grid-row: auto; }
+  .component-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .risk-thesis { grid-template-columns: minmax(0, 1fr); }
+  .risk-thesis h2 { max-width: 750px; }
+}
+@media (max-width: 600px) {
+  .component-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .component-controls button { display: block; min-height: 72px; padding: 12px 10px; font-size: 16px; overflow-wrap: normal; }
+  .component-controls button span { margin-right: 8px; font-size: 13px; }
+  .inspector { padding: 24px 20px; }
+  .inspector .part-panel h3 { font-size: 34px; }
+  .inspector .part-panel p,
+  .inspector .part-panel dd { font-size: 18px; }
+  .inspector .part-panel dt,
+  .inspector .part-panel p.eyebrow { font-size: 13px; }
+  .inspector .part-panel summary { font-size: 16px; }
+  .under-note { font-size: 18px; }
+  .risk-explanation { padding: 23px 20px; }
+  .risk-thesis .risk-explanation p { font-size: 18px !important; }
+}
+@media print {
+  .car-lab, .risk-thesis { display: block; }
+  .risk-explanation { margin-top: 20px; padding: 16px; break-inside: avoid; }
+  .under-note, .risk-thesis .risk-explanation p { font-size: 18px !important; }
+}

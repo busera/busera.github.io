@@ -1,0 +1,17 @@
+/* Renderer-only additions. V1 owns all page layout, typography and copy. */
+.three-stage { position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 1000 / 730; visibility: hidden; overflow: hidden; }
+.three-stage canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.three-stage canvas:active { cursor: grabbing; }
+.webgl-ready .three-stage { visibility: visible; }
+.webgl-ready #car-drawing { visibility: hidden; }
+.three-labels { position: absolute; inset: 0; pointer-events: none; }
+.three-label { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; pointer-events: auto; color: var(--blue); transform: translate(-50%,-50%); }
+.three-label span { display: grid; place-items: center; width: 25px; height: 25px; border: 1px solid var(--blue); border-radius: 50%; background: var(--canvas); font: 11px var(--mono); box-shadow: 0 2px 5px #00000012; }
+.three-label[aria-pressed='true'] span { color: var(--canvas); background: var(--blue); }
+.three-label:focus-visible { outline: 2px solid var(--blue); outline-offset: -3px; border-radius: 50%; }
+.three-hint { position: absolute; top: 13px; left: 17px; color: var(--muted); font: 11px var(--mono); pointer-events: none; }
+.three-status { position: absolute; z-index: 3; top: 16px; left: 16px; right: 16px; padding: 10px 14px; background: var(--canvas); color: var(--body); border: 1px solid var(--line); border-radius: 4px; font-size: 13px; }
+@media print {
+  .three-stage, .three-status { display: none !important; }
+  .webgl-ready #car-drawing { visibility: visible !important; }
+}

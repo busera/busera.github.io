@@ -9,6 +9,9 @@ const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>readFileSync(resolve(root,p),'utf8');
 const yaml=p=>JSON.parse(execFileSync('ruby',['-r','yaml','-r','json','-e','puts JSON.generate(YAML.load_file(ARGV[0]))',resolve(root,p)],{encoding:'utf8'}));
 const cfg=yaml('_config.yml');
+const baseline='c72978c7eb6ce128d0438cba32e625d41b10f1c3';
+const prior=p=>execFileSync('git',['show',baseline+':'+p],{cwd:root,encoding:'utf8'});
+const baselineCfg=JSON.parse(execFileSync('ruby',['-r','yaml','-r','json','-e','puts JSON.generate(YAML.load(STDIN.read))'],{input:prior('_config.yml'),encoding:'utf8'}));
 const frozenCfg=yaml('_backups/profile-2026-11-16-before-white/source/_config.yml');
 const page=yaml('profile-proposal.html');
 const layout=read('_layouts/profile-white.html');
@@ -31,7 +34,8 @@ test('Previous homepage backup has intact hashes and unchanged legacy assets',()
   assert.doesNotMatch(read(folder+'snapshot.html'),/<script|@import/i);
 });
 
-test('Strategic revision preserves prior records, links, credentials and non-editorial configuration',()=>{
+test('Historical strategic revision preserves prior records, links, credentials and non-editorial configuration',()=>{
+  const cfg=baselineCfg;
   const before=yaml('_backups/profile-2026-11-16-before-strategic/source/_config.yml');
   const editable={AEOS:['description'],AIRUM:['description'],
     'Major Global Pharmaceutical Company':['sub_title','caption','quote','description'],
@@ -151,10 +155,11 @@ test('Historical preview retains frozen records/styles except the scoped live-on
   for(const [,id] of preview.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id),id);
 });
 
-test('Strategic offline preview matches source fingerprints, all bodies, titles and destinations',()=>{
+test('Historical strategic offline preview matches its pinned source fingerprints, bodies, titles and destinations',()=>{
+  const cfg=baselineCfg;
   const render=read('previews/profile-strategic.html');
   const evidence=JSON.parse(read('previews/profile-strategic-evidence.json'));
-  for(const [path,hash] of Object.entries(evidence.source_sha256)) assert.equal(createHash('sha256').update(readFileSync(resolve(root,path))).digest('hex'),hash,path);
+  for(const [path,hash] of Object.entries(evidence.source_sha256)) assert.equal(createHash('sha256').update(prior(path)).digest('hex'),hash,path);
   assert.equal(createHash('sha256').update(render).digest('hex'),evidence.preview_sha256);
   assert.equal(evidence.records,30);assert.equal(evidence.sections,9);
   assert.equal([...render.matchAll(/data-source-title=/g)].length,30);

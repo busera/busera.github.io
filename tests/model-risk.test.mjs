@@ -1,0 +1,83 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const read=p=>readFileSync(resolve(root,p),'utf8');
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const before=p=>execFileSync('git',['show','c72978c7eb6ce128d0438cba32e625d41b10f1c3:'+p],{cwd:root,encoding:'utf8'});
+const yaml=s=>JSON.parse(execFileSync('ruby',['-r','yaml','-r','json','-e','puts JSON.generate(YAML.load(STDIN.read))'],{input:s,encoding:'utf8'}));
+const cfg=yaml(read('_config.yml'));
+const manifest=JSON.parse(read('model-risk/provenance.json'));
+
+test('Model Risk is one added sibling after AEOS/AIRUM; all prior profile content is preserved',()=>{
+  const current=structuredClone(cfg),section=current.content.find(s=>s.title==='AI and Audit');
+  assert.deepEqual(section.content.map(i=>i.title),['AEOS','AIRUM','Model Risk']);
+  const added=section.content.pop();
+  assert.equal(added.link,'https://busera.github.io/model-risk/');
+  assert.equal(added.link_text,'Explore Model Risk');
+  for(const key of ['layout','border']) assert.equal(added[key],section.content[0][key]);
+  assert.equal(added.sub_title,'AI model risks, context and use');
+  assert.deepEqual(current,yaml(before('_config.yml')));
+  for(const file of ['index.md','profile-proposal.html','_layouts/profile-white.html','_includes/profile-white-item.html','assets/profile-white.css','previews/profile-strategic.html','previews/profile-strategic-evidence.json']) assert.equal(read(file),before(file),file);
+});
+
+test('New derived preview has current fingerprints and the Model Risk item without modifying prior previews',()=>{
+  const rendered=read('previews/profile-model-risk.html');
+  const evidence=JSON.parse(read('previews/profile-model-risk-evidence.json'));
+  for(const [path,digest] of Object.entries(evidence.source_sha256)) assert.equal(hash(readFileSync(resolve(root,path))),digest,path);
+  assert.equal(hash(rendered),evidence.preview_sha256);
+  const records=cfg.content.flatMap(s=>s.content);
+  assert.equal(evidence.records,records.length);
+  assert.equal(evidence.records,31);
+  assert.equal([...rendered.matchAll(/data-source-title=/g)].length,records.length);
+  for(const item of records) assert.equal(rendered.split('data-source-title="'+item.title.replaceAll('&','&amp;').replaceAll('"','&quot;')+'"').length-1,1,item.title);
+  assert.ok(evidence.local_links);
+  assert.match(rendered,/<a class="item-link" href="\/model-risk\/">Explore Model Risk/);
+  assert.match(rendered,/id="ai-and-audit"/);
+  assert.match(rendered,/noindex,nofollow/);
+  assert.doesNotMatch(rendered,/<iframe|<script/);
+  assert.equal(rendered.match(/<style>([\s\S]*?)<\/style>/)[1],read('assets/profile-white.css'));
+});
+
+test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
+  assert.equal(manifest.source_commit,'c1afdd637e8cb7fab818f2ebdb4b7ece79df18e8');
+  for(const [file,record] of Object.entries(manifest.files)){
+    const bytes=readFileSync(resolve(root,'model-risk',file));
+    assert.equal(hash(bytes),record.sha256,file);
+    if(!manifest.html_edits[file]) assert.equal(hash(bytes),record.source_sha256,file);
+    else {
+      let restored=bytes.toString();
+      for(const edit of [...manifest.html_edits[file]].reverse()) {
+        assert.equal(restored.split(edit.new).length-1,edit.count,file);
+        restored=restored.split(edit.new).join(edit.old);
+      }
+      assert.equal(hash(restored),record.source_sha256,file);
+    }
+  }
+  const dependencies=JSON.parse(read('model-risk/DEPENDENCIES.json'));
+  for(const [source,info] of Object.entries(dependencies.files)) assert.equal(hash(readFileSync(resolve(root,'model-risk',source.replace('three/','')))),info.sha256,source);
+});
+
+test('Both packaged pages have working local resources, backlinks and model/car links',()=>{
+  for(const file of ['index.html','car.html']){
+    const html=read('model-risk/'+file);
+    for(const [,value] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
+      if(/^(?:data:|https?:|#)/.test(value)) continue;
+      const target=value.split('#')[0].split('?')[0];
+      assert.ok(existsSync(resolve(root,'model-risk',target)),file+' '+value);
+    }
+    assert.match(html,/class="portfolio-return" href="\.\.\/#ai-and-audit"/);
+    assert.equal([...html.matchAll(/<h1\b/g)].length,1);
+    assert.doesNotMatch(html,/\/Users\/|127\.0\.0\.1|localhost|<iframe/);
+  }
+  const main=read('model-risk/index.html');
+  assert.equal([...main.matchAll(/<details class="model-risk"/g)].length,9); // eight risks plus upkeep in context
+  assert.equal([...main.matchAll(/class="weakness-node /g)].length,8);
+  assert.match(main,/href="car.html#explore"/);
+  assert.doesNotMatch(main,/<script[^>]+(?:app|scene)\.js/);
+  assert.match(read('model-risk/car.html'),/href="index.html#model-risks"/);
+});

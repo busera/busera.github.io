@@ -1,0 +1,211 @@
+/* Page-owned layout and authored illustration. Reference theme copies stay intact. */
+:root {
+  --car-top: #c5dce9;
+  --car-side: #79a9c5;
+  --car-front: #a0c5d9;
+  --car-outline: #35576a;
+  --car-shadow: #dfe8ed;
+  --glass: #daedf3;
+  --metal: #b7c5cb;
+  --tire: #283945;
+  --tire-edge: #405362;
+  --hub: #e4ecf0;
+  --brake: #718896;
+  --seat: #46687c;
+  --driver: #21658c;
+  --skin: #bda48c;
+  --belt: #d0a15b;
+  --dash: #354e5f;
+  --screen: #87c8ed;
+  --engine-top: #367fa5;
+  --engine-side: #174d6c;
+  --engine-front: #21658c;
+  --lamp: #fff7df;
+  --road: #edf2f5;
+  --road-line: #c1ced7;
+}
+html { scroll-padding-top: 105px; }
+.header { gap: 24px; }
+.header nav { gap: 24px; }
+.header .brand strong { letter-spacing: 0; }
+.page-intro { display: grid; grid-template-columns: 1.25fr .75fr; gap: 65px; padding-top: 62px; padding-bottom: 55px; align-items: end; }
+.page-intro h1 { font-size: clamp(38px, 4vw, 60px); margin: 20px 0 0; line-height: 1.13; }
+.page-intro h1 span { color: var(--blue); }
+.intro-note { max-width: 375px; padding-bottom: 3px; }
+.intro-note p { font-size: 15px; }
+.intro-note p + p { margin-top: 12px; }
+.intro-note .text-link { margin-top: 12px; }
+.section-top { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 27px; }
+.section-top h2 { margin-top: 12px; font-size: clamp(29px, 2.9vw, 39px); }
+.section-top > p { font-size: 12px; line-height: 1.8; flex-shrink: 0; }
+.lab-section { padding-top: 28px; border-top: 1px solid var(--line); }
+.car-lab { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 18px 24px; align-items: start; }
+.scene-card { min-width: 0; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; background: var(--canvas); box-shadow: 0 16px 45px -18px rgb(32 42 50 / .2); }
+.scene { position: relative; background: var(--soft); overflow: hidden; }
+.scene svg { width: 100%; height: auto; display: block; }
+.scene-caption { display: flex; justify-content: space-between; gap: 12px; padding: 0 20px 15px; font: 10px/1.5 var(--mono); color: var(--muted); }
+.scene-caption span:first-child { color: var(--blue); }
+.scene-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 15px; border-top: 1px solid var(--line); }
+.scene-toolbar .button { min-height: 44px; padding: 10px 13px; border: 1px solid var(--line); font-size: 12px; gap: 12px; }
+.scene-toolbar .primary { border-color: var(--accent-fill); }
+.scene-toolbar .secondary { color: var(--body); }
+.scene-toolbar > span { margin-left: auto; font-size: 10px; color: var(--muted); }
+.car-part { transform: translate(0, 0); transform-box: view-box; transition: transform 380ms cubic-bezier(.22,.7,.25,1), opacity 240ms ease, filter 240ms ease; cursor: pointer; }
+.car-part.is-active { filter: drop-shadow(0 0 5px rgb(33 101 140 / .3)); }
+.scene.exploded .car-part { transform: translate(var(--dx), var(--dy)); }
+.scene:not(.exploded)[data-selected='engine'] .car-part[data-art-part='vehicle'],
+.scene:not(.exploded)[data-selected='driver'] .car-part[data-art-part='vehicle'],
+.scene:not(.exploded)[data-selected='restraints'] .car-part[data-art-part='vehicle'],
+.scene:not(.exploded)[data-selected='dashboard'] .car-part[data-art-part='vehicle'],
+.scene:not(.exploded)[data-selected='steering'] .car-part[data-art-part='vehicle'],
+.scene:not(.exploded)[data-selected='fuel'] .car-part[data-art-part='vehicle'] { opacity: .46; }
+.car-part polygon { stroke: var(--car-outline); stroke-width: 1.2px; stroke-linejoin: round; }
+.glass { opacity: .85; }
+.part-badge { opacity: 0; transition: opacity 180ms ease; pointer-events: none; }
+.exploded .part-badge, .is-active .part-badge { opacity: 1; }
+.part-badge circle { fill: var(--canvas); stroke: var(--blue); stroke-width: 1.5; }
+.part-badge text { text-anchor: middle; font: 13px var(--mono); fill: var(--blue); }
+.component-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; grid-column: 1; }
+.component-controls button { display: flex; align-items: center; gap: 10px; text-align: left; padding: 10px 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--canvas); color: var(--body); font-size: 11px; min-height: 48px; }
+.component-controls button span { color: var(--muted); font: 9px var(--mono); }
+.component-controls button[aria-pressed='true'] { background: var(--pale); color: var(--blue); border-color: var(--blue); }
+.component-controls button:hover { border-color: var(--blue); }
+.component-controls button[aria-pressed='true'] span { color: var(--blue); }
+.inspector { grid-column: 2; grid-row: 1 / 3; padding: 25px 24px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; min-height: 565px; }
+.part-panel + .part-panel { margin-top: 35px; padding-top: 25px; border-top: 1px solid var(--line); }
+.enhanced .part-panel + .part-panel { margin: 0; padding: 0; border: 0; }
+.part-panel h3 { font: 400 32px/1.15 var(--serif); letter-spacing: -.035em; margin: 15px 0 18px; }
+.panel-thesis { font-size: 15px; color: var(--ink); }
+.part-panel dl { margin: 24px 0; }
+.part-panel dl div + div { margin-top: 18px; }
+.part-panel dt { font: 10px/1.5 var(--mono); color: var(--blue); margin-bottom: 7px; text-transform: uppercase; letter-spacing: .07em; }
+.part-panel dd { margin: 0; font-size: 12px; color: var(--body); line-height: 1.75; }
+.takeaway { border-top: 1px solid var(--line); padding-top: 17px; font-size: 13px; color: var(--ink); }
+.part-panel details { border-top: 1px solid var(--line); margin-top: 20px; }
+.part-panel summary { display: flex; align-items: center; gap: 12px; justify-content: space-between; padding: 10px 0; font-size: 11px; color: var(--blue); }
+.part-panel details p { font-size: 12px; line-height: 1.8; padding: 5px 0 12px; }
+.under-note { margin-top: 21px; max-width: 900px; font-size: 11px; color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.no-script-note { padding: 20px; font-size: 13px; }
+.risk-thesis { padding-top: 85px; padding-bottom: 85px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 70px; align-items: start; }
+.risk-thesis .eyebrow { grid-column: 1 / -1; }
+.risk-thesis h2 { font-size: 38px; max-width: 490px; }
+.risk-thesis > p:not(.eyebrow) { font-size: 15px; }
+.risk-thesis .thesis-foot { grid-column: 2; color: var(--blue); font-size: 12px !important; }
+.scenario-section { background: var(--soft); border-block: 1px solid var(--line); padding: 65px 0; }
+.scenario-controls { display: flex; gap: 5px; padding-bottom: 15px; border-bottom: 1px solid var(--line); margin-bottom: 30px; }
+.scenario-controls button { padding: 11px 18px; min-height: 46px; background: transparent; border: 1px solid transparent; border-radius: 4px; color: var(--muted); font-size: 13px; }
+.scenario-controls button[aria-pressed='true'] { color: var(--blue); background: var(--canvas); border-color: var(--line); }
+.scenario-panel + .scenario-panel { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 30px; }
+.enhanced .scenario-panel + .scenario-panel { border: 0; margin: 0; padding: 0; }
+.scenario-panel h3 { font: 400 32px/1.2 var(--serif); margin: 11px 0; letter-spacing: -.03em; }
+.scenario-constant { font-size: 13px; margin-bottom: 26px; }
+.comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.comparison > div { background: var(--canvas); border: 1px solid var(--line); border-radius: 5px; padding: 25px 27px; }
+.comparison .mini-label { font-size: 11px; }
+.comparison p { margin-top: 14px; font-size: 15px; }
+.scenario-result { display: grid; grid-template-columns: 1fr 2fr; gap: 35px; margin-top: 25px; padding-top: 24px; border-top: 1px solid var(--line); }
+.scenario-result h4 { margin: 0; font: 500 15px/1.6 var(--sans); }
+.scenario-result p { font-size: 13px; }
+.limits-section { padding-top: 65px; padding-bottom: 65px; }
+.limit-list { border-top: 1px solid var(--line); }
+.limit-list details { border-bottom: 1px solid var(--line); }
+.limit-list summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 65px; font-size: 16px; padding: 16px 0; }
+.limit-list summary span { color: var(--blue); }
+.limit-list details p { max-width: 900px; padding: 0 0 25px; font-size: 14px; }
+.page-footer a { display: inline-flex; align-items: center; min-height: 44px; font-size: 11px; color: var(--blue); text-decoration: none; }
+html[data-motion='off'] *, html[data-motion='off'] *::before, html[data-motion='off'] *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+html[data-motion='off'] { scroll-behavior: auto; }
+@media screen {
+  :root[data-theme='dark'] { --car-top: #749eb8; --car-side: #355d77; --car-front: #507b95; --car-outline: #a1c4d7; --car-shadow: #111d28; --glass: #23465b; --metal: #809aa9; --tire: #131e29; --tire-edge: #5a7487; --hub: #bccfd8; --brake: #526c7c; --seat: #29475c; --driver: #6db0d8; --skin: #bea58c; --belt: #e5ba77; --dash: #1c3649; --engine-top: #77bcde; --engine-side: #2d6382; --engine-front: #427fa2; --road: #1b2b39; --road-line: #435c70; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) { --car-top: #749eb8; --car-side: #355d77; --car-front: #507b95; --car-outline: #a1c4d7; --car-shadow: #111d28; --glass: #23465b; --metal: #809aa9; --tire: #131e29; --tire-edge: #5a7487; --hub: #bccfd8; --brake: #526c7c; --seat: #29475c; --driver: #6db0d8; --skin: #bea58c; --belt: #e5ba77; --dash: #1c3649; --engine-top: #77bcde; --engine-side: #2d6382; --engine-front: #427fa2; --road: #1b2b39; --road-line: #435c70; }
+}
+@media (max-width: 1100px) {
+  .page-intro { gap: 35px; }
+  .page-intro h1 { font-size: 45px; }
+  .car-lab { grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; }
+  .component-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .scene-toolbar > span { width: 100%; margin: 0; }
+  .inspector { padding: 22px; }
+  .header { gap: 15px; padding-inline: 24px; }
+  .header nav { gap: 17px; }
+  .header nav a { font-size: 12px; }
+}
+@media (max-width: 820px) {
+  html { scroll-padding-top: 140px; }
+  .header { flex-wrap: wrap; }
+  .header nav { order: 3; width: 100%; margin: 0; justify-content: space-between; }
+  .header-controls { margin-left: auto; }
+  .page-intro { grid-template-columns: 1fr; gap: 25px; padding-top: 38px; padding-bottom: 35px; }
+  .page-intro h1 { font-size: 47px; }
+  .intro-note { max-width: 600px; }
+  .car-lab { grid-template-columns: 1fr; }
+  .scene-card { grid-column: 1; }
+  .component-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .inspector { grid-column: 1; grid-row: auto; min-height: 0; }
+  .part-panel h3 { font-size: 31px; }
+  .part-panel dl { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+  .part-panel dl div + div { margin: 0; }
+  .part-panel dd { font-size: 14px; }
+  .section-top > p { display: none; }
+  .risk-thesis { gap: 20px 35px; padding-block: 55px; }
+  .risk-thesis h2 { font-size: 32px; }
+}
+@media (max-width: 600px) {
+  .header { padding: 10px 20px 4px; gap: 3px 10px; }
+  .header nav a { font-size: 10px; }
+  .header .brand strong { font-size: 13px; }
+  .header .mark { font-size: 28px; }
+  .header-controls { gap: 5px; }
+  .header-controls .motion-button { padding-inline: 7px; font-size: 10px; }
+  .page-intro h1 { font-size: clamp(34px, 8.7vw, 47px); }
+  .page-intro h1 br { display: none; }
+  .section-top h2 { font-size: 29px; }
+  .intro-note p { font-size: 14px; }
+  .car-lab { gap: 13px; }
+  .window-bar { gap: 7px; font-size: 10px; padding: 12px; flex-wrap: wrap; }
+  .window-status { font-size: 8px; }
+  .scene-caption { font-size: 8px; padding: 0 12px 12px; }
+  .scene-toolbar { padding: 12px; }
+  .scene-toolbar > span { display: none; }
+  .component-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .component-controls button { min-height: 48px; font-size: 10px; padding: 9px; gap: 7px; }
+  .inspector { padding: 22px 19px; }
+  .part-panel dl { grid-template-columns: 1fr; gap: 18px; }
+  .part-panel dd { font-size: 13px; }
+  .part-panel details p { font-size: 13px; }
+  .under-note { font-size: 10px; }
+  .risk-thesis { grid-template-columns: 1fr; gap: 16px; }
+  .risk-thesis .thesis-foot { grid-column: 1; }
+  .risk-thesis h2 { font-size: 34px; }
+  .risk-thesis > p:not(.eyebrow) { font-size: 14px; }
+  .scenario-section { padding-block: 45px; }
+  .scenario-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  .scenario-controls button { font-size: 11px; padding: 9px 7px; border-color: var(--line); }
+  .scenario-panel h3 { font-size: 29px; }
+  .comparison { grid-template-columns: 1fr; gap: 12px; }
+  .comparison > div { padding: 21px; }
+  .comparison p { font-size: 14px; }
+  .scenario-result { grid-template-columns: 1fr; gap: 12px; }
+  .limits-section { padding-block: 45px; }
+  .limit-list summary { font-size: 14px; }
+  footer.wrap.page-footer { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  html { scroll-behavior: auto; }
+}
+@media print {
+  html { color-scheme: light; }
+  .header, .component-controls, .scene-toolbar, .scenario-controls, .intro-note .text-link, footer a { display: none !important; }
+  .wrap { width: 100%; }
+  .car-lab, .risk-thesis, .page-intro { display: block; }
+  .inspector { margin-top: 25px; }
+  .part-panel[hidden], .scenario-panel[hidden] { display: block !important; }
+  .part-panel + .part-panel { margin-top: 25px !important; padding-top: 20px !important; border-top: 1px solid #d3dce3 !important; }
+  p, dd { font-size: 12pt !important; }
+  .scene { max-width: 550px; }
+  .scenario-panel { break-inside: avoid; margin-top: 25px !important; }
+}
