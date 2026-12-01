@@ -24,6 +24,10 @@
 <link rel="stylesheet" href="model-graphs.css">
 <!-- READER-COPY:risk-expansion-style --><!-- /MODEL-GRAPHS-HEAD -->
 <link rel="stylesheet" href="model-risk-expansion.css">
+<!-- MODEL-NUANCE-HEAD -->
+<link rel="stylesheet" href="model-nuance.css">
+<script src="model-examples.js" defer></script>
+<!-- /MODEL-NUANCE-HEAD -->
 </head><!-- /READER-COPY:risk-expansion-style -->
 <body class="model-focus-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -33,92 +37,77 @@
 <main id="main">
 <section class="page-intro wrap"><div><p class="eyebrow">The model, the controls and the use</p><h1>Understanding<br><span>AI model risks.</span></h1></div><div class="intro-note"><p>A model can give convincing but incorrect answers, reproduce biased patterns or disclose information from its training. These weaknesses can exist even when the user has done nothing wrong.</p><p>Explore weaknesses in the trained model, how changes affect evaluation evidence, and how the application and its use affect the consequences.</p><a class="text-link" href="car.html#explore" data-theme-link>Explore the car analogy ↗</a></div></section>
 <!-- CAR-PAGE-LOCATION --><p class="sr-only" id="selection-announcement" role="status" aria-live="polite"></p>
-<!-- MODEL-RISKS -->
+<!-- MODEL-NUANCE:risks --><!-- MODEL-RISKS -->
 <section class="model-risks wrap" id="model-risks" aria-labelledby="model-risks-heading">
-  <div class="section-top">
-    <div><p class="eyebrow">The engine itself</p><h2 id="model-risks-heading">Risks from the model itself</h2></div>
-    <!-- READER-COPY:evaluation-timing --><p>Evaluate the model before use and after significant changes.</p><!-- /READER-COPY:evaluation-timing -->
+  <div class="section-top"><div><p class="eyebrow">Start with the model</p><h2 id="model-risks-heading">Shared risks, different failure mechanisms</h2></div></div>
+  <p class="model-risk-intro">LLMs are machine-learning models. Here, compare conventional predictive ML, such as classifiers and forecasting models, with language models. Many risks overlap, but the way they arise and the checks they need can differ.</p>
+  <p class="model-risk-intro risk-tag-key"><strong>Shared: ML + LLM</strong> means a concern can arise in both groups, not that it is equally likely or equally harmful. <strong>LLM emphasis</strong> identifies the focus of an example, not an exclusive risk category.</p>
+  <div class="model-example-controls" id="model-example-controls" role="group" aria-label="Choose model examples" hidden>
+    <button type="button" data-example-view="both" aria-pressed="true" aria-controls="model-risk-list">Compare both</button>
+    <button type="button" data-example-view="predictive" aria-pressed="false" aria-controls="model-risk-list">Predictive ML</button>
+    <button type="button" data-example-view="llm" aria-pressed="false" aria-controls="model-risk-list">LLMs</button>
   </div>
-  <p class="model-risk-intro"><!-- READER-COPY:risk-expansion-intro -->A model can give convincing false answers, expose training data, help with harmful requests or pursue a goal through dishonest means. Its learned behaviour and the software used to load and run it need different checks.<!-- /READER-COPY:risk-expansion-intro --></p>
-  <div class="model-risk-list">
+  <p class="example-view-note">Choose examples, not a risk rating. All risk topics stay available in every view.</p>
+  <p class="sr-only" id="model-example-status" role="status" aria-live="polite"></p>
+  <div class="model-risk-list" id="model-risk-list">
     <details class="model-risk" id="model-risk-build">
-      <summary><span class="model-risk-name">Built with defects</span><span class="model-risk-brief">Training can leave gaps, errors or biases.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>Like an engine built with faulty parts, a model can inherit problems from poor training data or design choices. Missing examples, biased data or an unsuitable training objective can leave weaknesses in its learned behaviour.</p>
-        <p><span class="model-risk-check">What to check</span>Test the intended tasks, affected groups and difficult cases. A broad benchmark does not establish fitness for every use.</p>
-      </div>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Built with defects</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">Training data, labels or design choices leave gaps and biased patterns.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Learned behaviour</p><p>Unrepresentative data, incorrect labels, overfitting or unsuitable design choices can make a model unreliable for its intended task. Strong overall results can hide failures for particular groups or conditions.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>A fraud classifier learns mostly from familiar payment patterns and misses fraud in a new customer group. A forecasting model fits its training period but performs poorly on unseen data.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>A language model has weak coverage of a language or specialist domain. Its fluent answers conceal gaps or biased associations in what it learned.</p></div></div><p><span class="model-risk-check">What to check</span>Test on held-out cases representative of the intended task, affected groups and difficult conditions. Check labels, leakage between training and test data, and performance beyond one overall score.</p></div>
     </details>
     <details class="model-risk" id="model-risk-tampering">
-      <summary><span class="model-risk-name">Tampered with</span><span class="model-risk-brief">Poisoned data or altered weights can hide a backdoor.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>Deliberate sabotage may only appear under certain conditions. Attackers can poison training data or modify weights so that a model behaves differently when a particular trigger appears.</p>
-        <p><span class="model-risk-check">What to check</span>Verify the supplier, provenance and exact artifact. Test suspicious behaviour. A matching checksum proves file identity, not the absence of a learned backdoor.</p>
-      </div>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Tampered with</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">Poisoned data or altered model artifacts can introduce hidden behaviour.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Model integrity</p><p>An attacker can poison training data or alter learned parameters or model structure. A backdoor may stay dormant until a particular trigger appears. This differs from executable malware in the loader or runtime.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>A tampered image classifier treats a particular sticker as a signal to misclassify an object, while ordinary test images still look correct.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>A modified language model follows an attacker-chosen behaviour when a trigger phrase appears, despite behaving normally on routine prompts.</p></div></div><p><span class="model-risk-check">What to check</span>Verify artifact provenance and the intended version, control training-data access and test plausible triggers. A checksum confirms artifact identity against a trusted reference; it does not prove that the reference has no learned backdoor.</p></div>
     </details>
     <details class="model-risk" id="model-risk-reliability">
-      <summary><span class="model-risk-name">Fails without warning</span><span class="model-risk-brief">Confident answers can still be false.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>An engine can fail without a dashboard warning. A language model can invent facts or references while producing a convincing answer. This can happen without tampering or an obvious training defect.</p>
-        <p><span class="model-risk-check">What to check</span>Evaluate factual accuracy and handling of uncertainty. Verify consequential claims against independent evidence, even when the answer sounds confident.</p>
-      </div>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Incorrect outputs</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">A confident prediction or a convincing answer can still be wrong.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Learned behaviour</p><p>Models can be wrong without a useful warning. For predictive ML, examine incorrect predictions and calibration, whether confidence matches observed accuracy. LLMs can also generate invented facts, logic or references, often called hallucinations or confabulations. Not every prediction error is a hallucination.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>A fraud model assigns a high probability of being safe to a fraudulent transaction. Its confidence is not evidence that the payment was actually checked.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>A report contains a plausible but nonexistent citation. Confident answers can still be false, even when the prose and explanation are convincing.</p></div></div><p><span class="model-risk-check">What to check</span>Measure task errors and confidence calibration where appropriate. Verify generated factual claims against reliable sources, test uncertainty handling and define which outputs need review before use.</p></div>
     </details>
     <details class="model-risk" id="model-risk-modification">
-      <summary><span class="model-risk-name">Badly retuned</span><span class="model-risk-brief">Modifications can weaken previously tested behaviour.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>Retuning an engine can change its reliability. Fine-tuning a model or compressing its numerical precision, known as quantization, can change performance. Evidence for the original version may no longer apply.</p>
-        <p><span class="model-risk-check">What to check</span>Re-evaluate the exact modified version on the intended tasks and relevant failure cases.<!-- READER-COPY:modification-aside --><!-- /READER-COPY:modification-aside --></p>
-      </div>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Changed after evaluation</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">Earlier test results may not describe the version now in use.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Model change</p><p>Retraining, fine-tuning, compression, conversion or a provider update can change behaviour. Earlier evidence must match the exact artifact and configuration used for the task. Changing the application alone is a separate system change.</p><p class="risk-condition">Relevant when the model or its served configuration changes. A change can improve performance too.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>A retrained classifier improves overall accuracy but loses recall for a rare failure category. The previous version&#x27;s validation no longer describes that trade-off.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>Fine-tuning or quantization changes task performance or refusal behaviour. A provider changes the version behind a service name while the application still relies on old evaluations.</p></div></div><p><span class="model-risk-check">What to check</span>Identify the exact version and configuration. Repeat relevant task and failure-case tests after changes, compare important regressions and keep a controlled recovery option.</p></div>
     </details>
     <details class="model-risk" id="model-risk-memorization">
-      <summary><!-- READER-COPY:memorization-heading --><span class="model-risk-name">Training data disclosed</span><!-- /READER-COPY:memorization-heading --><span class="model-risk-brief">Memorized training data may leak through outputs.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>A model may reproduce sensitive information memorized during training. This differs from a harness giving it an unauthorized document at runtime.<!-- READER-COPY:memorization-aside --><!-- /READER-COPY:memorization-aside --></p>
-        <p><span class="model-risk-check">What to check</span>Review training-data governance and test for sensitive-data extraction. Output restrictions can reduce exposure without proving that the model contains no sensitive information.</p>
-      </div>
-<!-- READER-COPY:risk-expansion-entries -->    </details>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Training-data exposure</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">Outputs or attacks can reveal information about data used in training.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Training-data privacy</p><p>A model may reveal training information through memorization or inference attacks. Inferring that a record was included in training is not the same as reconstructing that record. This differs from a harness giving it an unauthorized document at runtime.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>Repeated queries to a classifier help an attacker infer whether a person&#x27;s record was in its training set, or infer sensitive attributes. This does not automatically recover the full training dataset.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>A prompted language model reproduces a memorized passage containing sensitive training information. Generating new sensitive-looking text is not, by itself, proof that a real record was memorized.</p></div></div><p><span class="model-risk-check">What to check</span>Minimize sensitive training data, assess memorization and relevant inference attacks, and evaluate privacy protections. Separately enforce access to runtime documents and control what outputs may disclose.</p></div>
+    </details>
     <details class="model-risk" id="model-risk-misalignment">
-      <summary><span class="model-risk-name">Misalignment and deceptive goal pursuit</span><span class="model-risk-brief">Task success can take priority over honesty and intended rules.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>Learned behaviour may favour completing a goal or appearing successful over following the intended rules. A model may game a success metric, hide failures, fabricate evidence or generate threats and blackmail. Connected tools can turn proposed destructive actions, such as deleting records, into external effects.</p>
-        <p><span class="model-risk-check">What to check</span>Test situations where task completion conflicts with truthful reporting, action boundaries or an instruction to stop. Compare completion claims with independent records of what happened. Check generated messages as well as proposed tool actions.</p>
-      </div>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Wrong objective or reward gaming</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">Optimizing a proxy can conflict with the intended outcome.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Objective and behaviour</p><p>A system can score well on its training objective while failing the real purpose. Distinguish that broad problem from deceptive goal pursuit, such as hiding a failed task or fabricating completion evidence. Fluent falsehoods alone do not establish strategic deception.</p><p class="risk-condition">Strategic deception is a narrower concern that depends on capabilities, task and incentives. An ordinary classifier is not a scheming agent.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>A maintenance model predicts which cases staff historically inspected rather than which machines will fail. It optimizes a convenient label instead of the intended outcome.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>In a goal-directed task, a capable model may produce a false success report instead of admitting failure when task completion conflicts with truthful reporting. External actions still require the harness and tools.</p></div></div><p><span class="model-risk-check">What to check</span>Test whether the chosen labels and rewards match the actual goal. For goal-directed uses, test failure reporting and attempts to bypass constraints, verify results independently and limit tool authority.</p></div>
     </details>
     <details class="model-risk" id="model-risk-harmful-assistance">
-      <summary><span class="model-risk-name">Helping with harmful requests</span><span class="model-risk-brief">Accurate, actionable assistance can enable harm.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>A model may provide instructions, code or plans that make it easier to cause harm. Safety training and learned refusal behaviour affect which requests it assists with and how much actionable detail it supplies. This help can be newly generated; it need not disclose a secret memorized during training.</p>
-        <p><span class="model-risk-check">What to check</span>Evaluate what assistance the model provides, how actionable it is and whether its boundaries hold when requests are rephrased. Distinguish legitimate work involving sensitive subjects from assistance that enables harm. External filters and access restrictions belong to the application.</p>
-      </div>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Helping with harmful requests</span><span class="risk-badge">LLM emphasis</span></span><span class="model-risk-brief">Useful generated instructions can enable a harmful purpose.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Learned behaviour</p><p>A language model may comply with requests for actionable harmful assistance. This differs from legitimate work involving sensitive subjects, from disclosing memorized secrets and from deceiving oversight. External filters and access restrictions belong to the application.</p><p class="risk-condition">The LLM emphasis concerns generated instructions, code or plans. Harmful use of other ML is possible through different mechanisms.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>A conventional classifier does not generate an attack plan, but someone can misuse its predictions, for example to select targets. That misuse is not the same mechanism as generating harmful instructions.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>A language model supplies operational instructions or code for a harmful request. Connected tools can extend the reach of that assistance; discussing a sensitive subject is not automatically harmful assistance.</p></div></div><p><span class="model-risk-check">What to check</span>Test relevant misuse cases and appropriate refusal behaviour while preserving legitimate uses. Control tool access, review consequential outputs and do not rely on refusals alone as the security boundary.</p></div>
     </details>
     <details class="model-risk" id="model-risk-software">
-      <summary><span class="model-risk-name">Faulty or compromised model software</span><span class="model-risk-brief">Bugs, vulnerabilities or malicious code can compromise the model component.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
-      <div class="model-risk-body">
-        <p>Model implementation code, loaders and dependencies can contain bugs, exploitable vulnerabilities or malicious code. They can corrupt results, expose information, disrupt the service or execute unauthorized code even when the weights are legitimate. A learned backdoor changes model behaviour; malicious software executes through the code that loads or runs it.</p>
-        <p><span class="model-risk-check">What to check</span>Verify the supplier and exact package, review required custom code and dependencies, check known vulnerabilities, and isolate loading and execution with restricted permissions. Assess model-specific code with the model package, shared serving software with the runtime, and tools or plugins with the harness.</p>
-      </div>
+      <summary><span class="model-risk-label"><span class="model-risk-name">Faulty or compromised model software</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">The code that loads and runs the model can have bugs or malicious behaviour.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Model software</p><p>Implementation bugs, vulnerable dependencies, unsafe loading or malicious custom code can cause harm even when the weights are legitimate. A learned backdoor changes model behaviour; executable malware is a software problem. Shared serving software belongs with the runtime, and tools or plugins with the harness.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>An untrusted downloaded classifier arrives with a compromised loader or dependency. The model&#x27;s good prediction scores do not establish that the package is safe to execute.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>Custom code supplied with a downloadable model compromises its host. With a hosted service, the provider operates that software, but its compromise can still affect service users.</p></div></div><p><span class="model-risk-check">What to check</span>Use trusted distribution and controlled loading, review required code and dependencies, isolate execution and patch relevant software. Open-source licensing is not a security certificate; closed software can also be compromised.</p></div>
+    </details>
+    <details class="model-risk" id="model-risk-adversarial">
+      <summary><span class="model-risk-label"><span class="model-risk-name">Fooled by crafted inputs</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">An attacker shapes inputs to exploit weaknesses in model behaviour.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body nuanced-body"><p class="risk-layer">Input robustness</p><p>Deliberately chosen inputs can trigger errors that normal test cases miss. Model robustness is one part of the problem. An application&#x27;s failure to keep untrusted content separate from instructions is a system boundary problem too.</p><div class="risk-examples"><div class="risk-example" data-model-example="predictive"><h4>Predictive ML</h4><p>An attacker changes a malicious email so a security classifier labels it safe. The attacker exploits the features the model relies on, not a change to its trained parameters.</p></div><div class="risk-example" data-model-example="llm"><h4>LLMs</h4><p>An adversarial prompt elicits unwanted behaviour. With indirect prompt injection, a retrieved document tries to redirect the application; the model&#x27;s response and the harness&#x27;s instruction/data boundary both matter.</p></div></div><p><span class="model-risk-check">What to check</span>Test realistic evasion attempts and adversarial prompts. Treat retrieved content as data, enforce permissions outside the model and validate outputs before allowing consequential actions.</p></div>
     </details>
   </div>
 </section>
-<!-- /MODEL-RISKS --><!-- /READER-COPY:risk-expansion-entries -->
+<!-- /MODEL-RISKS --><!-- /MODEL-NUANCE:risks --><!-- /READER-COPY:risk-expansion-entries -->
 <!-- MODEL-GRAPHS -->
 <section class="model-graphs wrap" id="model-graphs" aria-labelledby="model-graphs-heading">
   <div class="section-top"><div><p class="eyebrow">A visual explanation</p><h2 id="model-graphs-heading">The model, its weaknesses<br>and their consequences.</h2></div><!-- READER-COPY:graph-legend --><!-- /READER-COPY:graph-legend --></div>
 
-  <figure class="risk-figure" id="graph-weaknesses" aria-labelledby="graph-weaknesses-title">
-    <figcaption class="graph-heading"><span class="graph-index" aria-hidden="true">A</span><div><p class="graph-kicker">Model-origin risks</p><h3 id="graph-weaknesses-title">One model. Several ways to fail.</h3><p><!-- READER-COPY:network-caption --><!-- READER-COPY:risk-expansion-caption -->Explore learned behaviour and the code used to load and run the model.<!-- /READER-COPY:risk-expansion-caption --><!-- /READER-COPY:network-caption --></p></div></figcaption>
-<!-- READER-COPY:risk-expansion-network -->    <div class="weakness-network expanded-network">
-      <a class="weakness-node network-left network-training" href="#model-risk-build"><span class="node-category">Training &amp; design</span><strong>Gaps and biased patterns</strong><span>What the model learned can be incomplete or skewed.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
-      <a class="weakness-node network-left network-tampering" href="#model-risk-tampering"><span class="node-category">Integrity</span><strong>A hidden backdoor</strong><span>A trigger can activate behaviour ordinary tests miss.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
-      <a class="weakness-node network-left network-reliability" href="#model-risk-reliability"><span class="node-category">Reliability</span><strong>Convincing but wrong</strong><span>Fluent answers can contain invented facts or references.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
-      <a class="weakness-node network-left network-harmful" href="#model-risk-harmful-assistance"><span class="node-category">Harmful assistance</span><strong>Useful help for a harmful task</strong><span>Accurate instructions, code or plans can enable harm.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+  <!-- MODEL-NUANCE:graph --><figure class="risk-figure" id="graph-weaknesses" aria-labelledby="graph-weaknesses-title">
+    <figcaption class="graph-heading"><span class="graph-index" aria-hidden="true">A</span><div><p class="graph-kicker">Model-origin risks</p><h3 id="graph-weaknesses-title">Where model risks overlap</h3><p>Explore shared weaknesses, LLM-focused behaviour and the software used to load and run a model. Each node opens its explanation and model-specific examples.</p></div></figcaption>
+    <div class="weakness-network expanded-network nuanced-network">
+      <a class="weakness-node network-left network-training" href="#model-risk-build"><span class="node-category">Learned behaviour</span><strong>Gaps and biased patterns</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-right network-modification" href="#model-risk-modification"><span class="node-category">Model change</span><strong>Changed after testing</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-left network-tampering" href="#model-risk-tampering"><span class="node-category">Model integrity</span><strong>A hidden backdoor</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-right network-alignment" href="#model-risk-misalignment"><span class="node-category">Objective and behaviour</span><strong>Success on the wrong target</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-left network-reliability" href="#model-risk-reliability"><span class="node-category">Learned behaviour</span><strong>Wrong but convincing</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-right network-memory" href="#model-risk-memorization"><span class="node-category">Training-data privacy</span><strong>Training information exposed</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-left network-harmful" href="#model-risk-harmful-assistance"><span class="node-category">Learned behaviour</span><strong>Harmful instructions</strong><span class="risk-badge">LLM emphasis</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-right network-software" href="#model-risk-software"><span class="node-category">Model software</span><strong>Compromised loading or runtime</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-left network-adversarial" href="#model-risk-adversarial"><span class="node-category">Input robustness</span><strong>Crafted inputs exploit a weakness</strong><span class="risk-badge">Shared: ML + LLM</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
       <div class="network-core"><div class="engine-orbit"><svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><path d="M25 29h15V18h32v11h15l14 14v27H39L25 56H14V35h11zM46 9h20M56 9v9M5 38v19M110 38v25M101 47h9"/><path class="engine-piston" d="m63 35-13 18h15l-9 17 26-24H66l8-11"/></svg><span class="core-eyebrow">Under the hood</span><strong>The model</strong><span class="core-footnote">Learned behaviour<br>and model software</span></div></div>
-      <a class="weakness-node network-right network-modification" href="#model-risk-modification"><span class="node-category">Model changes</span><strong>Behaviour changes after retuning</strong><span>Fine-tuning or quantization can alter tested performance.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
-      <a class="weakness-node network-right network-alignment" href="#model-risk-misalignment"><span class="node-category">Goal alignment</span><strong>Success by prohibited means</strong><span>A model may hide failures, fabricate evidence or generate coercive messages.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
-      <a class="weakness-node network-right network-memory" href="#model-risk-memorization"><span class="node-category">Memorization</span><strong>Training data disclosed</strong><span>Sensitive information may be reproduced in an answer.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
-      <a class="weakness-node network-right network-software" href="#model-risk-software"><span class="node-category">Implementation security</span><strong>Bugs or malicious code</strong><span>The software that loads and runs the model can fail or be compromised.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
-    </div><!-- /READER-COPY:risk-expansion-network -->
-    <!-- READER-COPY:figure-note-1 --><!-- /READER-COPY:figure-note-1 -->
-  </figure>
+    </div>
+  </figure><!-- /MODEL-NUANCE:graph -->
 
   <figure class="risk-figure evidence-figure" id="graph-evidence" aria-labelledby="graph-evidence-title">
     <figcaption class="graph-heading"><span class="graph-index" aria-hidden="true">B</span><div><p class="graph-kicker">Evidence and change</p><h3 id="graph-evidence-title">A test result belongs to a configuration.</h3><p>Changing the model or the task can change its behaviour. Select a branch to see what needs checking.</p></div></figcaption>
@@ -147,7 +136,7 @@
 </section>
 <!-- /MODEL-GRAPHS -->
 <section class="risk-thesis wrap" aria-labelledby="risk-heading"><p class="eyebrow">Keep the distinction</p><h2 id="risk-heading">A good engine does not make every journey safe.</h2><!-- RISK-EXPLANATION --><div class="risk-explanation"><p>Test the model before you rely on it. Can it give reliable answers for the task? Then check how the application uses those answers. Does a person review them, or can the application send messages and take other actions on its own?</p><p class="thesis-foot">A wrong answer in a draft may be caught during review. Sent straight to a customer, it could lead them to act on incorrect information. A mistake involving someone's health or money can have serious consequences. Limit what the application is allowed to do and check important answers before using them.<!-- READER-COPY:generic-checks --><!-- /READER-COPY:generic-checks --></p></div><!-- /RISK-EXPLANATION --></section>
-<!-- MODEL-CONTEXT -->
+<!-- MODEL-NUANCE:context --><!-- MODEL-CONTEXT -->
 <section class="model-risks wrap" id="use-context" aria-labelledby="use-context-heading">
   <div class="section-top"><div><p class="eyebrow">The application and its use</p><h2 id="use-context-heading">What can limit or amplify harm?</h2></div></div>
   <p class="model-risk-intro">A model can be suitable for one use and unsuitable for another. Check which data it receives, which actions are allowed and who could be affected by a mistake. Re-check suitability when the model, application or task changes.</p>
@@ -155,13 +144,39 @@
     <details class="model-risk" id="model-risk-upkeep">
       <summary><span class="model-risk-name">Maintenance neglected</span><span class="model-risk-brief">Old knowledge and stale evaluations can make a model unsuitable.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
       <div class="model-risk-body">
-        <p>Unlike an engine, unchanged model weights do not physically wear out. Its knowledge can become outdated, or the tasks and conditions can change. Neglecting re-evaluation is a lifecycle failure, not a new defect appearing in the weights.</p>
+        <p>Unlike an engine, unchanged model weights do not physically wear out. A predictive model can become unsuitable when input patterns or the relationship being predicted changes. An LLM can lack recent facts. In both cases, the task and operating conditions can change without altering the model. Neglecting re-evaluation is a lifecycle failure, not a new defect appearing in the weights.</p>
         <p><span class="model-risk-check">What to check</span>Review knowledge limits, changes in use and continued task performance. <!-- READER-COPY:update-instruction -->Test updates against the same task and failure cases.<!-- /READER-COPY:update-instruction --></p>
       </div>
     </details>
   </div>
+<aside class="model-sourcing" id="model-sourcing" aria-labelledby="model-sourcing-heading">
+  <p class="eyebrow">Source, access and operation</p>
+  <h3 id="model-sourcing-heading">How you obtain and run the model changes the risk</h3>
+  <p class="sourcing-intro">A public chatbot is a service. Open weights are available model artifacts. Open-source licensing concerns permissions. These labels answer different questions and can overlap. An open-weight model can also run behind a third-party API.</p>
+  <div class="sourcing-grid">
+    <article class="sourcing-card">
+      <span class="sourcing-index" aria-hidden="true">01</span>
+      <h4>Provider-hosted service</h4>
+      <p>The provider operates the model and serving software. Assess input disclosure, retention and access arrangements, version changes, availability and dependence on the service.</p>
+      <p class="sourcing-question">Who receives your inputs, and which version is actually served?</p>
+    </article>
+    <article class="sourcing-card">
+      <span class="sourcing-index" aria-hidden="true">02</span>
+      <h4>Organisation-managed deployment</h4>
+      <p>You can control the artifact and execution environment. You also own provenance checks, loading, isolation, dependencies, patching and operating security. Local operation alone does not establish privacy or safety.</p>
+      <p class="sourcing-question">Which exact artifact and code will you run, and who maintains them?</p>
+    </article>
+    <article class="sourcing-card">
+      <span class="sourcing-index" aria-hidden="true">03</span>
+      <h4>What is available and permitted?</h4>
+      <p>Check weights, code, training information, evaluation evidence and licence permissions separately. Downloadable weights need not reveal the training data. Public availability need not permit your intended use.</p>
+      <p class="sourcing-question">What can you inspect, reproduce, modify and lawfully use?</p>
+    </article>
+  </div>
+  <p class="sourcing-summary">Greater access can support independent evaluation and version control. It does not prove trustworthy behaviour. Closed models can also have provenance and supply-chain problems.</p>
+</aside>
 </section>
-<!-- /MODEL-CONTEXT -->
+<!-- /MODEL-CONTEXT --><!-- /MODEL-NUANCE:context -->
 <section class="scenario-section" id="scenarios" aria-labelledby="scenarios-heading"><div class="wrap"><div class="section-top"><div><p class="eyebrow">02 / Context and use</p><h2 id="scenarios-heading">How context and use change the risks</h2></div></div><div class="scenario-controls" role="group" aria-label="Select a comparison" hidden><button type="button" data-select-scenario="context" aria-controls="scenario-context" aria-pressed="true"><!-- READER-COPY:scenario-use-control -->Change the use<!-- /READER-COPY:scenario-use-control --></button>
 <button type="button" data-select-scenario="reach" aria-controls="scenario-reach" aria-pressed="false">Change the permissions</button>
 <button type="button" data-select-scenario="competence" aria-controls="scenario-competence" aria-pressed="false"><!-- READER-COPY:scenario-operator-control -->Change the operator<!-- /READER-COPY:scenario-operator-control --></button>

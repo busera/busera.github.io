@@ -1,0 +1,13 @@
+{
+  "phase": "tested candidate; deployment/readback pending",
+  "source_commit": "8ad12a7f3fac48d7d283c990f5a8596eced73ee1",
+  "candidate": "candidate.json",
+  "source_checks": "source-checks.json",
+  "scope": "scope.json",
+  "owner_approval": "Please update and publish.",
+  "publication_binding": "existing legacy main:/",
+  "limits": [
+    "Safari and physical devices not exercised.",
+    "No fresh web research or named-model licence/provider-policy verification."
+  ]
+}

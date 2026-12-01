@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffffff">
+<meta name="description" content="Understand AI model weaknesses, evaluation limits and how context and use affect consequences, with interactive visual maps.">
+<title>Understanding AI model risks | Under the hood</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2321658c'/%3E%3Ctext x='10' y='43' font-family='sans-serif' font-size='36' fill='white'%3Eai/%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/reference.css"><link rel="stylesheet" href="assets/theme.css"><link rel="stylesheet" href="styles.css">
+<script src="page-controls.js" defer></script>
+<!-- MODEL-RISKS-HEAD -->
+<link rel="stylesheet" href="model-risks.css">
+<!-- /MODEL-RISKS-HEAD -->
+<!-- READABILITY-HEAD -->
+<link rel="stylesheet" href="readability.css">
+<!-- /READABILITY-HEAD -->
+<!-- TECHNICAL-HEAD -->
+<link rel="stylesheet" href="technical.css">
+<!-- /TECHNICAL-HEAD -->
+<!-- MODEL-FOCUS-HEAD -->
+<link rel="stylesheet" href="model-focus.css">
+<!-- /MODEL-FOCUS-HEAD -->
+<!-- MODEL-GRAPHS-HEAD -->
+<link rel="stylesheet" href="model-graphs.css">
+<!-- READER-COPY:risk-expansion-style --><!-- /MODEL-GRAPHS-HEAD -->
+<link rel="stylesheet" href="model-risk-expansion.css">
+</head><!-- /READER-COPY:risk-expansion-style -->
+<body class="model-focus-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><a class="brand" href="#main"><span class="mark" aria-hidden="true">ai/</span><strong>Under the hood</strong></a>
+<nav aria-label="Page navigation"><a href="#model-risks">Model-origin risks</a><a href="#model-graphs">Visual maps</a><a href="#use-context">Context and use</a><a href="#scenarios">Compare uses</a><a href="car.html#explore" data-theme-link>Car analogy ↗</a></nav>
+<div class="header-controls"><button id="motion-toggle" class="motion-button" type="button" aria-pressed="false" hidden>Motion on</button><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/></svg></button></div></header>
+<main id="main">
+<section class="page-intro wrap"><div><p class="eyebrow">The model, the controls and the use</p><h1>Understanding<br><span>AI model risks.</span></h1></div><div class="intro-note"><p>A model can give convincing but incorrect answers, reproduce biased patterns or disclose information from its training. These weaknesses can exist even when the user has done nothing wrong.</p><p>Explore weaknesses in the trained model, how changes affect evaluation evidence, and how the application and its use affect the consequences.</p><a class="text-link" href="car.html#explore" data-theme-link>Explore the car analogy ↗</a></div></section>
+<!-- CAR-PAGE-LOCATION --><p class="sr-only" id="selection-announcement" role="status" aria-live="polite"></p>
+<!-- MODEL-RISKS -->
+<section class="model-risks wrap" id="model-risks" aria-labelledby="model-risks-heading">
+  <div class="section-top">
+    <div><p class="eyebrow">The engine itself</p><h2 id="model-risks-heading">Risks from the model itself</h2></div>
+    <!-- READER-COPY:evaluation-timing --><p>Evaluate the model before use and after significant changes.</p><!-- /READER-COPY:evaluation-timing -->
+  </div>
+  <p class="model-risk-intro"><!-- READER-COPY:risk-expansion-intro -->A model can give convincing false answers, expose training data, help with harmful requests or pursue a goal through dishonest means. Its learned behaviour and the software used to load and run it need different checks.<!-- /READER-COPY:risk-expansion-intro --></p>
+  <div class="model-risk-list">
+    <details class="model-risk" id="model-risk-build">
+      <summary><span class="model-risk-name">Built with defects</span><span class="model-risk-brief">Training can leave gaps, errors or biases.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>Like an engine built with faulty parts, a model can inherit problems from poor training data or design choices. Missing examples, biased data or an unsuitable training objective can leave weaknesses in its learned behaviour.</p>
+        <p><span class="model-risk-check">What to check</span>Test the intended tasks, affected groups and difficult cases. A broad benchmark does not establish fitness for every use.</p>
+      </div>
+    </details>
+    <details class="model-risk" id="model-risk-tampering">
+      <summary><span class="model-risk-name">Tampered with</span><span class="model-risk-brief">Poisoned data or altered weights can hide a backdoor.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>Deliberate sabotage may only appear under certain conditions. Attackers can poison training data or modify weights so that a model behaves differently when a particular trigger appears.</p>
+        <p><span class="model-risk-check">What to check</span>Verify the supplier, provenance and exact artifact. Test suspicious behaviour. A matching checksum proves file identity, not the absence of a learned backdoor.</p>
+      </div>
+    </details>
+    <details class="model-risk" id="model-risk-reliability">
+      <summary><span class="model-risk-name">Fails without warning</span><span class="model-risk-brief">Confident answers can still be false.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>An engine can fail without a dashboard warning. A language model can invent facts or references while producing a convincing answer. This can happen without tampering or an obvious training defect.</p>
+        <p><span class="model-risk-check">What to check</span>Evaluate factual accuracy and handling of uncertainty. Verify consequential claims against independent evidence, even when the answer sounds confident.</p>
+      </div>
+    </details>
+    <details class="model-risk" id="model-risk-modification">
+      <summary><span class="model-risk-name">Badly retuned</span><span class="model-risk-brief">Modifications can weaken previously tested behaviour.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>Retuning an engine can change its reliability. Fine-tuning a model or compressing its numerical precision, known as quantization, can change performance. Evidence for the original version may no longer apply.</p>
+        <p><span class="model-risk-check">What to check</span>Re-evaluate the exact modified version on the intended tasks and relevant failure cases.<!-- READER-COPY:modification-aside --><!-- /READER-COPY:modification-aside --></p>
+      </div>
+    </details>
+    <details class="model-risk" id="model-risk-memorization">
+      <summary><!-- READER-COPY:memorization-heading --><span class="model-risk-name">Training data disclosed</span><!-- /READER-COPY:memorization-heading --><span class="model-risk-brief">Memorized training data may leak through outputs.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>A model may reproduce sensitive information memorized during training. This differs from a harness giving it an unauthorized document at runtime.<!-- READER-COPY:memorization-aside --><!-- /READER-COPY:memorization-aside --></p>
+        <p><span class="model-risk-check">What to check</span>Review training-data governance and test for sensitive-data extraction. Output restrictions can reduce exposure without proving that the model contains no sensitive information.</p>
+      </div>
+<!-- READER-COPY:risk-expansion-entries -->    </details>
+    <details class="model-risk" id="model-risk-misalignment">
+      <summary><span class="model-risk-name">Misalignment and deceptive goal pursuit</span><span class="model-risk-brief">Task success can take priority over honesty and intended rules.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>Learned behaviour may favour completing a goal or appearing successful over following the intended rules. A model may game a success metric, hide failures, fabricate evidence or generate threats and blackmail. Connected tools can turn proposed destructive actions, such as deleting records, into external effects.</p>
+        <p><span class="model-risk-check">What to check</span>Test situations where task completion conflicts with truthful reporting, action boundaries or an instruction to stop. Compare completion claims with independent records of what happened. Check generated messages as well as proposed tool actions.</p>
+      </div>
+    </details>
+    <details class="model-risk" id="model-risk-harmful-assistance">
+      <summary><span class="model-risk-name">Helping with harmful requests</span><span class="model-risk-brief">Accurate, actionable assistance can enable harm.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>A model may provide instructions, code or plans that make it easier to cause harm. Safety training and learned refusal behaviour affect which requests it assists with and how much actionable detail it supplies. This help can be newly generated; it need not disclose a secret memorized during training.</p>
+        <p><span class="model-risk-check">What to check</span>Evaluate what assistance the model provides, how actionable it is and whether its boundaries hold when requests are rephrased. Distinguish legitimate work involving sensitive subjects from assistance that enables harm. External filters and access restrictions belong to the application.</p>
+      </div>
+    </details>
+    <details class="model-risk" id="model-risk-software">
+      <summary><span class="model-risk-name">Faulty or compromised model software</span><span class="model-risk-brief">Bugs, vulnerabilities or malicious code can compromise the model component.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>Model implementation code, loaders and dependencies can contain bugs, exploitable vulnerabilities or malicious code. They can corrupt results, expose information, disrupt the service or execute unauthorized code even when the weights are legitimate. A learned backdoor changes model behaviour; malicious software executes through the code that loads or runs it.</p>
+        <p><span class="model-risk-check">What to check</span>Verify the supplier and exact package, review required custom code and dependencies, check known vulnerabilities, and isolate loading and execution with restricted permissions. Assess model-specific code with the model package, shared serving software with the runtime, and tools or plugins with the harness.</p>
+      </div>
+    </details>
+  </div>
+</section>
+<!-- /MODEL-RISKS --><!-- /READER-COPY:risk-expansion-entries -->
+<!-- MODEL-GRAPHS -->
+<section class="model-graphs wrap" id="model-graphs" aria-labelledby="model-graphs-heading">
+  <div class="section-top"><div><p class="eyebrow">A visual explanation</p><h2 id="model-graphs-heading">The model, its weaknesses<br>and their consequences.</h2></div><!-- READER-COPY:graph-legend --><!-- /READER-COPY:graph-legend --></div>
+
+  <figure class="risk-figure" id="graph-weaknesses" aria-labelledby="graph-weaknesses-title">
+    <figcaption class="graph-heading"><span class="graph-index" aria-hidden="true">A</span><div><p class="graph-kicker">Model-origin risks</p><h3 id="graph-weaknesses-title">One model. Several ways to fail.</h3><p><!-- READER-COPY:network-caption --><!-- READER-COPY:risk-expansion-caption -->Explore learned behaviour and the code used to load and run the model.<!-- /READER-COPY:risk-expansion-caption --><!-- /READER-COPY:network-caption --></p></div></figcaption>
+<!-- READER-COPY:risk-expansion-network -->    <div class="weakness-network expanded-network">
+      <a class="weakness-node network-left network-training" href="#model-risk-build"><span class="node-category">Training &amp; design</span><strong>Gaps and biased patterns</strong><span>What the model learned can be incomplete or skewed.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-left network-tampering" href="#model-risk-tampering"><span class="node-category">Integrity</span><strong>A hidden backdoor</strong><span>A trigger can activate behaviour ordinary tests miss.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-left network-reliability" href="#model-risk-reliability"><span class="node-category">Reliability</span><strong>Convincing but wrong</strong><span>Fluent answers can contain invented facts or references.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-left network-harmful" href="#model-risk-harmful-assistance"><span class="node-category">Harmful assistance</span><strong>Useful help for a harmful task</strong><span>Accurate instructions, code or plans can enable harm.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <div class="network-core"><div class="engine-orbit"><svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><path d="M25 29h15V18h32v11h15l14 14v27H39L25 56H14V35h11zM46 9h20M56 9v9M5 38v19M110 38v25M101 47h9"/><path class="engine-piston" d="m63 35-13 18h15l-9 17 26-24H66l8-11"/></svg><span class="core-eyebrow">Under the hood</span><strong>The model</strong><span class="core-footnote">Learned behaviour<br>and model software</span></div></div>
+      <a class="weakness-node network-right network-modification" href="#model-risk-modification"><span class="node-category">Model changes</span><strong>Behaviour changes after retuning</strong><span>Fine-tuning or quantization can alter tested performance.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-right network-alignment" href="#model-risk-misalignment"><span class="node-category">Goal alignment</span><strong>Success by prohibited means</strong><span>A model may hide failures, fabricate evidence or generate coercive messages.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-right network-memory" href="#model-risk-memorization"><span class="node-category">Memorization</span><strong>Training data disclosed</strong><span>Sensitive information may be reproduced in an answer.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+      <a class="weakness-node network-right network-software" href="#model-risk-software"><span class="node-category">Implementation security</span><strong>Bugs or malicious code</strong><span>The software that loads and runs the model can fail or be compromised.</span><span class="node-link">Read the explanation <span aria-hidden="true">↗</span></span></a>
+    </div><!-- /READER-COPY:risk-expansion-network -->
+    <!-- READER-COPY:figure-note-1 --><!-- /READER-COPY:figure-note-1 -->
+  </figure>
+
+  <figure class="risk-figure evidence-figure" id="graph-evidence" aria-labelledby="graph-evidence-title">
+    <figcaption class="graph-heading"><span class="graph-index" aria-hidden="true">B</span><div><p class="graph-kicker">Evidence and change</p><h3 id="graph-evidence-title">A test result belongs to a configuration.</h3><p>Changing the model or the task can change its behaviour. Select a branch to see what needs checking.</p></div></figcaption>
+    <div class="evidence-origin"><span class="node-category">Starting configuration</span><strong>Original model + intended task</strong><p>Evaluation tells you about the version and conditions tested.</p><span class="artifact-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+    <div class="evidence-branches" aria-label="Three alternative changes">
+      <details class="graph-disclosure variant-node" id="graph-finetune"><summary><span class="branch-symbol" aria-hidden="true">Δ</span><span class="node-category">Change the learning</span><strong>Fine-tune</strong><span>Alter learned behaviour.</span><span class="graph-open">What needs checking? <span aria-hidden="true">+</span></span></summary><div class="graph-detail"><p>Specialization may improve a task while changing other learned behaviour. Test the exact modified model on relevant tasks and failure cases.</p><a href="#model-risk-modification">Model modification risks ↗</a></div></details>
+      <details class="graph-disclosure variant-node" id="graph-quantize"><summary><span class="branch-symbol" aria-hidden="true">≈</span><span class="node-category">Change the precision</span><strong>Quantize</strong><span>Change numerical representation.</span><span class="graph-open">What needs checking? <span aria-hidden="true">+</span></span></summary><div class="graph-detail"><p>Reduced numerical precision can change performance. The original model's evidence does not establish how the compressed version behaves.</p><a href="#model-risk-modification">Model modification risks ↗</a></div></details>
+      <details class="graph-disclosure variant-node" id="graph-new-task"><summary><span class="branch-symbol" aria-hidden="true">↗</span><span class="node-category">Change the use</span><strong>Choose a new task</strong><span>The weights may stay the same.</span><span class="graph-open">What needs checking? <span aria-hidden="true">+</span></span></summary><div class="graph-detail"><p>A model suitable for one task can be unsuitable for another. Check the new data, conditions, affected people and consequences.</p><a href="#model-risk-upkeep">Suitability and re-evaluation ↗</a></div></details>
+    </div>
+    <div class="evidence-return"><span class="node-category">Re-establish suitability</span><strong>Evaluate the exact model in its intended use.</strong><p><!-- READER-COPY:change-instruction -->Compare the changed model with the tested version.<!-- /READER-COPY:change-instruction --></p></div>
+    <!-- READER-COPY:figure-note-2 --><!-- /READER-COPY:figure-note-2 -->
+  </figure>
+
+  <figure class="risk-figure" id="graph-consequences" aria-labelledby="graph-consequences-title">
+    <figcaption class="graph-heading"><span class="graph-index" aria-hidden="true">C</span><div><p class="graph-kicker">From weakness to consequence</p><h3 id="graph-consequences-title">The same wrong answer can travel further.</h3><p>The model weakness stays the same. The application determines how an answer reaches people or becomes an action.</p></div></figcaption>
+    <div class="consequence-graph">
+      <div class="output-origin"><span class="output-mark" aria-hidden="true">“</span><span class="node-category">One model weakness</span><strong>A convincing,<br>incorrect answer</strong><p>Fluency does not establish accuracy.</p><span class="output-label">Same output for each branch</span></div>
+      <ul class="consequence-routes" aria-label="Three uses of the same model output">
+        <li><details class="graph-disclosure route-node" id="graph-draft"><summary><span class="route-head"><span class="node-category">Private draft</span><span class="route-boundary">Human review</span></span><strong>Answer <span aria-hidden="true">→</span> review <span aria-hidden="true">→</span> use</strong><span>A reviewer may catch the error.</span><span class="graph-open">Trace the consequence <span aria-hidden="true">+</span></span></summary><div class="graph-detail"><p>The answer remains a draft until someone uses it. Review creates an opportunity to correct it, but a person can still miss the error.</p><a href="#scenarios">Compare operators and uses ↗</a></div></details></li>
+        <li><details class="graph-disclosure route-node" id="graph-publish"><summary><span class="route-head"><span class="node-category">Direct publication</span><span class="route-boundary">External reach</span></span><strong>Answer <span aria-hidden="true">→</span> recipient</strong><span>Someone may act on incorrect information.</span><span class="graph-open">Trace the consequence <span aria-hidden="true">+</span></span></summary><div class="graph-detail"><p>An unchecked answer can reach another person directly. The consequences depend on the subject and their reliance on it, especially when health or money is involved.</p><a href="#risk-heading">Why the context matters ↗</a></div></details></li>
+        <li><details class="graph-disclosure route-node" id="graph-action"><summary><span class="route-head"><span class="node-category">Connected tools</span><span class="route-boundary">Action permission</span></span><strong>Answer <span aria-hidden="true">→</span> permitted tool action</strong><span>A mistake may change a record or send a message.</span><span class="graph-open">Trace the consequence <span aria-hidden="true">+</span></span></summary><div class="graph-detail"><p>The harness and tools execute actions. Scoped permissions, approvals and limits can restrict the consequences; they do not make the model's answer correct or undo every completed action.</p><a href="#risk-heading">Safeguards and execution limits ↗</a></div></details></li>
+      </ul>
+    </div>
+    <!-- READER-COPY:figure-note-3 --><!-- /READER-COPY:figure-note-3 -->
+  </figure>
+</section>
+<!-- /MODEL-GRAPHS -->
+<section class="risk-thesis wrap" aria-labelledby="risk-heading"><p class="eyebrow">Keep the distinction</p><h2 id="risk-heading">A good engine does not make every journey safe.</h2><!-- RISK-EXPLANATION --><div class="risk-explanation"><p>Test the model before you rely on it. Can it give reliable answers for the task? Then check how the application uses those answers. Does a person review them, or can the application send messages and take other actions on its own?</p><p class="thesis-foot">A wrong answer in a draft may be caught during review. Sent straight to a customer, it could lead them to act on incorrect information. A mistake involving someone's health or money can have serious consequences. Limit what the application is allowed to do and check important answers before using them.<!-- READER-COPY:generic-checks --><!-- /READER-COPY:generic-checks --></p></div><!-- /RISK-EXPLANATION --></section>
+<!-- MODEL-CONTEXT -->
+<section class="model-risks wrap" id="use-context" aria-labelledby="use-context-heading">
+  <div class="section-top"><div><p class="eyebrow">The application and its use</p><h2 id="use-context-heading">What can limit or amplify harm?</h2></div></div>
+  <p class="model-risk-intro">A model can be suitable for one use and unsuitable for another. Check which data it receives, which actions are allowed and who could be affected by a mistake. Re-check suitability when the model, application or task changes.</p>
+  <div class="model-risk-list">
+    <details class="model-risk" id="model-risk-upkeep">
+      <summary><span class="model-risk-name">Maintenance neglected</span><span class="model-risk-brief">Old knowledge and stale evaluations can make a model unsuitable.</span><span class="model-risk-toggle" aria-hidden="true">+</span></summary>
+      <div class="model-risk-body">
+        <p>Unlike an engine, unchanged model weights do not physically wear out. Its knowledge can become outdated, or the tasks and conditions can change. Neglecting re-evaluation is a lifecycle failure, not a new defect appearing in the weights.</p>
+        <p><span class="model-risk-check">What to check</span>Review knowledge limits, changes in use and continued task performance. <!-- READER-COPY:update-instruction -->Test updates against the same task and failure cases.<!-- /READER-COPY:update-instruction --></p>
+      </div>
+    </details>
+  </div>
+</section>
+<!-- /MODEL-CONTEXT -->
+<section class="scenario-section" id="scenarios" aria-labelledby="scenarios-heading"><div class="wrap"><div class="section-top"><div><p class="eyebrow">02 / Context and use</p><h2 id="scenarios-heading">How context and use change the risks</h2></div></div><div class="scenario-controls" role="group" aria-label="Select a comparison" hidden><button type="button" data-select-scenario="context" aria-controls="scenario-context" aria-pressed="true"><!-- READER-COPY:scenario-use-control -->Change the use<!-- /READER-COPY:scenario-use-control --></button>
+<button type="button" data-select-scenario="reach" aria-controls="scenario-reach" aria-pressed="false">Change the permissions</button>
+<button type="button" data-select-scenario="competence" aria-controls="scenario-competence" aria-pressed="false"><!-- READER-COPY:scenario-operator-control -->Change the operator<!-- /READER-COPY:scenario-operator-control --></button>
+<button type="button" data-select-scenario="autonomy" aria-controls="scenario-autonomy" aria-pressed="false"><!-- READER-COPY:scenario-delegation-control -->Delegate the actions<!-- /READER-COPY:scenario-delegation-control --></button></div><div class="scenario-panels"><article class="scenario-panel" data-panel-scenario="context" id="scenario-context" aria-labelledby="scenario-title-context"><p class="eyebrow">Comparison 01</p><h3 id="scenario-title-context">Same model. Different risks.</h3><p class="scenario-constant">The model and its tools stay the same. The task and exposure change.</p><div class="comparison"><div><span class="mini-label"><!-- READER-COPY:scenario-drafting-label -->A / Routine drafting<!-- /READER-COPY:scenario-drafting-label --></span><p>Help draft a fictional meeting agenda. No personal data, no external action and a human checks the result.</p></div><div><span class="mini-label"><!-- READER-COPY:scenario-clinical-label -->B / Clinical decision support<!-- /READER-COPY:scenario-clinical-label --></span><p>Summarize sensitive medical information used in a clinical decision. An error or disclosure may affect another person.</p></div></div><div class="scenario-result"><h4>Why the difference matters</h4><p>The second use needs task-specific qualification, lawful data handling and competent professional review. It may be unsuitable even if the first use works well.<!-- READER-COPY:scenario-ranking --><!-- /READER-COPY:scenario-ranking --></p></div></article>
+<article class="scenario-panel" data-panel-scenario="reach" id="scenario-reach" aria-labelledby="scenario-title-reach"><p class="eyebrow">Comparison 02</p><h3 id="scenario-title-reach">Same model. Different reach.</h3><p class="scenario-constant">The model stays the same. Its tool permissions change.</p><div class="comparison"><div><span class="mini-label"><!-- READER-COPY:scenario-read-label -->A / Read-only access<!-- /READER-COPY:scenario-read-label --></span><p>Explain a synthetic transaction report through a read-only connection. The application cannot change the source records.</p></div><div><span class="mini-label"><!-- READER-COPY:scenario-write-label -->B / Write and send access<!-- /READER-COPY:scenario-write-label --></span><p>Use a tool connection that can change records, execute payments or send information outside the organization.</p></div></div><div class="scenario-result"><h4>What needs to change</h4><p>Use scoped authorization, appropriate isolation, execution limits and checkpoints before consequential actions. Confirm the actual tool effect. A correct-looking answer does not prove that an executed action was authorized.</p></div></article>
+<article class="scenario-panel" data-panel-scenario="competence" id="scenario-competence" aria-labelledby="scenario-title-competence"><p class="eyebrow">Comparison 03</p><h3 id="scenario-title-competence">Same system. Different oversight.</h3><p class="scenario-constant">The system and task stay the same. Operator preparation changes.</p><div class="comparison"><div><span class="mini-label"><!-- READER-COPY:scenario-unprepared-label -->A / Unprepared operator<!-- /READER-COPY:scenario-unprepared-label --></span><p>A novice accepts fluent output as evidence and cannot identify when the tool has acted beyond the requested scope.</p></div><div><span class="mini-label"><!-- READER-COPY:scenario-prepared-label -->B / Prepared operator<!-- /READER-COPY:scenario-prepared-label --></span><p>A trained operator checks the evidence, understands permissions and knows when to stop or escalate.</p></div></div><div class="scenario-result"><h4>What training cannot fix</h4><p>Training can reduce avoidable mistakes, but it cannot repair hidden model defects, impossible review workloads or a badly designed system. The organization still owns suitability, controls and resourcing.<!-- READER-COPY:licence-guarantee --><!-- /READER-COPY:licence-guarantee --></p></div></article>
+<article class="scenario-panel" data-panel-scenario="autonomy" id="scenario-autonomy" aria-labelledby="scenario-title-autonomy"><p class="eyebrow">Comparison 04</p><h3 id="scenario-title-autonomy">Human-directed and agentic use.</h3><p class="scenario-constant">The objective stays the same. Who selects and executes intermediate actions changes.</p><div class="comparison"><div><span class="mini-label">A / Human-directed operation</span><p>The person reviews a suggestion and chooses each consequential action. Meaningful review still needs time, evidence and competence.</p></div><div><span class="mini-label">B / Delegated operation</span><p>The agent plans steps and calls permitted tools. A goal can trigger several actions before the next human checkpoint.</p></div></div><div class="scenario-result"><h4>What delegation requires</h4><p>Set explicit action and data boundaries, bounded time/cost, traceability and suitable interruption points. Review consequential actions before execution where appropriate. Calling a person the supervisor does not establish effective oversight.</p></div></article></div></div></section>
+<!-- READER-COPY:limits-section --><!-- /READER-COPY:limits-section -->
+</main>
+<footer class="wrap page-footer"><span class="footer-brand">ai/ <strong>Under the hood</strong></span><!-- READER-COPY:footer-note --><!-- /READER-COPY:footer-note --><a class="portfolio-return" href="../#ai-and-audit">← Back to portfolio</a><a href="#main">Back to top ↑</a></footer>
+</body></html>

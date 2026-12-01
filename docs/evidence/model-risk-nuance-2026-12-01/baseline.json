@@ -1,0 +1,31 @@
+{
+  "site_commit": "ce100fe603853ac048d6a7bfcaf12ca9e98c4db0",
+  "source_commit": "48151b98e13afa517bace50acf73b326f1f7de8a",
+  "live": {
+    "model-risk/": {
+      "url": "https://busera.github.io/model-risk/",
+      "resolved": "https://busera.github.io/model-risk/",
+      "sha256": "22f8c6895b8fd71c4e154517a9a269c01de10ccbefaf4928db01ee4b794b9f2a"
+    },
+    "model-risk/car.html": {
+      "url": "https://busera.github.io/model-risk/car.html",
+      "resolved": "https://busera.github.io/model-risk/car.html",
+      "sha256": "d3866952dc0a4af5c981c4110319dc9727a974e85f2e8b346d7f4ccfc136057c"
+    },
+    "aeos/v2/": {
+      "url": "https://busera.github.io/aeos/v2/",
+      "resolved": "https://busera.github.io/aeos/v2/",
+      "sha256": "70953d8ea81647b71360225eee87e3fae1a792fd255bead3103f655935b25fa5"
+    },
+    "aeos/v2/reference.html": {
+      "url": "https://busera.github.io/aeos/v2/reference.html",
+      "resolved": "https://busera.github.io/aeos/v2/reference.html",
+      "sha256": "2c8208ab52c341404a351ef76543232095b11fd03e5fd2d244efd9bc7a463fcb"
+    },
+    "/": {
+      "url": "https://busera.github.io/",
+      "resolved": "https://busera.github.io/",
+      "sha256": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2"
+    }
+  }
+}

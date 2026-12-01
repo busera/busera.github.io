@@ -1,0 +1,82 @@
+{
+  "source_tests": {
+    "tests": 31,
+    "passed": 31,
+    "failed": 0,
+    "command": "node --test three/model-nuance.test.mjs three/preview.test.mjs"
+  },
+  "width_states": 10,
+  "map_link_activations": 27,
+  "native_controls": {
+    "toggled": [
+      "model-risk-build",
+      "model-risk-tampering",
+      "model-risk-reliability",
+      "model-risk-modification",
+      "model-risk-memorization",
+      "model-risk-misalignment",
+      "model-risk-harmful-assistance",
+      "model-risk-software",
+      "model-risk-adversarial"
+    ],
+    "keyboard": {
+      "focus": "predictive",
+      "selected": "predictive"
+    }
+  },
+  "print": {
+    "examples": 18,
+    "bodyVisible": true
+  },
+  "no_js": {
+    "risks": 9,
+    "examples": 18,
+    "controls": "none",
+    "sourcing": true,
+    "overflow": false
+  },
+  "reduced_motion": {
+    "observed": {
+      "motion": "off",
+      "disabled": true,
+      "scroll": "auto",
+      "matched": true
+    },
+    "probe_note": "The first same-call read preceded the matchMedia change event. This later read observes the settled reduced-motion state; no product edit."
+  },
+  "map_geometry": {
+    "nodes": 9,
+    "sides": [
+      {
+        "selector": ".network-left",
+        "topError": 0.007862499999987449,
+        "bottomError": 0.007862500000101136
+      },
+      {
+        "selector": ".network-right",
+        "topError": 0.007862499999987449,
+        "bottomError": 0.008187500000076398
+      }
+    ],
+    "caption": "24px",
+    "corePadding": "24px 16px"
+  },
+  "visual_review": {
+    "captures": [
+      "1440-light-map-full.png",
+      "1440-light-model-sourcing.png",
+      "320-dark-model-risks.png",
+      "320-dark-model-sourcing.png"
+    ],
+    "result": "Readable changed regions; no clipping or overlap found. Parent review, not owner aesthetic or physical-device acceptance.",
+    "rejected_flag": "Arrowless association lines are undirected; bidirectional markers would imply process flow not present in the authored relationship."
+  },
+  "probe_corrections": [
+    "Initial smooth-scroll captures saved ahead of landing, preserved under initial-capture-probe; corrected capture metadata asserts geometry.",
+    "Initial reduced-motion read preceded asynchronous media change; later settled disabled/off state passed without code changes."
+  ],
+  "limits": [
+    "Safari and physical devices not exercised.",
+    "No fresh web research or named-model licence/provider-policy verification."
+  ]
+}

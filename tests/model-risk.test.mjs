@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'48151b98e13afa517bace50acf73b326f1f7de8a');
+  assert.equal(manifest.source_commit,'8ad12a7f3fac48d7d283c990f5a8596eced73ee1');
   for(const [file,record] of Object.entries(manifest.files)){
     const bytes=readFileSync(resolve(root,'model-risk',file));
     assert.equal(hash(bytes),record.sha256,file);
@@ -75,8 +75,17 @@ test('Both packaged pages have working local resources, backlinks and model/car 
     assert.doesNotMatch(html,/\/Users\/|127\.0\.0\.1|localhost|<iframe/);
   }
   const main=read('model-risk/index.html');
-  assert.equal([...main.matchAll(/<details class="model-risk"/g)].length,9); // eight risks plus upkeep in context
-  assert.equal([...main.matchAll(/class="weakness-node /g)].length,8);
+  assert.equal([...main.matchAll(/<details class="model-risk"/g)].length,10); // nine risks plus upkeep in context
+  assert.equal([...main.matchAll(/class="weakness-node /g)].length,9);
+  for(const kind of ['predictive','llm']) assert.equal([...main.matchAll(new RegExp(`data-model-example="${kind}"`,'g'))].length,9);
+  assert.match(main,/id="model-example-controls"[^>]+hidden/);
+  assert.match(main,/src="model-examples.js"/);
+  assert.match(main,/href="model-nuance.css"/);
+  assert.match(main,/id="model-risk-adversarial"/);
+  assert.match(main,/id="model-sourcing"/);
+  assert.match(main,/LLMs are machine-learning models/);
+  assert.match(main,/An ordinary classifier is not a scheming agent/);
+  assert.doesNotMatch(read('model-risk/car.html'),/model-examples\.js|model-nuance\.css/);
   assert.match(main,/href="car.html#explore"/);
   assert.doesNotMatch(main,/<script[^>]+(?:app|scene)\.js/);
   assert.match(read('model-risk/car.html'),/href="index.html#model-risks"/);
