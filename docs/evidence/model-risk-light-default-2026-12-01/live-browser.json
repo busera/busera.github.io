@@ -1,0 +1,41 @@
+[
+  {
+    "url": "https://busera.github.io/model-risk/",
+    "theme": "light",
+    "pressed": "false",
+    "canvas": "#ffffff",
+    "osDark": true
+  },
+  {
+    "url": "https://busera.github.io/model-risk/?theme=dark",
+    "theme": "dark",
+    "query": "dark"
+  },
+  {
+    "url": "https://busera.github.io/model-risk/car.html",
+    "theme": "light",
+    "pressed": "false",
+    "canvas": "#ffffff",
+    "osDark": true
+  },
+  {
+    "url": "https://busera.github.io/model-risk/car.html?theme=dark",
+    "theme": "dark",
+    "query": "dark"
+  },
+  {
+    "retained_controls": {
+      "examples": 9,
+      "detail": true
+    }
+  },
+  {
+    "live_no_js": {
+      "theme": "light",
+      "canvas": "#ffffff"
+    }
+  },
+  {
+    "dark_link_navigation": true
+  }
+]

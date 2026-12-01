@@ -1,6 +1,10 @@
 # White portfolio proposal
 
-## Current handoff — Model Risk model-family update
+## Current handoff — Model Risk light default
+
+Owner requested light as the default after the model-family publication. Product 82304591a486101d732ed62dbcacf19f64390f80 promotes source ae4387716fbc98db8088d1988ab13fbcf798a261. Both main and car default light independently of OS theme and without scripts. Explicit dark/light URLs, keyboard toggle, linked navigation and reload preserve manual choices. [Current surface record](../model-risk/README.md#current-light-default) and [verification](evidence/model-risk-light-default-2026-12-01/verification.json) own detail. Direct PA for a bounded default-only change; palette/layout/content/renderer, other products and Pages binding remain unchanged. Source 33 and site 13 contracts pass; exact-source Pages run 46630877070/build and actual live default/override checks pass. The documentation-only closure's own deploy, hashes and clean synchronized Git are verified after the commit. Optional owner review: open /model-risk/ without ?theme=dark. No additional code review recommended for the one-expression controller default and exact generated car derivative.
+
+## Historical — Model Risk model-family update
 
 The owner approved the model-family proposal and publication with "Please update and publish." Published at https://busera.github.io/model-risk/ in product 1d081248fe5ca3809bbb78b02e07b28e4b8b3c14, promoted from source 8ad12a7f3fac48d7d283c990f5a8596eced73ee1. Nine risk examples/map nodes have applicability tags and paired predictive-ML/LLM examples; accessible model selection changes examples without hiding risk topics. Context/use separates sourcing, available artifacts, licence permissions and operation. [The surface README](../model-risk/README.md) owns current detail, with [verification](evidence/model-risk-nuance-2026-12-01/verification.json).
 

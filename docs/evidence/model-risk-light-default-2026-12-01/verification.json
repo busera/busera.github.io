@@ -1,17 +1,181 @@
 {
-  "phase": "tested candidate; deployment/readback pending",
+  "phase": "published and live verified",
+  "product_commit": "82304591a486101d732ed62dbcacf19f64390f80",
+  "source_commit": "ae4387716fbc98db8088d1988ab13fbcf798a261",
+  "product_run": {
+    "conclusion": "success",
+    "databaseId": 46630877070,
+    "headSha": "82304591a486101d732ed62dbcacf19f64390f80",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46630877070"
+  },
+  "build": {
+    "commit": "82304591a486101d732ed62dbcacf19f64390f80",
+    "status": "built"
+  },
+  "resources_verified": 22,
+  "unchanged_routes": {
+    "aeos/v2/": {
+      "url": "https://busera.github.io/aeos/v2/",
+      "resolved": "https://busera.github.io/aeos/v2/",
+      "sha256": "70953d8ea81647b71360225eee87e3fae1a792fd255bead3103f655935b25fa5"
+    },
+    "aeos/v2/reference.html": {
+      "url": "https://busera.github.io/aeos/v2/reference.html",
+      "resolved": "https://busera.github.io/aeos/v2/reference.html",
+      "sha256": "2c8208ab52c341404a351ef76543232095b11fd03e5fd2d244efd9bc7a463fcb"
+    },
+    "/": {
+      "url": "https://busera.github.io/",
+      "resolved": "https://busera.github.io/",
+      "sha256": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2"
+    }
+  },
   "source_tests": 33,
   "site_tests": 13,
-  "unchanged": "Every tracked file outside declared package/test/README set is byte-identical to baseline.",
-  "baseline": "91bac87057660badfac47ab291a94c36221dcfc5",
-  "candidate": "candidate.json",
-  "snapshot_whitespace": "Exact before car HTML has native historical trailing spaces; preserved by baseline identity and excluded only from whitespace lint.",
-  "scope": [
-    "model-risk/README.md",
-    "model-risk/car.html",
-    "model-risk/index.html",
-    "model-risk/page-controls.js",
-    "model-risk/provenance.json",
-    "tests/model-risk.test.mjs"
-  ]
+  "source_browser": [
+    {
+      "page": "/three/index.html",
+      "query": "",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/index.html",
+      "query": "?theme=dark",
+      "theme": "dark",
+      "background": "rgb(17, 26, 35)",
+      "osDark": true,
+      "pressed": "true"
+    },
+    {
+      "page": "/three/index.html",
+      "query": "?theme=light",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/index.html",
+      "query": "?theme=invalid",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/index.html",
+      "noJS": true,
+      "theme": "light",
+      "canvas": "#ffffff"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "?theme=dark",
+      "theme": "dark",
+      "background": "rgb(17, 26, 35)",
+      "osDark": true,
+      "pressed": "true"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "?theme=light",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "?theme=invalid",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/car.html",
+      "noJS": true,
+      "theme": "light",
+      "canvas": "#ffffff"
+    },
+    {
+      "toggle_navigation": {
+        "page": "/three/car.html",
+        "theme": "dark",
+        "query": "dark"
+      }
+    }
+  ],
+  "live_browser": [
+    {
+      "url": "https://busera.github.io/model-risk/",
+      "theme": "light",
+      "pressed": "false",
+      "canvas": "#ffffff",
+      "osDark": true
+    },
+    {
+      "url": "https://busera.github.io/model-risk/?theme=dark",
+      "theme": "dark",
+      "query": "dark"
+    },
+    {
+      "url": "https://busera.github.io/model-risk/car.html",
+      "theme": "light",
+      "pressed": "false",
+      "canvas": "#ffffff",
+      "osDark": true
+    },
+    {
+      "url": "https://busera.github.io/model-risk/car.html?theme=dark",
+      "theme": "dark",
+      "query": "dark"
+    },
+    {
+      "retained_controls": {
+        "examples": 9,
+        "detail": true
+      }
+    },
+    {
+      "live_no_js": {
+        "theme": "light",
+        "canvas": "#ffffff"
+      }
+    },
+    {
+      "dark_link_navigation": true
+    }
+  ],
+  "cleanup": {
+    "reduced_motion": {
+      "off": "off",
+      "disabled": true
+    },
+    "restored_media": true,
+    "target_id": "9D3AF4931D6C8F2849B71DDFD303DC7C",
+    "absence_verified": true
+  },
+  "preview": {
+    "session": "proc_e09f217f0032",
+    "port": 54231,
+    "stopped_no_listener": true
+  },
+  "reuse": "Palette/layout/content/renderer unchanged. Prior responsive/visual/print checks reused by exact asset identity.",
+  "snapshot_whitespace": "Before car snapshot retains historical source whitespace and is baseline-byte verified. Only that snapshot was excluded from whitespace lint.",
+  "limits": [
+    "Physical devices and Safari remain unverified."
+  ],
+  "closure": "Docs-only closure deploy, candidate identities and clean synchronized Git verified after committing, not self-pinned."
 }
