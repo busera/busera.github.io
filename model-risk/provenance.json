@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "bf4069448be42df182774104691222031838c5e4",
+  "source_commit": "2dbcd23ea3e3a31e663244d5f751337c21a1f311",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Owner approved commit and publication; README.md owns deployment state.",
   "html_edits": {
@@ -61,11 +61,6 @@
         "old": "=\"../../three/car.html#explore\"",
         "new": "=\"car.html#explore\"",
         "count": 2
-      },
-      {
-        "old": "=\"../../three/model-examples.js\"",
-        "new": "=\"model-examples.js\"",
-        "count": 1
       },
       {
         "old": "=\"../../three/model-focus.css\"",
@@ -207,8 +202,8 @@
     },
     "index.html": {
       "source": "previews/model-risk-local-art/index.html",
-      "source_sha256": "e3febd0e95939a0ae66f8bda727d0d4fc7af1571d418a4682b3eba3a72c614f7",
-      "sha256": "8fdf0e30b518dd3a282fc48642c9499f48effe7adb46870e6c4a9c24bae94e4c"
+      "source_sha256": "6d1f394fe6c02a70a355b1093b2c9c2f6525e353ee9d5eaf0e46a70c19cf86dd",
+      "sha256": "6c33448ac89e9656c5cf8a4dfff620cf2dfbd8ae219cb34f6704a467778d4902"
     },
     "model-focus.css": {
       "source": "three/model-focus.css",
@@ -302,8 +297,8 @@
     },
     "local-art.css": {
       "source": "previews/model-risk-local-art/styles.css",
-      "source_sha256": "831269b64feafa2939ea34a9bda737e3a436b94fd39431511fef00ff66b0ba6e",
-      "sha256": "831269b64feafa2939ea34a9bda737e3a436b94fd39431511fef00ff66b0ba6e"
+      "source_sha256": "0bde22211ef1cc131a1542c812a9fe74412105dcc93536a3fa947ad7bbd497f0",
+      "sha256": "0bde22211ef1cc131a1542c812a9fe74412105dcc93536a3fa947ad7bbd497f0"
     },
     "assets/generated-v1/adversarial.webp": {
       "source": "previews/model-risk-local-art/Assets/generated-v1/adversarial.webp",

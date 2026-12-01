@@ -26,7 +26,6 @@
 <link rel="stylesheet" href="model-risk-expansion.css">
 <!-- MODEL-NUANCE-HEAD -->
 <link rel="stylesheet" href="model-nuance.css">
-<script src="model-examples.js" defer></script>
 <!-- /MODEL-NUANCE-HEAD -->
 <!-- SITE-DENSITY -->
 <link rel="stylesheet" href="assets/site-density.css">
@@ -65,14 +64,8 @@
   <p class="visual-risk-invitation">Choose a picture to explore examples and checks.</p>
 <details class="visual-reading-key"><summary>How to read these risks<span aria-hidden="true">+</span></summary><div><p>A model can give convincing but incorrect answers, reproduce biased patterns or disclose information from its training. These weaknesses can exist even when the user has done nothing wrong.</p><p>Explore weaknesses in the trained model, how changes affect evaluation evidence, and how the application and its use affect the consequences.</p>  <p class="model-risk-intro">LLMs are machine-learning models. Here, compare conventional predictive ML, such as classifiers and forecasting models, with language models. Many risks overlap, but the way they arise and the checks they need can differ.</p>
   <p class="model-risk-intro risk-tag-key"><strong>Shared: ML + LLM</strong> means a concern can arise in both groups, not that it is equally likely or equally harmful. <strong>LLM emphasis</strong> identifies the focus of an example, not an exclusive risk category.</p>
-<p><strong>Shared risks, different failure mechanisms.</strong></p>  <p class="example-view-note">Choose examples, not a risk rating. All risk topics stay available in every view.</p></div></details>
-  <div class="model-example-controls" id="model-example-controls" role="group" aria-label="Choose model examples" hidden>
-    <button type="button" data-example-view="both" aria-pressed="true" aria-controls="model-risk-list">Compare both</button>
-    <button type="button" data-example-view="predictive" aria-pressed="false" aria-controls="model-risk-list">Predictive ML</button>
-    <button type="button" data-example-view="llm" aria-pressed="false" aria-controls="model-risk-list">LLMs</button>
-  </div>
+<p><strong>Shared risks, different failure mechanisms.</strong></p></div></details>
 
-  <p class="sr-only" id="model-example-status" role="status" aria-live="polite"></p>
   <div class="model-risk-list" id="model-risk-list">
     <details class="model-risk" id="model-risk-build">
       <summary><img class="risk-art generated-art" src="assets/generated-v1/build.webp" alt="" aria-hidden="true" width="384" height="384" loading="lazy" decoding="async"><span class="model-risk-label"><span class="model-risk-name">Built with defects</span><span class="risk-badge">Shared: ML + LLM</span></span><span class="model-risk-brief">Training data, labels or design choices leave gaps and biased patterns.</span><span class="model-risk-toggle" aria-hidden="true">+</span><span class="visual-open-hint">Examples &amp; checks</span></summary>

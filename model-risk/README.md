@@ -1,6 +1,12 @@
 # Model Risk
 
-## Current refinement — smaller, quieter pictograms
+## Current refinement — no filter and full-width reading key
+
+Owner requested removing the three example-filter buttons, aligning the reading-key divider rules with the cards below, and publication. Source `2dbcd23ea3e3a31e663244d5f751337c21a1f311` removes the selector, obsolete note/status and script inclusion; all eighteen labelled examples remain inside native disclosures. Only main HTML and local-art CSS change at runtime. Car, illustrations, theme/motion controls and other sites stay unchanged. Direct PA for deterministic source promotion and focused tests; no new dependencies, inference or acquisition. Recovery baseline: `39436756b81d64758a820ef96bf07312d7257095`.
+
+[Candidate](../docs/evidence/model-risk-no-filter-2026-12-01/candidate.json) binds the source and retained resources. Eight source contracts and four desktop/phone × light/dark alignment states pass; native disclosures expose both example families. Paragraph measure and existing 75% image scale/55% saturation remain unchanged. No additional owner code review recommended for this static UI removal; optional inspection is the risk-gallery opening. Publication verification pending on the unchanged legacy `main:/` route.
+
+## Historical — smaller, quieter pictograms
 
 Owner requested smaller, less saturated pictograms on the same published page. Source `bf4069448be42df182774104691222031838c5e4` adds only image `scale: .75` and `filter: saturate(.55)` to the existing CSS rule. All27 generated-image instances display25% smaller, at55% saturation. Their layout boxes, text, controls, original image files and every other page remain unchanged. The existing80% document density is not reapplied. Direct PA for a one-rule native CSS refinement and pin/assertion updates; Pi/Codex overhead is not justified, OpenCode remains parked. No dependencies, inference, model acquisition or shared skill change.
 

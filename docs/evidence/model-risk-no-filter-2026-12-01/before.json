@@ -1,0 +1,11 @@
+{
+  "unchanged_routes": {
+    "/": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2",
+    "/aeos/v2/": "51dd21e6ef1d2ffe3c4dc162010b7a705670d2c9c1de5df7223211d4fb33a723",
+    "/aeos/v2/reference.html": "9b60e94911c556964689fe01b12943b00374305ca2f969c99e15c8b2c77c4d26",
+    "/aeos/v2/document-map.html": "431161f530734ca447df9cf4dede41b4a37553509035fdb538e62fd0023bbc09",
+    "/airum/": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+  },
+  "baseline": "39436756b81d64758a820ef96bf07312d7257095",
+  "binding": "legacy main:/"
+}

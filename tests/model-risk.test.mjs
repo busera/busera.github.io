@@ -44,8 +44,9 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'bf4069448be42df182774104691222031838c5e4');
+  assert.equal(manifest.source_commit,'2dbcd23ea3e3a31e663244d5f751337c21a1f311');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
+  assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
     const bytes=readFileSync(resolve(root,'model-risk',file));
     assert.equal(hash(bytes),record.sha256,file);
@@ -88,8 +89,8 @@ test('Both packaged pages have working local resources, backlinks and model/car 
   assert.match(main,/href="local-art.css"/);
   assert.doesNotMatch(main,/\.\.\/\.\.\/three\/|model-risk-visual\/|visual-symbols/);
   for(const kind of ['predictive','llm']) assert.equal([...main.matchAll(new RegExp(`data-model-example="${kind}"`,'g'))].length,9);
-  assert.match(main,/id="model-example-controls"[^>]+hidden/);
-  assert.match(main,/src="model-examples.js"/);
+  assert.doesNotMatch(main,/model-example-controls|model-example-status|data-example-view|model-examples\.js|example-view-note/);
+  assert.doesNotMatch(main,/<[^>]*data-model-example[^>]*\bhidden\b/);
   assert.match(main,/href="model-nuance.css"/);
   assert.match(main,/id="model-risk-adversarial"/);
   assert.match(main,/id="model-sourcing"/);
