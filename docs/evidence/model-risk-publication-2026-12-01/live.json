@@ -1,0 +1,149 @@
+{
+  "product_commit": "75759d11b876ac810d1405878b9369130ae6c4cf",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46605292067,
+    "headSha": "75759d11b876ac810d1405878b9369130ae6c4cf",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46605292067"
+  },
+  "pages_build": {
+    "commit": "75759d11b876ac810d1405878b9369130ae6c4cf",
+    "status": "built"
+  },
+  "resources": {
+    "DEPENDENCIES.json": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/DEPENDENCIES.json",
+      "sha256": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9"
+    },
+    "app.js": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/app.js",
+      "sha256": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce"
+    },
+    "assets/reference.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/assets/reference.css",
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059"
+    },
+    "assets/theme.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/assets/theme.css",
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997"
+    },
+    "car.html": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/car.html",
+      "sha256": "d3866952dc0a4af5c981c4110319dc9727a974e85f2e8b346d7f4ccfc136057c"
+    },
+    "index.html": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/index.html",
+      "sha256": "22f8c6895b8fd71c4e154517a9a269c01de10ccbefaf4928db01ee4b794b9f2a"
+    },
+    "model-focus.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/model-focus.css",
+      "sha256": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3"
+    },
+    "model-graphs.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/model-graphs.css",
+      "sha256": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379"
+    },
+    "model-risk-expansion.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/model-risk-expansion.css",
+      "sha256": "436c073eb6c48c4e0142778b82d0f6b5df611c9b66d960116fcd58b60c303e78"
+    },
+    "model-risks.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/model-risks.css",
+      "sha256": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7"
+    },
+    "page-controls.js": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/page-controls.js",
+      "sha256": "a8e9e190e4f6291b1cd2a5fdc6499524c3a1f527c86804e50a8503d9ae6086ff"
+    },
+    "readability.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/readability.css",
+      "sha256": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a"
+    },
+    "scene.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/scene.css",
+      "sha256": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db"
+    },
+    "scene.js": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/scene.js",
+      "sha256": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562"
+    },
+    "styles.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/styles.css",
+      "sha256": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f"
+    },
+    "technical.css": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/technical.css",
+      "sha256": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5"
+    },
+    "vendor/LICENSE": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/vendor/LICENSE",
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "vendor/three.core.js": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/vendor/three.core.js",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    "vendor/three.module.js": {
+      "status": 200,
+      "url": "https://busera.github.io/model-risk/vendor/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    }
+  },
+  "unchanged_routes": {
+    "/": {
+      "status": 200,
+      "resolved": "https://busera.github.io/",
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b"
+    },
+    "/aeos/": {
+      "status": 200,
+      "resolved": "https://busera.github.io/aeos/",
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d"
+    },
+    "/aeos/v2/": {
+      "status": 200,
+      "resolved": "https://busera.github.io/aeos/v2/",
+      "sha256": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f"
+    },
+    "/airum/": {
+      "status": 200,
+      "resolved": "https://busera.github.io/airum/",
+      "sha256": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+    },
+    "/assets/profile-white.css": {
+      "status": 200,
+      "resolved": "https://busera.github.io/assets/profile-white.css",
+      "sha256": "1e6880d7fd5b72d0dc2ba39d82c788d69b444b6dfd8f4623f158e7355c56b27e"
+    }
+  },
+  "profile": {
+    "status": 200,
+    "sha256": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2",
+    "prior_records_unchanged": 30,
+    "records": 31,
+    "model_risk_href": "https://busera.github.io/model-risk/"
+  },
+  "limits": [
+    "Retained noindex meta discourages compliant indexing; the pages are accessible and now linked from the profile.",
+    "Native live DOM/interaction checks are next; earlier layout matrix is reused by asset identity."
+  ]
+}
