@@ -1,0 +1,14 @@
+{
+  "baseline": "17756c65573760155f04e1fb14eb143e01196cc6",
+  "preserved_tracked_files": 954,
+  "allowed_tracked_changes": [
+    "model-risk/README.md",
+    "model-risk/index.html",
+    "model-risk/local-art.css",
+    "model-risk/provenance.json",
+    "tests/model-risk.test.mjs"
+  ],
+  "candidate_files": 39,
+  "focused_package_tests": 4,
+  "source_contracts": 13
+}

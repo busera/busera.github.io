@@ -1,0 +1,87 @@
+/* Local generated imagery; accepted palette/type/theme and 0.8 density are inherited. */
+.local-art-page .generated-art { display: block; object-fit: contain; flex-shrink: 0; scale: .75; filter: saturate(.55); }
+.local-art-page .visual-reading-key { width: 100%; max-width: none; }
+.local-art-page .inference-flow { align-items: end; gap: 20px; margin-bottom: 20px; }
+.local-art-page .inference-art { width: 120px; max-width: 100%; height: 110px; }
+.local-art-page .inference-flow li:not(:last-child)::after { top: 45px; }
+.local-art-page .risk-art.generated-art { height: 152px; padding: 8px; background: var(--soft); border-radius: 10px; }
+.local-art-page #model-risk-list > .model-risk > summary { min-height: 410px; }
+.local-art-page #model-risk-list > .model-risk[open] > summary { min-height: 0; }
+.local-art-page #model-risk-list > .model-risk[open] .risk-art.generated-art { height: 150px; }
+.local-art-page .model-graphs .risk-figure { padding: 34px; background: var(--canvas); box-shadow: none; }
+.local-art-page .model-graphs .graph-heading { margin-bottom: 26px; }
+.local-art-page .illustrated-model { display: flex; justify-content: center; align-items: center; gap: 24px; padding: 18px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
+.local-art-page .illustrated-model > img { width: 126px; height: 126px; }
+.local-art-page .illustrated-model-copy { display: grid; gap: 6px; }
+.local-art-page .illustrated-model-copy strong { font: 28px/1.3 var(--serif); color: var(--ink); }
+.local-art-page .illustrated-model-copy .core-eyebrow { color: var(--blue); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
+.local-art-page .illustrated-model-copy .core-footnote { color: var(--muted); font-size: 16px; line-height: 1.6; }
+.local-art-page .illustrated-risk-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.local-art-page .illustrated-risk-node { min-width: 0; display: flex; align-items: center; gap: 18px; padding: 20px 16px; border: 1px solid var(--line); border-radius: 12px; color: var(--body); text-decoration: none; }
+.local-art-page .illustrated-risk-node:hover { border-color: var(--blue); background: var(--soft); }
+.local-art-page .illustrated-risk-node:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+.local-art-page .illustrated-risk-node > img { width: 84px; height: 100px; }
+.local-art-page .illustrated-risk-copy { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; gap: 7px; }
+.local-art-page .illustrated-risk-copy strong { font-size: 18px; line-height: 1.4; color: var(--ink); }
+.local-art-page .illustrated-risk-copy .node-link { margin-top: 3px; font-size: 13px; line-height: 1.5; color: var(--blue); }
+.local-art-page .illustrated-risk-copy .risk-badge { font-size: 11px; }
+.local-art-page .model-graphs .evidence-origin { width: 100%; display: grid; grid-template-columns: 110px minmax(0,1fr); column-gap: 22px; text-align: left; background: var(--soft); border: 0; padding: 22px 26px; }
+.local-art-page .model-graphs .evidence-origin > img { grid-row: 1 / 4; width: 110px; height: 110px; }
+.local-art-page .model-graphs .evidence-origin > :not(img) { grid-column: 2; }
+.local-art-page .model-graphs .evidence-branches { padding: 24px 0; margin: 0; border: 0; gap: 20px; }
+.local-art-page .model-graphs .evidence-branches::before,
+.local-art-page .model-graphs .evidence-branches::after,
+.local-art-page .model-graphs .variant-node::before,
+.local-art-page .model-graphs .variant-node::after,
+.local-art-page .model-graphs .output-origin::after,
+.local-art-page .model-graphs .consequence-routes > li::before,
+.local-art-page .model-graphs .route-node::before { content: none; display: none; }
+.local-art-page .model-graphs .variant-node > summary { align-items: center; text-align: center; gap: 9px; }
+.local-art-page .model-graphs .variant-node > summary > img { width: 132px; height: 120px; }
+.local-art-page .model-graphs .branch-symbol { position: static; width: auto; height: auto; padding: 0; border: 0; border-radius: 0; background: none; font-size: 24px; }
+.local-art-page .model-graphs .evidence-return { width: 100%; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding-top: 26px; }
+.local-art-page .model-graphs .illustrated-consequences { display: block; }
+.local-art-page .model-graphs .output-origin { display: grid; grid-template-columns: 145px minmax(0,1fr); column-gap: 26px; padding: 24px 28px; background: var(--soft); border: 0; }
+.local-art-page .model-graphs .output-origin > img { grid-row: 1 / 6; width: 145px; height: 145px; }
+.local-art-page .model-graphs .output-origin > :not(img) { grid-column: 2; }
+.local-art-page .model-graphs .output-mark { display: none; }
+.local-art-page .model-graphs .consequence-routes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; padding: 24px 0 0; margin: 0; }
+.local-art-page .model-graphs .route-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.local-art-page .model-graphs .route-head .route-boundary { white-space: normal; }
+.local-art-page .model-graphs .route-node > summary { height: 100%; }
+@media (max-width: 1050px) {
+ .local-art-page .illustrated-risk-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .local-art-page .illustrated-risk-node { gap: 14px; }
+ .local-art-page .model-graphs .consequence-routes { grid-template-columns: 1fr; }
+ .local-art-page .model-graphs .route-head { flex-direction: row; flex-wrap: wrap; align-items: center; }
+}
+@media (max-width: 700px) {
+ .local-art-page .model-graphs .risk-figure { padding: 22px 16px; }
+ .local-art-page .model-graphs .evidence-branches { grid-template-columns: 1fr; }
+ .local-art-page .model-graphs .variant-node > summary { display: grid; grid-template-columns: 90px minmax(0,1fr); text-align: left; align-items: start; }
+ .local-art-page .model-graphs .variant-node > summary > img { grid-column: 1; grid-row: 1 / 7; width: 90px; height: 110px; align-self: center; }
+ .local-art-page .model-graphs .variant-node > summary > :not(img) { grid-column: 2; }
+ .local-art-page .illustrated-model { gap: 16px; padding: 8px 0 20px; }
+ .local-art-page .illustrated-model > img { width: 100px; height: 110px; }
+}
+@media (max-width: 600px) {
+ .local-art-page #model-risk-list > .model-risk > summary { min-height: 0; }
+ .local-art-page .risk-art.generated-art, .local-art-page #model-risk-list > .model-risk[open] .risk-art.generated-art { height: 152px; }
+ .local-art-page .illustrated-risk-grid { grid-template-columns: 1fr; }
+ .local-art-page .illustrated-risk-node > img { width: 78px; height: 90px; }
+ .local-art-page .illustrated-risk-copy strong { font-size: 18px; }
+ .local-art-page .inference-art { height: 88px; }
+ .local-art-page .inference-flow li:not(:last-child)::after { top: 34px; }
+ .local-art-page .model-graphs .evidence-origin,
+ .local-art-page .model-graphs .output-origin { grid-template-columns: 80px minmax(0,1fr); gap: 0 14px; padding: 18px 14px; }
+ .local-art-page .model-graphs .evidence-origin > img,
+ .local-art-page .model-graphs .output-origin > img { width: 80px; height: 110px; }
+ .local-art-page .model-graphs .evidence-origin strong { font-size: 20px; }
+ .local-art-page .model-graphs .output-origin strong { font-size: 23px; }
+}
+@media print {
+ .local-art-page .model-graphs .risk-figure { box-shadow: none; }
+ .local-art-page .illustrated-risk-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .local-art-page .generated-art { print-color-adjust: exact; }
+ .local-art-page .model-graphs .graph-disclosure::details-content { content-visibility: visible; height: auto; }
+}

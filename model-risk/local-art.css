@@ -5,9 +5,20 @@
 .local-art-page .inference-art { width: 120px; max-width: 100%; height: 110px; }
 .local-art-page .inference-flow li:not(:last-child)::after { top: 45px; }
 .local-art-page .risk-art.generated-art { height: 152px; padding: 8px; background: var(--soft); border-radius: 10px; }
-.local-art-page #model-risk-list > .model-risk > summary { min-height: 410px; }
-.local-art-page #model-risk-list > .model-risk[open] > summary { min-height: 0; }
-.local-art-page #model-risk-list > .model-risk[open] .risk-art.generated-art { height: 150px; }
+.local-art-page .map-risk-section { padding-top: 28px; }
+.local-art-page #model-risk-list { gap: 18px; border: 0; }
+.local-art-page .map-risk { min-width: 0; border: 1px solid var(--line); border-radius: 12px; }
+.local-art-page .map-risk[open] { grid-column: 1 / -1; border-color: var(--blue); }
+.local-art-page .map-risk > .illustrated-risk-node { display: flex; border: 0; min-height: 140px; height: 100%; list-style: none; cursor: pointer; }
+.local-art-page .map-risk > summary::-webkit-details-marker { display: none; }
+.local-art-page .map-risk > summary::marker { content: ''; }
+.local-art-page .map-risk[open] > summary { height: auto; background: var(--soft); border-radius: 11px 11px 0 0; }
+.local-art-page .map-risk[open] .map-risk-toggle { display: inline-block; transform: rotate(45deg); }
+.local-art-page .map-risk-detail { padding: 28px; border-top: 1px solid var(--line); scroll-margin-top: 140px; }
+.local-art-page .map-risk-title { margin: 0 0 12px; font: 26px/1.35 var(--serif); color: var(--ink); }
+.local-art-page .map-risk-brief { margin: 0 0 22px; max-width: 76ch; font-size: 19px; line-height: 1.7; color: var(--body); }
+.local-art-page .map-risk .model-risk-body.nuanced-body { padding: 0; max-width: 90ch; }
+@media (max-width: 820px) { .local-art-page .map-risk-detail { scroll-margin-top: 300px; } }
 .local-art-page .model-graphs .risk-figure { padding: 34px; background: var(--canvas); box-shadow: none; }
 .local-art-page .model-graphs .graph-heading { margin-bottom: 26px; }
 .local-art-page .illustrated-model { display: flex; justify-content: center; align-items: center; gap: 24px; padding: 18px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
@@ -65,8 +76,7 @@
  .local-art-page .illustrated-model > img { width: 100px; height: 110px; }
 }
 @media (max-width: 600px) {
- .local-art-page #model-risk-list > .model-risk > summary { min-height: 0; }
- .local-art-page .risk-art.generated-art, .local-art-page #model-risk-list > .model-risk[open] .risk-art.generated-art { height: 152px; }
+ .local-art-page .map-risk-detail { padding: 24px 16px; }
  .local-art-page .illustrated-risk-grid { grid-template-columns: 1fr; }
  .local-art-page .illustrated-risk-node > img { width: 78px; height: 90px; }
  .local-art-page .illustrated-risk-copy strong { font-size: 18px; }

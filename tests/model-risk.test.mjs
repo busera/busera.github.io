@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'2c51a9b240aff6333182794011815bd32332e1b1');
+  assert.equal(manifest.source_commit,'852b89608f32e8b72086f83370ff247b5e51a264');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -81,9 +81,19 @@ test('Both packaged pages have working local resources, backlinks and model/car 
   assert.equal(main.split('id="graph-weaknesses"').length-1,1);
   assert.ok(main.indexOf('id="inference-caption"')<main.indexOf('id="graph-weaknesses"'));
   assert.ok(main.indexOf('id="graph-weaknesses"')<main.indexOf('id="model-risk-list"'));
-  assert.equal([...main.matchAll(/<details class="model-risk"/g)].length,10); // nine risks plus upkeep in context
-  assert.equal([...main.matchAll(/class="illustrated-risk-node"/g)].length,9);
-  assert.equal([...main.matchAll(/<img class="[^"]*generated-art/g)].length,27);
+  assert.equal([...main.matchAll(/<details class="model-risk"/g)].length,1); // upkeep remains in context
+  assert.equal([...main.matchAll(/<details class="map-risk"/g)].length,9);
+  assert.equal([...main.matchAll(/<summary class="illustrated-risk-node"/g)].length,9);
+  assert.doesNotMatch(main,/<a class="illustrated-risk-node"|Explore the model risks\.<\/h2>/);
+  for(const key of ['build','tampering','reliability','modification','memorization','misalignment','harmful-assistance','software','adversarial']) {
+    const item=main.match(new RegExp(`<details class="map-risk" data-risk="model-risk-${key}">([\\s\\S]*?)</details>`));
+    assert.ok(item,key);
+    assert.match(item[1].split('</summary>')[1],new RegExp(`id="model-risk-${key}"`));
+    assert.equal([...item[1].matchAll(/data-model-example=/g)].length,2,key);
+  }
+  assert.match(main,/id="graph-evidence"/);
+  assert.match(main,/id="graph-consequences"/);
+  assert.equal([...main.matchAll(/<img class="[^"]*generated-art/g)].length,18);
   const imagePaths=[...main.matchAll(/src="(assets\/generated-v2\/[^\"]+\.webp)"/g)].map(m=>m[1]);
   assert.doesNotMatch(main,/src="assets\/generated-v1\//);
   assert.doesNotMatch(main,/src="Assets\//);

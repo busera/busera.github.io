@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "2c51a9b240aff6333182794011815bd32332e1b1",
+  "source_commit": "852b89608f32e8b72086f83370ff247b5e51a264",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Owner approved commit and publication; README.md owns deployment state.",
   "html_edits": {
@@ -115,17 +115,17 @@
       {
         "old": "=\"Assets/generated-v2/adversarial-flat.webp\"",
         "new": "=\"assets/generated-v2/adversarial-flat.webp\"",
-        "count": 2
+        "count": 1
       },
       {
         "old": "=\"Assets/generated-v2/build-flat.webp\"",
         "new": "=\"assets/generated-v2/build-flat.webp\"",
-        "count": 2
+        "count": 1
       },
       {
         "old": "=\"Assets/generated-v2/harmful-assistance-flat.webp\"",
         "new": "=\"assets/generated-v2/harmful-assistance-flat.webp\"",
-        "count": 2
+        "count": 1
       },
       {
         "old": "=\"Assets/generated-v2/input-flat.webp\"",
@@ -135,12 +135,12 @@
       {
         "old": "=\"Assets/generated-v2/memorization-v2-flat.webp\"",
         "new": "=\"assets/generated-v2/memorization-v2-flat.webp\"",
-        "count": 2
+        "count": 1
       },
       {
         "old": "=\"Assets/generated-v2/misalignment-v2-flat.webp\"",
         "new": "=\"assets/generated-v2/misalignment-v2-flat.webp\"",
-        "count": 2
+        "count": 1
       },
       {
         "old": "=\"Assets/generated-v2/model-flat.webp\"",
@@ -150,7 +150,7 @@
       {
         "old": "=\"Assets/generated-v2/modification-flat.webp\"",
         "new": "=\"assets/generated-v2/modification-flat.webp\"",
-        "count": 3
+        "count": 2
       },
       {
         "old": "=\"Assets/generated-v2/output-v2-flat.webp\"",
@@ -160,17 +160,17 @@
       {
         "old": "=\"Assets/generated-v2/reliability-v2-flat.webp\"",
         "new": "=\"assets/generated-v2/reliability-v2-flat.webp\"",
-        "count": 3
+        "count": 2
       },
       {
         "old": "=\"Assets/generated-v2/software-flat.webp\"",
         "new": "=\"assets/generated-v2/software-flat.webp\"",
-        "count": 2
+        "count": 1
       },
       {
         "old": "=\"Assets/generated-v2/tampering-flat.webp\"",
         "new": "=\"assets/generated-v2/tampering-flat.webp\"",
-        "count": 2
+        "count": 1
       }
     ]
   },
@@ -202,8 +202,8 @@
     },
     "index.html": {
       "source": "previews/model-risk-local-art/index.html",
-      "source_sha256": "58a5315c2fa74da04a6cd26069148864f7dcf1de1183e6cdee18516c631bf203",
-      "sha256": "f989e454dac96faeba4e694ff057fae551fb9e6d6c426b6bb6c25e5cfd359414"
+      "source_sha256": "75ba7b01b32fcb1a65f9158c31e11e41397be142f65a16df6c8cd35f7f3ef71c",
+      "sha256": "363bdd031bb8c9dd67c43091fd4b9836aff40d3a707abb4d7576b24230e56c16"
     },
     "model-focus.css": {
       "source": "three/model-focus.css",
@@ -297,8 +297,8 @@
     },
     "local-art.css": {
       "source": "previews/model-risk-local-art/styles.css",
-      "source_sha256": "0bde22211ef1cc131a1542c812a9fe74412105dcc93536a3fa947ad7bbd497f0",
-      "sha256": "0bde22211ef1cc131a1542c812a9fe74412105dcc93536a3fa947ad7bbd497f0"
+      "source_sha256": "709a4fb31af2beab0b628f6a4b6ead05f967179a69ba8c1880dc9eec1594dc1e",
+      "sha256": "709a4fb31af2beab0b628f6a4b6ead05f967179a69ba8c1880dc9eec1594dc1e"
     },
     "assets/generated-v2/adversarial-flat.webp": {
       "source": "previews/model-risk-local-art/Assets/generated-v2/adversarial-flat.webp",

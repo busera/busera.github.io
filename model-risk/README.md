@@ -1,6 +1,12 @@
 # Model Risk
 
-## Current refinement: modern flat illustrations
+## Current refinement: section A inline risk details
+
+Owner explicitly requested "publish and commit" for tested source `852b89608f32e8b72086f83370ff247b5e51a264`. Section A becomes the single expandable risk catalogue; the repeated gallery below it is removed. All nine explanations, eighteen examples, applicability labels and checks remain. B/C and later page content, artwork, theme/controller and car stay unchanged. Direct PA for deterministic packaging and affected test pins; Pi/Codex overhead is not justified, OpenCode remains parked. No new dependency, script, inference, model/API or shared configuration. Existing legacy `main:/` Pages binding only; no other-site/density or profile change.
+
+Source checks and actual local browser evidence are reused by exact source/package identity: thirteen focused contracts, ten width/theme states, nine native disclosures, keyboard, B-to-detail links, no-JS/print/reduced motion and inspected desktop/phone boxes. [Candidate](../docs/evidence/model-risk-map-inline-2026-12-01/candidate.json) records source/resource hashes; [backup](../_backups/model-risk-map-inline-2026-12-01/manifest.json) preserves replaced files at delivery baseline `17756c65573760155f04e1fb14eb143e01196cc6`. Exact-source deployment/live readback is pending. No additional owner code review recommended for exact promotion; optional review is clicking risk pictures in A on a phone. Safari/physical-device qualification is not claimed. Source stays local; this repository owns publication.
+
+## Historical: modern flat illustrations
 
 Owner accepted the three-concept sample and requested completing and publishing the full set. Source `2c51a9b240aff6333182794011815bd32332e1b1` replaces twelve selected images with flat blue-and-ink illustrations. Every word, example, anchor, layout rule, image-size/saturation treatment, theme/motion controller and the car remain unchanged. Direct PA for deterministic selection/packaging and focused contracts, with no new dependencies, model/API or shared configuration. Only selected WebPs and minimal provenance are promoted; originals remain preserved. Raw generations, prompts, native runtime records and model weights are not copied.
 
