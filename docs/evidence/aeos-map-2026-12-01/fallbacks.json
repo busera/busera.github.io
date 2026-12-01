@@ -1,0 +1,14 @@
+{
+  "reduced_motion": {
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "print": {
+    "overflow": "visible",
+    "zoom": "0.48",
+    "nodes": 14,
+    "background": "rgb(255, 255, 255)"
+  },
+  "restored": true
+}

@@ -38,7 +38,7 @@ test('V2 is the active AEOS destination while prior profile content stays unchan
 test('AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references', () => {
   assert.match(page, /class="reference-page"/);
   assert.deepEqual([...page.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(match => match[1]),
-    ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css', 'document-overview.css', 'startup-flow.css', 'theme.css', 'typography.css']);
+    ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css', 'document-overview.css', 'startup-flow.css', 'theme.css', 'typography.css', 'reference-navigation.css']);
   const ids = [...page.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length);
   for (const [, ref] of page.matchAll(/(?:src|href)="([^"]+)"/g)) {
@@ -53,8 +53,8 @@ test('AEOS reference retains the reviewed white/blue stylesheet chain, unique ID
 test('V2 retains principles first, capabilities and the document-flow disclosures', () => {
   assert.ok(page.indexOf('id="principles"') < page.indexOf('id="support"'));
   assert.equal([...page.matchAll(/id="support-step-/g)].length, 6);
-  assert.equal([...page.matchAll(/<details\b/g)].length, 16);
-  assert.equal([...page.matchAll(/<summary\b/g)].length, 16);
+  assert.equal([...page.matchAll(/<details\b/g)].length, 17);
+  assert.equal([...page.matchAll(/<summary\b/g)].length, 17);
   assert.equal([...page.matchAll(/data-flow-node="/g)].length, 14);
   assert.equal([...page.matchAll(/data-edge-from="/g)].length, 20);
   assert.match(page, /Core workflow and roadmap/);

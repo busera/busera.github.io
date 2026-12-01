@@ -1,0 +1,106 @@
+{
+  "active": "wp",
+  "focus": true,
+  "edges": [
+    {
+      "from": "ecr",
+      "to": "ewp",
+      "opacity": "0.12"
+    },
+    {
+      "from": "wp",
+      "to": "tod",
+      "opacity": "1"
+    },
+    {
+      "from": "wp",
+      "to": "toe",
+      "opacity": "1"
+    },
+    {
+      "from": "tod",
+      "to": "tpTod",
+      "opacity": "0.12"
+    },
+    {
+      "from": "toe",
+      "to": "tpToe",
+      "opacity": "0.12"
+    },
+    {
+      "from": "evidence",
+      "to": "sr",
+      "opacity": "0.12"
+    },
+    {
+      "from": "evidence",
+      "to": "ewpSr",
+      "opacity": "0.12"
+    },
+    {
+      "from": "sr",
+      "to": "ewpSr",
+      "opacity": "0.12"
+    },
+    {
+      "from": "ewpSr",
+      "to": "tod",
+      "opacity": "0.12"
+    },
+    {
+      "from": "ewpSr",
+      "to": "toe",
+      "opacity": "0.12"
+    },
+    {
+      "from": "cr",
+      "to": "tod",
+      "opacity": "0.12"
+    },
+    {
+      "from": "cr",
+      "to": "toe",
+      "opacity": "0.12"
+    },
+    {
+      "from": "matrix",
+      "to": "dashboard",
+      "opacity": "0.12"
+    },
+    {
+      "from": "matrix",
+      "to": "weekly",
+      "opacity": "0.12"
+    },
+    {
+      "from": "ewp",
+      "to": "wp",
+      "opacity": "1"
+    },
+    {
+      "from": "ecr",
+      "to": "cr",
+      "opacity": "0.12"
+    },
+    {
+      "from": "wp",
+      "to": "matrix",
+      "opacity": "1"
+    },
+    {
+      "from": "cr",
+      "to": "matrix",
+      "opacity": "0.12"
+    },
+    {
+      "from": "tpTod",
+      "to": "matrix",
+      "opacity": "0.12"
+    },
+    {
+      "from": "tpToe",
+      "to": "matrix",
+      "opacity": "0.12"
+    }
+  ]
+}

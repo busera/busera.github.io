@@ -1,0 +1,572 @@
+{
+  "source_commit": "466b236ca21baee486a649595717177a76d0204d",
+  "note": "Presentation of the accepted website relationship model, unchanged identities and meanings; layout scaled from pre-typography geometry so cards and routes share one coordinate source.",
+  "canvas": {
+    "width": 1352,
+    "height": 1394
+  },
+  "nodes": {
+    "ewp": {
+      "x": 585.0,
+      "y": 51.0,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "is-start",
+      "kind": "Start here / EWP input",
+      "label": "Available Engagement Work Program",
+      "href": "reference.html#doc-ewp"
+    },
+    "wp": {
+      "x": 585.0,
+      "y": 246.5,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Procedure / conceptual group",
+      "label": "Procedure work package",
+      "href": "reference.html#doc-wp"
+    },
+    "tod": {
+      "x": 416.0,
+      "y": 637.5,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Test of Design",
+      "label": "TOD workpaper",
+      "href": "reference.html#doc-tod"
+    },
+    "tpTod": {
+      "x": 416.0,
+      "y": 833.0,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Detailed testing",
+      "label": "TOD test papers",
+      "href": "reference.html#doc-tpTod"
+    },
+    "toe": {
+      "x": 845.0,
+      "y": 637.5,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Test of Operating Effectiveness",
+      "label": "TOE workpaper",
+      "href": "reference.html#doc-toe"
+    },
+    "tpToe": {
+      "x": 845.0,
+      "y": 833.0,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Detailed testing",
+      "label": "TOE test papers",
+      "href": "reference.html#doc-tpToe"
+    },
+    "matrix": {
+      "x": 630.5,
+      "y": 1028.5,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Engagement / Markdown",
+      "label": "Testing Scope Matrix",
+      "href": "reference.html#doc-matrix"
+    },
+    "weekly": {
+      "x": 416.0,
+      "y": 1224.0,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Weekly reporting / PPTX",
+      "label": "Weekly interim report",
+      "href": "reference.html#doc-weekly"
+    },
+    "dashboard": {
+      "x": 845.0,
+      "y": 1224.0,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "is-optional",
+      "kind": "Roadmap / HTML",
+      "label": "Engagement dashboard",
+      "href": "reference.html#doc-dashboard"
+    },
+    "ecr": {
+      "x": 52.0,
+      "y": 51.0,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Approved basis",
+      "label": "Controls & requirements",
+      "href": "reference.html#doc-ecr"
+    },
+    "evidence": {
+      "x": 52.0,
+      "y": 246.5,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Engagement",
+      "label": "Evidence Vault",
+      "href": "reference.html#doc-evidence"
+    },
+    "sr": {
+      "x": 52.0,
+      "y": 442.0,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Engagement",
+      "label": "Source Register",
+      "href": "reference.html#doc-sr"
+    },
+    "ewpSr": {
+      "x": 52.0,
+      "y": 637.5,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "",
+      "kind": "Procedure / EWPx",
+      "label": "Procedure Source Register",
+      "href": "reference.html#doc-ewpSr"
+    },
+    "cr": {
+      "x": 1040.0,
+      "y": 246.5,
+      "width": 266.5,
+      "height": 129.2,
+      "class": "is-optional",
+      "kind": "Optional / EWPx",
+      "label": "Criteria Register",
+      "href": "reference.html#doc-cr"
+    }
+  },
+  "edges": [
+    {
+      "source": "ecr",
+      "label": "informs",
+      "target": "ewp",
+      "points": [
+        [
+          318.5,
+          115.6
+        ],
+        [
+          585.0,
+          115.6
+        ]
+      ]
+    },
+    {
+      "source": "wp",
+      "label": "separate stage documentation",
+      "target": "tod",
+      "points": [
+        [
+          676.0,
+          375.7
+        ],
+        [
+          676.0,
+          526.2605
+        ],
+        [
+          549.25,
+          526.2605
+        ],
+        [
+          549.25,
+          637.5
+        ]
+      ]
+    },
+    {
+      "source": "wp",
+      "label": "separate stage documentation",
+      "target": "toe",
+      "points": [
+        [
+          760.5,
+          375.7
+        ],
+        [
+          760.5,
+          470.0874
+        ],
+        [
+          978.25,
+          470.0874
+        ],
+        [
+          978.25,
+          637.5
+        ]
+      ]
+    },
+    {
+      "source": "tod",
+      "label": "informs",
+      "target": "tpTod",
+      "points": [
+        [
+          549.25,
+          766.7
+        ],
+        [
+          549.25,
+          833.0
+        ]
+      ]
+    },
+    {
+      "source": "toe",
+      "label": "informs",
+      "target": "tpToe",
+      "points": [
+        [
+          978.25,
+          766.7
+        ],
+        [
+          978.25,
+          833.0
+        ]
+      ]
+    },
+    {
+      "source": "evidence",
+      "label": "informs",
+      "target": "sr",
+      "points": [
+        [
+          185.25,
+          375.7
+        ],
+        [
+          185.25,
+          442.0
+        ]
+      ]
+    },
+    {
+      "source": "evidence",
+      "label": "informs",
+      "target": "ewpSr",
+      "points": [
+        [
+          318.5,
+          311.1
+        ],
+        [
+          370.5,
+          311.1
+        ],
+        [
+          370.5,
+          702.1
+        ],
+        [
+          318.5,
+          702.1
+        ]
+      ]
+    },
+    {
+      "source": "sr",
+      "label": "feeds",
+      "target": "ewpSr",
+      "points": [
+        [
+          185.25,
+          571.2
+        ],
+        [
+          185.25,
+          637.5
+        ]
+      ]
+    },
+    {
+      "source": "ewpSr",
+      "label": "supports",
+      "target": "tod",
+      "points": [
+        [
+          318.5,
+          674.0126
+        ],
+        [
+          416.0,
+          674.0126
+        ]
+      ]
+    },
+    {
+      "source": "ewpSr",
+      "label": "supports",
+      "target": "toe",
+      "points": [
+        [
+          318.5,
+          735.8042
+        ],
+        [
+          357.5,
+          735.8042
+        ],
+        [
+          357.5,
+          798.7076
+        ],
+        [
+          806.0,
+          798.7076
+        ],
+        [
+          806.0,
+          735.8042
+        ],
+        [
+          845.0,
+          735.8042
+        ]
+      ]
+    },
+    {
+      "source": "cr",
+      "label": "informs",
+      "target": "tod",
+      "points": [
+        [
+          1040.0,
+          311.1
+        ],
+        [
+          1001.0,
+          311.1
+        ],
+        [
+          1001.0,
+          580.3443
+        ],
+        [
+          624.0,
+          580.3443
+        ],
+        [
+          624.0,
+          637.5
+        ]
+      ]
+    },
+    {
+      "source": "cr",
+      "label": "informs",
+      "target": "toe",
+      "points": [
+        [
+          1173.25,
+          375.7
+        ],
+        [
+          1173.25,
+          554.3479
+        ],
+        [
+          1040.0,
+          554.3479
+        ],
+        [
+          1040.0,
+          637.5
+        ]
+      ]
+    },
+    {
+      "source": "matrix",
+      "label": "shared reporting basis",
+      "target": "dashboard",
+      "points": [
+        [
+          812.5,
+          1157.7
+        ],
+        [
+          812.5,
+          1189.7076
+        ],
+        [
+          978.25,
+          1189.7076
+        ],
+        [
+          978.25,
+          1224.0
+        ]
+      ]
+    },
+    {
+      "source": "matrix",
+      "label": "shared reporting basis",
+      "target": "weekly",
+      "points": [
+        [
+          715.0,
+          1157.7
+        ],
+        [
+          715.0,
+          1189.7076
+        ],
+        [
+          549.25,
+          1189.7076
+        ],
+        [
+          549.25,
+          1224.0
+        ]
+      ]
+    },
+    {
+      "source": "ewp",
+      "label": "prepare Drafts; auditor adopts procedures",
+      "target": "wp",
+      "points": [
+        [
+          718.25,
+          180.2
+        ],
+        [
+          718.25,
+          246.5
+        ]
+      ]
+    },
+    {
+      "source": "ecr",
+      "label": "informs",
+      "target": "cr",
+      "points": [
+        [
+          185.25,
+          180.2
+        ],
+        [
+          185.25,
+          211.9696
+        ],
+        [
+          1173.25,
+          211.9696
+        ],
+        [
+          1173.25,
+          246.5
+        ]
+      ]
+    },
+    {
+      "source": "wp",
+      "label": "adopted current scope and stage WP results",
+      "target": "matrix",
+      "points": [
+        [
+          819.0,
+          375.7
+        ],
+        [
+          819.0,
+          407.7076
+        ],
+        [
+          1326.0,
+          407.7076
+        ],
+        [
+          1326.0,
+          1093.1
+        ],
+        [
+          897.0,
+          1093.1
+        ]
+      ]
+    },
+    {
+      "source": "cr",
+      "label": "criteria mapping, where used",
+      "target": "matrix",
+      "points": [
+        [
+          1235.0,
+          375.7
+        ],
+        [
+          1235.0,
+          1005.6384
+        ],
+        [
+          845.0,
+          1005.6384
+        ],
+        [
+          845.0,
+          1028.5
+        ]
+      ]
+    },
+    {
+      "source": "tpTod",
+      "label": "actual tests, evidence and limitations",
+      "target": "matrix",
+      "points": [
+        [
+          549.25,
+          962.2
+        ],
+        [
+          549.25,
+          994.2076
+        ],
+        [
+          715.0,
+          994.2076
+        ],
+        [
+          715.0,
+          1028.5
+        ]
+      ]
+    },
+    {
+      "source": "tpToe",
+      "label": "actual tests, evidence and limitations",
+      "target": "matrix",
+      "points": [
+        [
+          978.25,
+          962.2
+        ],
+        [
+          978.25,
+          982.7751
+        ],
+        [
+          812.5,
+          982.7751
+        ],
+        [
+          812.5,
+          1028.5
+        ]
+      ]
+    }
+  ]
+}

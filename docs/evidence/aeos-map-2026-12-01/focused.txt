@@ -1,0 +1,15 @@
+✔ Dedicated map and retained reference preserve the exact accepted identities and labelled relationships (16.684167ms)
+✔ Every actual connector meets source/target boundaries and avoids every card interior (0.970583ms)
+✔ Geometry check rejects the observed 17px endpoint-inside-card failure (0.7805ms)
+✔ Overview has a final primary reference CTA and compact four-part illustrative flow (12.313542ms)
+✔ Reference only replaces its large map; all original record bodies/startup/other diagrams stay byte-identical (10.483125ms)
+✔ Three-page navigation has valid local resources/fragments, unique IDs and one H1 per page (18.170083ms)
+✔ Generated output is reproducible and palette/type/existing application controllers are frozen (151.259875ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 320.024458

@@ -1,6 +1,16 @@
 # AEOS introduction website
 
-## Current publication — v2 typography and activation
+## Current work — reference entry and dedicated document map
+
+Owner requested a more prominent full-reference entry at the end of the overview, corrected full-picture connectors and a less busy reference. After the proposed three-level structure, owner said **“commit and publish”**. This authorizes this bounded website revision and its existing Pages publication, including the new same-site `aeos/v2/document-map.html` route; not product implementation, dependencies, configuration or unrelated surfaces.
+
+Baseline: `466b236ca21baee486a649595717177a76d0204d`, clean and synchronized before edits. Direct PA is selected for native HTML/CSS presentation, deterministic authored geometry and focused tests: Pi/Codex handoff adds overhead without a useful separate implementation boundary; OpenCode stays parked. No external API/library, installation, inference or processing route is introduced. Existing `CLAUDE.md` maps the cross-project standard; no root AGENTS migration is in scope.
+
+Acceptance: a prominent closing reference section with a small explanatory flow; the complete map moves to a dedicated wide page while the reference keeps its existing records, startup and smaller diagrams; all fourteen document identities and twenty labelled directed relationships remain unchanged. Connector endpoints must meet actual card boundaries, avoid unrelated boxes and contain readable text. Theme choice must carry across all three pages, old reference map anchors remain useful, and native/no-JS reading must remain available. Check focused current contracts, rendered geometry at five widths/two themes, real map-to-record/back navigation and changed-region screenshots. Allow two diagnosed layout corrections; do not expand into a redesign, a broad historical-test repair or dependency work. Closure requires exact-source deploy/live readback, scoped commits, clean/synchronized Git and task-owned preview cleanup.
+
+Follow-on correction/test route: direct PA remains proportionate. The initial closing section inherited `.closing`'s two-column grid, squeezing the four-card flow into 515px at desktop. Make only this new section block layout; preserve font sizes and wording, and recheck the CTA at all five widths in both themes. Rendered graph geometry, untouched reference content and earlier map checks are unaffected. The first browser probe stopped after saving a passing row because an undefined optional CTA property was omitted from JSON; resumed from saved progress with a null-safe lookup, without a product edit or replaying passed states. The first structural-edit probe saw a read-tool-truncated long node line; it asserted before replacing the reference, then the bounded exact-source extraction supplied the full block. Neither probe issue is a website failure.
+
+## Historical publication — v2 typography and activation
 
 [Open AEOS](https://busera.github.io/aeos/) now opens the active [v2 overview](https://busera.github.io/aeos/v2/); [the full reference](https://busera.github.io/aeos/v2/reference.html) uses the same DESIGN.md typography. Product source `0d50dca5fd794ef1906c9b8b72185059fb259f17` passed exact-source Pages run `46622051294`. All 21 served resources match that candidate; the root profile and both Model Risk pages retain their pre-publication hashes. Existing legacy Pages `main:/` is unchanged.
 

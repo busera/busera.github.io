@@ -18,7 +18,7 @@
       button.setAttribute('aria-pressed', String(dark));
       button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
     }
-    const pages = new Set(['index.html', 'reference.html'].map(file => new URL(file, location.href).pathname));
+    const pages = new Set(['index.html', 'reference.html', 'document-map.html'].map(file => new URL(file, location.href).pathname));
     document.querySelectorAll('a[href]').forEach(link => {
       if (link.getAttribute('href').startsWith('#')) return;
       const target = new URL(link.href, location.href);

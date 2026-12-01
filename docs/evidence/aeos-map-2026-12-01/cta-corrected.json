@@ -1,0 +1,222 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "display": "block",
+    "flow": 1240,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "overflow": false,
+    "display": "block",
+    "flow": 1240,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 1024,
+    "theme": "light",
+    "overflow": false,
+    "display": "block",
+    "flow": 960,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 1024,
+    "theme": "dark",
+    "overflow": false,
+    "display": "block",
+    "flow": 960,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 768,
+    "theme": "light",
+    "overflow": false,
+    "display": "block",
+    "flow": 704,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 768,
+    "theme": "dark",
+    "overflow": false,
+    "display": "block",
+    "flow": 704,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "overflow": false,
+    "display": "block",
+    "flow": 350,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "overflow": false,
+    "display": "block",
+    "flow": 350,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 320,
+    "theme": "light",
+    "overflow": false,
+    "display": "block",
+    "flow": 280,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "overflow": false,
+    "display": "block",
+    "flow": 280,
+    "button": 50.75,
+    "labels": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" class="reference-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet AEOS: an auditor-led, AI-augmented engagement workspace designed to connect evidence, testing, explainable workpapers and reporting. Explore its principles, engagement workflow, methods and tools.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta id="theme-color" name="theme-color" content="#ffffff">
+  <title>AEOS | Product reference</title>
+  <link rel="icon" href="../../images/favicon.ico" sizes="any">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="reference.css">
+  <link rel="stylesheet" href="document-flow.css">
+  <link rel="stylesheet" href="document-trees.css">
+  <link rel="stylesheet" href="document-overview.css">
+  <link rel="stylesheet" href="startup-flow.css">
+  <script src="reference-script.js" defer></script>
+  <script src="document-flow.js" defer></script>
+  <link rel="stylesheet" href="theme.css">
+  <!-- Shared DESIGN.md typography; product content and theme stay unchanged. -->
+  <link rel="stylesheet" href="typography.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header ref-header">
+    <a class="brand" href="index.html" aria-label="Back to the AEOS overview"><span class="mark">ae/</span><strong>AEOS</strong><span class="ref-edition">Full reference</span></a>
+    <nav aria-label="Page navigation"><a href="#principles">Principles</a><a href="#what-it-is">Workflow</a><a href="#methods">Methods</a><a href="#setup">Tools</a></nav>
+    <div class="header-controls">
+    <button class="motion-button" id="ref-motion" type="button" aria-pressed="false" hidden>Motion on</button>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/></svg></button>
+    </div>
+    <div class="reading-line" aria-hidden="true"><span id="ref-progress"></span></div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wide" aria-labelledby="hero-title">
+      <div class="hero-copy-block">
+        <p class="product-label">AEOS · The engagement workspace</p>
+        <p class="ref-description">Full product reference</p>
+        <h1 id="hero-title">Put AI to work across your<br><em>audit engagement.</em></h1>
+        <p class="hero-copy">Bring AI into the engagement, with the evidence and professional discipline the work demands. AEOS brings structure, roles, skills and linked records to fieldwork planning, evidence, testing, workpapers and reporting in one auditor-led workspace.</p>
+        <p>A reusable operating system of agents, skills, guidance and readable files. Designed around the way auditors work, with results you can question and a source basis you can inspect.</p>
+        <div class="actions">
+          <a class="button primary" href="#principles">Explore the principles</a>
+          <a class="button secondary" href="#support">Explore the capabilities</a>
+        </div>
+      </div>
+      <aside class="studio-atlas" id="engagement-lifecycle" aria-label="The AEOS engagement flow">
+        <div class="atlas-caption"><span>01 / LIFECYCLE MAP</span><span>Engagement flow</span></div>
+        <div class="studio-nodes">
+          <a href="#startup-process" data-lifecycle="1"><span>STAGE 01</span><strong>Set the engagement up</strong><small>Explore ↗</small></a>
+          <a href="#support-step-2" data-lifecycle="2"><span>STAGE 02</span><strong>Connect the evidence</strong><small>Explore ↗</small></a>
+          <a href="#support-step-3" data-lifecycle="3"><span>STAGE 03</span><strong>Perform &amp; explain the tests</strong><small>Explore ↗</small></a>
+          <p class="studio-core"><span class="ref-wrap-link">03 → 04 / From testing to workpapers</span>Evidence-grounded work. Explainable results. Auditor-led decisions.</p>
+          <a href="#support-step-4" data-lifecycle="4"><span>STAGE 04</span><strong>Write papers people can read</strong><small>Explore ↗</small></a>
+          <a href="#support-step-5" data-lifecycle="5"><span>STAGE 05</span><strong>Challenge &amp; review the result</strong><small>Explore ↗</small></a>
+          <a href="#support-step-6" data-lifecycle="6"><span>STAGE 06</span><strong>Plan ahead &amp; report progress</strong><small>Explore ↗</small></a>
+        </div>
+        <div class="hero-boundary">
+          <p class="eyebrow">The working relationship</p>
+          <div class="boundary-line">
+            <div><span>The agent</span><strong>Interprets, recommends and performs approved work</strong></div>
+            <span class="boundary-arrow" aria-hidden="true">→</span>
+            <div><span>The auditor</span><strong>Challenges, decides and takes responsibility</strong></div>
+          </div>
+          <p>Keep the work connected and the professional decisions with the auditor.</p>
+        </div>
+      </aside>
+    </section>
+
+    <nav class="ref-chapters section-wide" aria-label="Full reference chapters"><a href="#main">Overview</a><a href="#principles">Principles</a><a href="#support">Capabilities</a><a href="#what-it-is">Document graph</a><a href="#review-flow">Review loop</a><a href="#methods">Methods</a><a href="#setup">Tools</a><a href="#roadmap">Roadmap</a></nav>
+
+    <section class="section-wide support-section" id="principles" aria-labelledby="principles-title">
+      <div class="split-heading">
+        <div><p class="kicker">The principles come first</p><h2 id="principles-title">Three core foundations.</h2></div>
+        <p>Grounding, auditor-facing simplicity and explainability guide AEOS. Seven supporting principles carry these foundations through the engagement workflow. The feature links below connect each principle to the workflow it guides.</p>
+      </div>
+      <ol class="support-beats">
+        <li data-core-principle="grounding"><h3>Grounding, accuracy and honest uncertainty</h3><p>Base factual claims on authorized evidence and work actually performed. Cite the exact source and keep facts, inference and professional judgment distinct. State gaps and uncertainty beside the result, then recommend a supported next step.</p><p class="section-note" data-feature-support="grounding"><strong>Supporting features.</strong> <a href="#support-step-2">Source registration and procedure source-use maps</a> bind claims to exact versions and inspected portions. Recorded reading coverage and <a href="#support-step-3">test papers</a> distinguish available evidence, performed work and material limits.</p></li>
+        <li data-core-principle="simplicity"><h3>Auditor-facing simplicity</h3><p>Keep the auditor's workflow understandable, usable and maintainable. Use the simplest coherent approach that meets the audit need and preserves evidence and review controls. Additional tools stay optional unless a real requirement justifies them.</p><p class="section-note" data-feature-support="simplicity"><strong>Supporting features.</strong> <a href="#support-step-1">Workspace previews and optional-feature selection</a> make setup choices explicit. <a href="#setup">Linked Markdown records</a> give each fact one authoritative home to find and maintain.</p></li>
+        <li data-core-principle="explainability"><h3>Explainability</h3><p>Make the evidence, method, testing and attributed decision rationale behind each result reviewable. Explain the material limits and the exact revision being assessed.</p><p class="section-note" data-feature-support="explainability"><strong>Supporting features.</strong> <a href="#support-step-3">Test papers and nearby "What this means" interpretations</a> retain the method, actual result and supported meaning. <a href="#support-step-4">Workpapers</a> and review records connect the conclusion to that retained basis.</p></li>
+      </ol>
+      <details class="contract-disclosure" id="controls" data-supporting-principles>
+        <summary><span><span class="kicker">Seven supporting principles</span><strong>How the foundations guide daily work.</strong></span><span class="summary-action">Read more</span></summary>
+        <div class="contract-content">
+          <p>Audit calls for proportionate judgment. The agent and auditor should discuss the basis, alternatives and limits, agree when another follow-up adds value, and retain that decision.</p>
+          <dl class="disclosure-list">
+            <div data-supporting-principle="auditor-led"><dt>Auditor-led, actively assisted</dt><dd>The auditor retains scope, professional judgment, reliance, sign-off and communication. The agent interprets evidence, recommends next steps and performs feasible approved work.<p class="section-note" data-feature-support="auditor-led"><strong>Supporting features.</strong> <a href="#support-step-5">Separate Fieldwork and Review roles</a>, task-specific checkpoints and Q&amp;A support approved execution while keeping professional decisions with the auditor.</p></dd></div>
+            <div data-supporting-principle="flexible-methods"><dt>Flexible methods, consistent discipline</dt><dd>Adapt methods and papers to the audit or Advisory question. Keep evidence, access and review discipline consistent, with proportionate professional judgment.<p class="section-note" data-feature-support="flexible-methods"><strong>Supporting features.</strong> <a href="#methods">Question-led methods</a> and <a href="#support-step-4">conditional paper forms</a> let Audit and Advisory use suitable procedures and records under consistent evidence, access and review requirements.</p></dd></div>
+            <div data-supporting-principle="connected-work"><dt>Connected engagement work</dt><dd>Connect planning, evidence, testing, papers, review and reporting. Reconcile authorized changes through the affected records and make unfinished updates visible.<p class="section-note" data-feature-support="connected-work"><strong>Supporting features.</strong> <a href="#evidence-graph">Shared source identities and linked papers</a> make dependencies traceable. The <a href="#support-step-6">Testing Scope Matrix</a> connects procedure scope and paper results to reporting.</p></dd></div>
+            <div data-supporting-principle="durable-records"><dt>Durable records with clear authority</dt><dd>Retain important work and decisions in readable records with one authoritative home. Use dashboards, indexes, graphs and memory to navigate those records.<p class="section-note" data-feature-support="durable-records"><strong>Supporting features.</strong> <a href="#setup">Markdown records and explicit paper ownership</a> retain results and decisions in human-readable files. Derived dashboards, graphs and optional memory link back to those records.</p></dd></div>
+            <div data-supporting-principle="evidence-boundaries"><dt>Preserve evidence and respect boundaries</dt><dd>Keep native evidence unchanged and distinguish it from conversions and summaries. Read and process material within the approved task and access boundaries. Action authority remains with the authorized user.<p class="section-note" data-feature-support="evidence-boundaries"><strong>Supporting features.</strong> <a href="#support-step-2">Native originals and separate intake derivatives</a> preserve source identity. The <a href="#requirements">processing contract</a>, scoped task and approval checkpoints define permitted reading, processing and changes.</p></dd></div>
+            <div data-supporting-principle="visible-progress"><dt>Make progress and limitations visible</dt><dd>Show what is planned, received, read, performed, reviewed and decided. Keep material gaps, limitations and the next unresolved action beside the result.<p class="section-note" data-feature-support="visible-progress"><strong>Supporting features.</strong> <a href="#support-step-6">The reporting matrix and derived reporting views</a> retain scoped and untested work, separate stage results and material limits at an explicit revision and reporting cut-off.</p></dd></div>
+            <div data-supporting-principle="controlled-continuity"><dt>Continuity with controlled change</dt><dd>Resume from current records and retained decisions. Preserve the exact prior reviewed basis when inputs or outputs change, and reassess affected judgments. Review applies to the exact revision examined.<p class="section-note" data-feature-support="controlled-continuity"><strong>Supporting features.</strong> <a href="#review-flow">Retained reviewed revisions and controlled corrections</a>, source-change reconciliation and explicit close/resume context keep the current task and prior review basis identifiable.</p></dd></div>
+          </dl>
+        </div>
+      </details>
+    </section>
+
+    <section class="section-wide support-section" id="support" aria-labelledby="support-title">
+      <div class="split-heading">
+        <div><p class="kicker">Across the engagement</p><h2 id="support-title">An engagement workflow, beyond the next prompt.</h2></div>
+        <p>Start with an available Engagement Work Program (EWP), then connect performed work to reviewable outputs. Work with the program's context and structure rather than demanding one compulsory machine schema.</p>
+      </div>
+      <ol class="support-beats">
+        <li id="support-step-1"><h3>Set up with intent</h3><p>Preview the workspace before creating it. Establish engagement context, working folders, roles and source boundaries. The optional-feature selector separates installed prerequisites from what an engagement enables, without silently turning new features on.</p></li>
+        <li id="support-step-2"><h3>Connect evidence to the question</h3><p>Retain native originals and register each source under one Source ID. Map its exact version and relevant portions to the EWP procedures it informs. Source-grounded work requires complete relevant-document reading, with actual coverage and extraction limits made explicit.</p></li>
+        <li id="support-step-3"><h3>Perform the work, then explain it</h3><p>Use approved criteria and procedures for design assessment, operating-effectiveness testing or Advisory analysis. Keep detailed steps, item results, calculations and evidence locations in test papers. Put a nearby <strong>What this means</strong> explanation beside substantive analyses, including mixed or inconclusive results.</p></li>
+        <li id="support-step-4"><h3>Make workpapers readable</h3><p>Lead with the result, scope and material limits. Link the supporting test papers instead of duplicating their detail. The source-draft collection has fourteen conditional forms, including Audit and Advisory workpapers, test papers, source-use maps, review notes and walkthrough minutes. Create only the papers the task needs.</p></li>
+        <li id="support-step-5"><h3>Give review its own role</h3><p>The Fieldwork agent prepares the work. The Review agent challenges the selected draft and records separate findings without rewriting it or performing missing tests. Apply authorized corrections, check the revised basis and return the professional decision to the auditor.</p></li>
+        <li id="support-step-6"><h3>Carry the result into reporting</h3><p>Use the engagement Markdown Testing Scope Matrix as the shared reporting basis for HTML dashboards and PowerPoint (PPTX) presentations. Keep distinct design and operating positions, untested scope, source revisions and the reporting cut-off visible. At final engagement closure, all relevant test papers (TPs) and workpapers (WPs) can also be converted to Word (DOCX).</p></li>
+      </ol>
+      <p class="section-note">Audit and Advisory retain distinct questions, methods and outputs. Connect the records while keeping those responsibilities clear.</p>
+    </section>
+
+    <section class="section-wide overview-section" id="what-it-is" aria-labelledby="workflow-title">
+      <div class="split-heading">
+        <div><p class="kicker">How the work connects</p><h2 id="workflow-title">Follow a result back to the work that supports it.</h2></div>
+        <p>The core relationship is simple: the work program defines the question, sources provide the evidence, test papers record the work, and workpapers explain the result. Reporting draws on that same basis. A source used by several procedures keeps one identity.</p>
+      </div>
+      <div class="model-panel light-on-dark">
+        <div class="relationship-map" aria-label="Source-to-report information flow">
+          <article class="relationship-node"><span class="node-step">1</span><p class="node-label">Question &amp; criteria</p><h3>What are we testing?</h3><ul><li>Available Engagement Work Program</li><li>Applicable criteria</li><li>Scope and period</li><li>Auditor-owned testing basis</li></ul></article>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <article class="relationship-node core-node"><span class="node-step">2</span><p class="node-label">Evidence &amp; source use</p><h3>What can support it?</h3><ul><li>Unchanged originals</li><li>Central Source ID and version</li><li>Procedure-specific source map</li><li>Exact portions and limits</li></ul></article>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <article class="relationship-node"><span class="node-step">3</span><p class="node-label">Test paper &amp; workpaper</p><h3>What did we establish?</h3><ul><li>Actual steps and results</li><li>Explainable analyses</li><li>Contrary evidence and gaps</li><li>Qualified stage assessment</li></ul></article>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <article class="relationship-node decision-node"><span class="node-step">4</span><p class="node-label">Review &amp; reporting</p><h3>What can we rely on?</h3><ul><li>Separate review record</li><li>Controlled corrections</li><li>Shared reporting matrix</li><li>Auditor-approved conclusions</li></ul></article>
+        </div>
+        <p class="relationship-note">These links describe the information model. Record registration, actual reading, testing and review as distinct states. The auditor decides evidence sufficiency, conclusions and communication.</p>
+      </div>
+
+      <figure class="ref-figure doc-map" id="evidence-graph" aria-labelledby="graph-title">
+        <figcaption><span class="kicker">02 / The document flow</span><h3 id="graph-title">Connect the scope, the papers and the reporting.</h3><p>The Audit document model, organised into Definition, Fieldwork documentation and Reporting. Open a record to explore its inputs and outputs.</p></figcaption>
+        <section class="startup-process" id="startup-process" aria-labelledby="startup-title">
+          <div class="startup-heading"><p class="kicker">First process / Audit setup</p><h4 id="startup-title">Start the audit in three steps.</h4><p>Initialize the workspace, establish the audit context, then use the available EWP to prepare the stage workpapers.</p></div>
+          <ol class="startup-steps">
+            <li class="startup-step" data-startup-step="initialize"><span class="startup-number" aria-hidden="true">01</span><h5>Initialize AEOS</h5><p>Preview and initialize the named audit workspace.</p><span class="startup-output">Audit workspace</span></li>
+            <li class="startup-step" data-startup-step="details"><span class="startup-number" aria-hidden="true">02</span><h5>Set up audit details</h5><p>Establish the engagement context and audit team.</p><span class="startup-output">Engagement details &amp; team</span></li>
+            <li class="startup-step startup-paper-step" data-startup-step="papers"><span class="startup-number" aria-hidden="true">03</span><h5>Prepare TOD and TOE workpapers</h5><p>Use the <strong>available EWP</strong> to prepare Draft papers for the applicable Audit stages.</p><div class="startup-papers" aria-label="Separate Draft stage workpapers"><a href="#doc-tod"><span>Test of Design</span><strong>TOD workpaper</strong></a><a href="#doc-toe"><span>Test of Operating Effectiveness</span><strong>TOE workpaper</strong></a></div></li>
+          </ol>
+          <p class="startup-adoption"><strong>Before testing:</strong> the auditor reviews and adopts the prepared procedures. The original EWP stays with the auditor.</p>
+        </section>
+        <section class="doc-overview" id="document-overview" aria-labelledby="overview-title">
+          <div class="overview-intro"><p class="kicker">The complete picture</p><h4 id="overview-title">AEOS starts with the available Engagement Work Program.</h4><p>You supply the EWP you already have. Use AEOS to prepare draft stage workpapers for auditor adoption, then carry those adopted procedures into fieldwork. The auditor retains the original EWP.</p><a class="overview-start-link" href="#overview-ewp">Start at the EWP <span aria-hidden="true">↓</span></a></div>
+          <div class="overview-key"><span><i class="key-core" aria-hidden="true"></i>Scope, papers &amp; reporting</span><span><i class="key-context" aria-hidden="true"></i>Evidence &amp; requirements</span><span><i class="key-optional" aria-hidden="true"></i>Optional criteria mapping</span></div>
+          <p class="overview-pan-hint" id="overview-pan-hint">Hover or keyboard-focus a document to trace its connections. Choose it to open the detail below. On a narrow screen, scroll across the map.</p>
+          <div class="overview-scroll" role="region" tabindex="0" aria-label="Complete Audit document relationship overview" aria-describedby="overview-pan-hint">
+            <div class="overview-canvas">
+<div class="overview-edge" data-overview-from="ecr" data-overview-to="ewp" data-overview-label="informs" aria-hidden="true"><span style="--x:245px;--y:68px;--length:205px;--angle:0deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="wp" data-overview-to="tod" data-overview-label="separate stage documentation" aria-hidden="true"><span style="--x:520px;--y:221px;--length:88.565px;--angle:90deg"></span><span style="--x:520px;--y:309.565px;--length:97.5px;--angle:180deg"></span><span style="--x:422.5px;--y:309.565px;--length:65.435px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="wp" data-overview-to="toe" data-overview-label="separate stage documentation" aria-hidden="true"><span style="--x:585px;--y:221px;--length:55.522px;--angle:90deg"></span><span style="--x:585px;--y:276.522px;--length:167.5px;--angle:0deg"></span><span style="--x:752.5px;--y:276.522px;--length:98.478px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="tod" data-overview-to="tpTod" data-overview-label="informs" aria-hidden="true"><span style="--x:422.5px;--y:451px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="toe" data-overview-to="tpToe" data-overview-label="informs" aria-hidden="true"><span style="--x:752.5px;--y:451px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge" data-overview-from="evidence" data-overview-to="sr" data-overview-label="informs" aria-hidden="true"><span style="--x:142.5px;--y:221px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge" data-overview-from="evidence" data-overview-to="ewpSr" data-overview-label="informs" aria-hidden="true"><span style="--x:245px;--y:183px;--length:40px;--angle:0deg"></span><span style="--x:285px;--y:183px;--length:230px;--angle:90deg"></span><span style="--x:285px;--y:413px;--length:40px;--angle:180deg"></span></div>
+<div class="overview-edge" data-overview-from="sr" data-overview-to="ewpSr" data-overview-label="feeds" aria-hidden="true"><span style="--x:142.5px;--y:336px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge" data-overview-from="ewpSr" data-overview-to="tod" data-overview-label="supports" aria-hidden="true"><span style="--x:245px;--y:396.478px;--length:75px;--angle:0deg"></span></div>
+<div class="overview-edge" data-overview-from="ewpSr" data-overview-to="toe" data-overview-label="supports" aria-hidden="true"><span style="--x:245px;--y:432.826px;--length:30px;--angle:0deg"></span><span style="--x:275px;--y:432.826px;--length:37.002px;--angle:90deg"></span><span style="--x:275px;--y:469.828px;--length:345px;--angle:0deg"></span><span style="--x:620px;--y:469.828px;--length:37.002px;--angle:-90deg"></span><span style="--x:620px;--y:432.826px;--length:30px;--angle:0deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="cr" data-overview-to="tod" data-overview-label="informs" aria-hidden="true"><span style="--x:800px;--y:183px;--length:30px;--angle:180deg"></span><span style="--x:770px;--y:183px;--length:158.379px;--angle:90deg"></span><span style="--x:770px;--y:341.379px;--length:290px;--angle:180deg"></span><span style="--x:480px;--y:341.379px;--length:33.621px;--angle:90deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="cr" data-overview-to="toe" data-overview-label="informs" aria-hidden="true"><span style="--x:902.5px;--y:221px;--length:105.087px;--angle:90deg"></span><span style="--x:902.5px;--y:326.087px;--length:102.5px;--angle:180deg"></span><span style="--x:800px;--y:326.087px;--length:48.913px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="matrix" data-overview-to="dashboard" data-overview-label="shared reporting basis" aria-hidden="true"><span style="--x:625px;--y:681px;--length:18.828px;--angle:90deg"></span><span style="--x:625px;--y:699.828px;--length:127.5px;--angle:0deg"></span><span style="--x:752.5px;--y:699.828px;--length:20.172px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="matrix" data-overview-to="weekly" data-overview-label="shared reporting basis" aria-hidden="true"><span style="--x:550px;--y:681px;--length:18.828px;--angle:90deg"></span><span style="--x:550px;--y:699.828px;--length:127.5px;--angle:180deg"></span><span style="--x:422.5px;--y:699.828px;--length:20.172px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="ewp" data-overview-to="wp" data-overview-label="prepare Drafts; auditor adopts procedures" aria-hidden="true"><span style="--x:552.5px;--y:106px;--length:39px;--angle:90deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="ecr" data-overview-to="cr" data-overview-label="informs" aria-hidden="true"><span style="--x:142.5px;--y:106px;--length:18.688px;--angle:90deg"></span><span style="--x:142.5px;--y:124.688px;--length:760px;--angle:0deg"></span><span style="--x:902.5px;--y:124.688px;--length:20.312px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="wp" data-overview-to="matrix" data-overview-label="adopted current scope and stage WP results" aria-hidden="true"><span style="--x:630px;--y:221px;--length:18.828px;--angle:90deg"></span><span style="--x:630px;--y:239.828px;--length:390px;--angle:0deg"></span><span style="--x:1020px;--y:239.828px;--length:403.172px;--angle:90deg"></span><span style="--x:1020px;--y:643px;--length:330px;--angle:180deg"></span></div>
+<div class="overview-edge is-optional" data-overview-from="cr" data-overview-to="matrix" data-overview-label="criteria mapping, where used" aria-hidden="true"><span style="--x:950px;--y:221px;--length:370.552px;--angle:90deg"></span><span style="--x:950px;--y:591.552px;--length:300px;--angle:180deg"></span><span style="--x:650px;--y:591.552px;--length:13.448px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="tpTod" data-overview-to="matrix" data-overview-label="actual tests, evidence and limitations" aria-hidden="true"><span style="--x:422.5px;--y:566px;--length:18.828px;--angle:90deg"></span><span style="--x:422.5px;--y:584.828px;--length:127.5px;--angle:0deg"></span><span style="--x:550px;--y:584.828px;--length:20.172px;--angle:90deg"></span></div>
+<div class="overview-edge is-core" data-overview-from="tpToe" data-overview-to="matrix" data-overview-label="actual tests, evidence and limitations" aria-hidden="true"><span style="--x:752.5px;--y:566px;--length:12.103px;--angle:90deg"></span><span style="--x:752.5px;--y:578.103px;--length:127.5px;--angle:180deg"></span><span style="--x:625px;--y:578.103px;--length:26.897px;--angle:90deg"></span></div>
+              <div class="overview-annotations" aria-hidden="true"><span style="left:1008px;top:350px">Scope + stage results</span><span style="left:938px;top:400px">Criteria mapping</span></div>
+              <ul class="overview-nodes" aria-label="Documents"><li class="overview-node is-start" style="--x:450px;--y:30px"><a id="overview-ewp" data-overview-node="ewp" href="#doc-ewp"><span>Start here / EWP input</span><strong>Available Engagement Work Program</strong></a></li><li class="overview-node" style="--x:450px;--y:145px"><a id="overview-wp" data-overview-node="wp" href="#doc-wp"><span>Procedure / conceptual group</span><strong>Procedure work package</strong></a></li><li class="overview-node" style="--x:320px;--y:375px"><a id="overview-tod" data-overview-node="tod" href="#doc-tod"><span>Test of Design</span><strong>TOD workpaper</strong></a></li><li class="overview-node" style="--x:320px;--y:490px"><a id="overview-tpTod" data-overview-node="tpTod" href="#doc-tpTod"><span>Detailed testing</span><strong>TOD test papers</strong></a></li><li class="overview-node" style="--x:650px;--y:375px"><a id="overview-toe" data-overview-node="toe" href="#doc-toe"><span>Test of Operating Effectiveness</span><strong>TOE workpaper</strong></a></li><li class="overview-node" style="--x:650px;--y:490px"><a id="overview-tpToe" data-overview-node="tpToe" href="#doc-tpToe"><span>Detailed testing</span><strong>TOE test papers</strong></a></li><li class="overview-node" style="--x:485px;--y:605px"><a id="overview-matrix" data-overview-node="matrix" href="#doc-matrix"><span>Engagement / Markdown</span><strong>Testing Scope Matrix</strong></a></li><li class="overview-node" style="--x:320px;--y:720px"><a id="overview-weekly" data-overview-node="weekly" href="#doc-weekly"><span>Weekly reporting / PPTX</span><strong>Weekly interim report</strong></a></li><li class="overview-node is-optional" style="--x:650px;--y:720px"><a id="overview-dashboard" data-overview-node="dashboard" href="#doc-dashboard"><span>Roadmap / HTML</span><strong>Engagement dashboard</strong></a></li><li class="overview-node" style="--x:40px;--y:30px"><a id="overview-ecr" data-overview-node="ecr" href="#doc-ecr"><span>Approved basis</span><strong>Controls &amp; requirements</strong></a></li><li class="overview-node" style="--x:40px;--y:145px"><a id="overview-evidence" data-overview-node="evidence" href="#doc-evidence"><span>Engagement</span><strong>Evidence Vault</strong></a></li><li class="overview-node" style="--x:40px;--y:260px"><a id="overview-sr" data-overview-node="sr" href="#doc-sr"><span>Engagement</span><strong>Source Register</strong></a></li><li class="overview-node" style="--x:40px;--y:375px"><a id="overview-ewpSr" data-overview-node="ewpSr" href="#doc-ewpSr"><span>Procedure / EWPx</span><strong>Procedure Source Register</strong></a></li><li class="overview-node is-optional" style="--x:800px;--y:145px"><a id="overview-cr" data-overview-node="cr" href="#doc-cr"><span>Optional / EWPx</span><strong>Criteria Register</strong></a></li></ul>
+            </div>
+          </div>
+          <ul class="sr-only" aria-label="Document relationships"><li>Controls &amp; requirements: informs → Available Engagement Work Program.</li><li>Procedure work package: separate stage documentation → TOD workpaper.</li><li>Procedure work package: separate stage documentation → TOE workpaper.</li><li>TOD workpaper: informs → TOD test papers.</li><li>TOE workpaper: informs → TOE test papers.</li><li>Evidence Vault: informs → Source Register.</li><li>Evidence Vault: informs → Procedure Source Register.</li><li>Source Register: feeds → Procedure Source Register.</li><li>Procedure Source Register: supports → TOD workpaper.</li><li>Procedure Source Register: supports → TOE workpaper.</li><li>Criteria Register: informs → TOD workpaper.</li><li>Criteria Register: informs → TOE workpaper.</li><li>Testing Scope Matrix: shared reporting basis → Engagement dashboard.</li><li>Testing Scope Matrix: shared reporting basis → Weekly interim report.</li><li>Available Engagement Work Program: prepare Drafts; auditor adopts procedures → Procedure work package.</li><li>Controls &amp; requirements: informs → Criteria Register.</li><li>Procedure work package: adopted current scope and stage WP results → Testing Scope Matrix.</li><li>Criteria Register: criteria mapping, where used → Testing Scope Matrix.</li><li>TOD test papers: actual tests, evidence and limitations → Testing Scope Matrix.</li><li>TOE test papers: actual tests, evidence and limitations → Testing Scope Matrix.</li></ul>
+        </section>
+        <div class="doc-lanes">
+          <section class="doc-lane" aria-labelledby="doc-definition-title">
+            <h4 id="doc-definition-title"><span>01</span>Definition</h4>
+            <div class="doc-definition doc-horizontal">
+              <details class="doc-record" name="aeos-document" id="doc-ecr" data-flow-node="ecr" data-flow-neighbours="cr ewp">
+<summary><span class="doc-kind">Approved basis</span><strong>Controls &amp; requirements</strong><span class="doc-note">Applicable criteria and authorised obligations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Controls &amp; requirements">
+<div class="doc-tree-current" data-tree-current="ecr"><span class="sr-only">Selected document: </span><strong>Controls &amp; requirements</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="ecr" data-edge-to="ewp" data-edge-label="informs"><a href="#doc-ewp">Available Engagement Work Program</a><span class="sr-only">informs</span></li>
+<li data-edge-from="ecr" data-edge-to="cr" data-edge-label="informs"><a href="#doc-cr">Criteria Register</a><span class="sr-only">informs</span></li>
+</ul>
+</div></details>
+              <span class="doc-connector" aria-hidden="true">informs →</span>
+              <details class="doc-record" name="aeos-document" id="doc-ewp" data-flow-node="ewp" data-flow-neighbours="ecr wp">
+<summary><span class="doc-kind">Start here / EWP</span><strong>Available Engagement Work Program</strong><span class="doc-note">Supply the available EWP; adopt the prepared stage procedures before testing.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Available Engagement Work Program">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span class="sr-only">informs</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="ewp"><span class="sr-only">Selected document: </span><strong>Available Engagement Work Program</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="ewp" data-edge-to="wp" data-edge-label="prepare Drafts; auditor adopts procedures"><a href="#doc-wp">Procedure work package</a><span class="sr-only">prepare Drafts; auditor adopts procedures</span></li>
+</ul>
+</div></details>
+            </div>
+          </section>
+          <section class="doc-lane" aria-labelledby="doc-fieldwork-title">
+            <h4 id="doc-fieldwork-title"><span>02</span>Fieldwork documentation</h4>
+            <div class="doc-fieldwork">
+              <div class="doc-inputs">
+                <p class="doc-group-label">Evidence &amp; criteria</p>
+                <div class="doc-source-chain">
+                  <details class="doc-record" name="aeos-document" id="doc-evidence" data-flow-node="evidence" data-flow-neighbours="ewpSr sr">
+<summary><span class="doc-kind">Engagement</span><strong>Evidence Vault</strong><span class="doc-note">Native originals and their retained evidence basis.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Evidence Vault">
+<div class="doc-tree-current" data-tree-current="evidence"><span class="sr-only">Selected document: </span><strong>Evidence Vault</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="evidence" data-edge-to="sr" data-edge-label="informs"><a href="#doc-sr">Source Register</a><span class="sr-only">informs</span></li>
+<li data-edge-from="evidence" data-edge-to="ewpSr" data-edge-label="informs"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">informs</span></li>
+</ul>
+</div></details>
+                  <span class="doc-connector" aria-hidden="true">↓ informs</span>
+                  <details class="doc-record" name="aeos-document" id="doc-sr" data-flow-node="sr" data-flow-neighbours="evidence ewpSr">
+<summary><span class="doc-kind">Engagement</span><strong>Source Register</strong><span class="doc-note">One central source identity, version and portion.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Source Register">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span class="sr-only">informs</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="sr"><span class="sr-only">Selected document: </span><strong>Source Register</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="sr" data-edge-to="ewpSr" data-edge-label="feeds"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">feeds</span></li>
+</ul>
+</div></details>
+                  <span class="doc-connector" aria-hidden="true">↓ feeds</span>
+                  <details class="doc-record" name="aeos-document" id="doc-ewpSr" data-flow-node="ewpSr" data-flow-neighbours="evidence sr tod toe">
+<summary><span class="doc-kind">Procedure / EWPx</span><strong>Procedure Source Register</strong><span class="doc-note">Reuses central identities for this procedure’s source use.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Procedure Source Register">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-evidence">Evidence Vault</a><span class="sr-only">informs</span></li>
+<li class="doc-input"><a href="#doc-sr">Source Register</a><span class="sr-only">feeds</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="ewpSr"><span class="sr-only">Selected document: </span><strong>Procedure Source Register</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="ewpSr" data-edge-to="tod" data-edge-label="supports"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">supports</span></li>
+<li data-edge-from="ewpSr" data-edge-to="toe" data-edge-label="supports"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">supports</span></li>
+</ul>
+</div></details>
+                </div>
+                <div class="doc-criteria"><details class="doc-record" name="aeos-document" id="doc-cr" data-flow-node="cr" data-flow-neighbours="ecr matrix tod toe">
+<summary><span class="doc-kind">Optional / EWPx</span><strong>Criteria Register</strong><span class="doc-note">Procedure-specific criteria mapping, where useful.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Criteria Register">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-ecr">Controls &amp; requirements</a><span class="sr-only">informs</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="cr"><span class="sr-only">Selected document: </span><strong>Criteria Register</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="cr" data-edge-to="tod" data-edge-label="informs"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">informs</span></li>
+<li data-edge-from="cr" data-edge-to="toe" data-edge-label="informs"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">informs</span></li>
+<li data-edge-from="cr" data-edge-to="matrix" data-edge-label="criteria mapping, where used"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">criteria mapping, where used</span></li>
+</ul>
+</div></details></div>
+                <p class="doc-group-note">The procedure Source Register supports both stage workpapers. The optional Criteria Register maps the applicable approved basis.</p>
+              </div>
+              <div class="doc-procedure">
+                <p class="doc-group-label">EWP defines the procedure scope ↓</p>
+                <details class="doc-record" name="aeos-document" id="doc-wp" data-flow-node="wp" data-flow-neighbours="ewp matrix tod toe">
+<summary><span class="doc-kind">Procedure / EWPx</span><strong>Procedure work package</strong><span class="doc-note">Conceptual grouping of the procedure’s records.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Procedure work package">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-ewp">Available Engagement Work Program</a><span class="sr-only">prepare Drafts; auditor adopts procedures</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="wp"><span class="sr-only">Selected document: </span><strong>Procedure work package</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="wp" data-edge-to="tod" data-edge-label="separate stage documentation"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">separate stage documentation</span></li>
+<li data-edge-from="wp" data-edge-to="toe" data-edge-label="separate stage documentation"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">separate stage documentation</span></li>
+<li data-edge-from="wp" data-edge-to="matrix" data-edge-label="adopted current scope and stage WP results"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">adopted current scope and stage workpaper results</span></li>
+</ul>
+</div></details>
+                <p class="doc-stage-label">Separate stage documentation</p>
+                <div class="doc-stages">
+                  <div class="doc-stage">
+                    <details class="doc-record" name="aeos-document" id="doc-tod" data-flow-node="tod" data-flow-neighbours="cr ewpSr tpTod wp">
+<summary><span class="doc-kind">Test of Design</span><strong>TOD workpaper</strong><span class="doc-note">The qualified design assessment.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOD workpaper">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">separate stage documentation</span></li>
+<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">supports</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span class="sr-only">informs</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="tod"><span class="sr-only">Selected document: </span><strong>TOD workpaper</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="tod" data-edge-to="tpTod" data-edge-label="informs"><a href="#doc-tpTod">TOD test papers</a><span class="sr-only">informs</span></li>
+</ul>
+</div></details>
+                    <span class="doc-connector" aria-hidden="true">↓ informs</span>
+                    <details class="doc-record" name="aeos-document" id="doc-tpTod" data-flow-node="tpTod" data-flow-neighbours="matrix tod">
+<summary><span class="doc-kind">Detailed testing</span><strong>TOD test papers</strong><span class="doc-note">Actual design tests, evidence and limitations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOD test papers">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-tod">TOD workpaper</a><span class="sr-only">informs</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="tpTod"><span class="sr-only">Selected document: </span><strong>TOD test papers</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="tpTod" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">actual tests, evidence and limitations</span></li>
+</ul>
+</div></details>
+                  </div>
+                  <div class="doc-stage">
+                    <details class="doc-record" name="aeos-document" id="doc-toe" data-flow-node="toe" data-flow-neighbours="cr ewpSr tpToe wp">
+<summary><span class="doc-kind">Test of Operating Effectiveness</span><strong>TOE workpaper</strong><span class="doc-note">The qualified operating assessment.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOE workpaper">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">separate stage documentation</span></li>
+<li class="doc-input"><a href="#doc-ewpSr">Procedure Source Register</a><span class="sr-only">supports</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span class="sr-only">informs</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="toe"><span class="sr-only">Selected document: </span><strong>TOE workpaper</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="toe" data-edge-to="tpToe" data-edge-label="informs"><a href="#doc-tpToe">TOE test papers</a><span class="sr-only">informs</span></li>
+</ul>
+</div></details>
+                    <span class="doc-connector" aria-hidden="true">↓ informs</span>
+                    <details class="doc-record" name="aeos-document" id="doc-tpToe" data-flow-node="tpToe" data-flow-neighbours="matrix toe">
+<summary><span class="doc-kind">Detailed testing</span><strong>TOE test papers</strong><span class="doc-note">Actual operating tests, evidence and limitations.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for TOE test papers">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-toe">TOE workpaper</a><span class="sr-only">informs</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="tpToe"><span class="sr-only">Selected document: </span><strong>TOE test papers</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="tpToe" data-edge-to="matrix" data-edge-label="actual tests, evidence and limitations"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">actual tests, evidence and limitations</span></li>
+</ul>
+</div></details>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="doc-lane" aria-labelledby="doc-reporting-title">
+            <h4 id="doc-reporting-title"><span>03</span>Reporting</h4>
+            <div class="doc-reporting">
+              <div class="doc-matrix">
+                <p class="doc-group-label">Procedure scope + paper results ↓</p>
+                <details class="doc-record" name="aeos-document" id="doc-matrix" data-flow-node="matrix" data-flow-neighbours="cr dashboard tpTod tpToe weekly wp">
+<summary><span class="doc-kind">Engagement / Markdown</span><strong>Testing Scope Matrix</strong><span class="doc-note">Scoped and untested work, stage results and material limits.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Testing Scope Matrix">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-wp">Procedure work package</a><span class="sr-only">adopted current scope and stage workpaper results</span></li>
+<li class="doc-input"><a href="#doc-cr">Criteria Register</a><span class="sr-only">criteria mapping, where used</span></li>
+<li class="doc-input"><a href="#doc-tpTod">TOD test papers</a><span class="sr-only">actual tests, evidence and limitations</span></li>
+<li class="doc-input"><a href="#doc-tpToe">TOE test papers</a><span class="sr-only">actual tests, evidence and limitations</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="matrix"><span class="sr-only">Selected document: </span><strong>Testing Scope Matrix</strong></div>
+<ul class="doc-tree-children" aria-label="Output documents">
+<li data-edge-from="matrix" data-edge-to="dashboard" data-edge-label="shared reporting basis"><a href="#doc-dashboard">Engagement dashboard</a><span class="sr-only">shared reporting basis</span></li>
+<li data-edge-from="matrix" data-edge-to="weekly" data-edge-label="shared reporting basis"><a href="#doc-weekly">Weekly interim report</a><span class="sr-only">shared reporting basis</span></li>
+</ul>
+</div></details>
+                <p class="doc-group-note">Reconcile scope and stage workpaper results with actual tests, evidence, limitations and criteria mapping.</p>
+              </div>
+              <div class="doc-outputs">
+                <p class="doc-group-label">Shared reporting basis</p>
+                <details class="doc-record" name="aeos-document" id="doc-weekly" data-flow-node="weekly" data-flow-neighbours="matrix">
+<summary><span class="doc-kind">Weekly reporting / PPTX</span><strong>Weekly interim report</strong><span class="doc-note">Engagement reporting with procedure-specific detail.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Weekly interim report">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">shared reporting basis</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="weekly"><span class="sr-only">Selected document: </span><strong>Weekly interim report</strong></div>
+</div></details>
+                <details class="doc-record" name="aeos-document" id="doc-dashboard" data-flow-node="dashboard" data-flow-neighbours="matrix">
+<summary><span class="doc-kind">Roadmap / HTML</span><strong>Engagement dashboard</strong><span class="doc-note">A combined view with distinct TOD and TOE positions.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<div class="doc-links doc-tree" role="group" aria-label="Document relationships for Engagement dashboard">
+<ul class="doc-tree-parents" aria-label="Input documents">
+<li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">shared reporting basis</span></li>
+</ul>
+<div class="doc-tree-current" data-tree-current="dashboard"><span class="sr-only">Selected document: </span><strong>Engagement dashboard</strong></div>
+</div></details>
+              </div>
+            </div>
+          </section>
+        </div>
+        <p class="doc-status" id="doc-status" aria-live="polite">Open any record to explore its document relationships.</p>
+        <div class="doc-reading-notes">
+          <p>Audit keeps separate TOD and TOE papers during fieldwork. An authorised merge follows review of the exact stage revisions; the auditor signs off separately. Advisory follows its approved question and applicable papers.</p>
+          <p>Reports use a selected matrix revision and an explicit reporting cut-off. Corrections start in the record that owns the fact, then reconcile the matrix and derived views.</p>
+        </div>
+      </figure>
+
+      <div class="setup-path" id="walkthrough">
+        <p class="kicker">One procedure, end to end</p>
+        <ol class="setup-steps">
+          <li><span class="lifecycle-index">01</span><div><h3>Agree the task</h3><p>Name the EWP procedure, authorized sources, intended output and checkpoint. Resolve genuine ambiguity through Q&amp;A, then carry out the approved work.</p></div></li>
+          <li><span class="lifecycle-index">02</span><div><h3>Read and map the basis</h3><p>Reconcile the central source register with the procedure's source-use register. Inspect the relevant authorized document and retain exact locators, source versions and material reading limits.</p></div></li>
+          <li><span class="lifecycle-index">03</span><div><h3>Test and document</h3><p>Record actual work in the test paper. Keep Test of Design and Test of Operating Effectiveness workpapers separate during fieldwork. Explain what each result means for the question tested.</p></div></li>
+          <li><span class="lifecycle-index">04</span><div><h3>Challenge and correct</h3><p>Review the exact draft. Retain separate review findings and the prior review basis. Amend within approval, verify the correction and keep unresolved qualifications visible.</p></div></li>
+          <li><span class="lifecycle-index">05</span><div><h3>Report from the same records</h3><p>Reconcile the reporting matrix to the actual papers. Prepare HTML dashboards and PPTX presentations from the selected matrix revision and reporting cut-off. A later authorized combined workpaper retains distinct design and operating conclusions. The auditor signs off separately.</p></div></li>
+        </ol>
+      </div>
+      <p class="section-note" id="lifecycle">The flow is iterative. New evidence may change a test, paper or report. AEOS is designed to identify affected work rather than silently transfer an old assessment to a new basis.</p>
+      <figure class="ref-figure review-figure" id="review-flow" aria-labelledby="review-flow-title">
+        <figcaption><span class="kicker">03 / Review &amp; revision flow</span><h3 id="review-flow-title">Challenge the exact draft. Recheck the changed basis.</h3><p>Separate preparation, review, correction and verification. The flow stays iterative. Review applies to the exact revision examined.</p></figcaption>
+        <ol class="ref-review-steps">
+          <li><span class="graph-kind">01 / Fieldwork</span><strong>Prepare the draft</strong><p>Retain the actual work, source basis, result and qualifications.</p></li>
+          <li><span class="graph-kind">02 / Review</span><strong>Record separate findings</strong><p>Challenge the selected draft without rewriting it or doing missing tests.</p></li>
+          <li><span class="graph-kind">03 / Correction</span><strong>Amend within approval</strong><p>Retain the prior basis and make only the authorised corrections.</p></li>
+          <li><span class="graph-kind">04 / Verification</span><strong>Check the revised basis</strong><p>Verify the correction and keep unresolved limits visible.</p></li>
+        </ol>
+        <div class="ref-return"><span aria-hidden="true">↶</span><p>New evidence or a changed source? Identify affected work and return to the relevant authorised step. Reassess the result against the revised basis.</p></div>
+        <div class="ref-auditor"><span class="graph-kind">Auditor-owned checkpoint</span><strong>Decide sufficiency, reliance and conclusions.</strong><p>Agent review supports the auditor's decision. Sign-off, reporting and communication remain separately authorised.</p></div>
+      </figure>
+
+    </section>
+
+    <section class="section-wide work-section" id="methods" aria-labelledby="methods-title">
+      <div class="split-heading">
+        <div><p class="kicker">Methods behind the workspace</p><h2 id="methods-title">Flexible audit work. Consistent evidence discipline.</h2></div>
+        <p>The method should fit the engagement. Agents interpret varied inputs through task guidance and skills. Deterministic helpers support structure, provenance and safe saving. The auditor owns evidence judgments.</p>
+      </div>
+      <table class="component-table lifecycle-table">
+        <caption class="sr-only">AEOS methods, application and professional boundaries</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col">How to apply it in AEOS</th><th scope="col">The distinction that matters</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Risk- and criteria-led testing</th><td data-label="Application">Start from the approved procedure, objective and applicable criteria. Relate the retained work to the question and period tested.</td><td data-label="Boundary">Distinguish an observed condition, evidence limitation, exception and finding.</td></tr>
+          <tr><th scope="row">Design versus operation</th><td data-label="Application">Separate whether a control's design addresses the risk from whether it operated during the selected period.</td><td data-label="Boundary">Establish sustained operation through evidence of actual execution over the relevant period. The auditor owns the sampling basis.</td></tr>
+          <tr><th scope="row">Bounded, reviewable work</th><td data-label="Application">Work in units sized to the procedure, context and risk, then reconcile the full approved scope and aggregate result.</td><td data-label="Boundary">Reconcile work units to the full scope, retaining gaps, contradictory evidence and context.</td></tr>
+          <tr><th scope="row">Proportionate inquiry</th><td data-label="Application">Use Q&amp;A to weigh the available basis, alternatives and the value of another request. Retain agreed stopping decisions.</td><td data-label="Boundary">Agree a proportionate stopping point and retain the unresolved evidence limits.</td></tr>
+          <tr><th scope="row">Separate preparation and review</th><td data-label="Application">Give authoring, challenge, approved correction and verification distinct responsibilities and records.</td><td data-label="Boundary">Agent review assists the auditor, who evaluates the evidence basis and owns professional sign-off.</td></tr>
+          <tr><th scope="row">Clear, lean documentation</th><td data-label="Application">Use fact- and result-first prose. Integrate new work into the relevant sections rather than stacking update histories. Writing principles are inspired by ASD-STE100 and adapted for audit work.</td><td data-label="Boundary">Retain all material support, qualifications and reproducible testing detail.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section-wide setup-section" id="setup" aria-labelledby="setup-title">
+      <div class="split-heading">
+        <div><p class="kicker">The tools have a job</p><h2 id="setup-title">An engagement you can open, read and maintain.</h2></div>
+        <p>The working environment pairs Visual Studio Code and GitHub Copilot with an Obsidian vault over the same files. Markdown holds the working records. Native source documents remain linked, unchanged originals. The product coordinates that shared-file workflow.</p>
+      </div>
+      <table class="component-table">
+        <caption class="sr-only">AEOS tools and components, purpose and scope</caption>
+        <thead><tr><th scope="col">Tool or component</th><th scope="col">Its purpose</th><th scope="col">Its place in AEOS</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Visual Studio Code + GitHub Copilot</th><td data-label="Purpose">The primary agent workspace for selecting roles, discussing a task and performing approved file/tool operations.</td><td data-label="Scope">The selected native host. A model needs the reading, context and tool capabilities the workflow requires.</td></tr>
+          <tr><th scope="row">Obsidian + Markdown</th><td data-label="Purpose">Navigate linked context, source records, papers, reviews and reporting inputs in a human-readable vault.</td><td data-label="Scope">The durable working format. Obsidian and the agent share the same authoritative records.</td></tr>
+          <tr><th scope="row">Fieldwork &amp; Review agents</th><td data-label="Purpose">Separate performing the procedure from challenging whether its draft is supported.</td><td data-label="Scope">Portable Markdown role guidance, with host-specific bindings kept separate. The auditor owns professional approval.</td></tr>
+          <tr><th scope="row">Skills, prompts &amp; masters</th><td data-label="Purpose">Define task methods, expected inputs, output conventions and checkpoints. Conditional masters provide a starting form.</td><td data-label="Scope">Reusable instructions and source-draft templates, completed with the actual procedure work.</td></tr>
+          <tr><th scope="row">Python helpers + AnyDoc</th><td data-label="Purpose">Preview workspace setup, maintain source registration and prepare selected document derivatives through local intake.</td><td data-label="Scope">The setup/intake path uses Python. Use AnyDoc only through an enabled and approved conversion route. Local PDF intake is text-only and stops when OCR is required.</td></tr>
+          <tr><th scope="row">Mermaid</th><td data-label="Purpose">Describe document relationships and useful process flows as readable diagram source.</td><td data-label="Scope">A Mermaid-capable viewer renders the graph to explain document and process relationships.</td></tr>
+          <tr><th scope="row">Reporting &amp; closure formats</th><td data-label="Purpose">Use the Markdown matrix for HTML dashboards and PowerPoint (PPTX) presentations. Convert relevant test papers and workpapers to Word (DOCX) for final engagement closure.</td><td data-label="Scope">Reporting formats and optional closure outputs. Retain exact source revisions, reporting cut-off, untested work and material limits.</td></tr>
+        </tbody>
+      </table>
+
+      <details class="contract-disclosure" id="requirements" open>
+        <summary><span><span class="kicker">The AI operating contract</span><strong>Choose the processing boundary before the model.</strong></span><span class="summary-action">Read contract</span></summary>
+        <div class="contract-content">
+          <p>The selected provider determines where inference runs. Hosted models send selected content to their provider. A local model requires an actually local, approved route with the capabilities the task needs. Qualify the exact model, host and document format for the selected workflow.</p>
+          <dl class="disclosure-list">
+            <div><dt>Data permission</dt><dd>Approve the provider and use case for the evidence involved. Use restricted material only within its approved processing boundary.</dd></div>
+            <div><dt>Model capability</dt><dd>Require sufficient context, faithful source mapping, structured output and the file/tool operations needed by the selected workflow.</dd></div>
+            <div><dt>Runtime identity</dt><dd>Confirm the actual agent, model ID, provider boundary, authorized source set and output location for governed work.</dd></div>
+            <div><dt>Working prerequisites</dt><dd>Check compatible VS Code/Copilot access, Obsidian, Python dependencies and any separately enabled intake prerequisites for your selected package.</dd></div>
+            <div><dt>Human responsibility</dt><dd>The agent may interpret, compare, calculate, test and draft within approval. The auditor owns reliance, conclusions, sign-off and external communication.</dd></div>
+          </dl>
+        </div>
+      </details>
+    </section>
+
+    <section class="section-wide support-section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="split-heading">
+        <div><p class="kicker">Core workflow and roadmap</p><h2 id="roadmap-title">A coherent core. Extend it for the engagement.</h2></div>
+        <p>Keep the local engagement workflow coherent. The roadmap extends navigation, continuity and presentation while preserving authoritative files and explicit prerequisites.</p>
+      </div>
+      <div class="scope-grid">
+        <article class="scope-emphasis"><span class="scope-label">Core workflow</span><ul><li>Guided setup and initialization, with optional-feature choice</li><li>Selected local intake and source registration</li><li>Relevant-document reading and source-to-EWP mapping</li><li>Agentic fieldwork, conditional papers and controlled revisions</li><li>Four planning/reporting blanks</li><li>Markdown Testing Scope Matrix and reviewed weekly PPTX workflow</li></ul></article>
+        <article><span class="scope-label">Roadmap extensions</span><ul><li>Additional weekly and daily planning assistance</li><li>Session close, kickoff and approved daily history</li><li>Local read-only HTML engagement overview</li><li>Broader document lifecycle and freeze workflows</li><li>Optional Git checkpoints under an agreed scope</li></ul></article>
+        <article><span class="scope-label">Optional tools to evaluate</span><ul><li>SQLite indexing where it improves navigation</li><li>Graphify for engagement relationships</li><li>MemPalace for isolated engagement memory</li><li>Original-file integrity discrepancy detection</li><li>Reminder-only host events</li></ul></article>
+      </div>
+      <p class="section-note">The extension groups above form the roadmap. Evidence and relevant fresh reading remain authoritative. Git is optional, with necessary retention also supported outside Git. Background work, retention and new processing routes each require explicit approval.</p>
+    </section>
+
+    <section class="section-narrow faq-section" aria-labelledby="faq-title">
+      <div class="section-heading centered"><p class="kicker">Before you go deeper</p><h2 id="faq-title">The questions worth asking.</h2></div>
+      <dl class="faq-list">
+        <div><dt>What is AEOS?</dt><dd>It is a file-based operating environment for auditors and agents: structure, role guidance, task skills, templates, evidence links and review checkpoints.</dd></div>
+        <div><dt>Where does the workflow start?</dt><dd>With an available Engagement Work Program and the relevant scope, criteria and methodology. Use that basis to execute and document the work.</dd></div>
+        <div><dt>How are source formats handled?</dt><dd>Originals keep their identity and native format. Markdown holds the working records. A derivative can make a source easier to use while retaining provenance and extraction limitations alongside the original.</dd></div>
+        <div><dt>What if the evidence is incomplete?</dt><dd>The agent should do the supported work, explain the specific limit and recommend a useful next step. The auditor may seek more support, narrow the conclusion or retain an agreed limitation. Assess an evidence gap against the criteria before deciding on a finding.</dd></div>
+        <div><dt>How do I start?</dt><dd>Initialize AEOS, add the audit details and team, then prepare TOD and TOE workpapers from the available EWP.</dd></div>
+        <div><dt>Who signs off and communicates the result?</dt><dd>The auditor retains professional accountability, sign-off and communication authority. An authorized person owns the final decision and outbound action.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section-wide final-cta">
+      <div><p class="kicker">AEOS</p><h2>Bring AI into the work.<br>Keep the basis for every judgment.</h2></div>
+      <a class="button on-dark" href="#what-it-is">Follow the workflow</a>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-wrap">
+      <p><strong>AEOS</strong> · AI-Augmented Engagement Operating System</p>
+      <p>Independently developed personal project by Andre Buser. Views are my own.</p>
+      <p><a href="https://busera.github.io/">Portfolio</a></p>
+    </div>
+  </footer>
+</body>
+</html>

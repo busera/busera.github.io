@@ -1,0 +1,120 @@
+{
+  "display": "grid",
+  "grid": "515px 700px",
+  "flow": {
+    "x": 100,
+    "y": 5491.078125,
+    "width": 515,
+    "height": 291.375,
+    "top": 5491.078125,
+    "right": 615,
+    "bottom": 5782.453125,
+    "left": 100
+  },
+  "cards": [
+    {
+      "width": 106.25,
+      "text": [
+        {
+          "text": "01 / Scope",
+          "left": 25,
+          "right": -45.125,
+          "top": 27,
+          "bottom": -232.375
+        },
+        {
+          "text": "Start with the EWP",
+          "left": 25,
+          "right": -34.53125,
+          "top": 70,
+          "bottom": -107.34375
+        },
+        {
+          "text": "Questions and criteria",
+          "left": 25,
+          "right": -11.59375,
+          "top": 196.375,
+          "bottom": -27
+        }
+      ]
+    },
+    {
+      "width": 106.25,
+      "text": [
+        {
+          "text": "02 / Evidence",
+          "left": 25,
+          "right": -23.453125,
+          "top": 29.171875,
+          "bottom": -230.203125
+        },
+        {
+          "text": "Connect the sources",
+          "left": 25,
+          "right": -0.1875,
+          "top": 72.171875,
+          "bottom": -133.515625
+        },
+        {
+          "text": "Exact identities and portions",
+          "left": 25,
+          "right": -18.390625,
+          "top": 170.203125,
+          "bottom": -29.171875
+        }
+      ]
+    },
+    {
+      "width": 106.25,
+      "text": [
+        {
+          "text": "03 / Papers",
+          "left": 25,
+          "right": -37.890625,
+          "top": 29.171875,
+          "bottom": -230.203125
+        },
+        {
+          "text": "Explain the work",
+          "left": 25,
+          "right": -8.828125,
+          "top": 72.171875,
+          "bottom": -133.515625
+        },
+        {
+          "text": "Tests, results and limitations",
+          "left": 25,
+          "right": -11.0625,
+          "top": 170.203125,
+          "bottom": -29.171875
+        }
+      ]
+    },
+    {
+      "width": 106.25,
+      "text": [
+        {
+          "text": "04 / Reporting",
+          "left": 25,
+          "right": -16.21875,
+          "top": 41.171875,
+          "bottom": -218.203125
+        },
+        {
+          "text": "Review the basis",
+          "left": 25,
+          "right": -10.890625,
+          "top": 84.171875,
+          "bottom": -121.515625
+        },
+        {
+          "text": "Auditor-owned conclusions",
+          "left": 25,
+          "right": -0.921875,
+          "top": 182.203125,
+          "bottom": -41.171875
+        }
+      ]
+    }
+  ]
+}

@@ -12,9 +12,10 @@ const before=p=>execFileSync('git',['show',baseline+':'+p],{cwd:root,encoding:'u
 const addition='\n  <!-- Shared DESIGN.md typography; product content and theme stay unchanged. -->\n  <link rel="stylesheet" href="typography.css">';
 const retired=['aeos/index.html','aeos/original.html','aeos/studio/index.html','aeos/studio/initial.html','aeos/studio/white.html'];
 
-test('DESIGN adoption is one stylesheet per page with exact prior content reconstruction',()=>{
+const atActivation=p=>execFileSync('git',['show','0d50dca5fd794ef1906c9b8b72185059fb259f17:'+p],{cwd:root,encoding:'utf8'});
+test('Historical DESIGN adoption reconstructs exact prior content before the later map-navigation wave',()=>{
   for(const name of ['index.html','reference.html']) {
-    const path='aeos/v2/'+name,html=read(path);
+    const path='aeos/v2/'+name,html=atActivation(path);
     assert.equal(html.split(addition).length-1,1);
     assert.equal(html.replace(addition,''),before(path));
     assert.ok(html.indexOf('href="typography.css"')>html.indexOf('href="theme.css"'));
@@ -34,9 +35,9 @@ test('Typography defines effective Model Risk roles and the approved small-text/
   assert.match(css,/\.doc-horizontal > \.doc-connector \{ font-size: 0; \}/);
 });
 
-test('Shared palette, scripts, authored graph geometry and unrelated websites are unchanged',()=>{
-  for(const name of ['styles.css','theme.css','theme.js','script.js','reference-script.js','document-flow.js','document-flow.css','document-trees.css','document-overview.css','startup-flow.css']) assert.equal(read('aeos/v2/'+name),before('aeos/v2/'+name),name);
-  for(const name of ['_config.yml','index.md','assets/profile-white.css','model-risk/index.html','model-risk/car.html','model-risk/model-risk-expansion.css']) assert.equal(read(name),before(name),name);
+test('Historical activation preserved shared palette, scripts, authored geometry and unrelated websites',()=>{
+  for(const name of ['styles.css','theme.css','theme.js','script.js','reference-script.js','document-flow.js','document-flow.css','document-trees.css','document-overview.css','startup-flow.css']) assert.equal(atActivation('aeos/v2/'+name),before('aeos/v2/'+name),name);
+  for(const name of ['_config.yml','index.md','assets/profile-white.css','model-risk/index.html','model-risk/car.html','model-risk/model-risk-expansion.css']) assert.equal(atActivation(name),before(name),name);
 });
 
 test('All retired entry points open v2 without exposing any online archive',()=>{

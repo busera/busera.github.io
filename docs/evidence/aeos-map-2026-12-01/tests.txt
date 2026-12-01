@@ -1,0 +1,28 @@
+✔ Historical DESIGN adoption reconstructs exact prior content before the later map-navigation wave (48.672208ms)
+✔ Typography defines effective Model Risk roles and the approved small-text/navigation floors (0.266292ms)
+✔ Historical activation preserved shared palette, scripts, authored geometry and unrelated websites (303.280208ms)
+✔ All retired entry points open v2 without exposing any online archive (10.274333ms)
+✔ Activation keeps the current origin and carries theme/search without an open redirect (2.059583ms)
+✔ Legacy deep links open the corresponding current reference section (1.797584ms)
+✔ Dedicated map and retained reference preserve the exact accepted identities and labelled relationships (15.426ms)
+✔ Every actual connector meets source/target boundaries and avoids every card interior (0.9215ms)
+✔ Geometry check rejects the observed 17px endpoint-inside-card failure (0.755541ms)
+✔ Overview has a final primary reference CTA and compact four-part illustrative flow (10.684125ms)
+✔ Reference only replaces its large map; all original record bodies/startup/other diagrams stay byte-identical (10.582583ms)
+✔ Three-page navigation has valid local resources/fragments, unique IDs and one H1 per page (17.708333ms)
+✔ Generated output is reproducible and palette/type/existing application controllers are frozen (170.373917ms)
+✔ Published main preserves the accepted white edition except for removed comparison chrome (1.56125ms)
+✔ Published and all retained versions have valid local resources and fragments (79.580583ms)
+✔ Main and companion have matching image sources and figure captions (0.574084ms)
+✔ Archived reference preserves the prior draft with only declared publication amendments (1.290375ms)
+✔ V2 is the active AEOS destination while prior profile content stays unchanged (33.487333ms)
+✔ AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references (1.2325ms)
+✔ V2 retains principles first, capabilities and the document-flow disclosures (0.442208ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 481.353458
