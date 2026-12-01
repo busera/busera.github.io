@@ -1,0 +1,64 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "overflow": false,
+    "h1": 1,
+    "images": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "risks": 9,
+    "examples": 18,
+    "badFragments": 0,
+    "style": [
+      "/model-risk/v3.css"
+    ],
+    "motion": "on"
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "overflow": false,
+    "h1": 1,
+    "images": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "risks": 9,
+    "examples": 18,
+    "badFragments": 0,
+    "style": [
+      "/model-risk/v3.css"
+    ],
+    "motion": "on"
+  }
+]

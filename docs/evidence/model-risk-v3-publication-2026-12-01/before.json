@@ -1,0 +1,36 @@
+{
+  "delivery_baseline": "1b17a7867caf01d9b1f24247a377f96962bfdd3f",
+  "source_commit": "e51d1d6934c10b03cd34ce4eedd55f4cc7698b48",
+  "routes": {
+    "https://busera.github.io/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/",
+      "sha256": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2"
+    },
+    "https://busera.github.io/aeos/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/",
+      "sha256": "7acea042bd12512aa1b54f09d38003b17471554d3122307f7a0adfe335e05bed"
+    },
+    "https://busera.github.io/aeos/v2/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/",
+      "sha256": "48929fedffb59ee31009ca6060ed4887848ffd3f151894fa360cd7cb85c4fe24"
+    },
+    "https://busera.github.io/airum/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/airum/",
+      "sha256": "e06e442c44c1c43b70bc335630590f463803223de6ac0c06cb29a5f5d9b1f6a9"
+    },
+    "https://busera.github.io/model-risk/car.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/car.html",
+      "sha256": "9d810d98fdbb9d756e7757a273000b43bf06dce74dd8a5e61469d82ef2790ef6"
+    },
+    "https://busera.github.io/model-risk/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/",
+      "sha256": "363bdd031bb8c9dd67c43091fd4b9836aff40d3a707abb4d7576b24230e56c16"
+    }
+  }
+}

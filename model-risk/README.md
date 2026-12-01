@@ -1,6 +1,12 @@
 # Model Risk
 
-## Current refinement: section A inline risk details
+## V3 publication candidate
+
+Owner explicitly requested integrating and publishing the reviewed `previews/model-risk-v3/index.html` from source checkpoint `e51d1d6934c10b03cd34ce4eedd55f4cc7698b48`. Direct PA for deterministic packaging and focused test adaptations; Pi/Codex coordination offers no benefit for exact static-file promotion, and OpenCode stays parked. Delivery recovery baseline is `1b17a7867caf01d9b1f24247a377f96962bfdd3f`. Existing legacy `main:/` Pages binding only; no dependencies, inference, credentials, workflow/settings, profile, car or other-product changes.
+
+Promote V3 to the existing main URL with exact CSS/motion bytes, embedded illustrations, local resource/car links and a portfolio backlink. Preserve the previous main as `previous.html` for V3's existing comparison link, relabel that link as the previous edition, and remove local-study/version labels from public title/footer only. Back up replaced HTML, provenance and tests. Preserve retained-edition contracts against that previous main and add the V3 package contract. Reuse source layout/control/motion evidence by artifact identity, then verify actual packaged navigation, theme/reload, disclosure, illustrations, no-JS/print/reduced motion and desktop/phone appearance. Publish the exact candidate, bind Pages to its SHA, verify live resource identities and unchanged sibling routes, then close with documentation-only deployment/readback and clean synchronized Git. Source handoff remains local and unpushed. No second design/review round or broader site sweep.
+
+## Historical: section A inline risk details
 
 Owner explicitly requested "publish and commit" for tested source `852b89608f32e8b72086f83370ff247b5e51a264`. Section A becomes the single expandable risk catalogue; the repeated gallery below it is removed. All nine explanations, eighteen examples, applicability labels and checks remain. B/C and later page content, artwork, theme/controller and car stay unchanged. Direct PA for deterministic packaging and affected test pins; Pi/Codex overhead is not justified, OpenCode remains parked. No new dependency, script, inference, model/API or shared configuration. Existing legacy `main:/` Pages binding only; no other-site/density or profile change.
 

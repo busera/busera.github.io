@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'852b89608f32e8b72086f83370ff247b5e51a264');
+  assert.equal(manifest.source_commit,'e51d1d6934c10b03cd34ce4eedd55f4cc7698b48');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -64,8 +64,8 @@ test('Packaged artifacts reconstruct the accepted explainer with only explicit p
   for(const [source,info] of Object.entries(dependencies.files)) assert.equal(hash(readFileSync(resolve(root,'model-risk',source.replace('three/','')))),info.sha256,source);
 });
 
-test('Both packaged pages have working local resources, backlinks and model/car links',()=>{
-  for(const file of ['index.html','car.html']){
+test('Preserved previous main and car keep their resources, content and links',()=>{
+  for(const file of ['previous.html','car.html']){
     const html=read('model-risk/'+file);
     for(const [,value] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
       if(/^(?:data:|https?:|#)/.test(value)) continue;
@@ -77,7 +77,7 @@ test('Both packaged pages have working local resources, backlinks and model/car 
     assert.equal([...html.matchAll(/<h1\b/g)].length,1);
     assert.doesNotMatch(html,/\/Users\/|127\.0\.0\.1|localhost|<iframe/);
   }
-  const main=read('model-risk/index.html');
+  const main=read('model-risk/previous.html');
   assert.equal(main.split('id="graph-weaknesses"').length-1,1);
   assert.ok(main.indexOf('id="inference-caption"')<main.indexOf('id="graph-weaknesses"'));
   assert.ok(main.indexOf('id="graph-weaknesses"')<main.indexOf('id="model-risk-list"'));
@@ -98,7 +98,7 @@ test('Both packaged pages have working local resources, backlinks and model/car 
   assert.doesNotMatch(main,/src="assets\/generated-v1\//);
   assert.doesNotMatch(main,/src="Assets\//);
   assert.equal(new Set(imagePaths).size,12);
-  for(const file of ['index.html','car.html']) assert.equal(read('model-risk/'+file).split('href="assets/site-density.css"').length-1,1);
+  for(const file of ['previous.html','car.html']) assert.equal(read('model-risk/'+file).split('href="assets/site-density.css"').length-1,1);
   assert.match(main,/href="visual-first.css"/);
   assert.match(main,/href="local-art.css"/);
   assert.doesNotMatch(main,/\.\.\/\.\.\/three\/|model-risk-visual\/|visual-symbols/);
@@ -114,4 +114,37 @@ test('Both packaged pages have working local resources, backlinks and model/car 
   assert.match(main,/href="car.html#explore"/);
   assert.doesNotMatch(main,/<script[^>]+(?:app|scene)\.js/);
   assert.match(read('model-risk/car.html'),/href="index.html#model-risks"/);
+});
+
+test('V3 main retains the accepted composition, embedded art and native reading',()=>{
+  const html=read('model-risk/index.html');
+  assert.match(html,/<html lang="en" data-theme="light" data-motion="off">/);
+  assert.match(html,/class="trace-figure"/);
+  assert.match(html,/id="trace-replay"/);
+  assert.match(html,/href="v3.css"/);
+  assert.match(html,/src="v3-motion.js"/);
+  assert.match(html,/class="portfolio-return" href="\.\.\/#ai-and-audit" data-theme-link/);
+  assert.match(html,/href="previous.html"/);
+  assert.match(html,/Compare the previous edition/);
+  assert.match(html,/href="car.html#explore"/);
+  assert.equal([...html.matchAll(/<h1\b/g)].length,1);
+  assert.equal([...html.matchAll(/<details class="map-risk"/g)].length,9);
+  assert.equal([...html.matchAll(/data-model-example=/g)].length,18);
+  assert.equal([...html.matchAll(/data-panel-scenario=/g)].length,4);
+  const images=[...html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(m=>m[1]);
+  assert.equal(images.length,16);
+  assert.equal(new Set(images).size,11);
+  const retainedArt=new Set(Object.entries(manifest.files).filter(([p])=>p.startsWith('assets/generated-v2/')).map(([,r])=>r.sha256));
+  for(const image of images){
+    assert.ok(image.startsWith('data:image/webp;base64,'));
+    assert.ok(retainedArt.has(hash(Buffer.from(image.split(',')[1],'base64'))));
+  }
+  for(const [,value] of html.matchAll(/(?:src|href)="([^"]+)"/g)){
+    if(/^(?:data:|https?:|#)/.test(value)) continue;
+    assert.ok(existsSync(resolve(root,'model-risk',value.split('#')[0].split('?')[0])),value);
+  }
+  assert.equal(read('model-risk/previous.html'),execFileSync('git',['show','1b17a7867caf01d9b1f24247a377f96962bfdd3f:model-risk/index.html'],{cwd:root,encoding:'utf8'}));
+  assert.match(read('model-risk/v3.css'),/zoom: 0.8/);
+  assert.match(read('model-risk/v3-motion.js'),/animation.cancel\(\)/);
+  assert.doesNotMatch(html,/loading="lazy"|Local V3 study|Under the hood · V3|\/Users\/|localhost|\.\.\/\.\.\/three\/|<iframe/);
 });

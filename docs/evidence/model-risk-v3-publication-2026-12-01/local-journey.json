@@ -1,0 +1,18 @@
+{
+  "car": {
+    "path": "/model-risk/car.html",
+    "theme": "dark",
+    "car": true
+  },
+  "car_return": {
+    "path": "/model-risk/index.html",
+    "theme": "dark",
+    "risks": 9
+  },
+  "previous": {
+    "path": "/model-risk/previous.html",
+    "theme": "dark",
+    "risks": 9
+  },
+  "native_back": true
+}

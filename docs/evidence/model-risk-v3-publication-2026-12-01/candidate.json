@@ -1,0 +1,103 @@
+{
+  "source_project": "ai-car-explainer",
+  "source_commit": "e51d1d6934c10b03cd34ce4eedd55f4cc7698b48",
+  "delivery_baseline": "1b17a7867caf01d9b1f24247a377f96962bfdd3f",
+  "url": "https://busera.github.io/model-risk/",
+  "files": {
+    "DEPENDENCIES.json": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9",
+    "app.js": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce",
+    "assets/reference.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "assets/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "car.html": "9d810d98fdbb9d756e7757a273000b43bf06dce74dd8a5e61469d82ef2790ef6",
+    "model-focus.css": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3",
+    "model-graphs.css": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379",
+    "model-risk-expansion.css": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d",
+    "model-risks.css": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7",
+    "page-controls.js": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636",
+    "readability.css": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a",
+    "scene.css": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db",
+    "scene.js": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562",
+    "styles.css": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f",
+    "technical.css": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5",
+    "vendor/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "vendor/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "vendor/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+    "model-examples.js": "4667d39755e138068da0f84e78c6bc260b765694c8e94629c43a5b5a50634284",
+    "model-nuance.css": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84",
+    "car-controls.js": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd",
+    "assets/site-density.css": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25",
+    "visual-first.css": "c206943814df774dbd2be070b65fecff5fdc55748131f396febc8bf24af687bc",
+    "local-art.css": "709a4fb31af2beab0b628f6a4b6ead05f967179a69ba8c1880dc9eec1594dc1e",
+    "assets/generated-v2/adversarial-flat.webp": "2a031e2265e9898acd42235697c03bc1511b54b443f02859f3f070473a3e6192",
+    "assets/generated-v2/build-flat.webp": "aa2cd02a76b350eed3d55e87f2210eb2abecc2b5a4d92df2de38180d82375b75",
+    "assets/generated-v2/harmful-assistance-flat.webp": "9ccec126c83a730cd3726f25e929b75edf1d5c88077b23035edf8e1b8dee3d8d",
+    "assets/generated-v2/input-flat.webp": "db3aedf712fa39d6fc4860ffdf836b383fc2d42f14f0c5c7ae46780020785bb3",
+    "assets/generated-v2/memorization-v2-flat.webp": "ab7a72c8082d85fec6a4e9a5ef72b1069f71b7718fe4fd85828f90ef39187102",
+    "assets/generated-v2/misalignment-v2-flat.webp": "597a2443b088574b9eace541f629d9c428c8a3cb1f6bb32086d0773d0b4d086e",
+    "assets/generated-v2/model-flat.webp": "4957a54a1b3510578f3a7c301e65dd25c1f414a97ac8aaece15dfad415458ad6",
+    "assets/generated-v2/modification-flat.webp": "0a43a090434d8c5ecfa5cb78c8ed439ad87cbaa960d23bfa969d74f72d593112",
+    "assets/generated-v2/output-v2-flat.webp": "5ab0b0bb5172ab9b66e825ee5e4c9e0a3dc9bef792f1a4fd2e8445be5c8066d0",
+    "assets/generated-v2/reliability-v2-flat.webp": "acabfed5e8beb1418c7cac375b8f437dbf689de832246f30d97bf350c45224ea",
+    "assets/generated-v2/software-flat.webp": "cfc4a54ee71e409529d6c5aebc48cae755ec247b8eca5d090284c88ff629f3b7",
+    "assets/generated-v2/tampering-flat.webp": "86636e6084784ca2775f4c662fe9dd6358d88ae354547c6fd260f7274137fcb2",
+    "previous.html": "363bdd031bb8c9dd67c43091fd4b9836aff40d3a707abb4d7576b24230e56c16",
+    "index.html": "0ee6032af50153ec162335e666ce9faf712f97105f9dd951aa000154e6796b45",
+    "v3.css": "280e6cf918b112e7ea56e9f6711933312f97806537af6f45bef749513aaa4462",
+    "v3-motion.js": "bdd893ba61ac45bc37a78b668e13d64066efde838ddab5e8a91af9b857727549"
+  },
+  "html_edits": [
+    {
+      "old": "href=\"styles.css\"",
+      "new": "href=\"v3.css\"",
+      "count": 1
+    },
+    {
+      "old": "src=\"motion.js\"",
+      "new": "src=\"v3-motion.js\"",
+      "count": 1
+    },
+    {
+      "old": "src=\"../../three/page-controls.js\"",
+      "new": "src=\"page-controls.js\"",
+      "count": 1
+    },
+    {
+      "old": "href=\"../../three/car.html#explore\"",
+      "new": "href=\"car.html#explore\"",
+      "count": 2
+    },
+    {
+      "old": "href=\"../model-risk-local-art/index.html\"",
+      "new": "href=\"previous.html\"",
+      "count": 1
+    },
+    {
+      "old": "Compare the current edition \u2197",
+      "new": "Compare the previous edition \u2197",
+      "count": 1
+    },
+    {
+      "old": "Model risk | Under the hood \u00b7 V3",
+      "new": "Understanding AI model risks | Under the hood",
+      "count": 1
+    },
+    {
+      "old": "Model risk \u00b7 Local V3 study",
+      "new": "Model risk",
+      "count": 1
+    },
+    {
+      "old": "<a href=\"#main\">",
+      "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\" data-theme-link>\u2190 Back to portfolio</a><a href=\"#main\">",
+      "count": 1
+    }
+  ],
+  "retained_previous_main": "previous.html",
+  "reuse": {
+    "source_design_record": "docs/evidence/v3/verification.json at e51d1d6934c10b03cd34ce4eedd55f4cc7698b48",
+    "source_image_record": "docs/evidence/v3-safari-local-file/verification.json at e51d1d6934c10b03cd34ce4eedd55f4cc7698b48",
+    "scope": "Same CSS, motion/controller, artwork bytes and narrative; only explicit publication labels, links and resource relocation differ."
+  },
+  "permission": "Direct owner: integrate and publish this version.",
+  "packaging_note": "Two full-replacement writes were refused by the partial-view guard; the minified original remained byte-identical to the frozen backup. The guard-documented exact-match patch was applied against those complete known bytes and verified equal to the reviewed package before tests. No editor or permission setting was changed."
+}

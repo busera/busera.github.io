@@ -1,0 +1,9 @@
+{
+  "baseline": "1b17a7867caf01d9b1f24247a377f96962bfdd3f",
+  "kind": "local source snapshot, not restoration permission",
+  "files": {
+    "model-risk/index.html": "363bdd031bb8c9dd67c43091fd4b9836aff40d3a707abb4d7576b24230e56c16",
+    "model-risk/provenance.json": "d26aecee3fce7ecc8c952375d31aa1565ef7d3738a9a75704183735bca5b6e03",
+    "tests/model-risk.test.mjs": "bc055a00e3d76e30495b05e0c3054881bc9501d4772e80f2db6c37186956ce39"
+  }
+}
