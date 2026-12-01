@@ -1,0 +1,26 @@
+[
+  {
+    "width": 768,
+    "overflow": false,
+    "title": "12px",
+    "tabs": "none",
+    "story": 704,
+    "flow": 704
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "title": "12px",
+    "tabs": "repeat(2, minmax(0px, 1fr))",
+    "story": 350,
+    "flow": 350
+  },
+  {
+    "width": 320,
+    "overflow": false,
+    "title": "12px",
+    "tabs": "repeat(2, minmax(0px, 1fr))",
+    "story": 280,
+    "flow": 280
+  }
+]

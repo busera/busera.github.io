@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
 import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -23,21 +24,21 @@ test('Archived reference preserves the prior draft with only declared publicatio
   assert.equal(hash(restored), draft.product_sha256['aeos/index.html']);
 });
 
-test('V2 is unlisted and noindex without changing the existing AEOS or profile entry', () => {
+test('V2 is the active AEOS destination while prior profile content stays unchanged', () => {
   assert.match(page, /<meta name="robots" content="noindex, nofollow">/);
-  for (const file of ['aeos/index.html', 'aeos/studio/white.html', '_config.yml', 'index.md', '_layouts/profile-white.html']) {
-    assert.doesNotMatch(read(file), /(?:href|link):?\s*[=]?\s*["']?(?:https:\/\/busera\.github\.io)?\/?aeos\/v2(?:[\/"'#\s]|$)/, file);
+  for (const file of ['aeos/index.html','aeos/studio/white.html']) {
+    assert.match(read(file), /url=\/aeos\/v2\//);
+    assert.match(read(file), /activate-v2\.js/);
   }
-  const snapshot = '_backups/aeos-before-v2-2026-11-28/';
-  for (const file of ['aeos/index.html', 'aeos/studio/white.html']) {
-    assert.equal(read(file), read(snapshot + file), file);
+  for (const file of ['_config.yml','index.md','_layouts/profile-white.html']) {
+    assert.equal(read(file),execFileSync('git',['show','f97e66600846e4402aa7a7e9013d6c2cc2713045:'+file],{cwd:root,encoding:'utf8'}));
   }
 });
 
 test('AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references', () => {
   assert.match(page, /class="reference-page"/);
   assert.deepEqual([...page.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(match => match[1]),
-    ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css', 'document-overview.css', 'startup-flow.css', 'theme.css']);
+    ['styles.css', 'reference.css', 'document-flow.css', 'document-trees.css', 'document-overview.css', 'startup-flow.css', 'theme.css', 'typography.css']);
   const ids = [...page.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length);
   for (const [, ref] of page.matchAll(/(?:src|href)="([^"]+)"/g)) {

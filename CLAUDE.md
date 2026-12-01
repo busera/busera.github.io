@@ -7,7 +7,7 @@ For PA-assisted work, also follow `/Users/busera/Wikis/pa-standards/wiki/concept
 ## Two separate website surfaces
 
 - **Root profile:** Jekyll, with local layout/include sources and canonical YAML content. It is not rendered solely by the remote theme.
-- **AEOS introduction:** static HTML/CSS/JavaScript under `aeos/`, with a selected entry point and retained alternatives.
+- **AEOS introduction:** static HTML/CSS/JavaScript under `aeos/`, with current edition and compatibility entry routes. The owning README maps retired-source recovery; historical alternatives are not automatically public editions.
 
 They share a repository and deployment, not a content authority. A profile change does not require an AEOS change, or vice versa. Preserve the unrelated surface.
 
@@ -23,7 +23,7 @@ They share a repository and deployment, not a content authority. A profile chang
 | Separate native review route and its noindex state | `profile-proposal.html` |
 | Current profile handoff, approvals, backup/restore pointers, checks and publication evidence | `docs/profile-white-proposal.md` and its linked `docs/evidence/` records |
 | Shared palette, font stacks and responsive type roles for future product websites; not permission to retrofit existing pages | `DESIGN.md` |
-| AEOS selected main, retained alternatives, assets and applicable checks | `aeos/README.md`, with variant detail in `aeos/studio/README.md` |
+| AEOS edition/entry routing, local-only archive policy, assets and applicable checks | `aeos/README.md`, with historical variant detail in `aeos/studio/README.md` |
 | Executable profile and AEOS content contracts | `tests/` |
 | Historical source/served/offline snapshots and integrity manifests | `_backups/` and each backup's README/manifest |
 | Derived review artifacts and source fingerprints | `previews/`; these are not the content authority |
@@ -48,7 +48,8 @@ Run from the repository root, using already available tools:
 
 ```bash
 node --test tests/profile-proposal.test.mjs  # focused profile contracts
-node --test tests/aeos-publication.test.mjs # focused AEOS publication contracts
+node --test tests/aeos-activation.test.mjs tests/aeos-v2.test.mjs # current AEOS entry/type contracts
+node --test tests/aeos-publication.test.mjs # pinned retired-edition contracts
 node --test                               # broader contracts when the delta warrants them
 ```
 
@@ -74,7 +75,7 @@ For UI changes, check the actual changed surface at desktop and narrow widths, f
 
 ## AEOS-specific safeguards
 
-Read `aeos/README.md` before editing: the selected white main and the preserved light/dark original have different theme/script responsibilities. Do not apply original-edition theme-toggle assumptions to every version. Preserve the comparison-only differences and path depths documented there.
+Read `aeos/README.md` before editing to resolve the current edition, entry routing and archive boundary. Historical white and light/dark editions have different theme/script responsibilities; do not apply their assumptions to the current edition. Preserve the comparison-only differences and path depths in their pinned source and local archive. Retired-edition tests read exact Git blobs, not the private archive, while current entry/type contracts exercise the working files.
 
 Gallery links and native dialogs must still open and close after structural/path changes. Diagram originals, exported assets and contract tests remain linked evidence. When diagram work is explicitly authorized, preserve the canvas/geometry requirements in the applicable tests; do not silently redraw, replace sources or relax assertions to make a changed export pass.
 

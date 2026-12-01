@@ -4,13 +4,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import vm from 'node:vm';
+import {execFileSync} from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const site = path.resolve(here, '../aeos');
 // The original theme-switching edition is retained at original.html.
 // Published white-edition content parity and resource wiring have their own tests.
-const read = (name) => fs.readFileSync(path.join(site, name === 'index.html' ? 'original.html' : name), 'utf8');
+// The original page is retired; preserve its contract against the pinned source.
+const read = (name) => ['index.html','original.html'].includes(name) ? execFileSync('git',['show','f97e66600846e4402aa7a7e9013d6c2cc2713045:aeos/original.html'],{cwd:path.dirname(site),encoding:'utf8'}) : fs.readFileSync(path.join(site,name),'utf8');
 const normalizeSpace = (value) => value.replace(/\s+/g, ' ').trim();
 const attribute = (tag, name) => tag.match(new RegExp(`${name}="([^"]*)"`))?.[1];
 const sha256 = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');

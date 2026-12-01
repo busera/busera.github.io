@@ -1,0 +1,505 @@
+{
+  "nodes": [
+    {
+      "id": "ewp",
+      "x": 450,
+      "y": 13,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "wp",
+      "x": 450,
+      "y": 128,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "tod",
+      "x": 320,
+      "y": 358,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "tpTod",
+      "x": 320,
+      "y": 473,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "toe",
+      "x": 650,
+      "y": 358,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "tpToe",
+      "x": 650,
+      "y": 473,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "matrix",
+      "x": 485,
+      "y": 588,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "weekly",
+      "x": 320,
+      "y": 703,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "dashboard",
+      "x": 650,
+      "y": 703,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "ecr",
+      "x": 40,
+      "y": 13,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "evidence",
+      "x": 40,
+      "y": 128,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "sr",
+      "x": 40,
+      "y": 243,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "ewpSr",
+      "x": 40,
+      "y": 358,
+      "w": 205,
+      "h": 110
+    },
+    {
+      "id": "cr",
+      "x": 800,
+      "y": 128,
+      "w": 205,
+      "h": 110
+    }
+  ],
+  "segments": [
+    {
+      "from": "ecr",
+      "to": "ewp",
+      "x": 245,
+      "y": 68,
+      "length": 205,
+      "angle": 0
+    },
+    {
+      "from": "wp",
+      "to": "tod",
+      "x": 520,
+      "y": 221,
+      "length": 88.565,
+      "angle": 90
+    },
+    {
+      "from": "wp",
+      "to": "tod",
+      "x": 520,
+      "y": 309.565,
+      "length": 97.5,
+      "angle": 180
+    },
+    {
+      "from": "wp",
+      "to": "tod",
+      "x": 422.5,
+      "y": 309.565,
+      "length": 65.435,
+      "angle": 90
+    },
+    {
+      "from": "wp",
+      "to": "toe",
+      "x": 585,
+      "y": 221,
+      "length": 55.522,
+      "angle": 90
+    },
+    {
+      "from": "wp",
+      "to": "toe",
+      "x": 585,
+      "y": 276.522,
+      "length": 167.5,
+      "angle": 0
+    },
+    {
+      "from": "wp",
+      "to": "toe",
+      "x": 752.5,
+      "y": 276.522,
+      "length": 98.478,
+      "angle": 90
+    },
+    {
+      "from": "tod",
+      "to": "tpTod",
+      "x": 422.5,
+      "y": 451,
+      "length": 39,
+      "angle": 90
+    },
+    {
+      "from": "toe",
+      "to": "tpToe",
+      "x": 752.5,
+      "y": 451,
+      "length": 39,
+      "angle": 90
+    },
+    {
+      "from": "evidence",
+      "to": "sr",
+      "x": 142.5,
+      "y": 221,
+      "length": 39,
+      "angle": 90
+    },
+    {
+      "from": "evidence",
+      "to": "ewpSr",
+      "x": 245,
+      "y": 183,
+      "length": 40,
+      "angle": 0
+    },
+    {
+      "from": "evidence",
+      "to": "ewpSr",
+      "x": 285,
+      "y": 183,
+      "length": 230,
+      "angle": 90
+    },
+    {
+      "from": "evidence",
+      "to": "ewpSr",
+      "x": 285,
+      "y": 413,
+      "length": 40,
+      "angle": 180
+    },
+    {
+      "from": "sr",
+      "to": "ewpSr",
+      "x": 142.5,
+      "y": 336,
+      "length": 39,
+      "angle": 90
+    },
+    {
+      "from": "ewpSr",
+      "to": "tod",
+      "x": 245,
+      "y": 396.478,
+      "length": 75,
+      "angle": 0
+    },
+    {
+      "from": "ewpSr",
+      "to": "toe",
+      "x": 245,
+      "y": 432.826,
+      "length": 30,
+      "angle": 0
+    },
+    {
+      "from": "ewpSr",
+      "to": "toe",
+      "x": 275,
+      "y": 432.826,
+      "length": 37.002,
+      "angle": 90
+    },
+    {
+      "from": "ewpSr",
+      "to": "toe",
+      "x": 275,
+      "y": 469.828,
+      "length": 345,
+      "angle": 0
+    },
+    {
+      "from": "ewpSr",
+      "to": "toe",
+      "x": 620,
+      "y": 469.828,
+      "length": 37.002,
+      "angle": -90
+    },
+    {
+      "from": "ewpSr",
+      "to": "toe",
+      "x": 620,
+      "y": 432.826,
+      "length": 30,
+      "angle": 0
+    },
+    {
+      "from": "cr",
+      "to": "tod",
+      "x": 800,
+      "y": 183,
+      "length": 30,
+      "angle": 180
+    },
+    {
+      "from": "cr",
+      "to": "tod",
+      "x": 770,
+      "y": 183,
+      "length": 158.379,
+      "angle": 90
+    },
+    {
+      "from": "cr",
+      "to": "tod",
+      "x": 770,
+      "y": 341.379,
+      "length": 290,
+      "angle": 180
+    },
+    {
+      "from": "cr",
+      "to": "tod",
+      "x": 480,
+      "y": 341.379,
+      "length": 33.621,
+      "angle": 90
+    },
+    {
+      "from": "cr",
+      "to": "toe",
+      "x": 902.5,
+      "y": 221,
+      "length": 105.087,
+      "angle": 90
+    },
+    {
+      "from": "cr",
+      "to": "toe",
+      "x": 902.5,
+      "y": 326.087,
+      "length": 102.5,
+      "angle": 180
+    },
+    {
+      "from": "cr",
+      "to": "toe",
+      "x": 800,
+      "y": 326.087,
+      "length": 48.913,
+      "angle": 90
+    },
+    {
+      "from": "matrix",
+      "to": "dashboard",
+      "x": 625,
+      "y": 681,
+      "length": 18.828,
+      "angle": 90
+    },
+    {
+      "from": "matrix",
+      "to": "dashboard",
+      "x": 625,
+      "y": 699.828,
+      "length": 127.5,
+      "angle": 0
+    },
+    {
+      "from": "matrix",
+      "to": "dashboard",
+      "x": 752.5,
+      "y": 699.828,
+      "length": 20.172,
+      "angle": 90
+    },
+    {
+      "from": "matrix",
+      "to": "weekly",
+      "x": 550,
+      "y": 681,
+      "length": 18.828,
+      "angle": 90
+    },
+    {
+      "from": "matrix",
+      "to": "weekly",
+      "x": 550,
+      "y": 699.828,
+      "length": 127.5,
+      "angle": 180
+    },
+    {
+      "from": "matrix",
+      "to": "weekly",
+      "x": 422.5,
+      "y": 699.828,
+      "length": 20.172,
+      "angle": 90
+    },
+    {
+      "from": "ewp",
+      "to": "wp",
+      "x": 552.5,
+      "y": 106,
+      "length": 39,
+      "angle": 90
+    },
+    {
+      "from": "ecr",
+      "to": "cr",
+      "x": 142.5,
+      "y": 106,
+      "length": 18.688,
+      "angle": 90
+    },
+    {
+      "from": "ecr",
+      "to": "cr",
+      "x": 142.5,
+      "y": 124.688,
+      "length": 760,
+      "angle": 0
+    },
+    {
+      "from": "ecr",
+      "to": "cr",
+      "x": 902.5,
+      "y": 124.688,
+      "length": 20.312,
+      "angle": 90
+    },
+    {
+      "from": "wp",
+      "to": "matrix",
+      "x": 630,
+      "y": 221,
+      "length": 18.828,
+      "angle": 90
+    },
+    {
+      "from": "wp",
+      "to": "matrix",
+      "x": 630,
+      "y": 239.828,
+      "length": 390,
+      "angle": 0
+    },
+    {
+      "from": "wp",
+      "to": "matrix",
+      "x": 1020,
+      "y": 239.828,
+      "length": 403.172,
+      "angle": 90
+    },
+    {
+      "from": "wp",
+      "to": "matrix",
+      "x": 1020,
+      "y": 643,
+      "length": 330,
+      "angle": 180
+    },
+    {
+      "from": "cr",
+      "to": "matrix",
+      "x": 950,
+      "y": 221,
+      "length": 370.552,
+      "angle": 90
+    },
+    {
+      "from": "cr",
+      "to": "matrix",
+      "x": 950,
+      "y": 591.552,
+      "length": 300,
+      "angle": 180
+    },
+    {
+      "from": "cr",
+      "to": "matrix",
+      "x": 650,
+      "y": 591.552,
+      "length": 13.448,
+      "angle": 90
+    },
+    {
+      "from": "tpTod",
+      "to": "matrix",
+      "x": 422.5,
+      "y": 566,
+      "length": 18.828,
+      "angle": 90
+    },
+    {
+      "from": "tpTod",
+      "to": "matrix",
+      "x": 422.5,
+      "y": 584.828,
+      "length": 127.5,
+      "angle": 0
+    },
+    {
+      "from": "tpTod",
+      "to": "matrix",
+      "x": 550,
+      "y": 584.828,
+      "length": 20.172,
+      "angle": 90
+    },
+    {
+      "from": "tpToe",
+      "to": "matrix",
+      "x": 752.5,
+      "y": 566,
+      "length": 12.103,
+      "angle": 90
+    },
+    {
+      "from": "tpToe",
+      "to": "matrix",
+      "x": 752.5,
+      "y": 578.103,
+      "length": 127.5,
+      "angle": 180
+    },
+    {
+      "from": "tpToe",
+      "to": "matrix",
+      "x": 625,
+      "y": 578.103,
+      "length": 26.897,
+      "angle": 90
+    }
+  ],
+  "third_node_intersections": []
+}

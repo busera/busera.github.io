@@ -1,0 +1,29 @@
+{
+  "baseline": "f97e66600846e4402aa7a7e9013d6c2cc2713045",
+  "archive_source_and_icon_files_verified": 40,
+  "resource_count": 21,
+  "initial_matrix_states": 20,
+  "reused_unaffected_states": 16,
+  "corrected_phone_states": 4,
+  "matrix_reuse_note": "Initial twenty-state role/overflow sweep retained. The four affected overview phone/theme states were corrected and rechecked for 12px title, two-row grid, real label containment and 44px controls. Other rules unchanged; reference checks separately cover final narrow record and fallbacks.",
+  "map": {
+    "nodes": 14,
+    "segments": 50,
+    "third_node_intersections": []
+  },
+  "visual_observations": {
+    "aeos-adoption-index-light-1440.png": "Desktop overview type/containment inspected.",
+    "aeos-adoption-reference-light-1440.png": "Desktop reference readable, no observed clipping.",
+    "aeos-adoption-final-index-dark-320.png": "Final two-row tabs legible; earlier Workpapers/Review overlap gone.",
+    "aeos-adoption-final-reference-dark-320.png": "Expanded EWP labels and tree boxes fit.",
+    "aeos-adoption-map-light-1440.png": "Labels fit enlarged nodes. Vision flagged annotations on their own routes; those are deliberate edge captions at unchanged authored positions, not third-node intersections."
+  },
+  "visual_scope": "Parent observations, not owner aesthetic acceptance or product-capability acceptance.",
+  "limits": [
+    "Eleven pre-existing historical/snapshot-contract failures remain; not a clean whole-suite claim.",
+    "Chromium emulation only; no physical-device/Safari acceptance or full accessibility certification.",
+    "Retained noindex discourages indexing but current edition is linked from the profile; public, not private.",
+    "Old source remains in public Git history; local archive is not staged or published.",
+    "Previously published backup/preview evidence and shared legacy assets are unchanged; no bulk removal or history rewrite."
+  ]
+}

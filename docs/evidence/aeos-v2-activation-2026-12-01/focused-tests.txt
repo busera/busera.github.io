@@ -1,0 +1,15 @@
+✔ DESIGN adoption is one stylesheet per page with exact prior content reconstruction (29.017666ms)
+✔ Typography defines effective Model Risk roles and the approved small-text/navigation floors (0.598666ms)
+✔ Shared palette, scripts, authored graph geometry and unrelated websites are unchanged (173.421834ms)
+✔ All retired entry points open v2 without exposing any online archive (11.14275ms)
+✔ Activation keeps the current origin and carries theme/search without an open redirect (2.07275ms)
+✔ Legacy deep links open the corresponding current reference section (1.515375ms)
+✔ Published pages retain the reviewed copy with canonical resources and the declared typography adapter (5.851542ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 260.386833

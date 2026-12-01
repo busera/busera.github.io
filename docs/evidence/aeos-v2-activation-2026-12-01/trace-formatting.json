@@ -1,0 +1,62 @@
+{
+  "tests.txt": {
+    "original_sha256": "4a9022761d8eae69bde1417ea80bb3235a3003dd60d9692fc53b0c326bfe7bfa",
+    "stored_sha256": "b91e63e902285184d02c6a75eb4decc7030d7f9b211c341bd066243ffb5f4e15",
+    "blank_lines_with_two_spaces": [
+      117,
+      120,
+      140,
+      143,
+      163,
+      166,
+      186,
+      189,
+      209,
+      212,
+      232,
+      235,
+      256,
+      413,
+      430,
+      432,
+      453,
+      468,
+      488,
+      491,
+      512,
+      532,
+      552,
+      555
+    ],
+    "transformation": "Removed two indentation spaces only from otherwise blank Node assertion-format lines. Restore those numbered lines to two spaces to reconstruct the captured root-redacted trace exactly."
+  },
+  "final-aeos-tests.txt": {
+    "original_sha256": "84cb4cfef8f06c4a9945200c5481917aa0ff96af6bbc45bb88c9020b6c79301b",
+    "stored_sha256": "8ccd060e4eb8f3ce76aed7810fc56e4c89c24cb779e36cf84ae9e8100f5a675b",
+    "blank_lines_with_two_spaces": [
+      117,
+      120,
+      140,
+      143,
+      163,
+      166,
+      186,
+      189,
+      209,
+      212,
+      232,
+      235,
+      256,
+      413,
+      430,
+      432,
+      453,
+      468,
+      488,
+      491,
+      511,
+      514
+    ],
+    "transformation": "Removed two indentation spaces only from otherwise blank Node assertion-format lines. Restore those numbered lines to two spaces to reconstruct the captured root-redacted trace exactly."
+  }
+}

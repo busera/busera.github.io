@@ -1,0 +1,18 @@
+{
+  "tools_anchor": {
+    "hash": "#setup",
+    "top": 145.375,
+    "headerBottom": 115,
+    "overflow": false
+  },
+  "no_js_reference": {
+    "records": 14,
+    "canary": true,
+    "overflow": false,
+    "themeControl": "none"
+  },
+  "restored": {
+    "reduced": false,
+    "themeControl": "flex"
+  }
+}

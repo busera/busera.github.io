@@ -1,0 +1,196 @@
+{
+  "routes": [
+    {
+      "entry": "/aeos/",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/original.html",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/studio/",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/studio/initial.html",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    },
+    {
+      "entry": "/aeos/studio/white.html",
+      "observed": {
+        "path": "/aeos/v2/reference.html",
+        "hash": "#setup",
+        "theme": "dark"
+      }
+    }
+  ],
+  "probe_correction": "Theme control uses #theme-toggle, not an assumed data attribute; retired-route checks were already saved.",
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "to_reference": {
+    "path": "/aeos/v2/reference.html",
+    "theme": "dark"
+  },
+  "reload_theme": "dark",
+  "expanded_records": [
+    {
+      "id": "doc-ecr",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-ewp",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-evidence",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-sr",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-ewpSr",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-cr",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-wp",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-tod",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-tpTod",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-toe",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-tpToe",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-matrix",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-weekly",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    },
+    {
+      "id": "doc-dashboard",
+      "open": true,
+      "overflow": false,
+      "bad": []
+    }
+  ],
+  "native_ewp_toggle": "passed before backlink-selector probe failed",
+  "back_to_overview": {
+    "path": "/aeos/v2/index.html",
+    "theme": "dark"
+  },
+  "backlink_probe_correction": "Authored overview backlink resolves to index.html, not the directory path.",
+  "explorer_panels": [
+    {
+      "active": [
+        "panel-evidence"
+      ],
+      "pressed": [
+        "evidence"
+      ]
+    },
+    {
+      "active": [
+        "panel-testing"
+      ],
+      "pressed": [
+        "testing"
+      ]
+    },
+    {
+      "active": [
+        "panel-papers"
+      ],
+      "pressed": [
+        "papers"
+      ]
+    },
+    {
+      "active": [
+        "panel-review"
+      ],
+      "pressed": [
+        "review"
+      ]
+    }
+  ],
+  "fallbacks": {
+    "reduced": {
+      "matches": true,
+      "scroll": "auto"
+    },
+    "no_js": {
+      "canary": true,
+      "hiddenControls": "none",
+      "overflow": false
+    }
+  },
+  "overrides_restored": {
+    "enhanced": true,
+    "reduced": false
+  }
+}

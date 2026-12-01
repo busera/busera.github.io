@@ -5,3 +5,6 @@ _site
 Gemfile.lock
 *.code-workspace
 .DS_Store
+
+# Owner-requested local-only AEOS archive; never stage/publish.
+/_archive/aeos-legacy-2026-12-01/

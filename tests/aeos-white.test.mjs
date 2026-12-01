@@ -3,10 +3,12 @@ import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
 import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const folder = resolve(root, 'aeos/studio');
-const dark = readFileSync(resolve(folder, 'index.html'), 'utf8');
-const white = readFileSync(resolve(folder, 'white.html'), 'utf8');
+const historical=p=>execFileSync('git',['show','f97e66600846e4402aa7a7e9013d6c2cc2713045:'+p],{cwd:root,encoding:'utf8'});
+const dark = historical('aeos/studio/index.html');
+const white = historical('aeos/studio/white.html');
 const css = readFileSync(resolve(folder, 'white.css'), 'utf8');
 const text = html => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 

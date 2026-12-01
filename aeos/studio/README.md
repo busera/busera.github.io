@@ -1,6 +1,10 @@
 # AEOS — Studio edition
 
-The owner selected the white edition for publication on 2026-11-16. The main page is published at `../index.html`; the preserved original is `../original.html`. The saved comparison pages are `white.html` (white), `index.html` (refined charcoal) and `initial.html` (initial dark Studio). Current publication authority and verified deployment evidence: [AEOS website README](../README.md). The design-stage evidence below is historical for its named stage; its earlier no-publication statements are superseded only by the owner's subsequent explicit publication instruction.
+These Studio editions are retired. Their entry URLs now open the active AEOS edition; the original pages/assets are retained only in the git-ignored local project archive and exact Git history. [AEOS website README](../README.md) owns current routing, recovery and publication evidence. The design-stage records below describe their historical sources, not the redirect stubs now occupying these URLs.
+
+## Historical white-edition selection
+
+The owner selected the white edition for publication on 2026-11-16. The former main was `../index.html`, with original `../original.html` and comparison pages `white.html`, `index.html` and `initial.html`. Subsequent activation is governed by the current AEOS website README.
 
 ## White-background version — 2026-11-16
 

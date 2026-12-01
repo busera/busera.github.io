@@ -1,0 +1,569 @@
+✔ DESIGN adoption is one stylesheet per page with exact prior content reconstruction (41.056584ms)
+✔ Typography defines effective Model Risk roles and the approved small-text/navigation floors (0.465625ms)
+✔ Shared palette, scripts, authored graph geometry and unrelated websites are unchanged (182.174875ms)
+✔ All retired entry points open v2 without exposing any online archive (11.113167ms)
+✔ Activation keeps the current origin and carries theme/search without an open redirect (2.378083ms)
+✔ Legacy deep links open the corresponding current reference section (2.00825ms)
+✔ Pinned owner diagram preserves its 14 nodes and 20 material directed edges (2.483666ms)
+✔ Every record has reciprocal input links and the exact connected-node set (0.40725ms)
+✔ Reference remainder and overview remain exact baseline copies with declared integration paths (1.581916ms)
+✔ Draft retains local resources, valid links, unique IDs and public AEOS naming (6.558583ms)
+✔ Diagram adds native disclosures and progressive enhancement without new services or motion (0.828166ms)
+✖ Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical (2.001208ms)
+✔ Outside the separately tested principles, landing and pre-tree reference retain the draft and declared shadow/reporting amendments (1.183542ms)
+✔ Complete overview and detailed cards retain the same fourteen identities and twenty current relationships (2.061917ms)
+✔ Every connector joins its actual source and target without crossing a third document box (1.647167ms)
+✔ EWP is the visible entry point while auditor retention, adoption and release qualifications stay explicit (0.26975ms)
+✔ Existing reference content is unchanged apart from the overview, entry-point emphasis and two current source meanings (1.13ms)
+✔ Overview remains native linked HTML/CSS with accessible relationship text and valid original anchors (10.240458ms)
+✖ Prior reference/contracts and unchanged shared assets retain all baseline bytes (2.349708ms)
+✔ Every existing document has its own correctly ordered visual relationship tree (0.907542ms)
+✔ All twenty directed relationships, reciprocal inputs and accessible meanings stay exact (1.552416ms)
+✔ The rest of the full reference and every original summary remain unchanged (1.014417ms)
+✔ Trees reuse native controls and local assets without another script or renderer (6.928708ms)
+✖ Prior reference and contracts are preserved while shared assets and earlier evidence retain baseline bytes (2.317958ms)
+✔ Pre-overview published document trees retain their exact reviewed preview and six relocated paths (2.189625ms)
+✔ Main menu adds Full Reference immediately after Explore further and targets the real reference (1.336167ms)
+✔ Scroll tracker changes only its selector so other-page links are not interpreted as sections (1.345917ms)
+✖ All published pages, theme, scripts, reference and historical artifacts retain baseline bytes (3.431542ms)
+✔ Both menus have exactly one accessible shared theme toggle, with content/IDs unchanged (4.2755ms)
+✔ System default, manual override and cross-page URL state work without storage (1.37875ms)
+✔ Invalid URL preference follows OS, updates live, and restores state on history/pageshow (0.761208ms)
+✔ Dark tokens cover native no-JS fallback, fixed-white cards and filled-action contrast (0.666459ms)
+✖ All earlier published and draft artifacts remain byte-identical except current handoff (11.9375ms)
+✖ Pre-copy menus preserve the reviewed linked pair; current theme and scripts remain identical (1.825292ms)
+✖ Both current pages describe the product affirmatively and preserve their markup exactly (3.967792ms)
+✖ Affirmative copy retains actual uncertainty, auditor ownership and provider approval (1.385958ms)
+✖ Animated caption agrees with static copy and is the only script change (1.329792ms)
+✔ Recovery snapshots retain their exact pre-edit identity (1.763ms)
+✔ Both pages expose the Charter three core foundations and seven supporting principles distinctly (2.212875ms)
+✔ Approved shadow, reporting formats and closure remain alongside the restored hierarchy (1.059208ms)
+✔ Full reference maps every core and supporting principle to linked workflow features (0.624ms)
+✔ Both pages contain exactly the declared copy cleanup and resource relocations (15.459666ms)
+✔ Repeated readiness labels are gone without fictional release claims or loss of evidence boundaries (0.970083ms)
+✖ Prior pages/contracts remain in exact before-images; unchanged assets and frozen artifacts preserve baseline bytes (2.340542ms)
+✖ Published pages equal the reviewed copy with only canonical resource relocations (1.048625ms)
+✔ Published main preserves the accepted white edition except for removed comparison chrome (1.657708ms)
+✔ Published and all retained versions have valid local resources and fragments (88.977583ms)
+✔ Main and companion have matching image sources and figure captions (0.512ms)
+✔ Startup process has the owner three-step sequence before the complete relationship map (0.7955ms)
+✔ The complete graph, earlier trees and reference remainder are exact copies of the prior draft (0.430334ms)
+✔ Sequence uses native HTML/CSS, valid anchors and responsive arrows without new scripts or assets (11.758083ms)
+✖ Prior reference/contracts and frozen overview artifacts retain their reviewed bytes (2.969542ms)
+✔ Pre-menu startup and overview equal the accepted integrated preview with exactly eight relocated resources/links (1.928292ms)
+✔ Studio retains all original main content outside the overview aside (1.611667ms)
+✔ Studio preserves the original footer/disclaimer (0.151416ms)
+✔ Studio is isolated, fixed dark, and does not load or mutate original theme preferences (0.210333ms)
+✔ All local resources and link destinations exist (0.632542ms)
+✔ All six atlas links point at their corresponding support item (0.373833ms)
+✔ All five original image dialogs remain wired to the shared script and dark assets (0.207791ms)
+✔ page boots the theme before CSS and exposes an accessible toggle (18.061958ms)
+✔ dark theme uses the approved Andrew Blue dark surface tokens (0.803083ms)
+✔ legacy conceptual diagrams remain available in light and dark variants (14.522083ms)
+✔ conceptual diagram sources contain no decorative background-grid cells (1.972625ms)
+✔ conceptual diagrams use fixed text baselines and balanced canvas geometry (1.56225ms)
+✔ retired trust-readiness section is absent from the page (12.450292ms)
+✔ closing position is concise and product-specific (12.269916ms)
+✔ toggle reflects dark mode and switches to a persisted light choice (1.165167ms)
+✔ system-theme changes are followed only before the reader chooses explicitly (0.783791ms)
+✔ the added diagrams follow the same canvas and baseline contract (2.307584ms)
+✔ the page names the fieldwork span before it describes the product (11.607625ms)
+✔ the practice section keeps the synthetic example bounded and unconcluded (10.492458ms)
+✔ the redundant capability sections stay collapsed (10.833375ms)
+✔ no maturity or lifecycle-status claim reappears on the page (11.214333ms)
+✔ the public scope contract matches the available-EWP current boundary (11.400042ms)
+✔ Git and Python remain optional extensions rather than AEOS core requirements (11.669541ms)
+✔ the active operating-model visual uses the available-work-program boundary (0.19025ms)
+✔ the retained website visuals use the current AEOS public ontology (12.811166ms)
+✔ each active diagram independently binds its figure alt, dialog alt and caption (12.089458ms)
+✔ the visual-chain manifest freezes every reviewed Draw.io source and active PNG render (6.056791ms)
+✔ the provider installation route is explicit across setup, requirements and FAQ (10.6485ms)
+✔ the current-versus-future scope visual is present, source-backed and semantically bound (11.1125ms)
+✔ all active image references resolve inside the site (10.242166ms)
+✔ Pre-copy landing preserves the reviewed prototype and declared publication amendments (2.009667ms)
+✔ Both live v2 pages are unlisted, qualified and free of the rejected slogan and approval-qualified EWP input (1.655958ms)
+✔ Visual production entry retains explorer, scroll stages, native details and real full reference (0.263792ms)
+✔ Reference visual draft preserves the complete existing main content and original anchors (3.189416ms)
+✔ Three explanatory maps expose the lifecycle, source-use branches and controlled review loop (0.169125ms)
+✔ Reference draft retains white/blue tokens, safe local assets, valid IDs and native disclosures (1.732708ms)
+✔ Exact prior landing/reference backups and unchanged shared assets retain the prior publication bytes (1.799584ms)
+✔ Pre-copy full reference preserves the approved named draft with only three relocated URLs (1.069125ms)
+✔ Visual prototype is complete, local and keeps its independent review identity (0.866584ms)
+✔ Every explorer control binds one existing, readable panel (0.460416ms)
+✔ Motion has reduced-motion and manual-off rules without scroll hijacking or external actions (0.183166ms)
+✔ The prototype keeps deeper content and a full-reference path available without scripts (0.16775ms)
+✔ Archived reference preserves the prior draft with only declared publication amendments (1.955ms)
+✔ V2 is the active AEOS destination while prior profile content stays unchanged (43.776083ms)
+✔ AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references (1.179459ms)
+✔ V2 retains principles first, capabilities and the document-flow disclosures (0.486ms)
+✔ White edition retains all main content and the disclaimer (1.546583ms)
+✔ White edition loads its isolated colour layer last and uses white metadata (0.200542ms)
+✔ White edition resources, fragments and all five dialogs resolve (0.735334ms)
+ℹ tests 101
+ℹ suites 0
+ℹ pass 89
+ℹ fail 12
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 289.353833
+
+✖ failing tests:
+
+test at tests/aeos-document-flow.test.mjs:101:1
+✖ Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical (2.001208ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-document-flow.test.mjs:113:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-document-overview.test.mjs:116:1
+✖ Prior reference/contracts and unchanged shared assets retain all baseline bytes (2.349708ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-document-overview.test.mjs:123:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-document-trees.test.mjs:81:1
+✖ Prior reference and contracts are preserved while shared assets and earlier evidence retain baseline bytes (2.317958ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-document-trees.test.mjs:92:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-full-reference-menu.test.mjs:32:1
+✖ All published pages, theme, scripts, reference and historical artifacts retain baseline bytes (3.431542ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-full-reference-menu.test.mjs:38:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-menu-theme.test.mjs:116:1
+✖ All earlier published and draft artifacts remain byte-identical except current handoff (11.9375ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-menu-theme.test.mjs:122:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-menu-theme.test.mjs:126:1
+✖ Pre-copy menus preserve the reviewed linked pair; current theme and scripts remain identical (1.825292ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-menu-theme.test.mjs:143:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-positive-copy.test.mjs:13:1
+✖ Both current pages describe the product affirmatively and preserve their markup exactly (3.967792ms)
+  AssertionError [ERR_ASSERTION]: index.html
+  + actual - expected
+  ... Skipped lines
+
+    [
+      '<!DOCTYPE html>',
+      '<html lang="en">',
+      '<head>',
+      '<meta charset="utf-8">',
+  ...
+      '<meta name="theme-color" content="#ffffff">',
+  +   '<meta name="description" content="AEOS: an AI-augmented engagement workspace for internal audit. Explore the principles, engagement workflow, methods and tools.">',
+  -   '<meta name="description" content="AEOS: an AI-augmented engagement workspace for internal audit. Explore the principles, planned workflow, methods and tools.">',
+      '<title>',
+      '</title>',
+      '<link rel="icon" href="../../images/favicon.ico">',
+  +   '<script src="theme.js">',
+  +   '</script>',
+      '<link rel="stylesheet" href="styles.css">',
+      '<script src="script.js" defer>',
+      '</script>',
+  +   '<link rel="stylesheet" href="theme.css">',
+  +   '<!-- Shared DESIGN.md typography; product content and theme stay unchanged. -->',
+  +   '<link rel="stylesheet" href="typography.css">',
+      '</head>',
+      '<body>',
+      '<a class="skip" href="#main">',
+      '</a>',
+      '<header class="header">',
+  ...
+      '</a>',
+  +   '<a href="reference.html">',
+  +   '</a>',
+      '</nav>',
+  +   '<div class="header-controls">',
+      '<button class="motion-button" id="motion-toggle" type="button" aria-pressed="false" hidden>',
+      '</button>',
+  +   '<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>',
+  +   '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">',
+  +   '<path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/>',
+  +   '</svg>',
+  +   '</button>',
+  +   '</div>',
+      '<div class="reading-line" aria-hidden="true">',
+      '<span id="reading-progress">',
+      '</span>',
+      '</div>',
+      '</header>',
+  ...
+      '<div class="explorer-body">',
+  +   '<div class="explorer-controls" role="group" aria-label="Explore the engagement workflow">',
+  -   '<div class="explorer-controls" role="group" aria-label="Explore the planned workflow">',
+      '<button type="button" data-view="evidence" aria-controls="panel-evidence" aria-pressed="true">',
+      '</button>',
+      '<button type="button" data-view="testing" aria-controls="panel-testing" aria-pressed="false">',
+      '</button>',
+      '<button type="button" data-view="papers" aria-controls="panel-papers" aria-pressed="false">',
+  ...
+      '<div class="principle-list">',
+  +   '<details data-core-principle="grounding" open>',
+  -   '<details open>',
+      '<summary>',
+      '<span>',
+      '</span>',
+      '<h3>',
+      '</h3>',
+  ...
+      '</details>',
+  +   '<details data-core-principle="simplicity">',
+  -   '<details>',
+      '<summary>',
+      '<span>',
+      '</span>',
+      '<h3>',
+      '</h3>',
+  ...
+      '</details>',
+  +   '<details data-core-principle="explainability">',
+  -   '<details>',
+      '<summary>',
+      '<span>',
+      '</span>',
+      '<h3>',
+      '</h3>',
+  ...
+      '</details>',
+  +   '<details id="supporting-principles" data-supporting-principles>',
+  -   '<details>',
+      '<summary>',
+      '<span>',
+      '</span>',
+      '<h3>',
+      '</h3>',
+  ...
+      '</summary>',
+  +   '<p data-supporting-principle="auditor-led">',
+  +   '<strong>',
+  +   '</strong>',
+  -   '<p>',
+      '</p>',
+  +   '<p data-supporting-principle="flexible-methods">',
+  +   '<strong>',
+  +   '</strong>',
+  -   '</details>',
+  -   '<details>',
+  -   '<summary>',
+  -   '<span>',
+  -   '</span>',
+  -   '<h3>',
+  -   '</h3>',
+  -   '<b aria-hidden="true">',
+  -   '</b>',
+  -   '</summary>',
+  -   '<p>',
+      '</p>',
+  +   '<p data-supporting-principle="connected-work">',
+  +   '<strong>',
+  +   '</strong>',
+  +   '</p>',
+  +   '<p data-supporting-principle="durable-records">',
+  +   '<strong>',
+  +   '</strong>',
+  +   '</p>',
+  +   '<p data-supporting-principle="evidence-boundaries">',
+  +   '<strong>',
+  +   '</strong>',
+  +   '</p>',
+  +   '<p data-supporting-principle="visible-progress">',
+  +   '<strong>',
+  +   '</strong>',
+  +   '</p>',
+  +   '<p data-supporting-principle="controlled-continuity">',
+  +   '<strong>',
+  +   '</strong>',
+  +   '</p>',
+      '</details>',
+      '</div>',
+      '</section>',
+      '<section class="workflow" id="workflow" aria-labelledby="workflow-title">',
+      '<div class="wrap">',
+  ...
+      '<div class="story-grid">',
+  +   '<aside class="story-visual" style="box-shadow: 0 16px 45px -18px rgb(32 42 50 / .2);" aria-label="Engagement document relationships">',
+  -   '<aside class="story-visual" aria-label="Planned document relationships">',
+      '<div class="diagram-heading">',
+      '<span class="mini-label">',
+      '</span>',
+      '<span class="badge">',
+      '</span>',
+  ...
+      '</p>',
+  +   '<a class="text-link" href="reference.html#evidence-graph">',
+  +   '<span aria-hidden="true">',
+  +   '</span>',
+  +   '</a>',
+      '</aside>',
+      '<div class="story-steps">',
+      '<article class="story-step" id="story-0" data-step="0">',
+      '<span class="step-label">',
+      '</span>',
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-positive-copy.test.mjs:16:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ '<!DOCTYPE html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">', '<meta name="robots" content="noindex, nofollow">', '<meta name="theme-color" content="#ffffff">', '<meta name="description" content="AEOS: an AI-augmented engagement workspace for internal audit. Explore the principles, engagement workflow, methods and tools.">', '<title>', '</title>', '<link rel="icon" href="../../images/favicon.ico">', '<script src="theme.js">', '</script>', '<link rel="stylesheet" href="styles.css">', '<script src="script.js" defer>', '</script>', '<link rel="stylesheet" href="theme.css">', '<!-- Shared DESIGN.md typography; product content and theme stay unchanged. -->', '<link rel="stylesheet" href="typography.css">', '</head>', '<body>', '<a class="skip" href="#main">', '</a>', '<header class="header">', '<a class="brand" href="#main" aria-label="AEOS home">', '<span class="mark">', '</span>', '<strong>', '</strong>', '</a>', '<nav aria-label="Page navigation">', '<a href="#principles">', '</a>', '<a href="#workflow">', '</a>', '<a href="#workspace">', '</a>', '<a href="#details">', '</a>', '<a href="reference.html">', '</a>', '</nav>', '<div class="header-controls">', '<button class="motion-button" id="motion-toggle" type="button" aria-pressed="false" hidden>', '</button>', '<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>', '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">', '<path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/>', '</svg>', '</button>', '</div>', '<div class="reading-line" aria-hidden="true">', '<span id="reading-progress">', '</span>', '</div>', '</header>', '<main id="main">', '<section class="hero wrap" aria-labelledby="hero-title">', '<div class="hero-copy">', '<p class="eyebrow">', '<span class="status-dot" aria-hidden="true">', '</span>', '</p>', '<h1 id="hero-title">', '<span>', '</span>', '</h1>', '<p class="lead">', '</p>', '<div class="actions">', '<a class="button primary" href="#workflow">', '<span aria-hidden="true">', '</span>', '</a>', '<a class="text-link" href="#principles">', '<span aria-hidden="true">', '</span>', '</a>', '</div>', '<p class="quiet">', '</p>', '</div>', '<div class="explorer" id="explorer" aria-labelledby="explorer-title">', '<div class="window-bar">', '<span class="window-mark" aria-hidden="true">', '</span>', '<span id="explorer-title">', '</span>', '<span class="window-status">', '</span>', '</div>', '<div class="explorer-body">', '<div class="explorer-controls" role="group" aria-label="Explore the engagement workflow">', '<button type="button" data-view="evidence" aria-controls="panel-evidence" aria-pressed="true">', '</button>', '<button type="button" data-view="testing" aria-controls="panel-testing" aria-pressed="false">', '</button>', '<button type="button" data-view="papers" aria-controls="panel-papers" aria-pressed="false">', '</button>', '<button type="button" data-view="review" aria-controls="panel-review" aria-pressed="false">', ... 580 more items ],
+    expected: [ '<!DOCTYPE html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">', '<meta name="robots" content="noindex, nofollow">', '<meta name="theme-color" content="#ffffff">', '<meta name="description" content="AEOS: an AI-augmented engagement workspace for internal audit. Explore the principles, planned workflow, methods and tools.">', '<title>', '</title>', '<link rel="icon" href="../../images/favicon.ico">', '<link rel="stylesheet" href="styles.css">', '<script src="script.js" defer>', '</script>', '</head>', '<body>', '<a class="skip" href="#main">', '</a>', '<header class="header">', '<a class="brand" href="#main" aria-label="AEOS home">', '<span class="mark">', '</span>', '<strong>', '</strong>', '</a>', '<nav aria-label="Page navigation">', '<a href="#principles">', '</a>', '<a href="#workflow">', '</a>', '<a href="#workspace">', '</a>', '<a href="#details">', '</a>', '</nav>', '<button class="motion-button" id="motion-toggle" type="button" aria-pressed="false" hidden>', '</button>', '<div class="reading-line" aria-hidden="true">', '<span id="reading-progress">', '</span>', '</div>', '</header>', '<main id="main">', '<section class="hero wrap" aria-labelledby="hero-title">', '<div class="hero-copy">', '<p class="eyebrow">', '<span class="status-dot" aria-hidden="true">', '</span>', '</p>', '<h1 id="hero-title">', '<span>', '</span>', '</h1>', '<p class="lead">', '</p>', '<div class="actions">', '<a class="button primary" href="#workflow">', '<span aria-hidden="true">', '</span>', '</a>', '<a class="text-link" href="#principles">', '<span aria-hidden="true">', '</span>', '</a>', '</div>', '<p class="quiet">', '</p>', '</div>', '<div class="explorer" id="explorer" aria-labelledby="explorer-title">', '<div class="window-bar">', '<span class="window-mark" aria-hidden="true">', '</span>', '<span id="explorer-title">', '</span>', '<span class="window-status">', '</span>', '</div>', '<div class="explorer-body">', '<div class="explorer-controls" role="group" aria-label="Explore the planned workflow">', '<button type="button" data-view="evidence" aria-controls="panel-evidence" aria-pressed="true">', '</button>', '<button type="button" data-view="testing" aria-controls="panel-testing" aria-pressed="false">', '</button>', '<button type="button" data-view="papers" aria-controls="panel-papers" aria-pressed="false">', '</button>', '<button type="button" data-view="review" aria-controls="panel-review" aria-pressed="false">', '</button>', '</div>', '<div class="explorer-panels">', '<section class="explorer-panel" id="panel-evidence" aria-labelledby="evidence-heading">', '<div class="panel-heading">', '<span class="mini-label">', '</span>', '<span class="badge">', '</span>', '</div>', '<h2 id="evidence-heading">', '</h2>', '<div class="file-row">', '<span class="file-icon">', ... 548 more items ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-positive-copy.test.mjs:24:1
+✖ Affirmative copy retains actual uncertainty, auditor ownership and provider approval (1.385958ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  0 !== 8
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-positive-copy.test.mjs:34:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 8,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-positive-copy.test.mjs:37:1
+✖ Animated caption agrees with static copy and is the only script change (1.329792ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  ... Skipped lines
+
+    '/* Local presentation only: no network calls, storage, inference or audit actions. */\n' +
+      '(() => {\n' +
+      "  'use strict';\n" +
+      '\n' +
+      '  const root = document.documentElement;\n' +
+  ...
+      '  ];\n' +
+  +   `  const navLinks = [...document.querySelectorAll('.header nav a[href^="#"]')];\n` +
+  -   "  const navLinks = [...document.querySelectorAll('.header nav a')];\n" +
+      "  const sections = navLinks.map(link => document.querySelector(link.getAttribute('href')));\n" +
+      "  const progress = document.getElementById('reading-progress');\n" +
+      '  let scheduled = false;\n' +
+      '  let activeStep = -1;\n' +
+      '  function updateScrollState() {\n' +
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-positive-copy.test.mjs:42:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '/* Local presentation only: no network calls, storage, inference or audit actions. */\n(() => {\n  \'use strict\';\n\n  const root = document.documentElement;\n  const media = window.matchMedia(\'(prefers-reduced-motion: reduce)\');\n  const motionButton = document.getElementById(\'motion-toggle\');\n  let userMotionDisabled = false;\n  const motionAllowed = () => !media.matches && !userMotionDisabled;\n\n  function updateMotion() {\n    const allowed = motionAllowed();\n    root.dataset.motion = allowed ? \'on\' : \'off\';\n    motionButton.textContent = media.matches ? \'Reduced motion\' : allowed ? \'Motion on\' : \'Motion off\';\n    motionButton.setAttribute(\'aria-pressed\', String(!allowed));\n    motionButton.disabled = media.matches;\n    if (!allowed) document.getAnimations().forEach(animation => animation.cancel());\n  }\n\n  motionButton.addEventListener(\'click\', () => {\n    userMotionDisabled = !userMotionDisabled;\n    updateMotion();\n  });\n  media.addEventListener(\'change\', updateMotion);\n  motionButton.hidden = false;\n  updateMotion();\n\n  const controls = [...document.querySelectorAll(\'[data-view]\')];\n  const panels = [...document.querySelectorAll(\'.explorer-panel\')];\n  function selectView(button, animate = true) {\n    controls.forEach(control => control.setAttribute(\'aria-pressed\', String(control === button)));\n    const selected = document.getElementById(button.getAttribute(\'aria-controls\'));\n    panels.forEach(panel => { panel.hidden = panel !== selected; });\n    if (animate && motionAllowed()) {\n      selected.animate([{ opacity: 0.55, transform: \'translateY(5px)\' }, { opacity: 1, transform: \'none\' }],\n        { duration: 220, easing: \'ease-out\' });\n    }\n  }\n  controls.forEach((button, index) => {\n    button.addEventListener(\'click\', () => selectView(button));\n    button.addEventListener(\'keydown\', event => {\n      let next;\n      if (event.key === \'ArrowRight\') next = (index + 1) % controls.length;\n      if (event.key === \'ArrowLeft\') next = (index - 1 + controls.length) % controls.length;\n      if (event.key === \'Home\') next = 0;\n      if (event.key === \'End\') next = controls.length - 1;\n      if (next !== undefined) {\n        event.preventDefault();\n        controls[next].focus();\n        selectView(controls[next]);\n      }\n    });\n  });\n  selectView(controls[0], false);\n  root.classList.add(\'enhanced\');\n\n  const steps = [...document.querySelectorAll(\'[data-step]\')];\n  const nodes = [...document.querySelectorAll(\'[data-node]\')];\n  const caption = document.getElementById(\'story-caption\');\n  const captions = [\n    \'The available Engagement Work Program provides the starting context. Evidence and performed work support the answer.\',\n    \'A registered source has an identity. Its relevance and actual reading still need to be established.\',\n    \'A test result records actual work. Its meaning and material limitations stay beside it.\',\n    \'A reviewed paper informs a decision. The auditor retains reliance, conclusions and communication.\'\n  ];\n  const navLinks = [...document.querySelectorAll(\'.header nav a[href^="#"]\')];\n  const sections = navLinks.map(link => document.querySelector(link.getAttribute(\'href\')));\n  const progress = document.getElementById(\'reading-progress\');\n  let scheduled = false;\n  let activeStep = -1;\n  function updateScrollState() {\n    scheduled = false;\n    const range = root.scrollHeight - window.innerHeight;\n    progress.style.transform = `scaleX(${range > 0 ? Math.max(0, Math.min(1, window.scrollY / range)) : 0})`;\n    let nearest = 0;\n    const readingLine = window.innerHeight * 0.4;\n    steps.forEach((step, index) => {\n      if (step.getBoundingClientRect().top <= readingLine + 1) nearest = index;\n    });\n    if (nearest !== activeStep) {\n      activeStep = nearest;\n      nodes.forEach((node, index) => node.classList.toggle(\'active\', index === nearest));\n      caption.textContent = captions[nearest];\n    }\n    let current = -1;\n    sections.forEach((section, index) => {\n      if (section.getBoundingClientRect().top <= window.innerHeight * 0.35) current = index;\n    });\n    navLinks.forEach((link, index) => {\n      if (index === current) link.setAttribute(\'aria-current\', \'location\');\n      else link.removeAttribute(\'aria-current\');\n    });\n  }\n  function scheduleScrollState() {\n    if (!scheduled) { scheduled = true; window.requestAnimationFrame(updateScrollState); }\n  }\n  window.addEventListener(\'scroll\', scheduleScrollState, { passive: true });\n  window.addEventListener(\'resize\', scheduleScrollState, { passive: true });\n  document.addEventListener(\'toggle\', scheduleScrollState, true);\n  updateScrollState();\n\n  if (\'IntersectionObserver\' in window) {\n    const observer = new IntersectionObserver(entries => {\n      entries.forEach(entry => {\n        if (!entry.isIntersecting) return;\n        if (motionAllowed()) {\n          entry.target.animate([{ opacity: 0.65, transform: \'translateY(10px)\' }, { opacity: 1, transform: \'none\' }],\n            { duration: 380, easing: \'cubic-bezier(.2,.7,.3,1)\' });\n        }\n        observer.unobserve(entry.target);\n      });\n    }, { threshold: 0.15 });\n    document.querySelectorAll(\'.section-intro,.workflow-heading,.story-step,.workspace-map,.details-heading\').forEach(element => observer.observe(element));\n  }\n})();\n',
+    expected: "/* Local presentation only: no network calls, storage, inference or audit actions. */\n(() => {\n  'use strict';\n\n  const root = document.documentElement;\n  const media = window.matchMedia('(prefers-reduced-motion: reduce)');\n  const motionButton = document.getElementById('motion-toggle');\n  let userMotionDisabled = false;\n  const motionAllowed = () => !media.matches && !userMotionDisabled;\n\n  function updateMotion() {\n    const allowed = motionAllowed();\n    root.dataset.motion = allowed ? 'on' : 'off';\n    motionButton.textContent = media.matches ? 'Reduced motion' : allowed ? 'Motion on' : 'Motion off';\n    motionButton.setAttribute('aria-pressed', String(!allowed));\n    motionButton.disabled = media.matches;\n    if (!allowed) document.getAnimations().forEach(animation => animation.cancel());\n  }\n\n  motionButton.addEventListener('click', () => {\n    userMotionDisabled = !userMotionDisabled;\n    updateMotion();\n  });\n  media.addEventListener('change', updateMotion);\n  motionButton.hidden = false;\n  updateMotion();\n\n  const controls = [...document.querySelectorAll('[data-view]')];\n  const panels = [...document.querySelectorAll('.explorer-panel')];\n  function selectView(button, animate = true) {\n    controls.forEach(control => control.setAttribute('aria-pressed', String(control === button)));\n    const selected = document.getElementById(button.getAttribute('aria-controls'));\n    panels.forEach(panel => { panel.hidden = panel !== selected; });\n    if (animate && motionAllowed()) {\n      selected.animate([{ opacity: 0.55, transform: 'translateY(5px)' }, { opacity: 1, transform: 'none' }],\n        { duration: 220, easing: 'ease-out' });\n    }\n  }\n  controls.forEach((button, index) => {\n    button.addEventListener('click', () => selectView(button));\n    button.addEventListener('keydown', event => {\n      let next;\n      if (event.key === 'ArrowRight') next = (index + 1) % controls.length;\n      if (event.key === 'ArrowLeft') next = (index - 1 + controls.length) % controls.length;\n      if (event.key === 'Home') next = 0;\n      if (event.key === 'End') next = controls.length - 1;\n      if (next !== undefined) {\n        event.preventDefault();\n        controls[next].focus();\n        selectView(controls[next]);\n      }\n    });\n  });\n  selectView(controls[0], false);\n  root.classList.add('enhanced');\n\n  const steps = [...document.querySelectorAll('[data-step]')];\n  const nodes = [...document.querySelectorAll('[data-node]')];\n  const caption = document.getElementById('story-caption');\n  const captions = [\n    'The available Engagement Work Program provides the starting context. Evidence and performed work support the answer.',\n    'A registered source has an identity. Its relevance and actual reading still need to be established.',\n    'A test result records actual work. Its meaning and material limitations stay beside it.',\n    'A reviewed paper informs a decision. The auditor retains reliance, conclusions and communication.'\n  ];\n  const navLinks = [...document.querySelectorAll('.header nav a')];\n  const sections = navLinks.map(link => document.querySelector(link.getAttribute('href')));\n  const progress = document.getElementById('reading-progress');\n  let scheduled = false;\n  let activeStep = -1;\n  function updateScrollState() {\n    scheduled = false;\n    const range = root.scrollHeight - window.innerHeight;\n    progress.style.transform = `scaleX(${range > 0 ? Math.max(0, Math.min(1, window.scrollY / range)) : 0})`;\n    let nearest = 0;\n    const readingLine = window.innerHeight * 0.4;\n    steps.forEach((step, index) => {\n      if (step.getBoundingClientRect().top <= readingLine + 1) nearest = index;\n    });\n    if (nearest !== activeStep) {\n      activeStep = nearest;\n      nodes.forEach((node, index) => node.classList.toggle('active', index === nearest));\n      caption.textContent = captions[nearest];\n    }\n    let current = -1;\n    sections.forEach((section, index) => {\n      if (section.getBoundingClientRect().top <= window.innerHeight * 0.35) current = index;\n    });\n    navLinks.forEach((link, index) => {\n      if (index === current) link.setAttribute('aria-current', 'location');\n      else link.removeAttribute('aria-current');\n    });\n  }\n  function scheduleScrollState() {\n    if (!scheduled) { scheduled = true; window.requestAnimationFrame(updateScrollState); }\n  }\n  window.addEventListener('scroll', scheduleScrollState, { passive: true });\n  window.addEventListener('resize', scheduleScrollState, { passive: true });\n  document.addEventListener('toggle', scheduleScrollState, true);\n  updateScrollState();\n\n  if ('IntersectionObserver' in window) {\n    const observer = new IntersectionObserver(entries => {\n      entries.forEach(entry => {\n        if (!entry.isIntersecting) return;\n        if (motionAllowed()) {\n          entry.target.animate([{ opacity: 0.65, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],\n            { duration: 380, easing: 'cubic-bezier(.2,.7,.3,1)' });\n        }\n        observer.unobserve(entry.target);\n      });\n    }, { threshold: 0.15 });\n    document.querySelectorAll('.section-intro,.workflow-heading,.story-step,.workspace-map,.details-heading').forEach(element => observer.observe(element));\n  }\n})();\n",
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-product-copy.test.mjs:65:1
+✖ Prior pages/contracts remain in exact before-images; unchanged assets and frozen artifacts preserve baseline bytes (2.340542ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-product-copy.test.mjs:70:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-product-copy.test.mjs:74:1
+✖ Published pages equal the reviewed copy with only canonical resource relocations (1.048625ms)
+  AssertionError [ERR_ASSERTION]: index.html
+  + actual - expected
+  ... Skipped lines
+
+    '<!DOCTYPE html>\n' +
+      '<html lang="en">\n' +
+      '<head>\n' +
+      '  <meta charset="utf-8">\n' +
+      '  <meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+  ...
+      '  <link rel="stylesheet" href="theme.css">\n' +
+  +   '  <!-- Shared DESIGN.md typography; product content and theme stay unchanged. -->\n' +
+  +   '  <link rel="stylesheet" href="typography.css">\n' +
+      '</head>\n' +
+      '<body>\n' +
+      '  <a class="skip" href="#main">Skip to content</a>\n' +
+      '  <header class="header">\n' +
+      '    <a class="brand" href="#main" aria-label="AEOS home"><span class="mark">ae/</span><strong>AEOS</strong></a>\n' +
+  ...
+      '          <summary><span>More</span><h3>Seven supporting principles</h3><b aria-hidden="true">+</b></summary>\n' +
+  +   '          <p data-supporting-principle="auditor-led"><strong>Auditor-led, actively assisted.</strong> The auditor retains scope, professional judgment, reliance, sign-off and communication. The agent interprets evidence, recommends next steps and performs feasible approve'... 10488 more characters
+  -   '          <p data-supporting-principle="auditor-led"><strong>Auditor-led, actively assisted.</strong> The auditor retains scope, professional judgment, reliance, sign-off and communication. The agent interprets evidence, recommends next steps and performs feasible approved work.</p>\n' +
+  -   '          <p data-supporting-principle="flexible-methods"><strong>Flexible methods, consistent discipline.</strong> Ad'... 10358 more characters
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-product-copy.test.mjs:77:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: `<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <meta name="robots" content="noindex, nofollow">\n  <meta name="theme-color" content="#ffffff">\n  <meta name="description" content="AEOS: an AI-augmented engagement workspace for internal audit. Explore the principles, engagement workflow, methods and tools.">\n  <title>AEOS | AI-augmented audit engagements</title>\n  <link rel="icon" href="../../images/favicon.ico">\n  <script src="theme.js"></script>\n  <link rel="stylesheet" href="styles.css">\n  <script src="script.js" defer></script>\n  <link rel="stylesheet" href="theme.css">\n  <!-- Shared DESIGN.md typography; product content and theme stay unchanged. -->\n  <link rel="stylesheet" href="typography.css">\n</head>\n<body>\n  <a class="skip" href="#main">Skip to content</a>\n  <header class="header">\n    <a class="brand" href="#main" aria-label="AEOS home"><span class="mark">ae/</span><strong>AEOS</strong></a>\n    <nav aria-label="Page navigation"><a href="#principles">Principles</a><a href="#workflow">Workflow</a><a href="#workspace">Workspace</a><a href="#details">Explore further</a><a href="reference.html">Full Reference</a></nav>\n    <div class="header-controls">\n    <button class="motion-button" id="motion-toggle" type="button" aria-pressed="false" hidden>Motion on</button>\n    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/></svg></button>\n    </div>\n    <div class="reading-line" aria-hidden="true"><span id="reading-progress"></span></div>\n  </header>\n\n  <main id="main">\n    <section class="hero wrap" aria-labelledby="hero-title">\n      <div class="hero-copy">\n        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>AEOS / Audit engagements</p>\n        <h1 id="hero-title">Put AI to work across your <span>audit engagement.</span></h1>\n        <p class="lead">Plan fieldwork. Examine evidence. Build reviewable papers. One workspace designed for auditors and AI to work together.</p>\n        <div class="actions"><a class="button primary" href="#workflow">Follow the workflow <span aria-hidden="true">↘</span></a><a class="text-link" href="#principles">Start with the principles <span aria-hidden="true">↗</span></a></div>\n        <p class="quiet">Start with your available Engagement Work Program. Keep the evidence, performed work and auditor decisions connected.</p>\n      </div>\n\n      <div class="explorer" id="explorer" aria-labelledby="explorer-title">\n        <div class="window-bar"><span class="window-mark" aria-hidden="true">ae/</span><span id="explorer-title">Inside an engagement</span><span class="window-status">Example engagement</span></div>\n        <div class="explorer-body">\n          <div class="explorer-controls" role="group" aria-label="Explore the engagement workflow">\n            <button type="button" data-view="evidence" aria-controls="panel-evidence" aria-pressed="true">Evidence</button>\n            <button type="button" data-view="testing" aria-controls="panel-testing" aria-pressed="false">Testing</button>\n            <button type="button" data-view="papers" aria-controls="panel-papers" aria-pressed="false">Workpapers</button>\n            <button type="button" data-view="review" aria-controls="panel-review" aria-pressed="false">Review</button>\n          </div>\n          <div class="explorer-panels">\n            <section class="explorer-panel" id="panel-evidence" aria-labelledby="evidence-heading">\n              <div class="panel-heading"><span class="mini-label">Source register</span><span class="badge">One source identity</span></div>\n              <h2 id="evidence-heading">Evidence, with a place in the work.</h2>\n              <div class="file-row"><span class="file-icon">PDF</span><div><strong>Change approval policy</strong><small>Original retained · exact version linked</small></div><span class="file-tag">Source</span></div>\n              <div class="file-row"><span class="file-icon">MD</span><div><strong>Procedure source map</strong><small>Relevant clause, location and limits</small></div><span class="file-tag">Use</span></div>\n              <div class="source-connection" aria-hidden="true"><span></span><b>↓</b><span></span></div>\n              <div class="excerpt"><span class="mini-label">The question it supports</span><p>Does the control require approval before deployment?</p><span class="source-link">Policy clause → design assessment</span></div>\n              <p class="panel-limit">A policy supports the design assessment. Check execution records to establish actual approval.</p>\n            </section>\n            <section class="explorer-panel" id="panel-testing" aria-labelledby="testing-heading">\n              <div class="panel-heading"><span class="mini-label">Test paper</span><span class="badge">Work actually performed</span></div>\n              <h2 id="testing-heading">Show the test behind the result.</h2>\n              <div class="paper-lines"><div><span>Criterion</span><strong>Approval before deployment</strong></div><div><span>Work</span><strong>Compare the selected record with the criterion</strong></div><div><span>Evidence</span><strong>Approval timing remains unverified</strong></div></div>\n              <div class="excerpt"><span class="mini-label">What this means</span><p>The timing of approval remains unresolved in the inspected record.</p></div>\n              <p class="panel-limit">Assess the limitation against the criteria before deciding on an exception or finding.</p>\n            </section>\n            <section class="explorer-panel" id="panel-papers" aria-labelledby="papers-heading">\n              <div class="panel-heading"><span class="mini-label">Workpaper</span><span class="badge">Result first</span></div>\n              <h2 id="papers-heading">Readable results. Linked detail.</h2>\n              <div class="paper-lines"><div><span>Design</span><strong>The policy defines an approval requirement</strong></div><div><span>Operation</span><strong>Timing remains unverified in the inspected record</strong></div><div><span>Basis</span><strong>Linked test paper and exact source portions</strong></div></div>\n              <div class="excerpt"><span class="mini-label">Keep the distinction</span><p>Operating-effectiveness assessment requires evidence of actual execution.</p></div>\n              <p class="panel-limit">Test papers retain reproducible detail. The workpaper explains the supported position.</p>\n            </section>\n            <section class="explorer-panel" id="panel-review" aria-labelledby="review-heading">\n              <div class="panel-heading"><span class="mini-label">Separate review note</span><span class="badge">Auditor checkpoint</span></div>\n              <h2 id="review-heading">Challenge the basis. Keep the decision.</h2>\n              <div class="paper-lines"><div><span>Challenge</span><strong>Does the conclusion retain the timing limitation?</strong></div><div><span>Correction</span><strong>Amend only the authorized draft</strong></div><div><span>Decision</span><strong>Auditor determines sufficiency and reliance</strong></div></div>\n              <div class="excerpt"><span class="mini-label">Review is its own record</span><p>The reviewer challenges the paper without silently rewriting the author's work.</p></div>\n              <p class="panel-limit">Agent review supports the auditor's decision. Sign-off and external communication remain human-owned.</p>\n            </section>\n          </div>\n        </div>\n        <div class="window-footer"><span>Evidence · Testing · Workpapers · Review</span><span class="linked-label"><span aria-hidden="true">↳</span> Source-linked records</span></div>\n      </div>\n    </section>\n\n    <section class="principles wrap" id="principles" aria-labelledby="principles-title">\n      <div class="section-intro"><p class="eyebrow">01 / Three core principles</p><h2 id="principles-title">The discipline behind<br>the assistance.</h2><p>AEOS is designed around grounding, auditor-facing simplicity and explainability. Seven supporting principles carry those foundations through the engagement workflow.</p></div>\n      <div class="principle-list">\n        <details data-core-principle="grounding" open><summary><span>01</span><h3>Grounding, accuracy and honest uncertainty</h3><b aria-hidden="true">+</b></summary><p>Base factual claims on authorized evidence and work actually performed. Cite the exact source and keep facts, inference and professional judgment distinct. State gaps and uncertainty beside the result, then recommend a supported next step.</p></details>\n        <details data-core-principle="simplicity"><summary><span>02</span><h3>Auditor-facing simplicity</h3><b aria-hidden="true">+</b></summary><p>Keep the auditor's workflow understandable, usable and maintainable. Use the simplest coherent approach that meets the audit need and preserves evidence and review controls. Additional tools stay optional unless a real requirement justifies them.</p></details>\n        <details data-core-principle="explainability"><summary><span>03</span><h3>Explainability</h3><b aria-hidden="true">+</b></summary><p>Make the evidence, method, testing and attributed decision rationale behind each result reviewable. Explain the material limits and the exact revision being assessed.</p></details>\n        <details id="supporting-principles" data-supporting-principles>\n          <summary><span>More</span><h3>Seven supporting principles</h3><b aria-hidden="true">+</b></summary>\n          <p data-supporting-principle="auditor-led"><strong>Auditor-led, actively assisted.</strong> The auditor retains scope, professional judgment, reliance, sign-off and communication. The agent interprets evidence, recommends next steps and performs feasible approve`... 10488 more characters,
+    expected: `<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <meta name="robots" content="noindex, nofollow">\n  <meta name="theme-color" content="#ffffff">\n  <meta name="description" content="AEOS: an AI-augmented engagement workspace for internal audit. Explore the principles, engagement workflow, methods and tools.">\n  <title>AEOS | AI-augmented audit engagements</title>\n  <link rel="icon" href="../../images/favicon.ico">\n  <script src="theme.js"></script>\n  <link rel="stylesheet" href="styles.css">\n  <script src="script.js" defer></script>\n  <link rel="stylesheet" href="theme.css">\n</head>\n<body>\n  <a class="skip" href="#main">Skip to content</a>\n  <header class="header">\n    <a class="brand" href="#main" aria-label="AEOS home"><span class="mark">ae/</span><strong>AEOS</strong></a>\n    <nav aria-label="Page navigation"><a href="#principles">Principles</a><a href="#workflow">Workflow</a><a href="#workspace">Workspace</a><a href="#details">Explore further</a><a href="reference.html">Full Reference</a></nav>\n    <div class="header-controls">\n    <button class="motion-button" id="motion-toggle" type="button" aria-pressed="false" hidden>Motion on</button>\n    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/></svg></button>\n    </div>\n    <div class="reading-line" aria-hidden="true"><span id="reading-progress"></span></div>\n  </header>\n\n  <main id="main">\n    <section class="hero wrap" aria-labelledby="hero-title">\n      <div class="hero-copy">\n        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>AEOS / Audit engagements</p>\n        <h1 id="hero-title">Put AI to work across your <span>audit engagement.</span></h1>\n        <p class="lead">Plan fieldwork. Examine evidence. Build reviewable papers. One workspace designed for auditors and AI to work together.</p>\n        <div class="actions"><a class="button primary" href="#workflow">Follow the workflow <span aria-hidden="true">↘</span></a><a class="text-link" href="#principles">Start with the principles <span aria-hidden="true">↗</span></a></div>\n        <p class="quiet">Start with your available Engagement Work Program. Keep the evidence, performed work and auditor decisions connected.</p>\n      </div>\n\n      <div class="explorer" id="explorer" aria-labelledby="explorer-title">\n        <div class="window-bar"><span class="window-mark" aria-hidden="true">ae/</span><span id="explorer-title">Inside an engagement</span><span class="window-status">Example engagement</span></div>\n        <div class="explorer-body">\n          <div class="explorer-controls" role="group" aria-label="Explore the engagement workflow">\n            <button type="button" data-view="evidence" aria-controls="panel-evidence" aria-pressed="true">Evidence</button>\n            <button type="button" data-view="testing" aria-controls="panel-testing" aria-pressed="false">Testing</button>\n            <button type="button" data-view="papers" aria-controls="panel-papers" aria-pressed="false">Workpapers</button>\n            <button type="button" data-view="review" aria-controls="panel-review" aria-pressed="false">Review</button>\n          </div>\n          <div class="explorer-panels">\n            <section class="explorer-panel" id="panel-evidence" aria-labelledby="evidence-heading">\n              <div class="panel-heading"><span class="mini-label">Source register</span><span class="badge">One source identity</span></div>\n              <h2 id="evidence-heading">Evidence, with a place in the work.</h2>\n              <div class="file-row"><span class="file-icon">PDF</span><div><strong>Change approval policy</strong><small>Original retained · exact version linked</small></div><span class="file-tag">Source</span></div>\n              <div class="file-row"><span class="file-icon">MD</span><div><strong>Procedure source map</strong><small>Relevant clause, location and limits</small></div><span class="file-tag">Use</span></div>\n              <div class="source-connection" aria-hidden="true"><span></span><b>↓</b><span></span></div>\n              <div class="excerpt"><span class="mini-label">The question it supports</span><p>Does the control require approval before deployment?</p><span class="source-link">Policy clause → design assessment</span></div>\n              <p class="panel-limit">A policy supports the design assessment. Check execution records to establish actual approval.</p>\n            </section>\n            <section class="explorer-panel" id="panel-testing" aria-labelledby="testing-heading">\n              <div class="panel-heading"><span class="mini-label">Test paper</span><span class="badge">Work actually performed</span></div>\n              <h2 id="testing-heading">Show the test behind the result.</h2>\n              <div class="paper-lines"><div><span>Criterion</span><strong>Approval before deployment</strong></div><div><span>Work</span><strong>Compare the selected record with the criterion</strong></div><div><span>Evidence</span><strong>Approval timing remains unverified</strong></div></div>\n              <div class="excerpt"><span class="mini-label">What this means</span><p>The timing of approval remains unresolved in the inspected record.</p></div>\n              <p class="panel-limit">Assess the limitation against the criteria before deciding on an exception or finding.</p>\n            </section>\n            <section class="explorer-panel" id="panel-papers" aria-labelledby="papers-heading">\n              <div class="panel-heading"><span class="mini-label">Workpaper</span><span class="badge">Result first</span></div>\n              <h2 id="papers-heading">Readable results. Linked detail.</h2>\n              <div class="paper-lines"><div><span>Design</span><strong>The policy defines an approval requirement</strong></div><div><span>Operation</span><strong>Timing remains unverified in the inspected record</strong></div><div><span>Basis</span><strong>Linked test paper and exact source portions</strong></div></div>\n              <div class="excerpt"><span class="mini-label">Keep the distinction</span><p>Operating-effectiveness assessment requires evidence of actual execution.</p></div>\n              <p class="panel-limit">Test papers retain reproducible detail. The workpaper explains the supported position.</p>\n            </section>\n            <section class="explorer-panel" id="panel-review" aria-labelledby="review-heading">\n              <div class="panel-heading"><span class="mini-label">Separate review note</span><span class="badge">Auditor checkpoint</span></div>\n              <h2 id="review-heading">Challenge the basis. Keep the decision.</h2>\n              <div class="paper-lines"><div><span>Challenge</span><strong>Does the conclusion retain the timing limitation?</strong></div><div><span>Correction</span><strong>Amend only the authorized draft</strong></div><div><span>Decision</span><strong>Auditor determines sufficiency and reliance</strong></div></div>\n              <div class="excerpt"><span class="mini-label">Review is its own record</span><p>The reviewer challenges the paper without silently rewriting the author's work.</p></div>\n              <p class="panel-limit">Agent review supports the auditor's decision. Sign-off and external communication remain human-owned.</p>\n            </section>\n          </div>\n        </div>\n        <div class="window-footer"><span>Evidence · Testing · Workpapers · Review</span><span class="linked-label"><span aria-hidden="true">↳</span> Source-linked records</span></div>\n      </div>\n    </section>\n\n    <section class="principles wrap" id="principles" aria-labelledby="principles-title">\n      <div class="section-intro"><p class="eyebrow">01 / Three core principles</p><h2 id="principles-title">The discipline behind<br>the assistance.</h2><p>AEOS is designed around grounding, auditor-facing simplicity and explainability. Seven supporting principles carry those foundations through the engagement workflow.</p></div>\n      <div class="principle-list">\n        <details data-core-principle="grounding" open><summary><span>01</span><h3>Grounding, accuracy and honest uncertainty</h3><b aria-hidden="true">+</b></summary><p>Base factual claims on authorized evidence and work actually performed. Cite the exact source and keep facts, inference and professional judgment distinct. State gaps and uncertainty beside the result, then recommend a supported next step.</p></details>\n        <details data-core-principle="simplicity"><summary><span>02</span><h3>Auditor-facing simplicity</h3><b aria-hidden="true">+</b></summary><p>Keep the auditor's workflow understandable, usable and maintainable. Use the simplest coherent approach that meets the audit need and preserves evidence and review controls. Additional tools stay optional unless a real requirement justifies them.</p></details>\n        <details data-core-principle="explainability"><summary><span>03</span><h3>Explainability</h3><b aria-hidden="true">+</b></summary><p>Make the evidence, method, testing and attributed decision rationale behind each result reviewable. Explain the material limits and the exact revision being assessed.</p></details>\n        <details id="supporting-principles" data-supporting-principles>\n          <summary><span>More</span><h3>Seven supporting principles</h3><b aria-hidden="true">+</b></summary>\n          <p data-supporting-principle="auditor-led"><strong>Auditor-led, actively assisted.</strong> The auditor retains scope, professional judgment, reliance, sign-off and communication. The agent interprets evidence, recommends next steps and performs feasible approved work.</p>\n          <p data-supporting-principle="flexible-methods"><strong>Flexible methods, consistent discipline.</strong> Ad`... 10358 more characters,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/aeos-startup-flow.test.mjs:59:1
+✖ Prior reference/contracts and frozen overview artifacts retain their reviewed bytes (2.969542ms)
+  AssertionError [ERR_ASSERTION]: .gitignore
+  + actual - expected
+
+  + '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c'
+  - 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48'
+
+      at TestContext.<anonymous> (file://[repository]/tests/aeos-startup-flow.test.mjs:66:12)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '9a9aad34a497c278116f0094420e3947e7e53e291dface7bea6cc12187156c0c',
+    expected: 'fa24f41363608d91523eb104bda55194b2e4c825a429ea91478e2a13f652dd48',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

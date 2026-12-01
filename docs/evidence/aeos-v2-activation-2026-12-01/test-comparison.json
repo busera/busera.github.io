@@ -1,0 +1,60 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "tests/aeos-activation.test.mjs",
+    "tests/aeos-document-flow.test.mjs",
+    "tests/aeos-document-overview.test.mjs",
+    "tests/aeos-document-trees.test.mjs",
+    "tests/aeos-full-reference-menu.test.mjs",
+    "tests/aeos-menu-theme.test.mjs",
+    "tests/aeos-positive-copy.test.mjs",
+    "tests/aeos-principles.test.mjs",
+    "tests/aeos-product-copy.test.mjs",
+    "tests/aeos-publication.test.mjs",
+    "tests/aeos-startup-flow.test.mjs",
+    "tests/aeos-studio.test.mjs",
+    "tests/aeos-theme.test.mjs",
+    "tests/aeos-v2-publication-visual.test.mjs",
+    "tests/aeos-v2-reference-visual.test.mjs",
+    "tests/aeos-v2-visual.test.mjs",
+    "tests/aeos-v2.test.mjs",
+    "tests/aeos-white.test.mjs"
+  ],
+  "exit_code": 1,
+  "baseline_failures": [
+    "Affirmative copy retains actual uncertainty, auditor ownership and provider approval",
+    "All earlier published and draft artifacts remain byte-identical except current handoff",
+    "All published pages, theme, scripts, reference and historical artifacts retain baseline bytes",
+    "Animated caption agrees with static copy and is the only script change",
+    "Both current pages describe the product affirmatively and preserve their markup exactly",
+    "Pre-copy menus preserve the reviewed linked pair; current theme and scripts remain identical",
+    "Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical",
+    "Prior pages/contracts remain in exact before-images; unchanged assets and frozen artifacts preserve baseline bytes",
+    "Prior reference and contracts are preserved while shared assets and earlier evidence retain baseline bytes",
+    "Prior reference/contracts and frozen overview artifacts retain their reviewed bytes",
+    "Prior reference/contracts and unchanged shared assets retain all baseline bytes"
+  ],
+  "current_failures": [
+    "Affirmative copy retains actual uncertainty, auditor ownership and provider approval",
+    "All earlier published and draft artifacts remain byte-identical except current handoff",
+    "All published pages, theme, scripts, reference and historical artifacts retain baseline bytes",
+    "Animated caption agrees with static copy and is the only script change",
+    "Both current pages describe the product affirmatively and preserve their markup exactly",
+    "Pre-copy menus preserve the reviewed linked pair; current theme and scripts remain identical",
+    "Prior entries and contracts are preserved; shared assets and historical evidence stay byte-identical",
+    "Prior pages/contracts remain in exact before-images; unchanged assets and frozen artifacts preserve baseline bytes",
+    "Prior reference and contracts are preserved while shared assets and earlier evidence retain baseline bytes",
+    "Prior reference/contracts and frozen overview artifacts retain their reviewed bytes",
+    "Prior reference/contracts and unchanged shared assets retain all baseline bytes",
+    "Published pages equal the reviewed copy with only canonical resource relocations"
+  ],
+  "new_failures": [
+    "Published pages equal the reviewed copy with only canonical resource relocations"
+  ],
+  "summary_lines": [
+    "\u2139 tests 101",
+    "\u2139 pass 89",
+    "\u2139 fail 12"
+  ]
+}

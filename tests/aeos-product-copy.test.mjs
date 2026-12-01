@@ -71,10 +71,11 @@ test('Prior pages/contracts remain in exact before-images; unchanged assets and 
   }
 });
 
-test('Published pages equal the reviewed copy with only canonical resource relocations', () => {
+test('Published pages retain the reviewed copy with canonical resources and the declared typography adapter', () => {
+  const typography='\n  <!-- Shared DESIGN.md typography; product content and theme stay unchanged. -->\n  <link rel="stylesheet" href="typography.css">';
   for (const name of Object.keys(edits)) {
     const promoted = read(`${folder}/${name}`).replaceAll('href="../../aeos/v2/', 'href="').replaceAll('src="../../aeos/v2/', 'src="');
-    assert.equal(read(`aeos/v2/${name}`), promoted, name);
+    assert.equal(read(`aeos/v2/${name}`).replace(typography,''), promoted, name);
   }
   const before = JSON.parse(read('docs/evidence/aeos-product-copy-publication-2026-11-29/before.json'));
   for (const [file, receipt] of Object.entries(before.backup)) {

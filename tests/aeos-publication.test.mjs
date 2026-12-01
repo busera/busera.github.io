@@ -1,10 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync, existsSync} from 'node:fs';
-import {resolve, dirname} from 'node:path';
+import {resolve, dirname, relative as relativePath} from 'node:path';
+import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const root=resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const read=p=>readFileSync(resolve(root,p),'utf8');
+// Historical edition content; the private local archive is not a CI dependency.
+const retired=new Set(["aeos/index.html", "aeos/original.html", "aeos/studio/index.html", "aeos/studio/initial.html", "aeos/studio/white.html"]);
+const read=p=>retired.has(p)?execFileSync('git',['show','f97e66600846e4402aa7a7e9013d6c2cc2713045:'+p],{cwd:root,encoding:'utf8'}):readFileSync(resolve(root,p),'utf8');
 const published=read('aeos/index.html');
 const white=read('aeos/studio/white.html');
 const text=s=>s.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
@@ -34,7 +37,7 @@ test('Published and all retained versions have valid local resources and fragmen
       else {
         const target=file.startsWith('/')?resolve(root,file.slice(1)):resolve(root,dirname(relative),file);
         assert.ok(existsSync(target),relative+' '+ref);
-        if(fragment && file.endsWith('.html')) assert.ok(readFileSync(target,'utf8').includes(`id="${fragment}"`),relative+' '+ref);
+        if(fragment && file.endsWith('.html')) assert.ok(read(relativePath(root,target)).includes(`id="${fragment}"`),relative+' '+ref);
       }
     }
   }
