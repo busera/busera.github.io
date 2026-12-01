@@ -1,0 +1,150 @@
+{
+  "layouts": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "afterIntro": true,
+      "beforeCards": true,
+      "maps": 1,
+      "nodes": 9,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "afterIntro": true,
+      "beforeCards": true,
+      "maps": 1,
+      "nodes": 9,
+      "overflow": false
+    }
+  ],
+  "links": [
+    {
+      "width": 1440,
+      "fragment": "#model-risk-build",
+      "target": "model-risk-build",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-modification",
+      "target": "model-risk-modification",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-tampering",
+      "target": "model-risk-tampering",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-misalignment",
+      "target": "model-risk-misalignment",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-reliability",
+      "target": "model-risk-reliability",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-memorization",
+      "target": "model-risk-memorization",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-harmful-assistance",
+      "target": "model-risk-harmful-assistance",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-software",
+      "target": "model-risk-software",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-adversarial",
+      "target": "model-risk-adversarial",
+      "top": 187.65625,
+      "headerBottom": 62.390625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-build",
+      "target": "model-risk-build",
+      "top": 264.046875,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-modification",
+      "target": "model-risk-modification",
+      "top": 263.796875,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-tampering",
+      "target": "model-risk-tampering",
+      "top": 264.296875,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-misalignment",
+      "target": "model-risk-misalignment",
+      "top": 264.296875,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-reliability",
+      "target": "model-risk-reliability",
+      "top": 263.546875,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-memorization",
+      "target": "model-risk-memorization",
+      "top": 264.046875,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-harmful-assistance",
+      "target": "model-risk-harmful-assistance",
+      "top": 263.578125,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-software",
+      "target": "model-risk-software",
+      "top": 263.828125,
+      "headerBottom": 120.140625
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-adversarial",
+      "target": "model-risk-adversarial",
+      "top": 264.109375,
+      "headerBottom": 120.140625
+    }
+  ]
+}

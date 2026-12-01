@@ -1,0 +1,280 @@
+{
+  "timestamp": "2026-12-01T14:16:48.905473+00:00",
+  "source_commit": "ec537dec99b68aa7bd26bba27c02fdc71de7fae5",
+  "product_commit": "e59aa1387149d6e80c305c78d49f7ef64a154f7b",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46665076598,
+    "headSha": "e59aa1387149d6e80c305c78d49f7ef64a154f7b",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46665076598"
+  },
+  "build": {
+    "commit": "e59aa1387149d6e80c305c78d49f7ef64a154f7b",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "runtime_delta": [
+    "model-risk/index.html"
+  ],
+  "resources_verified": 38,
+  "unchanged_routes": {
+    "/": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2",
+    "/aeos/v2/": "51dd21e6ef1d2ffe3c4dc162010b7a705670d2c9c1de5df7223211d4fb33a723",
+    "/aeos/v2/reference.html": "9b60e94911c556964689fe01b12943b00374305ca2f969c99e15c8b2c77c4d26",
+    "/aeos/v2/document-map.html": "431161f530734ca447df9cf4dede41b4a37553509035fdb538e62fd0023bbc09",
+    "/airum/": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+  },
+  "source_browser": {
+    "layouts": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "afterIntro": true,
+        "beforeCards": true,
+        "maps": 1,
+        "nodes": 9,
+        "overflow": false
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "afterIntro": true,
+        "beforeCards": true,
+        "maps": 1,
+        "nodes": 9,
+        "overflow": false
+      }
+    ],
+    "links": [
+      {
+        "width": 1440,
+        "fragment": "#model-risk-build",
+        "target": "model-risk-build",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-modification",
+        "target": "model-risk-modification",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-tampering",
+        "target": "model-risk-tampering",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-misalignment",
+        "target": "model-risk-misalignment",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-reliability",
+        "target": "model-risk-reliability",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-memorization",
+        "target": "model-risk-memorization",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-harmful-assistance",
+        "target": "model-risk-harmful-assistance",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-software",
+        "target": "model-risk-software",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-adversarial",
+        "target": "model-risk-adversarial",
+        "top": 187.65625,
+        "headerBottom": 62.390625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-build",
+        "target": "model-risk-build",
+        "top": 264.046875,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-modification",
+        "target": "model-risk-modification",
+        "top": 263.796875,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-tampering",
+        "target": "model-risk-tampering",
+        "top": 264.296875,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-misalignment",
+        "target": "model-risk-misalignment",
+        "top": 264.296875,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-reliability",
+        "target": "model-risk-reliability",
+        "top": 263.546875,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-memorization",
+        "target": "model-risk-memorization",
+        "top": 264.046875,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-harmful-assistance",
+        "target": "model-risk-harmful-assistance",
+        "top": 263.578125,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-software",
+        "target": "model-risk-software",
+        "top": 263.828125,
+        "headerBottom": 120.140625
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-adversarial",
+        "target": "model-risk-adversarial",
+        "top": 264.109375,
+        "headerBottom": 120.140625
+      }
+    ]
+  },
+  "browser": {
+    "layouts": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "afterIntro": true,
+        "beforeCards": true,
+        "maps": 1,
+        "nodes": 9,
+        "overflow": false
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "afterIntro": true,
+        "beforeCards": true,
+        "maps": 1,
+        "nodes": 9,
+        "overflow": false
+      }
+    ],
+    "map_links": [
+      {
+        "width": 1440,
+        "fragment": "#model-risk-build",
+        "target": "model-risk-build",
+        "belowHeader": true
+      },
+      {
+        "width": 1440,
+        "fragment": "#model-risk-adversarial",
+        "target": "model-risk-adversarial",
+        "belowHeader": true
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-build",
+        "target": "model-risk-build",
+        "belowHeader": true
+      },
+      {
+        "width": 320,
+        "fragment": "#model-risk-adversarial",
+        "target": "model-risk-adversarial",
+        "belowHeader": true
+      }
+    ],
+    "disclosure": {
+      "open": true,
+      "examples": 2
+    },
+    "keyboard_theme_reload": true,
+    "car_round_trip": true,
+    "profile_round_trip": true,
+    "reduced_motion": {
+      "motion": "off",
+      "animations": 0,
+      "scroll": "auto"
+    },
+    "print": {
+      "examples": 18,
+      "mapNodes": 9
+    },
+    "no_js": {
+      "theme": "light",
+      "controlsHidden": true,
+      "mapNodes": 9,
+      "mapFirst": true,
+      "fragment": "#model-risk-build",
+      "visibleExamples": 2,
+      "canary": true
+    }
+  },
+  "visual_review": {
+    "captures": [
+      "source-map-1440-light.png",
+      "source-map-320-dark.png"
+    ],
+    "observation": "Map cards and labels legible, with no internal overlap observed. Phone sticky header occludes scrolled upper/preceding edge at capture position, not map labels. No product style correction; CSS/figure bytes unchanged.",
+    "scope": "Parent observation, not owner aesthetic acceptance or physical-device certification."
+  },
+  "tests": {
+    "source_contracts": 9,
+    "package_contracts": 4,
+    "package_transcript": "tests.tap"
+  },
+  "cleanup": {
+    "closed": 1,
+    "remaining_task_pages": 0,
+    "unrelated": "untouched",
+    "emulation_overrides": "restored"
+  },
+  "limits": [
+    "Chromium emulation; Safari/physical-device qualification unclaimed.",
+    "Modern-icon generation remains pending and is not included."
+  ],
+  "upstream_annotations": [
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Documentation/evidence only, checked after its own deployment and not self-pinned."
+}

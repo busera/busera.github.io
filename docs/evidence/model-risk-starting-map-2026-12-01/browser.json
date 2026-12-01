@@ -1,0 +1,73 @@
+{
+  "layouts": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "afterIntro": true,
+      "beforeCards": true,
+      "maps": 1,
+      "nodes": 9,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "afterIntro": true,
+      "beforeCards": true,
+      "maps": 1,
+      "nodes": 9,
+      "overflow": false
+    }
+  ],
+  "map_links": [
+    {
+      "width": 1440,
+      "fragment": "#model-risk-build",
+      "target": "model-risk-build",
+      "belowHeader": true
+    },
+    {
+      "width": 1440,
+      "fragment": "#model-risk-adversarial",
+      "target": "model-risk-adversarial",
+      "belowHeader": true
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-build",
+      "target": "model-risk-build",
+      "belowHeader": true
+    },
+    {
+      "width": 320,
+      "fragment": "#model-risk-adversarial",
+      "target": "model-risk-adversarial",
+      "belowHeader": true
+    }
+  ],
+  "disclosure": {
+    "open": true,
+    "examples": 2
+  },
+  "keyboard_theme_reload": true,
+  "car_round_trip": true,
+  "profile_round_trip": true,
+  "reduced_motion": {
+    "motion": "off",
+    "animations": 0,
+    "scroll": "auto"
+  },
+  "print": {
+    "examples": 18,
+    "mapNodes": 9
+  },
+  "no_js": {
+    "theme": "light",
+    "controlsHidden": true,
+    "mapNodes": 9,
+    "mapFirst": true,
+    "fragment": "#model-risk-build",
+    "visibleExamples": 2,
+    "canary": true
+  }
+}
