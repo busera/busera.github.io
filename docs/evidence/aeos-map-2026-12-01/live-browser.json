@@ -1,0 +1,57 @@
+{
+  "three_page_round_trip": "passed",
+  "keyboard_theme_reload": "passed",
+  "node_to_reference": "passed",
+  "native_disclosure": "passed",
+  "retained_explorer_views": [
+    "evidence",
+    "testing",
+    "papers",
+    "review"
+  ],
+  "layout_smoke": [
+    {
+      "page": "index.html",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nodes": 0
+    },
+    {
+      "page": "index.html",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nodes": 0
+    },
+    {
+      "page": "reference.html",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nodes": 0
+    },
+    {
+      "page": "reference.html",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nodes": 0
+    },
+    {
+      "page": "document-map.html",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "nodes": 14
+    },
+    {
+      "page": "document-map.html",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "nodes": 14
+    }
+  ],
+  "full_preview_matrix_reused": "candidate resource byte identity in live.json"
+}

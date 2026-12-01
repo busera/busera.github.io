@@ -1,0 +1,122 @@
+{
+  "product_commit": "6ed6cc1fd2b7f4159e6d8ae0faae2b1258ac0c61",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46635607227,
+    "headSha": "6ed6cc1fd2b7f4159e6d8ae0faae2b1258ac0c61",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46635607227"
+  },
+  "live_resources": 18,
+  "unaffected_routes": [
+    "",
+    "model-risk/",
+    "model-risk/car.html"
+  ],
+  "focused_tests": {
+    "total": 20,
+    "pass": 20
+  },
+  "layout_states": 30,
+  "corrected_cta_states": 10,
+  "all_map_node_journeys": 14,
+  "live_journey": {
+    "three_page_round_trip": "passed",
+    "keyboard_theme_reload": "passed",
+    "node_to_reference": "passed",
+    "native_disclosure": "passed",
+    "retained_explorer_views": [
+      "evidence",
+      "testing",
+      "papers",
+      "review"
+    ],
+    "layout_smoke": [
+      {
+        "page": "index.html",
+        "width": 1440,
+        "overflow": false,
+        "h1": 1,
+        "nodes": 0
+      },
+      {
+        "page": "index.html",
+        "width": 320,
+        "overflow": false,
+        "h1": 1,
+        "nodes": 0
+      },
+      {
+        "page": "reference.html",
+        "width": 1440,
+        "overflow": false,
+        "h1": 1,
+        "nodes": 0
+      },
+      {
+        "page": "reference.html",
+        "width": 320,
+        "overflow": false,
+        "h1": 1,
+        "nodes": 0
+      },
+      {
+        "page": "document-map.html",
+        "width": 1440,
+        "overflow": false,
+        "h1": 1,
+        "nodes": 14
+      },
+      {
+        "page": "document-map.html",
+        "width": 320,
+        "overflow": false,
+        "h1": 1,
+        "nodes": 14
+      }
+    ],
+    "full_preview_matrix_reused": "candidate resource byte identity in live.json"
+  },
+  "live_no_js": {
+    "nodes": 14,
+    "hidden": true,
+    "canary": true
+  },
+  "live_reduced_motion": {
+    "observed": {
+      "motion": "off",
+      "disabled": true,
+      "scroll": "auto"
+    },
+    "media_restored": true,
+    "metrics_restored": true
+  },
+  "cleanup": {
+    "browser": {
+      "owned_target": "EA65DC891631262A7CA32417DAD532D2",
+      "close_requested": true,
+      "absence_verified_on_subsequent_read": true,
+      "note": "Immediate post-close target list was transient; no product checks repeated.",
+      "unrelated_pages_preserved": true
+    },
+    "preview": {
+      "session_id": "proc_a93379004cbf",
+      "port": 59601,
+      "termination": "confirmed killed",
+      "listener": "absent"
+    }
+  },
+  "unchanged_tracked_files": 797,
+  "reused_evidence": {
+    "basis": "18 live resources equal candidate bytes",
+    "full_layout": "layout.json; CTA superseded by cta-corrected.json",
+    "visuals": "final overview/map captures; parent observations in README"
+  },
+  "limits": [
+    "Chromium emulation, not physical-device/Safari acceptance",
+    "Full historical suite not rerun or claimed green",
+    "Dense complete map pans on phones; relationship list available",
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Documentation-only; verify its own Pages run and final live identity after commit, not self-pinned."
+}

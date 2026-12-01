@@ -1,6 +1,16 @@
 # AEOS introduction website
 
-## Current work — reference entry and dedicated document map
+## Current publication — prominent reference entry and dedicated map
+
+[Open the final reference section](https://busera.github.io/aeos/v2/#full-reference), [read the full reference](https://busera.github.io/aeos/v2/reference.html), or [explore the document map](https://busera.github.io/aeos/v2/document-map.html). The overview ends with a full-width four-part graphic and a primary reference button. The reference keeps its records/startup/smaller diagrams, while the complete map has its own wider page with correctly attached connectors, focus tracing, a relationship-list alternative and links back to each record. Existing map anchors remain at a compact reference entry with document shortcuts.
+
+Product `6ed6cc1fd2b7f4159e6d8ae0faae2b1258ac0c61` passed exact-source Pages run `46635607227`; all eighteen live page/assets match the candidate. Root profile and both Model Risk pages retain their pre-publication hashes. Twenty focused contracts pass, including exact preservation of fourteen document identities/twenty labelled relationships and content outside the named page deltas. The local matrix covers three pages/five widths/two themes; the corrected CTA has a separate ten-state pass. Live linked navigation, keyboard theme/reload, record disclosure and retained explorer controls pass. [Evidence and verification](../docs/evidence/aeos-map-2026-12-01/README.md) own detailed results and residual limits.
+
+Map source: `aeos/v2/document-map.json`; rebuild with `python3 scripts/build-aeos-document-map.py`, verify using `--check`. Keep card boxes and routes in that common coordinate source; the historical typography adapter stays unchanged. Exact replaced-source recovery is in [the backup](../_backups/aeos-map-2026-12-01/README.md). Palette/fonts, existing record content, product runtime, other sites and legacy Pages `main:/` settings remain unchanged. The page is public, not private. Chromium emulation is not Safari/physical-device or full accessibility certification; the broader historical suite is not claimed green.
+
+Recommended owner review: inspect the closing reference section, then follow a map document back to its reference record. Optional visual inspection only; no additional owner code review recommended for this scoped presentation wave. Documentation/evidence-only closure uses its own exact-source deployment check; its SHA is resolved from Git and Pages rather than self-pinned here.
+
+## Historical implementation scope — reference entry and dedicated document map
 
 Owner requested a more prominent full-reference entry at the end of the overview, corrected full-picture connectors and a less busy reference. After the proposed three-level structure, owner said **“commit and publish”**. This authorizes this bounded website revision and its existing Pages publication, including the new same-site `aeos/v2/document-map.html` route; not product implementation, dependencies, configuration or unrelated surfaces.
 

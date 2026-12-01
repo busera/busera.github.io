@@ -20,7 +20,7 @@ One product correction: the new CTA inherited a two-column `.closing` grid, sque
 
 Probe-only corrections: a long HTML line was truncated by the read tool, so an assertion stopped before replacing it and an exact-source extraction supplied the block; an undefined optional CTA property was omitted from JSON, so the layout sweep resumed from its saved passing state; a boolean/string assertion stopped after the complete fourteen-link sweep and keyboard/reload passed, so JSON booleans were used thereafter; programmatic focus after pointer use did not establish `:focus-visible`, so the tracing check used a real Tab event. No website/controller change was made to satisfy those probe errors, and the complete link sweep was not replayed.
 
-The broad historical AEOS suite has known inherited failures and is not the acceptance gate for this scoped wave; no broad-suite pass is claimed. Chromium emulation is not Safari/physical-device or full accessibility certification. No new dependency, model/API use, telemetry, backend, storage or Pages setting. Publication will be bound to exact source/run/live identities in the closure verification record.
+The broad historical AEOS suite has known inherited failures and is not the acceptance gate for this scoped wave; no broad-suite pass is claimed. Chromium emulation is not Safari/physical-device or full accessibility certification. No new dependency, model/API use, telemetry, backend, storage or Pages setting. Publication is bound to the exact source/run/live identities in [live.json](live.json), [live-browser.json](live-browser.json) and [verification.json](verification.json); the closure deploy is verified after its commit rather than self-pinned.
 
 ## Recommended owner review
 

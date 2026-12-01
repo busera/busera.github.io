@@ -1,0 +1,9 @@
+{
+  "observed": {
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "media_restored": true,
+  "metrics_restored": true
+}

@@ -1,0 +1,111 @@
+{
+  "product_commit": "6ed6cc1fd2b7f4159e6d8ae0faae2b1258ac0c61",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46635607227,
+    "headSha": "6ed6cc1fd2b7f4159e6d8ae0faae2b1258ac0c61",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46635607227"
+  },
+  "build": {
+    "commit": "6ed6cc1fd2b7f4159e6d8ae0faae2b1258ac0c61",
+    "status": "built"
+  },
+  "resources": [
+    {
+      "path": "aeos/v2/document-flow.css",
+      "status": 200,
+      "sha256": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39"
+    },
+    {
+      "path": "aeos/v2/document-flow.js",
+      "status": 200,
+      "sha256": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f"
+    },
+    {
+      "path": "aeos/v2/document-map.css",
+      "status": 200,
+      "sha256": "160abc1609a130cbb17c84c973c978a62591eb96aff5d66ef5fd36a540161e5c"
+    },
+    {
+      "path": "aeos/v2/document-map.html",
+      "status": 200,
+      "sha256": "431161f530734ca447df9cf4dede41b4a37553509035fdb538e62fd0023bbc09"
+    },
+    {
+      "path": "aeos/v2/document-overview.css",
+      "status": 200,
+      "sha256": "2044cda06babb240659cfaf22a7ca567c50e4fc65551bb4eee3714ca58eda887"
+    },
+    {
+      "path": "aeos/v2/document-trees.css",
+      "status": 200,
+      "sha256": "5c6df17850e0c888f9ea18e2bdfbc947be6494cb71788eb4108752f750212273"
+    },
+    {
+      "path": "aeos/v2/index.html",
+      "status": 200,
+      "sha256": "51dd21e6ef1d2ffe3c4dc162010b7a705670d2c9c1de5df7223211d4fb33a723"
+    },
+    {
+      "path": "aeos/v2/reference-navigation.css",
+      "status": 200,
+      "sha256": "dc1c0cd7cd59a9563ec5d251a4c7b96a0085a9ee5e47ea75b636372339e1da60"
+    },
+    {
+      "path": "aeos/v2/reference-script.js",
+      "status": 200,
+      "sha256": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b"
+    },
+    {
+      "path": "aeos/v2/reference.css",
+      "status": 200,
+      "sha256": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5"
+    },
+    {
+      "path": "aeos/v2/reference.html",
+      "status": 200,
+      "sha256": "9b60e94911c556964689fe01b12943b00374305ca2f969c99e15c8b2c77c4d26"
+    },
+    {
+      "path": "aeos/v2/script.js",
+      "status": 200,
+      "sha256": "83bf00e9e1716eb17579edab26a715f7646c82f2e22f9fc63dd67944e6ca9c96"
+    },
+    {
+      "path": "aeos/v2/startup-flow.css",
+      "status": 200,
+      "sha256": "ccf6d960cef100e5dbdb6a38b874b794c40ff124b8a56cdbddfabd712c011217"
+    },
+    {
+      "path": "aeos/v2/styles.css",
+      "status": 200,
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059"
+    },
+    {
+      "path": "aeos/v2/theme.css",
+      "status": 200,
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997"
+    },
+    {
+      "path": "aeos/v2/theme.js",
+      "status": 200,
+      "sha256": "0a1e56d2fba5046dd1a1505f91143c6dc82bbb2d855038fef8954d20a77c98fb"
+    },
+    {
+      "path": "aeos/v2/typography.css",
+      "status": 200,
+      "sha256": "f110e5d5f2e7b80c3357f2ca41631576a7e6c462ddc6ca04e9693e326a0ce311"
+    },
+    {
+      "path": "images/favicon.ico",
+      "status": 200,
+      "sha256": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+    }
+  ],
+  "unaffected_routes": [
+    "",
+    "model-risk/",
+    "model-risk/car.html"
+  ]
+}
