@@ -1,0 +1,130 @@
+{
+  "inbound": {
+    "path": "/model-risk/",
+    "via": "actual profile entry"
+  },
+  "toggles": [
+    {
+      "target": "model-risk-build",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-modification",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-tampering",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-misalignment",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-reliability",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-memorization",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-harmful-assistance",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-software",
+      "open": true,
+      "examples": 2
+    },
+    {
+      "target": "model-risk-adversarial",
+      "open": true,
+      "examples": 2
+    }
+  ],
+  "states": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "images": 18,
+      "decoded": true,
+      "overflow": false,
+      "bodyOverflow": false,
+      "zoom": "0.8",
+      "bodyVisible": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "images": 18,
+      "decoded": true,
+      "overflow": false,
+      "bodyOverflow": false,
+      "zoom": "0.8",
+      "bodyVisible": true
+    }
+  ],
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "reload": {
+    "path": "/model-risk/",
+    "theme": "dark",
+    "query": "dark"
+  },
+  "car": {
+    "path": "/model-risk/car.html",
+    "theme": "dark"
+  },
+  "return": {
+    "path": "/model-risk/index.html",
+    "theme": "dark",
+    "risks": 9
+  },
+  "portfolio": {
+    "path": "/",
+    "hash": "#ai-and-audit"
+  },
+  "b_link": {
+    "hash": "#model-risk-modification",
+    "open": true,
+    "top": 195.765625,
+    "header": 62.390625
+  },
+  "print": {
+    "visibleBodies": 9,
+    "visibleExamples": 18
+  },
+  "reduced_motion": {
+    "reduced": true,
+    "running": 0,
+    "scroll": "auto"
+  },
+  "probe_notes": [
+    "The first no-JS navigation changed only the fragment of the existing document, so its already-running controller stayed visible. Forced a real cache-bypassing reload with execution disabled; no product change or repeated earlier checks."
+  ],
+  "no_js": {
+    "open": true,
+    "theme": "light",
+    "controlHidden": true,
+    "examples": 18,
+    "canary": true,
+    "visibleExamples": 2,
+    "overflow": false
+  },
+  "restored": {
+    "scriptsRestored": true,
+    "reduced": false,
+    "print": false
+  }
+}

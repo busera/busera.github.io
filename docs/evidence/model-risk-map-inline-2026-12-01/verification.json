@@ -1,0 +1,75 @@
+{
+  "source_commit": "852b89608f32e8b72086f83370ff247b5e51a264",
+  "source_handoff": "a364ec2dc161f8d903e77e153369c162ee768eea",
+  "product_commit": "1f2521b2f7de273d4e872361fdf92b830b1e7012",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46694700225,
+    "headSha": "1f2521b2f7de273d4e872361fdf92b830b1e7012",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46694700225"
+  },
+  "pages_build": {
+    "commit": "1f2521b2f7de273d4e872361fdf92b830b1e7012",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "resources_matched": 39,
+  "unchanged_routes": 6,
+  "focused_contracts": {
+    "source": 13,
+    "package": 4,
+    "total": 17
+  },
+  "preserved_delivery_files": 954,
+  "reuse": "Exact source HTML after reversible path/backlink mapping; identical CSS and existing assets. Source width/theme and changed-region observations reused; live checks cover publication/native paths.",
+  "browser": "live-browser.json",
+  "live_states": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "images": 18,
+      "decoded": true,
+      "overflow": false,
+      "bodyOverflow": false,
+      "zoom": "0.8",
+      "bodyVisible": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "images": 18,
+      "decoded": true,
+      "overflow": false,
+      "bodyOverflow": false,
+      "zoom": "0.8",
+      "bodyVisible": true
+    }
+  ],
+  "native_map_toggles": 9,
+  "visual_review": {
+    "live-1440-light.png": "Readable expanded body and two contained examples; no observed internal overlap/clipping. Bottom cards continue below viewport.",
+    "live-320-dark.png": "Readable wrapped paragraphs and contained example boxes; sticky header masks preceding edge, lower content continues below viewport.",
+    "scope": "Parent observation, not owner aesthetic acceptance or full accessibility certification."
+  },
+  "screenshots": {
+    "live-1440-light.png": "d2c62f86883c99901a5220824b69e6a1c3746ab9649f7b962391e2a7845736fa",
+    "live-320-dark.png": "cc680cadad627bb51e38271187ed553427e40c67e4f65b243f0076eb719fa04f"
+  },
+  "cleanup": {
+    "close_actions": 1,
+    "remaining_matching_targets": [],
+    "preview_server_started": false,
+    "note": "No unrelated tabs or browser process affected."
+  },
+  "build_annotations": [
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "limits": [
+    "Chromium emulation only; no Safari/physical-device qualification.",
+    "No broader site test suite or renderer requalification; unchanged product bytes/evidence reused."
+  ],
+  "closure": "Checked after its own deployment, not self-pinned; product resources remain the exact candidate."
+}

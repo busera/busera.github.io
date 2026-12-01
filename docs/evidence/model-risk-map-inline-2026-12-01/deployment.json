@@ -1,0 +1,16 @@
+{
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46694700225,
+    "headSha": "1f2521b2f7de273d4e872361fdf92b830b1e7012",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46694700225"
+  },
+  "build": {
+    "commit": "1f2521b2f7de273d4e872361fdf92b830b1e7012",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  }
+}
