@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "2dbcd23ea3e3a31e663244d5f751337c21a1f311",
+  "source_commit": "ec537dec99b68aa7bd26bba27c02fdc71de7fae5",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Owner approved commit and publication; README.md owns deployment state.",
   "html_edits": {
@@ -202,8 +202,8 @@
     },
     "index.html": {
       "source": "previews/model-risk-local-art/index.html",
-      "source_sha256": "6d1f394fe6c02a70a355b1093b2c9c2f6525e353ee9d5eaf0e46a70c19cf86dd",
-      "sha256": "6c33448ac89e9656c5cf8a4dfff620cf2dfbd8ae219cb34f6704a467778d4902"
+      "source_sha256": "7332f65e7055e29d3b690e558f86786c5e9bf3870af6c49635860f77d59ef9e3",
+      "sha256": "2d5285a4b8f7e084f0cb6f04772ee31192a6d13724bc8e8992a674559d13323a"
     },
     "model-focus.css": {
       "source": "three/model-focus.css",

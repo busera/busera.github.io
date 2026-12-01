@@ -1,6 +1,12 @@
 # Model Risk
 
-## Current refinement — no filter and full-width reading key
+## Current refinement — starting overlap map
+
+Owner requested the Where model risks overlap figure on top as a starting map, followed by commit/publication. Source `ec537dec99b68aa7bd26bba27c02fdc71de7fae5` moves the exact existing figure directly below the introduction and before the detailed risk cards. All map labels, artwork, nine links and the rest of the page remain unchanged; no CSS, controller, car or other-site change. Direct PA for a bounded native generator/order-contract and deterministic promotion; no new dependencies, model/API or inference. Modern-icon revision remains separate and pending, not included in this publication.
+
+[Candidate](../docs/evidence/model-risk-starting-map-2026-12-01/candidate.json) binds the source and retained resources; baseline `bd13d7ce9bbb1f981f7688ae6718ae1c2d2a614c` preserves recovery. Nine source contracts prove exact relocation, reproducibility and retained content. Desktop/light and phone/dark checks confirm map-first order, one nine-node map, no overflow and eighteen correct native map-to-card landings below the header. Reuse unchanged style/theme/image/car evidence by identity. No additional owner code review recommended for exact relocation; optional inspection is the new opening. Publication verification pending on the unchanged legacy `main:/` route.
+
+## Historical — no filter and full-width reading key
 
 Owner requested removing the three example-filter buttons, aligning the reading-key divider rules with the cards below, and publication. Source `2dbcd23ea3e3a31e663244d5f751337c21a1f311` removes the selector, obsolete note/status and script inclusion; all eighteen labelled examples remain inside native disclosures. Only main HTML and local-art CSS change at runtime. Car, illustrations, theme/motion controls and other sites stay unchanged. Direct PA for deterministic source promotion and focused tests; no new dependencies, inference or acquisition. Recovery baseline: `39436756b81d64758a820ef96bf07312d7257095`.
 

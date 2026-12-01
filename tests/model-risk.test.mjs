@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'2dbcd23ea3e3a31e663244d5f751337c21a1f311');
+  assert.equal(manifest.source_commit,'ec537dec99b68aa7bd26bba27c02fdc71de7fae5');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -78,6 +78,9 @@ test('Both packaged pages have working local resources, backlinks and model/car 
     assert.doesNotMatch(html,/\/Users\/|127\.0\.0\.1|localhost|<iframe/);
   }
   const main=read('model-risk/index.html');
+  assert.equal(main.split('id="graph-weaknesses"').length-1,1);
+  assert.ok(main.indexOf('id="inference-caption"')<main.indexOf('id="graph-weaknesses"'));
+  assert.ok(main.indexOf('id="graph-weaknesses"')<main.indexOf('id="model-risk-list"'));
   assert.equal([...main.matchAll(/<details class="model-risk"/g)].length,10); // nine risks plus upkeep in context
   assert.equal([...main.matchAll(/class="illustrated-risk-node"/g)].length,9);
   assert.equal([...main.matchAll(/<img class="[^"]*generated-art/g)].length,27);
