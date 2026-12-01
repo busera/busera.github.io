@@ -1,18 +1,28 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "ae4387716fbc98db8088d1988ab13fbcf798a261",
+  "source_commit": "848aad6e234f26705523a41e1abddf24171cb93e",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
-  "publication": "Published; package-stage provenance is preserved here. Current publication state and verification are in README.md.",
+  "publication": "Owner approved commit and publication; README.md owns deployment state.",
   "html_edits": {
-    "index.html": [
+    "car.html": [
       {
-        "old": "href=\"../assets/",
-        "new": "href=\"assets/",
-        "count": 2
+        "old": "=\"../assets/reference.css\"",
+        "new": "=\"assets/reference.css\"",
+        "count": 1
       },
       {
-        "old": "href=\"../styles.css\"",
-        "new": "href=\"styles.css\"",
+        "old": "=\"../assets/site-density.css\"",
+        "new": "=\"assets/site-density.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../assets/theme.css\"",
+        "new": "=\"assets/theme.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../styles.css\"",
+        "new": "=\"styles.css\"",
         "count": 1
       },
       {
@@ -21,21 +31,151 @@
         "count": 1
       }
     ],
-    "car.html": [
+    "index.html": [
       {
-        "old": "href=\"../assets/",
-        "new": "href=\"assets/",
+        "old": "=\"styles.css\"",
+        "new": "=\"local-art.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../assets/reference.css\"",
+        "new": "=\"assets/reference.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../assets/site-density.css\"",
+        "new": "=\"assets/site-density.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../assets/theme.css\"",
+        "new": "=\"assets/theme.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../styles.css\"",
+        "new": "=\"styles.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/car.html#explore\"",
+        "new": "=\"car.html#explore\"",
         "count": 2
       },
       {
-        "old": "href=\"../styles.css\"",
-        "new": "href=\"styles.css\"",
+        "old": "=\"../../three/model-examples.js\"",
+        "new": "=\"model-examples.js\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-focus.css\"",
+        "new": "=\"model-focus.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-graphs.css\"",
+        "new": "=\"model-graphs.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-nuance.css\"",
+        "new": "=\"model-nuance.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-risk-expansion.css\"",
+        "new": "=\"model-risk-expansion.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-risks.css\"",
+        "new": "=\"model-risks.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/page-controls.js\"",
+        "new": "=\"page-controls.js\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/readability.css\"",
+        "new": "=\"readability.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/technical.css\"",
+        "new": "=\"technical.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../model-risk-visual/styles.css\"",
+        "new": "=\"visual-first.css\"",
         "count": 1
       },
       {
         "old": "<a href=\"#main\">",
         "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\">\u2190 Back to portfolio</a><a href=\"#main\">",
         "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v1/adversarial.webp\"",
+        "new": "=\"assets/generated-v1/adversarial.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v1/build.webp\"",
+        "new": "=\"assets/generated-v1/build.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v1/harmful-assistance.webp\"",
+        "new": "=\"assets/generated-v1/harmful-assistance.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v1/input.webp\"",
+        "new": "=\"assets/generated-v1/input.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v1/memorization.webp\"",
+        "new": "=\"assets/generated-v1/memorization.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v1/misalignment.webp\"",
+        "new": "=\"assets/generated-v1/misalignment.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v1/model.webp\"",
+        "new": "=\"assets/generated-v1/model.webp\"",
+        "count": 4
+      },
+      {
+        "old": "=\"Assets/generated-v1/modification.webp\"",
+        "new": "=\"assets/generated-v1/modification.webp\"",
+        "count": 3
+      },
+      {
+        "old": "=\"Assets/generated-v1/output.webp\"",
+        "new": "=\"assets/generated-v1/output.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v1/reliability-v2.webp\"",
+        "new": "=\"assets/generated-v1/reliability-v2.webp\"",
+        "count": 3
+      },
+      {
+        "old": "=\"Assets/generated-v1/software-v2.webp\"",
+        "new": "=\"assets/generated-v1/software-v2.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v1/tampering.webp\"",
+        "new": "=\"assets/generated-v1/tampering.webp\"",
+        "count": 2
       }
     ]
   },
@@ -62,13 +202,13 @@
     },
     "car.html": {
       "source": "three/car.html",
-      "source_sha256": "8c06de36a7aa01bf1efc8ad7345e966e1a7e55ea6cbd72edea9ccf16bb97edfc",
-      "sha256": "0c62985a8ba05c04adf85390ba9ef1c014ec72b2ae723467f2f9bbfd4fea48c9"
+      "source_sha256": "0e522c9a12f874f1495d8257764b498853d32a883d7094448c9f5ec750cba929",
+      "sha256": "9d810d98fdbb9d756e7757a273000b43bf06dce74dd8a5e61469d82ef2790ef6"
     },
     "index.html": {
-      "source": "three/index.html",
-      "source_sha256": "385dd672fc05c41c8eb1c2d9814e1bb180277d2de2756b4cb8b0d00c81813f28",
-      "sha256": "b741863c11ca62607ef8d65e869919d36f7a15a795f1b27466e817faf68a6d13"
+      "source": "previews/model-risk-local-art/index.html",
+      "source_sha256": "e3febd0e95939a0ae66f8bda727d0d4fc7af1571d418a4682b3eba3a72c614f7",
+      "sha256": "8fdf0e30b518dd3a282fc48642c9499f48effe7adb46870e6c4a9c24bae94e4c"
     },
     "model-focus.css": {
       "source": "three/model-focus.css",
@@ -149,7 +289,82 @@
       "source": "three/car-controls.js",
       "source_sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd",
       "sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd"
+    },
+    "assets/site-density.css": {
+      "source": "assets/site-density.css",
+      "source_sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25",
+      "sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25"
+    },
+    "visual-first.css": {
+      "source": "previews/model-risk-visual/styles.css",
+      "source_sha256": "c206943814df774dbd2be070b65fecff5fdc55748131f396febc8bf24af687bc",
+      "sha256": "c206943814df774dbd2be070b65fecff5fdc55748131f396febc8bf24af687bc"
+    },
+    "local-art.css": {
+      "source": "previews/model-risk-local-art/styles.css",
+      "source_sha256": "aaee76790d9afba1b27d588ada7440690d809d148304dc6bb9be0bde3808698b",
+      "sha256": "aaee76790d9afba1b27d588ada7440690d809d148304dc6bb9be0bde3808698b"
+    },
+    "assets/generated-v1/adversarial.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/adversarial.webp",
+      "source_sha256": "a35c551f7af5536a539c55e4d7be0f17a8159641e3c7929e9684032173802d1b",
+      "sha256": "a35c551f7af5536a539c55e4d7be0f17a8159641e3c7929e9684032173802d1b"
+    },
+    "assets/generated-v1/build.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/build.webp",
+      "source_sha256": "f2f39e94a82836a015f8e463864087c65691ae03d6cf8420abf814bc7e98754b",
+      "sha256": "f2f39e94a82836a015f8e463864087c65691ae03d6cf8420abf814bc7e98754b"
+    },
+    "assets/generated-v1/harmful-assistance.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/harmful-assistance.webp",
+      "source_sha256": "82cb27fe3b931615c1487b4c0d5a2bbe04576965ac77448172163a2cbbe018b1",
+      "sha256": "82cb27fe3b931615c1487b4c0d5a2bbe04576965ac77448172163a2cbbe018b1"
+    },
+    "assets/generated-v1/input.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/input.webp",
+      "source_sha256": "f26d4d741844df2f4b7e0c44b406b3154b258e3f158df7d78288dd94167fd5ee",
+      "sha256": "f26d4d741844df2f4b7e0c44b406b3154b258e3f158df7d78288dd94167fd5ee"
+    },
+    "assets/generated-v1/memorization.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/memorization.webp",
+      "source_sha256": "e1fd32ee063fb14a4f30447720ba3ef94e28fbca1200dd2bfdba9aeca7330d70",
+      "sha256": "e1fd32ee063fb14a4f30447720ba3ef94e28fbca1200dd2bfdba9aeca7330d70"
+    },
+    "assets/generated-v1/misalignment.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/misalignment.webp",
+      "source_sha256": "740da8eec200d02b07b64bdf98e10aed6a1d657e53653735457f22fbf5649d49",
+      "sha256": "740da8eec200d02b07b64bdf98e10aed6a1d657e53653735457f22fbf5649d49"
+    },
+    "assets/generated-v1/model.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/model.webp",
+      "source_sha256": "720710f6cc2eaf4e76926e405e162cb56b2c05007d790be01b389a6d7077dea7",
+      "sha256": "720710f6cc2eaf4e76926e405e162cb56b2c05007d790be01b389a6d7077dea7"
+    },
+    "assets/generated-v1/modification.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/modification.webp",
+      "source_sha256": "12039085429caf57bfe60889dc08398a2d06c40ebd78d73b855a198aad579067",
+      "sha256": "12039085429caf57bfe60889dc08398a2d06c40ebd78d73b855a198aad579067"
+    },
+    "assets/generated-v1/output.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/output.webp",
+      "source_sha256": "61e29a9ad3c795e4938ac0c89726431eefb6af0c2c9f05d41a39ff9ed5ff20e8",
+      "sha256": "61e29a9ad3c795e4938ac0c89726431eefb6af0c2c9f05d41a39ff9ed5ff20e8"
+    },
+    "assets/generated-v1/reliability-v2.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/reliability-v2.webp",
+      "source_sha256": "e734587003456e74bc643447778b9b57c32a415ed6c3425567a38857a9354dea",
+      "sha256": "e734587003456e74bc643447778b9b57c32a415ed6c3425567a38857a9354dea"
+    },
+    "assets/generated-v1/software-v2.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/software-v2.webp",
+      "source_sha256": "effd731e1e52cb0aceb168c972c257007e8bfe5b770cd13ac303cb35dfd47e91",
+      "sha256": "effd731e1e52cb0aceb168c972c257007e8bfe5b770cd13ac303cb35dfd47e91"
+    },
+    "assets/generated-v1/tampering.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v1/tampering.webp",
+      "source_sha256": "6ece28d8381cbb3602141596e78590b7840856fc4354ec89989dfa76639a9fee",
+      "sha256": "6ece28d8381cbb3602141596e78590b7840856fc4354ec89989dfa76639a9fee"
     }
   },
-  "reuse": "Accepted source layout/content/interaction evidence is reusable by byte identity except declared resource references and footer backlink. No source project is used at runtime."
+  "reuse": "Exact accepted source assets; HTML changes only declared relocation/backlink transforms. No source tree or image-generation runtime is a website dependency."
 }

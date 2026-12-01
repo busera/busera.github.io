@@ -1,0 +1,55 @@
+{
+  "baseline": "38ba45866fa5f509bdad0cf7cc349205605ac318",
+  "source_pin": "848aad6e234f26705523a41e1abddf24171cb93e",
+  "source_files_verified": 37,
+  "changed_tracked": [
+    "model-risk/README.md",
+    "model-risk/car.html",
+    "model-risk/index.html",
+    "model-risk/provenance.json",
+    "tests/model-risk.test.mjs"
+  ],
+  "new_files": [
+    "_backups/model-risk-local-art-2026-12-01/manifest.json",
+    "_backups/model-risk-local-art-2026-12-01/model-risk/README.md",
+    "_backups/model-risk-local-art-2026-12-01/model-risk/car.html",
+    "_backups/model-risk-local-art-2026-12-01/model-risk/index.html",
+    "_backups/model-risk-local-art-2026-12-01/model-risk/provenance.json",
+    "_backups/model-risk-local-art-2026-12-01/tests/model-risk.test.mjs",
+    "docs/evidence/model-risk-local-art-publication-2026-12-01/before.json",
+    "docs/evidence/model-risk-local-art-publication-2026-12-01/candidate.json",
+    "docs/evidence/model-risk-local-art-publication-2026-12-01/tests.txt",
+    "model-risk/assets/generated-v1/adversarial.webp",
+    "model-risk/assets/generated-v1/build.webp",
+    "model-risk/assets/generated-v1/harmful-assistance.webp",
+    "model-risk/assets/generated-v1/input.webp",
+    "model-risk/assets/generated-v1/memorization.webp",
+    "model-risk/assets/generated-v1/misalignment.webp",
+    "model-risk/assets/generated-v1/model.webp",
+    "model-risk/assets/generated-v1/modification.webp",
+    "model-risk/assets/generated-v1/output.webp",
+    "model-risk/assets/generated-v1/reliability-v2.webp",
+    "model-risk/assets/generated-v1/software-v2.webp",
+    "model-risk/assets/generated-v1/tampering.webp",
+    "model-risk/assets/site-density.css",
+    "model-risk/image-provenance.json",
+    "model-risk/local-art.css",
+    "model-risk/visual-first.css",
+    "scripts/promote-model-risk-local-art.py"
+  ],
+  "outside_scope_tracked_changes": 0,
+  "tests": {
+    "tests": 13,
+    "pass": 13,
+    "fail": 0
+  },
+  "transcript": "tests.txt",
+  "rights_review": "Installed official local MOSS model card declares Apache-2.0; original conceptual objects inspected, no third-party photo/branding or weights copied; not an output-rights warranty.",
+  "snapshot_whitespace": "Three whitespace-only lines in the exact baseline car backup match the pinned original. Preserve them; authored-file whitespace check excludes only that immutable snapshot.",
+  "operator_corrections": [
+    "Credential-pattern scan initially matched sk- inside a longer identifier; boundary-aware scan passed without exposing values.",
+    "Stylesheet relocation order caught by inverse-byte guard before main write; verified backups and partial car, corrected order, resumed without inference.",
+    "Node default reporter was human-readable, not TAP; preserved successful output as tests.txt and parsed actual 13/13 counts, no test replay.",
+    "Case-insensitive macOS reused the existing lowercase assets directory for source Assets references. Corrected only canonical URL/path case and added an explicit uppercase-URL rejection for Linux Pages. Native source identifiers remain intact in provenance."
+  ]
+}

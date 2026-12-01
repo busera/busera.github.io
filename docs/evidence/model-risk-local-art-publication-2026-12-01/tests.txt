@@ -1,0 +1,21 @@
+✔ Model Risk is one added sibling after AEOS/AIRUM; all prior profile content is preserved (158.003125ms)
+✔ New derived preview has current fingerprints and the Model Risk item without modifying prior previews (5.776375ms)
+✔ Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes (5.903083ms)
+✔ Both packaged pages have working local resources, backlinks and model/car links (1.59225ms)
+✔ Previous homepage backup has intact hashes and unchanged legacy assets (3.924208ms)
+✔ Historical strategic revision preserves prior records, links, credentials and non-editorial configuration (67.667084ms)
+✔ Before-strategic snapshot has intact source, served and offline-copy hashes (3.346291ms)
+✔ Proposal is a separate Jekyll front-matter page with all source sections (136.976292ms)
+✔ Videos reuse list markup, have navigation/channel links, and introduce no player embeds (0.262542ms)
+✔ Native Liquid block nesting and local includes/assets resolve (not a Jekyll compilation) (0.350042ms)
+✔ Video thumbnail is a local image with intrinsic sizing, alt text and a linked lazy-loading template (0.257583ms)
+✔ Historical preview retains frozen records/styles except the scoped live-only thumbnail rules (4.779083ms)
+✔ Historical strategic offline preview matches its pinned source fingerprints, bodies, titles and destinations (3018.323208ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3696.7635
