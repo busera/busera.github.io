@@ -1,0 +1,62 @@
+{
+  "AIRUM_inbound_limit": "Unchanged root profile links directly to the separately deployed demo; this introduction is checked at its canonical URL. All four portfolio-return journeys already passed.",
+  "no_js": [
+    {
+      "page": "aeos/v2/",
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "toggleHidden": true,
+      "canary": true
+    },
+    {
+      "page": "aeos/v2/reference.html",
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "toggleHidden": true,
+      "canary": true
+    },
+    {
+      "page": "aeos/v2/document-map.html",
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "toggleHidden": true,
+      "canary": true
+    },
+    {
+      "page": "airum/",
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "toggleHidden": true,
+      "canary": true
+    }
+  ],
+  "fallbacks": [
+    {
+      "page": "aeos/v2/",
+      "reduced_motion": {
+        "motion": "off",
+        "scroll": "auto",
+        "animations": 0
+      },
+      "print_from_dark": {
+        "canvas": "rgb(255, 255, 255)",
+        "backHidden": true
+      }
+    },
+    {
+      "page": "airum/",
+      "reduced_motion": {
+        "motion": "off",
+        "scroll": "auto",
+        "animations": 0
+      },
+      "print_from_dark": {
+        "canvas": "rgb(255, 255, 255)",
+        "backHidden": true
+      }
+    }
+  ],
+  "AIRUM_native_summary_round_trip": true,
+  "probe_correction": "Reference canary is FULL PRODUCT REFERENCE, not Full reference. Corrected probe only; earlier native/fallback/default passes retained.",
+  "overrides_restored": true
+}

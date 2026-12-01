@@ -1,5 +1,5 @@
 {
-  "state": "local candidate verified; publication pending",
+  "state": "Product published and live-verified; documentation-only closure is checked after its own deployment, not self-pinned.",
   "trace_whitespace": "Preserve the native Node TAP failure trace initial-airum-tests.tap unchanged. Its two whitespace-only diagnostic lines are excluded from authored whitespace checks; product/source checks remain enabled.",
   "baseline": "9e7ad91683c1a2494a0094a458b5d1fb41e98f9e",
   "runtime_delta": [
@@ -141,5 +141,69 @@
     "Separately deployed AIRUM demo, root profile and Model Risk excluded.",
     "No product copy, data, model, credential or deployment-binding change."
   ],
-  "next_action": "Publish exact candidate through existing main:/ Pages binding, verify live hashes/journeys, then close with documentation-only commit."
+  "next_action": "Use the updated AEOS V2 and AIRUM introduction pages.",
+  "product_commit": "43e1087710ae33a0d82deefaea2d1af91be0080a",
+  "deployment": {
+    "run_id": 46668201206,
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46668201206",
+    "pages_build": {
+      "commit": "43e1087710ae33a0d82deefaea2d1af91be0080a",
+      "status": "built",
+      "error": {
+        "message": null
+      }
+    },
+    "binding": "legacy main:/"
+  },
+  "live": {
+    "record": "live.json",
+    "matching_product_resources": 24,
+    "matching_unchanged_resources": 39
+  },
+  "live_browser": {
+    "record": "live-browser.json",
+    "portfolio_keyboard_round_trips": 4,
+    "dark_os_light_defaults": 4,
+    "keyboard_theme_and_reload": 4,
+    "journey_record": "live-journeys.json",
+    "AEOS_progress": "live-journey-progress.json",
+    "no_js": 4,
+    "reduced_motion_and_print": 2,
+    "overrides_restored": true,
+    "AIRUM_inbound_limit": "Unchanged root profile links directly to the separately deployed demo; this introduction is checked at its canonical URL. All four portfolio-return journeys already passed."
+  },
+  "reuse": {
+    "record": "local-browser.json",
+    "scope": "All40 five-width/theme states and the four inspected captures, by exact deployed candidate-resource identity. Live native defaults/backlinks/theme/reload/journeys/fallbacks checked separately."
+  },
+  "cleanup": {
+    "closed": [
+      {
+        "id": "A74F9C7B77422B7E66E26C2D322B1275",
+        "url": "https://busera.github.io/airum/",
+        "result": {
+          "success": true
+        }
+      }
+    ],
+    "remaining_task_ids": [],
+    "preview_server": "Not started; local checks used file URLs.",
+    "overrides_restored": "Recorded in live-journeys.json before cleanup."
+  },
+  "annotations": [
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Check exact closure run/build, re-read candidate live hashes and unchanged routes, verify documentation-only delta and clean synchronized main after this commit. No self-pinned closure SHA.",
+  "authority_map": "CLAUDE.md maps the project authorities; root AGENTS.md is absent, a separate future project-map follow-up.",
+  "capture_sha256": {
+    "aeos-v2-index.html-1440-light.png": "3ff83ddfcea90762352e117d0c065b23e52de0a7b8b1a83fdadc6cb439ec6562",
+    "airum-index.html-320-dark.png": "0fde3e671fdfc8fa3b256be651f58943dcc82c01b505d7315770d75038f722e4",
+    "aeos-v2-index.html-320-dark.png": "bc2e5147ab29b958a9b220a4b6f9888938ff61bed960cabd578485a00a946f61",
+    "airum-index.html-1440-light.png": "14c32178a53e77ceb665ad6d709c10a12cb4c08b60384dfc97a1b4a8f8149d4d"
+  },
+  "probe_corrections": [
+    "Resolve actual profile AIRUM href; do not change product or repeat completed AEOS checks.",
+    "Reference canary is FULL PRODUCT REFERENCE, not Full reference. Corrected probe only; earlier native/fallback/default passes retained.",
+    "Relative-link guard ran before verification.json existed; wrote the actual local verification record, then reran only that guard. No product mutation."
+  ]
 }

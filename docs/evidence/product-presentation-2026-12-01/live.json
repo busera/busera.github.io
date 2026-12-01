@@ -1,0 +1,334 @@
+{
+  "product_commit": "43e1087710ae33a0d82deefaea2d1af91be0080a",
+  "run_id": 46668201206,
+  "run_url": "https://github.com/busera/busera.github.io/actions/runs/46668201206",
+  "build": {
+    "commit": "43e1087710ae33a0d82deefaea2d1af91be0080a",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "resources": {
+    "aeos/v2/index.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/index.html",
+      "sha256": "48929fedffb59ee31009ca6060ed4887848ffd3f151894fa360cd7cb85c4fe24"
+    },
+    "images/favicon.ico": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/images/favicon.ico",
+      "sha256": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c"
+    },
+    "aeos/v2/theme.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/theme.js",
+      "sha256": "a2f5dbb3261a0c0e76ced275dde604c8dd2f95ef7f640aacc0983ebb207db6d9"
+    },
+    "aeos/v2/styles.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/styles.css",
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059"
+    },
+    "aeos/v2/script.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/script.js",
+      "sha256": "83bf00e9e1716eb17579edab26a715f7646c82f2e22f9fc63dd67944e6ca9c96"
+    },
+    "aeos/v2/theme.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/theme.css",
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997"
+    },
+    "aeos/v2/typography.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/typography.css",
+      "sha256": "f110e5d5f2e7b80c3357f2ca41631576a7e6c462ddc6ca04e9693e326a0ce311"
+    },
+    "aeos/v2/reference-navigation.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/reference-navigation.css",
+      "sha256": "dc1c0cd7cd59a9563ec5d251a4c7b96a0085a9ee5e47ea75b636372339e1da60"
+    },
+    "aeos/v2/reference.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/reference.html",
+      "sha256": "e04acdb1c61143294174377f788b55b018ce62028a53e43fb5bbd395cd48c808"
+    },
+    "aeos/v2/reference.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/reference.css",
+      "sha256": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5"
+    },
+    "aeos/v2/document-flow.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/document-flow.css",
+      "sha256": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39"
+    },
+    "aeos/v2/document-trees.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/document-trees.css",
+      "sha256": "5c6df17850e0c888f9ea18e2bdfbc947be6494cb71788eb4108752f750212273"
+    },
+    "aeos/v2/document-overview.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/document-overview.css",
+      "sha256": "2044cda06babb240659cfaf22a7ca567c50e4fc65551bb4eee3714ca58eda887"
+    },
+    "aeos/v2/startup-flow.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/startup-flow.css",
+      "sha256": "ccf6d960cef100e5dbdb6a38b874b794c40ff124b8a56cdbddfabd712c011217"
+    },
+    "aeos/v2/reference-script.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/reference-script.js",
+      "sha256": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b"
+    },
+    "aeos/v2/document-flow.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/document-flow.js",
+      "sha256": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f"
+    },
+    "aeos/v2/document-map.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/document-map.html",
+      "sha256": "fcd2b2a407bd20796a77f470a796b0e214cba1f5fbeaafdac6639f03069977fa"
+    },
+    "aeos/v2/document-map.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/document-map.css",
+      "sha256": "160abc1609a130cbb17c84c973c978a62591eb96aff5d66ef5fd36a540161e5c"
+    },
+    "airum/index.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/airum/index.html",
+      "sha256": "e06e442c44c1c43b70bc335630590f463803223de6ac0c06cb29a5f5d9b1f6a9"
+    },
+    "airum/airum.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/airum/airum.css",
+      "sha256": "b97bd40870541559bc29bed006b10f7722146a565f8a0642cb789b3447e7fc47"
+    },
+    "airum/visuals.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/airum/visuals.css",
+      "sha256": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755"
+    },
+    "airum/script.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/airum/script.js",
+      "sha256": "538a9ae464bc78e00e7fc3c50eba11240f231d46a5a4334d63063ff807de7c6c"
+    },
+    "assets/site-density.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/assets/site-density.css",
+      "sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25"
+    },
+    "assets/product-navigation.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/assets/product-navigation.css",
+      "sha256": "6ffb6417242800b1b5807198cb2c3e2d1eaee5a1f80675bdb5397ecb5c5fc22a"
+    }
+  },
+  "unchanged_routes": {
+    "model-risk/DEPENDENCIES.json": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/DEPENDENCIES.json",
+      "sha256": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9"
+    },
+    "model-risk/app.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/app.js",
+      "sha256": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce"
+    },
+    "model-risk/assets/reference.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/reference.css",
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059"
+    },
+    "model-risk/assets/theme.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/theme.css",
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997"
+    },
+    "model-risk/car.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/car.html",
+      "sha256": "9d810d98fdbb9d756e7757a273000b43bf06dce74dd8a5e61469d82ef2790ef6"
+    },
+    "model-risk/index.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/index.html",
+      "sha256": "2d5285a4b8f7e084f0cb6f04772ee31192a6d13724bc8e8992a674559d13323a"
+    },
+    "model-risk/model-focus.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/model-focus.css",
+      "sha256": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3"
+    },
+    "model-risk/model-graphs.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/model-graphs.css",
+      "sha256": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379"
+    },
+    "model-risk/model-risk-expansion.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/model-risk-expansion.css",
+      "sha256": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d"
+    },
+    "model-risk/model-risks.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/model-risks.css",
+      "sha256": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7"
+    },
+    "model-risk/page-controls.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/page-controls.js",
+      "sha256": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636"
+    },
+    "model-risk/readability.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/readability.css",
+      "sha256": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a"
+    },
+    "model-risk/scene.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/scene.css",
+      "sha256": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db"
+    },
+    "model-risk/scene.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/scene.js",
+      "sha256": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562"
+    },
+    "model-risk/styles.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/styles.css",
+      "sha256": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f"
+    },
+    "model-risk/technical.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/technical.css",
+      "sha256": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5"
+    },
+    "model-risk/vendor/LICENSE": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/vendor/LICENSE",
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "model-risk/vendor/three.core.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/vendor/three.core.js",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    "model-risk/vendor/three.module.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/vendor/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    "model-risk/model-examples.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/model-examples.js",
+      "sha256": "4667d39755e138068da0f84e78c6bc260b765694c8e94629c43a5b5a50634284"
+    },
+    "model-risk/model-nuance.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/model-nuance.css",
+      "sha256": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84"
+    },
+    "model-risk/car-controls.js": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/car-controls.js",
+      "sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd"
+    },
+    "model-risk/assets/site-density.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/site-density.css",
+      "sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25"
+    },
+    "model-risk/visual-first.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/visual-first.css",
+      "sha256": "c206943814df774dbd2be070b65fecff5fdc55748131f396febc8bf24af687bc"
+    },
+    "model-risk/local-art.css": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/local-art.css",
+      "sha256": "0bde22211ef1cc131a1542c812a9fe74412105dcc93536a3fa947ad7bbd497f0"
+    },
+    "model-risk/assets/generated-v1/adversarial.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/adversarial.webp",
+      "sha256": "a35c551f7af5536a539c55e4d7be0f17a8159641e3c7929e9684032173802d1b"
+    },
+    "model-risk/assets/generated-v1/build.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/build.webp",
+      "sha256": "f2f39e94a82836a015f8e463864087c65691ae03d6cf8420abf814bc7e98754b"
+    },
+    "model-risk/assets/generated-v1/harmful-assistance.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/harmful-assistance.webp",
+      "sha256": "82cb27fe3b931615c1487b4c0d5a2bbe04576965ac77448172163a2cbbe018b1"
+    },
+    "model-risk/assets/generated-v1/input.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/input.webp",
+      "sha256": "f26d4d741844df2f4b7e0c44b406b3154b258e3f158df7d78288dd94167fd5ee"
+    },
+    "model-risk/assets/generated-v1/memorization.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/memorization.webp",
+      "sha256": "e1fd32ee063fb14a4f30447720ba3ef94e28fbca1200dd2bfdba9aeca7330d70"
+    },
+    "model-risk/assets/generated-v1/misalignment.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/misalignment.webp",
+      "sha256": "740da8eec200d02b07b64bdf98e10aed6a1d657e53653735457f22fbf5649d49"
+    },
+    "model-risk/assets/generated-v1/model.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/model.webp",
+      "sha256": "720710f6cc2eaf4e76926e405e162cb56b2c05007d790be01b389a6d7077dea7"
+    },
+    "model-risk/assets/generated-v1/modification.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/modification.webp",
+      "sha256": "12039085429caf57bfe60889dc08398a2d06c40ebd78d73b855a198aad579067"
+    },
+    "model-risk/assets/generated-v1/output.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/output.webp",
+      "sha256": "61e29a9ad3c795e4938ac0c89726431eefb6af0c2c9f05d41a39ff9ed5ff20e8"
+    },
+    "model-risk/assets/generated-v1/reliability-v2.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/reliability-v2.webp",
+      "sha256": "e734587003456e74bc643447778b9b57c32a415ed6c3425567a38857a9354dea"
+    },
+    "model-risk/assets/generated-v1/software-v2.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/software-v2.webp",
+      "sha256": "effd731e1e52cb0aceb168c972c257007e8bfe5b770cd13ac303cb35dfd47e91"
+    },
+    "model-risk/assets/generated-v1/tampering.webp": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/assets/generated-v1/tampering.webp",
+      "sha256": "6ece28d8381cbb3602141596e78590b7840856fc4354ec89989dfa76639a9fee"
+    },
+    "model-risk/image-provenance.json": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/image-provenance.json",
+      "sha256": "9e86796517579fa79fccd96d660deb9a2eb9672ac3f9da0370f9e469bc36f5b5"
+    },
+    "index.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/",
+      "sha256": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2"
+    }
+  },
+  "annotations": [
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "AEOS": {
+    "profile_entry_to_overview": true,
+    "overview_reference_map_document_dark_continuity": true,
+    "document_summary_native_close_open": true,
+    "evidence": "Completed before the AIRUM inbound probe stopped: the root profile links directly to the separate demo, not this introduction. Root profile preserved. Native navigation history below.",
+    "history": [
+      {
+        "id": 25,
+        "url": "https://busera.github.io/aeos/v2/reference.html"
+      },
+      {
+        "id": 27,
+        "url": "https://busera.github.io/aeos/v2/reference.html?theme=light"
+      },
+      {
+        "id": 33,
+        "url": "https://busera.github.io/aeos/v2/document-map.html"
+      },
+      {
+        "id": 35,
+        "url": "https://busera.github.io/aeos/v2/document-map.html?theme=light"
+      },
+      {
+        "id": 41,
+        "url": "https://busera.github.io/airum/"
+      },
+      {
+        "id": 43,
+        "url": "https://busera.github.io/airum/?theme=light"
+      },
+      {
+        "id": 49,
+        "url": "https://busera.github.io/"
+      },
+      {
+        "id": 53,
+        "url": "https://busera.github.io/aeos/v2/?theme=dark"
+      },
+      {
+        "id": 57,
+        "url": "https://busera.github.io/aeos/v2/reference.html?theme=dark"
+      },
+      {
+        "id": 59,
+        "url": "https://busera.github.io/aeos/v2/document-map.html?theme=dark"
+      },
+      {
+        "id": 61,
+        "url": "https://busera.github.io/aeos/v2/reference.html?theme=dark#doc-ewp"
+      },
+      {
+        "id": 63,
+        "url": "https://busera.github.io/"
+      }
+    ]
+  },
+  "probe_correction": "Resolve actual profile AIRUM href; do not change product or repeat completed AEOS checks."
+}

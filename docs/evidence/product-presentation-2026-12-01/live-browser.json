@@ -1,0 +1,80 @@
+{
+  "pages": [
+    {
+      "page": "aeos/v2/",
+      "default": {
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "overflow": false,
+        "scale": "0.8",
+        "back": 1
+      },
+      "explicit_dark": true,
+      "keyboard_portfolio_return": {
+        "path": "/",
+        "hash": "#ai-and-audit",
+        "target": true
+      },
+      "history_return_dark": true,
+      "cache_bypassing_reload_dark": true,
+      "keyboard_toggle_reload_light": true
+    },
+    {
+      "page": "aeos/v2/reference.html",
+      "default": {
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "overflow": false,
+        "scale": "0.8",
+        "back": 1
+      },
+      "explicit_dark": true,
+      "keyboard_portfolio_return": {
+        "path": "/",
+        "hash": "#ai-and-audit",
+        "target": true
+      },
+      "history_return_dark": true,
+      "cache_bypassing_reload_dark": true,
+      "keyboard_toggle_reload_light": true
+    },
+    {
+      "page": "aeos/v2/document-map.html",
+      "default": {
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "overflow": false,
+        "scale": "0.8",
+        "back": 1
+      },
+      "explicit_dark": true,
+      "keyboard_portfolio_return": {
+        "path": "/",
+        "hash": "#ai-and-audit",
+        "target": true
+      },
+      "history_return_dark": true,
+      "cache_bypassing_reload_dark": true,
+      "keyboard_toggle_reload_light": true
+    },
+    {
+      "page": "airum/",
+      "default": {
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "overflow": false,
+        "scale": "0.8",
+        "back": 1
+      },
+      "explicit_dark": true,
+      "keyboard_portfolio_return": {
+        "path": "/",
+        "hash": "#ai-and-audit",
+        "target": true
+      },
+      "history_return_dark": true,
+      "cache_bypassing_reload_dark": true,
+      "keyboard_toggle_reload_light": true
+    }
+  ]
+}
