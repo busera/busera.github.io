@@ -1,0 +1,46 @@
+{
+  "light": {
+    "theme": "light",
+    "background": "radial-gradient(circle, rgba(33, 101, 140, 0.12) 0.8px, rgba(0, 0, 0, 0) 1px)",
+    "size": "24px 24px",
+    "overflow": false
+  },
+  "keyboard_dark": {
+    "theme": "dark",
+    "background": "radial-gradient(circle, rgba(135, 200, 237, 0.1) 0.8px, rgba(0, 0, 0, 0) 1px)"
+  },
+  "probe_note": "The initial bare-boolean/string assertion failed after the native disclosure click; subsequent JSON read showed it open. A direct type read confirms js(open) returns Python bool, not the string expected by that first assertion. JSON state assertions replace the probe; no product change.",
+  "native_disclosure": true,
+  "theme_reload": true,
+  "car_round_trip": {
+    "path": "/model-risk/index.html",
+    "theme": "dark"
+  },
+  "portfolio_round_trip": true,
+  "dark_phone": {
+    "theme": "dark",
+    "background": "radial-gradient(circle, rgba(135, 200, 237, 0.1) 0.8px, rgba(0, 0, 0, 0) 1px)",
+    "size": "24px 24px",
+    "overflow": false
+  },
+  "print": {
+    "print": true,
+    "background": "none"
+  },
+  "reduced_motion": {
+    "reduce": true,
+    "scroll": "auto"
+  },
+  "nojs": {
+    "background": "radial-gradient(circle, rgba(33, 101, 140, 0.12) 0.8px, rgba(0, 0, 0, 0) 1px)",
+    "themeControlHidden": true,
+    "risks": 9,
+    "h1": "UnderstandingAI model risks.",
+    "overflow": false
+  },
+  "restored": {
+    "print": false,
+    "reduce": false,
+    "themeControlHidden": false
+  }
+}

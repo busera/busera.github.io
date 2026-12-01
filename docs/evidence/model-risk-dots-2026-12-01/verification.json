@@ -1,0 +1,97 @@
+{
+  "product_commit": "f19ac71450ab8b49ecd11311737bfcd48aeae0a1",
+  "source_commit": "5dddeed78d51be667242f1d2b6827bf0a3ae45ec",
+  "delivery_baseline": "58aa572a07c39a6ba88e1522370177d2f12dfa2c",
+  "runtime_delta": [
+    "model-risk/v3.css"
+  ],
+  "source_contracts_passed": 9,
+  "package_profile_contracts_passed": 14,
+  "source_css_sha256": "6a28d3f5c3226e2e70325d1cfe50fbafe798f9b2c230848b81e6264667e4d1b9",
+  "source_package_identity": true,
+  "untouched_delivery_files": 994,
+  "unchanged_source_files": 616,
+  "local_states": 4,
+  "text_geometry_unchanged": true,
+  "captures": {
+    "light-desktop.png": "c3de9c9056bcb69b0466d3b900ac6063f183e91b88d7209ac21b08c24f0af643",
+    "dark-phone.png": "662c1c7d4c66960f472672a50ce1744829e48b43cac21d7b3f21b6c293ba5390"
+  },
+  "visual_observations": {
+    "light-desktop.png": "Faint visible dots, unobtrusive; text readable.",
+    "dark-phone.png": "Faint unobtrusive dots; text distinguishable; ordinary viewport cropping, not clipping."
+  },
+  "live_resources_matched": 40,
+  "unchanged_sibling_routes": 5,
+  "run": {
+    "conclusion": "success",
+    "headSha": "f19ac71450ab8b49ecd11311737bfcd48aeae0a1",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46750651589"
+  },
+  "build": {
+    "commit": "f19ac71450ab8b49ecd11311737bfcd48aeae0a1",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "live_browser_checks": {
+    "light": {
+      "theme": "light",
+      "background": "radial-gradient(circle, rgba(33, 101, 140, 0.12) 0.8px, rgba(0, 0, 0, 0) 1px)",
+      "size": "24px 24px",
+      "overflow": false
+    },
+    "keyboard_dark": {
+      "theme": "dark",
+      "background": "radial-gradient(circle, rgba(135, 200, 237, 0.1) 0.8px, rgba(0, 0, 0, 0) 1px)"
+    },
+    "probe_note": "The initial bare-boolean/string assertion failed after the native disclosure click; subsequent JSON read showed it open. A direct type read confirms js(open) returns Python bool, not the string expected by that first assertion. JSON state assertions replace the probe; no product change.",
+    "native_disclosure": true,
+    "theme_reload": true,
+    "car_round_trip": {
+      "path": "/model-risk/index.html",
+      "theme": "dark"
+    },
+    "portfolio_round_trip": true,
+    "dark_phone": {
+      "theme": "dark",
+      "background": "radial-gradient(circle, rgba(135, 200, 237, 0.1) 0.8px, rgba(0, 0, 0, 0) 1px)",
+      "size": "24px 24px",
+      "overflow": false
+    },
+    "print": {
+      "print": true,
+      "background": "none"
+    },
+    "reduced_motion": {
+      "reduce": true,
+      "scroll": "auto"
+    },
+    "nojs": {
+      "background": "radial-gradient(circle, rgba(33, 101, 140, 0.12) 0.8px, rgba(0, 0, 0, 0) 1px)",
+      "themeControlHidden": true,
+      "risks": 9,
+      "h1": "UnderstandingAI model risks.",
+      "overflow": false
+    },
+    "restored": {
+      "print": false,
+      "reduce": false,
+      "themeControlHidden": false
+    }
+  },
+  "limits": [
+    "Live browser checks are Chromium; no new full Safari/physical-device qualification.",
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "cleanup": {
+    "server_process": "proc_0a3900c5cab6",
+    "port": 8877,
+    "listener": false,
+    "remaining_task_pages": 0
+  },
+  "reuse": "HTML, artwork, motion, scripts and all other package resources equal delivery baseline; prior expanded-state/layout/Safari-image evidence retained. CSS differs only in the six dot-grid additions.",
+  "closure": "Documentation-only; checked after its own deployment, not self-pinned."
+}
