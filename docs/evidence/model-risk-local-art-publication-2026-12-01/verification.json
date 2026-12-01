@@ -1,0 +1,220 @@
+{
+  "timestamp": "2026-12-01T13:24:04.100093+00:00",
+  "source_commit": "848aad6e234f26705523a41e1abddf24171cb93e",
+  "source_handoff_commit": "851fd89da63b2af24fc1c26376193941e7820d63",
+  "product_commit": "4dbfe32c8d218278119f3b40524c5ff95d01338b",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46654732476,
+    "headSha": "4dbfe32c8d218278119f3b40524c5ff95d01338b",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46654732476"
+  },
+  "pages_build": {
+    "commit": "4dbfe32c8d218278119f3b40524c5ff95d01338b",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "resources_verified": 38,
+  "unchanged_routes": {
+    "/": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2",
+    "/aeos/v2/": "51dd21e6ef1d2ffe3c4dc162010b7a705670d2c9c1de5df7223211d4fb33a723",
+    "/aeos/v2/reference.html": "9b60e94911c556964689fe01b12943b00374305ca2f969c99e15c8b2c77c4d26",
+    "/aeos/v2/document-map.html": "431161f530734ca447df9cf4dede41b4a37553509035fdb538e62fd0023bbc09",
+    "/airum/": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+  },
+  "candidate": "candidate.json",
+  "live": "live.json",
+  "source_reuse": "Eight source contracts, eight layout/theme states, image inspection and interaction/fallback records, preserved by exact asset identity and reversible HTML relocation.",
+  "tests": {
+    "initial": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0
+    },
+    "final_affected_relocation": {
+      "pass": 4,
+      "fail": 0
+    },
+    "distinct_contracts": 13,
+    "unchanged_profile_contracts_reused": 9
+  },
+  "browser": {
+    "inbound_profile_link": true,
+    "states": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "overflow": false,
+        "h1": 1,
+        "zoom": "0.8",
+        "cards": 9,
+        "broken": 0,
+        "badFragments": 0
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "overflow": false,
+        "h1": 1,
+        "zoom": "0.8",
+        "cards": 9,
+        "broken": 0,
+        "badFragments": 0
+      }
+    ],
+    "captures": [
+      "hero-1440-light.png",
+      "hero-320-dark.png",
+      "cards-320-dark.png",
+      "map-320-dark.png"
+    ],
+    "reuse": "Full eight-state source layout and reading/anchor checks reused through identical CSS/image bytes and reversible HTML resource/backlink edits. New checks are delivery/relocation, not a wider device qualification."
+  },
+  "interactions": {
+    "examples": [
+      {
+        "view": "predictive",
+        "shown": 9,
+        "cards": 9
+      },
+      {
+        "view": "llm",
+        "shown": 9,
+        "cards": 9
+      },
+      {
+        "view": "both",
+        "shown": 18,
+        "cards": 9
+      }
+    ],
+    "disclosures": [
+      {
+        "id": "model-risk-build",
+        "open_close": true
+      },
+      {
+        "id": "graph-finetune",
+        "open_close": true
+      },
+      {
+        "id": "graph-quantize",
+        "open_close": true
+      },
+      {
+        "id": "graph-new-task",
+        "open_close": true
+      },
+      {
+        "id": "graph-draft",
+        "open_close": true
+      },
+      {
+        "id": "graph-publish",
+        "open_close": true
+      },
+      {
+        "id": "graph-action",
+        "open_close": true
+      }
+    ],
+    "keyboard_theme": {
+      "theme": "dark",
+      "pressed": "true",
+      "query": "dark"
+    },
+    "car_navigation": {
+      "path": "/model-risk/car.html",
+      "theme": "dark",
+      "query": "dark",
+      "car": true
+    },
+    "car_back_reload_dark": true,
+    "portfolio_backlink": {
+      "path": "/",
+      "hash": "#ai-and-audit",
+      "link": [
+        {
+          "href": "https://busera.github.io/model-risk/",
+          "target": "",
+          "text": "Explore Model Risk \u2197"
+        }
+      ]
+    }
+  },
+  "fallbacks": {
+    "reduced_motion": {
+      "reduced": true,
+      "motion": "off",
+      "disabled": true,
+      "animations": 0,
+      "scroll": "auto"
+    },
+    "probe_correction": "First media query assertion preceded asynchronous change-event delivery. Subsequent readback confirmed motion off, disabled control, zero animations and auto scroll. No page edit or interaction replay.",
+    "print": {
+      "background": "rgb(255, 255, 255)",
+      "examples": 18,
+      "risks": 9,
+      "graphs": 6
+    },
+    "no_js": {
+      "theme": "light",
+      "cards": 9,
+      "examples": 18,
+      "controlsHidden": true,
+      "canary": true,
+      "overflow": false,
+      "native_disclosure": true
+    },
+    "restored": {
+      "enhanced": true,
+      "reduced": false,
+      "print": false
+    }
+  },
+  "cleanup": {
+    "task_page_close_requests": 1,
+    "close_successes": 1,
+    "remaining_exact_url_task_pages": 0,
+    "unrelated_pages": "untouched"
+  },
+  "preview_listener": "stopped; no listener verified",
+  "visual_review": {
+    "scope": "Parent observations, not physical-device or full accessibility certification",
+    "inspected": [
+      "hero-1440-light.png",
+      "hero-320-dark.png",
+      "cards-320-dark.png"
+    ],
+    "observation": "No unintended clipping, overlap or unreadable text observed in these exact captures. Bottom-edge cropping is ordinary viewport cropping.",
+    "capture_sha256": {
+      "cards-320-dark.png": "b60dcd54eb7276e3fcd955f1f479720380dee5f7c9dde80053b2003ccb72fd6c",
+      "hero-320-dark.png": "e9300f79df4e7f69fa2db6b158299a1c933a6619f94030ca5d5abe9d30f7a28d",
+      "hero-1440-light.png": "595973154ce5872a1a41d943604be278d7283c23b51638f6c98f54aec5b3d82c",
+      "map-320-dark.png": "bf40151776579f24f6782ee9531690956cb1c5a574e71d1f1aa0c7dbd3bdd0cb"
+    }
+  },
+  "warnings": [
+    {
+      "check": "build",
+      "level": "warning",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    }
+  ],
+  "corrections": [
+    "Credential-pattern scan initially matched sk- inside a longer identifier; boundary-aware scan passed without exposing values.",
+    "Stylesheet relocation order caught by inverse-byte guard before main write; verified backups and partial car, corrected order, resumed without inference.",
+    "Node default reporter was human-readable, not TAP; preserved successful output as tests.txt and parsed actual 13/13 counts, no test replay.",
+    "Case-insensitive macOS reused the existing lowercase assets directory for source Assets references. Corrected only canonical URL/path case and added an explicit uppercase-URL rejection for Linux Pages. Native source identifiers remain intact in provenance."
+  ],
+  "snapshot_whitespace": "Three whitespace-only lines in the exact baseline car backup match the pinned original. Preserve them; authored-file whitespace check excludes only that immutable snapshot.",
+  "scope": "Only existing Model Risk pages, local-art assets and this delivery record. Portfolio/AEOS/AIRUM density work preserved locally on separate checkpoint branch, not published.",
+  "limits": [
+    "No new inference, dependencies, shared skill changes or Pages settings.",
+    "No Safari/physical-device qualification; uniform 0.8 rendering includes small labels."
+  ],
+  "closure": "Documentation-only; verify its run/build, all candidate hashes, clean status and remote synchronization after this commit, not self-pinned."
+}

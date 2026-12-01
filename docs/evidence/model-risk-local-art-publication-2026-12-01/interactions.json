@@ -1,0 +1,72 @@
+{
+  "examples": [
+    {
+      "view": "predictive",
+      "shown": 9,
+      "cards": 9
+    },
+    {
+      "view": "llm",
+      "shown": 9,
+      "cards": 9
+    },
+    {
+      "view": "both",
+      "shown": 18,
+      "cards": 9
+    }
+  ],
+  "disclosures": [
+    {
+      "id": "model-risk-build",
+      "open_close": true
+    },
+    {
+      "id": "graph-finetune",
+      "open_close": true
+    },
+    {
+      "id": "graph-quantize",
+      "open_close": true
+    },
+    {
+      "id": "graph-new-task",
+      "open_close": true
+    },
+    {
+      "id": "graph-draft",
+      "open_close": true
+    },
+    {
+      "id": "graph-publish",
+      "open_close": true
+    },
+    {
+      "id": "graph-action",
+      "open_close": true
+    }
+  ],
+  "keyboard_theme": {
+    "theme": "dark",
+    "pressed": "true",
+    "query": "dark"
+  },
+  "car_navigation": {
+    "path": "/model-risk/car.html",
+    "theme": "dark",
+    "query": "dark",
+    "car": true
+  },
+  "car_back_reload_dark": true,
+  "portfolio_backlink": {
+    "path": "/",
+    "hash": "#ai-and-audit",
+    "link": [
+      {
+        "href": "https://busera.github.io/model-risk/",
+        "target": "",
+        "text": "Explore Model Risk \u2197"
+      }
+    ]
+  }
+}

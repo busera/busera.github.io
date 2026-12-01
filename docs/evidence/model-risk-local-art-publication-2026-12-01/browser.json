@@ -1,0 +1,32 @@
+{
+  "inbound_profile_link": true,
+  "states": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "h1": 1,
+      "zoom": "0.8",
+      "cards": 9,
+      "broken": 0,
+      "badFragments": 0
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "h1": 1,
+      "zoom": "0.8",
+      "cards": 9,
+      "broken": 0,
+      "badFragments": 0
+    }
+  ],
+  "captures": [
+    "hero-1440-light.png",
+    "hero-320-dark.png",
+    "cards-320-dark.png",
+    "map-320-dark.png"
+  ],
+  "reuse": "Full eight-state source layout and reading/anchor checks reused through identical CSS/image bytes and reversible HTML resource/backlink edits. New checks are delivery/relocation, not a wider device qualification."
+}

@@ -1,0 +1,30 @@
+{
+  "reduced_motion": {
+    "reduced": true,
+    "motion": "off",
+    "disabled": true,
+    "animations": 0,
+    "scroll": "auto"
+  },
+  "probe_correction": "First media query assertion preceded asynchronous change-event delivery. Subsequent readback confirmed motion off, disabled control, zero animations and auto scroll. No page edit or interaction replay.",
+  "print": {
+    "background": "rgb(255, 255, 255)",
+    "examples": 18,
+    "risks": 9,
+    "graphs": 6
+  },
+  "no_js": {
+    "theme": "light",
+    "cards": 9,
+    "examples": 18,
+    "controlsHidden": true,
+    "canary": true,
+    "overflow": false,
+    "native_disclosure": true
+  },
+  "restored": {
+    "enhanced": true,
+    "reduced": false,
+    "print": false
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "timestamp": "2026-12-01T13:18:52.176612+00:00",
+  "product_commit": "4dbfe32c8d218278119f3b40524c5ff95d01338b",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46654732476,
+    "headSha": "4dbfe32c8d218278119f3b40524c5ff95d01338b",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46654732476"
+  },
+  "build": {
+    "commit": "4dbfe32c8d218278119f3b40524c5ff95d01338b",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "resources": {
+    "model-risk/DEPENDENCIES.json": {
+      "status": 200,
+      "sha256": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9",
+      "bytes": 1776
+    },
+    "model-risk/app.js": {
+      "status": 200,
+      "sha256": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce",
+      "bytes": 6049
+    },
+    "model-risk/assets/reference.css": {
+      "status": 200,
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+      "bytes": 19469
+    },
+    "model-risk/assets/theme.css": {
+      "status": 200,
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+      "bytes": 2329
+    },
+    "model-risk/car.html": {
+      "status": 200,
+      "sha256": "9d810d98fdbb9d756e7757a273000b43bf06dce74dd8a5e61469d82ef2790ef6",
+      "bytes": 34557
+    },
+    "model-risk/index.html": {
+      "status": 200,
+      "sha256": "8fdf0e30b518dd3a282fc48642c9499f48effe7adb46870e6c4a9c24bae94e4c",
+      "bytes": 47510
+    },
+    "model-risk/model-focus.css": {
+      "status": 200,
+      "sha256": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3",
+      "bytes": 858
+    },
+    "model-risk/model-graphs.css": {
+      "status": 200,
+      "sha256": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379",
+      "bytes": 15173
+    },
+    "model-risk/model-risk-expansion.css": {
+      "status": 200,
+      "sha256": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d",
+      "bytes": 1244
+    },
+    "model-risk/model-risks.css": {
+      "status": 200,
+      "sha256": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7",
+      "bytes": 3637
+    },
+    "model-risk/page-controls.js": {
+      "status": 200,
+      "sha256": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636",
+      "bytes": 3915
+    },
+    "model-risk/readability.css": {
+      "status": 200,
+      "sha256": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a",
+      "bytes": 8742
+    },
+    "model-risk/scene.css": {
+      "status": 200,
+      "sha256": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db",
+      "bytes": 1655
+    },
+    "model-risk/scene.js": {
+      "status": 200,
+      "sha256": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562",
+      "bytes": 22655
+    },
+    "model-risk/styles.css": {
+      "status": 200,
+      "sha256": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f",
+      "bytes": 13910
+    },
+    "model-risk/technical.css": {
+      "status": 200,
+      "sha256": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5",
+      "bytes": 2550
+    },
+    "model-risk/vendor/LICENSE": {
+      "status": 200,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "bytes": 1081
+    },
+    "model-risk/vendor/three.core.js": {
+      "status": 200,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "bytes": 1474799
+    },
+    "model-risk/vendor/three.module.js": {
+      "status": 200,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "bytes": 658900
+    },
+    "model-risk/model-examples.js": {
+      "status": 200,
+      "sha256": "4667d39755e138068da0f84e78c6bc260b765694c8e94629c43a5b5a50634284",
+      "bytes": 1623
+    },
+    "model-risk/model-nuance.css": {
+      "status": 200,
+      "sha256": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84",
+      "bytes": 4661
+    },
+    "model-risk/car-controls.js": {
+      "status": 200,
+      "sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd",
+      "bytes": 6014
+    },
+    "model-risk/assets/site-density.css": {
+      "status": 200,
+      "sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25",
+      "bytes": 266
+    },
+    "model-risk/visual-first.css": {
+      "status": 200,
+      "sha256": "c206943814df774dbd2be070b65fecff5fdc55748131f396febc8bf24af687bc",
+      "bytes": 7932
+    },
+    "model-risk/local-art.css": {
+      "status": 200,
+      "sha256": "aaee76790d9afba1b27d588ada7440690d809d148304dc6bb9be0bde3808698b",
+      "bytes": 7570
+    },
+    "model-risk/assets/generated-v1/adversarial.webp": {
+      "status": 200,
+      "sha256": "a35c551f7af5536a539c55e4d7be0f17a8159641e3c7929e9684032173802d1b",
+      "bytes": 75198
+    },
+    "model-risk/assets/generated-v1/build.webp": {
+      "status": 200,
+      "sha256": "f2f39e94a82836a015f8e463864087c65691ae03d6cf8420abf814bc7e98754b",
+      "bytes": 110018
+    },
+    "model-risk/assets/generated-v1/harmful-assistance.webp": {
+      "status": 200,
+      "sha256": "82cb27fe3b931615c1487b4c0d5a2bbe04576965ac77448172163a2cbbe018b1",
+      "bytes": 73560
+    },
+    "model-risk/assets/generated-v1/input.webp": {
+      "status": 200,
+      "sha256": "f26d4d741844df2f4b7e0c44b406b3154b258e3f158df7d78288dd94167fd5ee",
+      "bytes": 64282
+    },
+    "model-risk/assets/generated-v1/memorization.webp": {
+      "status": 200,
+      "sha256": "e1fd32ee063fb14a4f30447720ba3ef94e28fbca1200dd2bfdba9aeca7330d70",
+      "bytes": 80628
+    },
+    "model-risk/assets/generated-v1/misalignment.webp": {
+      "status": 200,
+      "sha256": "740da8eec200d02b07b64bdf98e10aed6a1d657e53653735457f22fbf5649d49",
+      "bytes": 75246
+    },
+    "model-risk/assets/generated-v1/model.webp": {
+      "status": 200,
+      "sha256": "720710f6cc2eaf4e76926e405e162cb56b2c05007d790be01b389a6d7077dea7",
+      "bytes": 102418
+    },
+    "model-risk/assets/generated-v1/modification.webp": {
+      "status": 200,
+      "sha256": "12039085429caf57bfe60889dc08398a2d06c40ebd78d73b855a198aad579067",
+      "bytes": 44442
+    },
+    "model-risk/assets/generated-v1/output.webp": {
+      "status": 200,
+      "sha256": "61e29a9ad3c795e4938ac0c89726431eefb6af0c2c9f05d41a39ff9ed5ff20e8",
+      "bytes": 60924
+    },
+    "model-risk/assets/generated-v1/reliability-v2.webp": {
+      "status": 200,
+      "sha256": "e734587003456e74bc643447778b9b57c32a415ed6c3425567a38857a9354dea",
+      "bytes": 95470
+    },
+    "model-risk/assets/generated-v1/software-v2.webp": {
+      "status": 200,
+      "sha256": "effd731e1e52cb0aceb168c972c257007e8bfe5b770cd13ac303cb35dfd47e91",
+      "bytes": 96518
+    },
+    "model-risk/assets/generated-v1/tampering.webp": {
+      "status": 200,
+      "sha256": "6ece28d8381cbb3602141596e78590b7840856fc4354ec89989dfa76639a9fee",
+      "bytes": 84372
+    },
+    "model-risk/image-provenance.json": {
+      "status": 200,
+      "sha256": "9e86796517579fa79fccd96d660deb9a2eb9672ac3f9da0370f9e469bc36f5b5",
+      "bytes": 4414
+    }
+  },
+  "unchanged_routes": {
+    "/": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2",
+    "/aeos/v2/": "51dd21e6ef1d2ffe3c4dc162010b7a705670d2c9c1de5df7223211d4fb33a723",
+    "/aeos/v2/reference.html": "9b60e94911c556964689fe01b12943b00374305ca2f969c99e15c8b2c77c4d26",
+    "/aeos/v2/document-map.html": "431161f530734ca447df9cf4dede41b4a37553509035fdb538e62fd0023bbc09",
+    "/airum/": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+  },
+  "canonical": "https://busera.github.io/model-risk/"
+}
