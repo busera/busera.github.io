@@ -1,0 +1,118 @@
+{
+  "source_commit": "e51d1d6934c10b03cd34ce4eedd55f4cc7698b48",
+  "source_handoff_commit": "a23db09e571b44f7868843562004978619aca769",
+  "source_push": "not attempted",
+  "delivery_product_commit": "2ae2ff84588d775ac5cc042df0e6fb9fcdd523cb",
+  "canonical_url": "https://busera.github.io/model-risk/",
+  "deployment": {
+    "run": {
+      "conclusion": "success",
+      "headSha": "2ae2ff84588d775ac5cc042df0e6fb9fcdd523cb",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/46747076207"
+    },
+    "build": {
+      "commit": "2ae2ff84588d775ac5cc042df0e6fb9fcdd523cb",
+      "status": "built",
+      "error": {
+        "message": null
+      }
+    }
+  },
+  "live_resource_count": 40,
+  "unchanged_sibling_route_count": 5,
+  "checks": {
+    "focused_package_and_profile_tests": 14,
+    "local_states": 2,
+    "local_car_and_previous_round_trip": {
+      "car": {
+        "path": "/model-risk/car.html",
+        "theme": "dark",
+        "car": true
+      },
+      "car_return": {
+        "path": "/model-risk/index.html",
+        "theme": "dark",
+        "risks": 9
+      },
+      "previous": {
+        "path": "/model-risk/previous.html",
+        "theme": "dark",
+        "risks": 9
+      },
+      "native_back": true
+    },
+    "live_browser_record": "live-browser-progress.json",
+    "live_groups": [
+      "probe_correction",
+      "inbound",
+      "keyboard_theme",
+      "native_disclosure_open_close",
+      "phone_dark",
+      "car",
+      "car_return",
+      "previous_edition",
+      "cache_bypassing_dark_reload",
+      "portfolio_backlink",
+      "nojs",
+      "nojs_native_mouse_disclosure",
+      "print",
+      "reduced_motion",
+      "media_probe_note",
+      "overrides_restored"
+    ],
+    "resource_identity_record": "live.json"
+  },
+  "reuse": {
+    "source_design_record": "docs/evidence/v3/verification.json at e51d1d6934c10b03cd34ce4eedd55f4cc7698b48",
+    "source_image_record": "docs/evidence/v3-safari-local-file/verification.json at e51d1d6934c10b03cd34ce4eedd55f4cc7698b48",
+    "scope": "Same CSS, motion/controller, artwork bytes and narrative; only explicit publication labels, links and resource relocation differ."
+  },
+  "preservation": {
+    "other_delivery_baseline_files_unchanged": 972,
+    "previous_main": "model-risk/previous.html",
+    "backup_manifest": "_backups/model-risk-v3-2026-12-01/manifest.json",
+    "served_backup_manifest_status": 404,
+    "css_motion_controller_and_illustration_bytes": "identical to accepted source"
+  },
+  "visual_review": {
+    "scope": "Parent observation, no additional owner acceptance claimed",
+    "captures": [
+      "local-hero-1440.png",
+      "local-footer-320.png",
+      "live-hero-1440.png",
+      "live-hero-320.png"
+    ],
+    "observation": "No actual clipping/overlap observed; model illustration and changed narrow footer/backlink visibly render."
+  },
+  "cleanup": {
+    "close_actions": 1,
+    "absence_confirmed": true,
+    "server_session": "proc_6cc37708167c",
+    "server_pid": 55981,
+    "server_terminated": true,
+    "port_8876_no_listener": true
+  },
+  "limits": [
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+    "Chromium live verification; owner Safari confirmation concerns the original local-file images, not full Safari/physical-device qualification.",
+    "Existing noindex is not access control.",
+    "No broader layout sweep: source matrix reused by artifact identity."
+  ],
+  "closure": "Checked after its own deployment, not self-pinned; product resources must remain equal to this candidate and the closure diff must be documentation-only.",
+  "artifact_sha256": {
+    "before.json": "1c1de5f9b1231d49ad9d9529ca27a06b379d050b43e3b0464c778d888cd4b897",
+    "tests.txt": "83dbe2e6d16c8ac724ded146f43b0f4c92e4f3138d988d096d7ca79c96939003",
+    "live-hero-1440.png": "737780cc78ea48442fa35f9b553e9d87ab0b62418e7628ddd5ce66291a5ab0ab",
+    "candidate.json": "5d7b76830151007a639ced59d673bc9b2e53e3f3eb9a6a61a9587632e2f71c0b",
+    "live.json": "e37ecf4dd810fd7084c9cf3352e91e96df8a4344dd400fe5a671cf877d8e6b88",
+    "browser-cleanup.json": "ee05c7234262ca9eb246f9ad080162eddb1cc30e7e64359e18d85b5e5e1673be",
+    "live-browser-progress.json": "b01568507d4cc8e1c713e10d9806f86d6c8031be4cf3446fe047981d29ee2f53",
+    "local-hero-1440.png": "eb2fd03f4d467f06388d1bb86f3928e8a9480b26d3f6ebaa787dd6d0d501be33",
+    "local-footer-320.png": "bedf0718c6be2253e5b0a56231e55a56eec1f818a4d5df57fb608fcee0d9a510",
+    "local-journey.json": "cf096af7bed605458c4a0b858101d53f082191fd1e7a9d95aeb7cd66a2d1c8a0",
+    "local-states.json": "2fa64cb26751083da10678fdaa9973a1b69f19587c97a3db22f4ea81701b2f01",
+    "deployment-annotations.json": "ee3b6d6a256af6d0c20a0908270b53a07550d8261e3bb2bcb0940736453d5cfc",
+    "live-hero-320.png": "eebf5168dc11e8fd5b96e3d29b948ca02efdc18ee47ec6f8d1f76b3f125d9854"
+  }
+}

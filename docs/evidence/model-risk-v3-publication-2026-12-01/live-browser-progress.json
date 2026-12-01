@@ -1,0 +1,126 @@
+{
+  "probe_correction": "Profile entry text includes a decorative arrow. Select its exact resolved URL, not an invented exact label; no product change.",
+  "inbound": {
+    "path": "/model-risk/",
+    "theme": "light",
+    "images": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "overflow": false,
+    "title": "\ud83d\udc34 Understanding AI model risks | Under the hood"
+  },
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "native_disclosure_open_close": true,
+  "phone_dark": {
+    "theme": "dark",
+    "overflow": false,
+    "images": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "car": {
+    "path": "/model-risk/car.html",
+    "theme": "dark",
+    "car": true
+  },
+  "car_return": true,
+  "previous_edition": true,
+  "cache_bypassing_dark_reload": true,
+  "portfolio_backlink": {
+    "path": "/",
+    "hash": "#ai-and-audit",
+    "section": true
+  },
+  "nojs": {
+    "theme": "light",
+    "controlsHidden": true,
+    "risks": 9,
+    "examples": 18,
+    "images": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "canary": true
+  },
+  "nojs_native_mouse_disclosure": true,
+  "print": {
+    "canvas": "rgb(255, 255, 255)",
+    "panels": [
+      "block",
+      "block",
+      "block",
+      "block"
+    ],
+    "riskBodies": [
+      "block",
+      "block",
+      "block",
+      "block",
+      "block",
+      "block",
+      "block",
+      "block",
+      "block"
+    ]
+  },
+  "reduced_motion": {
+    "motion": "off",
+    "disabled": true,
+    "scroll": "auto",
+    "reduce": true
+  },
+  "media_probe_note": "The immediate assertion after media emulation failed; the subsequent JSON observation confirmed reduced-motion handling. No product change and no claim about the unrecorded failing values.",
+  "overrides_restored": {
+    "scriptsRestored": true,
+    "reduce": false,
+    "print": false
+  }
+}
