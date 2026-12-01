@@ -1,0 +1,1228 @@
+{
+  "baseline_commit": "cedc33e68e495a39976ff111e79fff329b182bc1",
+  "classification": "Lightweight documentation-only; parent-owned drafting and validation. No builder delegation, dependency/API change, vendor CLI install or export pipeline.",
+  "owner_decisions": {
+    "DESIGN-R1": [
+      "Shared reference for future product websites; canonical DESIGN.md in busera.github.io",
+      "Standardize phone navigation at 14px"
+    ],
+    "DESIGN-R2": [
+      "Use a 12px minimum for auxiliary text on future sites"
+    ]
+  },
+  "sources_sha256": {
+    "aeos/v2/index.html": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f",
+    "aeos/v2/reference.html": "7d940f1f6b9969c96de28f4514994811cfdf56ed7d37e94069c68fd6b1aa7274",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "model-risk/index.html": "22f8c6895b8fd71c4e154517a9a269c01de10ccbefaf4928db01ee4b794b9f2a",
+    "model-risk/car.html": "d3866952dc0a4af5c981c4110319dc9727a974e85f2e8b346d7f4ccfc136057c",
+    "model-risk/assets/reference.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "model-risk/assets/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "model-risk/styles.css": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f",
+    "model-risk/readability.css": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a",
+    "model-risk/technical.css": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5",
+    "model-risk/model-focus.css": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3",
+    "model-risk/model-risks.css": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7",
+    "model-risk/model-graphs.css": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379",
+    "model-risk/model-risk-expansion.css": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d"
+  },
+  "shared_css_identical": true,
+  "shared_theme_identical": true,
+  "checks": {
+    "yaml": "Existing Ruby safe YAML parser passed; no aliases.",
+    "token_reference_count": 17,
+    "color_token_count": 23,
+    "typography_token_count": 13,
+    "canonical_section_order": [
+      "Overview",
+      "Colors",
+      "Typography",
+      "Layout",
+      "Elevation & Depth",
+      "Shapes",
+      "Components",
+      "Do's and Don'ts"
+    ],
+    "css_syntax": {
+      "colors": true,
+      "fonts": true,
+      "hero": true
+    },
+    "relative_links_checked": 23,
+    "jekyll_published": false
+  },
+  "contrast_minima": {
+    "light": {
+      "ink": 13.13,
+      "body": 7.35,
+      "muted": 5.26,
+      "primary": 5.72,
+      "button": 6.35
+    },
+    "dark": {
+      "ink": 11.49,
+      "body": 8.21,
+      "muted": 6.0,
+      "primary": 6.99,
+      "button": 6.28
+    }
+  },
+  "computed_typography": [
+    {
+      "page": "aeos/v2/index.html",
+      "width": 1440,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "line": "26.4px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "700",
+          "spacing": "0.6px"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "11px",
+          "line": "18.15px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "10px",
+          "line": "16px",
+          "weight": "400",
+          "spacing": "1.3px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "60.48px",
+          "line": "65.016px",
+          "weight": "500",
+          "spacing": "-3.3264px"
+        },
+        "lead": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "30.6px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "button": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "600",
+          "spacing": "normal"
+        },
+        "textLink": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "sectionHeading": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "43.2px",
+          "line": "49.68px",
+          "weight": "400",
+          "spacing": "-1.728px"
+        },
+        "sectionIntro": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        }
+      }
+    },
+    {
+      "page": "aeos/v2/index.html",
+      "width": 320,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "line": "26.4px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "700",
+          "spacing": "0.6px"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "10px",
+          "line": "16.5px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "11px",
+          "line": "18.15px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "10px",
+          "line": "16px",
+          "weight": "400",
+          "spacing": "1.3px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "39px",
+          "line": "41.925px",
+          "weight": "500",
+          "spacing": "-2.145px"
+        },
+        "lead": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "line": "27.2px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "button": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "600",
+          "spacing": "normal"
+        },
+        "textLink": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "sectionHeading": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "35px",
+          "line": "40.25px",
+          "weight": "400",
+          "spacing": "-1.4px"
+        },
+        "sectionIntro": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        }
+      }
+    },
+    {
+      "page": "aeos/v2/reference.html",
+      "width": 1440,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "line": "26.4px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "700",
+          "spacing": "0.6px"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "11px",
+          "line": "18.15px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "10px",
+          "line": "16px",
+          "weight": "400",
+          "spacing": "1.3px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "54.72px",
+          "line": "58.824px",
+          "weight": "500",
+          "spacing": "-3.0096px"
+        },
+        "button": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "600",
+          "spacing": "normal"
+        }
+      }
+    },
+    {
+      "page": "aeos/v2/reference.html",
+      "width": 320,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "line": "26.4px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "700",
+          "spacing": "0.6px"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "11px",
+          "line": "18.15px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "11px",
+          "line": "18.15px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "10px",
+          "line": "16px",
+          "weight": "400",
+          "spacing": "1.3px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "38px",
+          "line": "40.85px",
+          "weight": "500",
+          "spacing": "-2.09px"
+        },
+        "button": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "600",
+          "spacing": "normal"
+        }
+      }
+    },
+    {
+      "page": "model-risk/index.html",
+      "width": 1440,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "29.7px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "17px",
+          "line": "28.05px",
+          "weight": "700",
+          "spacing": "normal"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "12px",
+          "line": "19.2px",
+          "weight": "400",
+          "spacing": "1.56px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "59.6px",
+          "line": "67.348px",
+          "weight": "500",
+          "spacing": "-3.278px"
+        },
+        "textLink": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "riskSummary": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "19px",
+          "line": "28.5px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "riskCopy": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "19px",
+          "line": "32.3px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "figureHeading": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "32px",
+          "line": "39.04px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "nodeTitle": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "21px",
+          "line": "28.35px",
+          "weight": "600",
+          "spacing": "normal"
+        },
+        "nodeCategory": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "13px",
+          "line": "20.8px",
+          "weight": "400",
+          "spacing": "0.78px"
+        },
+        "coreTitle": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "35.65px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "coreCaption": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "comparisonHeading": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "34px",
+          "line": "40.8px",
+          "weight": "400",
+          "spacing": "-1.02px"
+        },
+        "comparisonCopy": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "19px",
+          "line": "32.3px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "footer": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        }
+      }
+    },
+    {
+      "page": "model-risk/index.html",
+      "width": 320,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "29.7px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "700",
+          "spacing": "normal"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "14px",
+          "line": "23.1px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "12px",
+          "line": "19.8px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "12px",
+          "line": "19.2px",
+          "weight": "400",
+          "spacing": "1.56px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "line": "40.68px",
+          "weight": "500",
+          "spacing": "-1.98px"
+        },
+        "textLink": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "riskSummary": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "27px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "riskCopy": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "30.6px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "figureHeading": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "27px",
+          "line": "32.94px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "nodeTitle": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "21px",
+          "line": "28.35px",
+          "weight": "600",
+          "spacing": "normal"
+        },
+        "nodeCategory": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "12px",
+          "line": "19.2px",
+          "weight": "400",
+          "spacing": "0.72px"
+        },
+        "coreTitle": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "35.65px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "coreCaption": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "comparisonHeading": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "37.2px",
+          "weight": "400",
+          "spacing": "-0.93px"
+        },
+        "comparisonCopy": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "30.6px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "footer": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        }
+      }
+    },
+    {
+      "page": "model-risk/car.html",
+      "width": 1440,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "29.7px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "17px",
+          "line": "28.05px",
+          "weight": "700",
+          "spacing": "normal"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "12px",
+          "line": "19.2px",
+          "weight": "400",
+          "spacing": "1.56px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "59.6px",
+          "line": "67.348px",
+          "weight": "500",
+          "spacing": "-3.278px"
+        },
+        "button": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "14px",
+          "line": "23.1px",
+          "weight": "600",
+          "spacing": "normal"
+        },
+        "textLink": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "carCategory": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "26.1px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "carCategoryNumber": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "14px",
+          "line": "normal",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "inspectorTitle": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "36px",
+          "line": "41.4px",
+          "weight": "400",
+          "spacing": "-1.26px"
+        },
+        "inspectorThesis": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "19px",
+          "line": "32.3px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "inspectorCopy": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "19px",
+          "line": "32.3px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "inspectorDisclosure": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "17px",
+          "line": "25.5px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "carNote": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "19px",
+          "line": "32.3px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "footer": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        }
+      }
+    },
+    {
+      "page": "model-risk/car.html",
+      "width": 320,
+      "roles": {
+        "body": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "29.7px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "brand": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "700",
+          "spacing": "normal"
+        },
+        "navigation": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "12px",
+          "line": "19.8px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "motion": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "12px",
+          "line": "19.8px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "eyebrow": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "12px",
+          "line": "19.2px",
+          "weight": "400",
+          "spacing": "1.56px"
+        },
+        "hero": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "line": "40.68px",
+          "weight": "500",
+          "spacing": "-1.98px"
+        },
+        "button": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "14px",
+          "line": "23.1px",
+          "weight": "600",
+          "spacing": "normal"
+        },
+        "textLink": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "15px",
+          "line": "24.75px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "carCategory": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "line": "23.2px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "carCategoryNumber": {
+          "font": "SFMono-Regular, Consolas, monospace",
+          "size": "13px",
+          "line": "normal",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "inspectorTitle": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "34px",
+          "line": "39.1px",
+          "weight": "400",
+          "spacing": "-1.19px"
+        },
+        "inspectorThesis": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "30.6px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "inspectorCopy": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "30.6px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "inspectorDisclosure": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "carNote": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "18px",
+          "line": "30.6px",
+          "weight": "400",
+          "spacing": "normal"
+        },
+        "footer": {
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "13px",
+          "line": "21.45px",
+          "weight": "400",
+          "spacing": "normal"
+        }
+      }
+    }
+  ],
+  "computed_heading_exceptions": [
+    {
+      "page": "model-risk/index.html",
+      "width": 1440,
+      "headings": [
+        {
+          "tag": "H1",
+          "selector": "",
+          "parent": "",
+          "text": "UnderstandingAI model risks.",
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "59.6px",
+          "line": "67.348px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "Risks from the model itself",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "41px",
+          "line": "47.15px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "The model, its weaknessesand their consequences.",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "41px",
+          "line": "47.15px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "risk-thesis wrap",
+          "text": "A good engine does not make every journey safe.",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "40px",
+          "line": "46px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "What can limit or amplify harm?",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "41px",
+          "line": "47.15px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "How context and use change the risks",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "41px",
+          "line": "47.15px"
+        }
+      ],
+      "metadata": [
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "node-category",
+          "size": "13px"
+        },
+        {
+          "class": "node-category",
+          "size": "13px"
+        },
+        {
+          "class": "node-category",
+          "size": "13px"
+        },
+        {
+          "class": "node-category",
+          "size": "13px"
+        },
+        {
+          "class": "core-footnote",
+          "size": "15px"
+        }
+      ]
+    },
+    {
+      "page": "model-risk/index.html",
+      "width": 320,
+      "headings": [
+        {
+          "tag": "H1",
+          "selector": "",
+          "parent": "",
+          "text": "UnderstandingAI model risks.",
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "line": "40.68px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "Risks from the model itself",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "35.65px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "The model, its weaknessesand their consequences.",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "35.65px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "risk-thesis wrap",
+          "text": "A good engine does not make every journey safe.",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "36px",
+          "line": "41.4px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "What can limit or amplify harm?",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "35.65px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "How context and use change the risks",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "35.65px"
+        }
+      ],
+      "metadata": [
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "node-category",
+          "size": "12px"
+        },
+        {
+          "class": "node-category",
+          "size": "12px"
+        },
+        {
+          "class": "node-category",
+          "size": "12px"
+        },
+        {
+          "class": "node-category",
+          "size": "12px"
+        },
+        {
+          "class": "core-footnote",
+          "size": "15px"
+        }
+      ]
+    },
+    {
+      "page": "model-risk/car.html",
+      "width": 1440,
+      "headings": [
+        {
+          "tag": "H1",
+          "selector": "",
+          "parent": "",
+          "text": "Explorethe car analogy.",
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "59.6px",
+          "line": "67.348px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "Start with the model. Then examine its use.",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "41px",
+          "line": "47.15px"
+        }
+      ],
+      "metadata": [
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "window-status",
+          "size": "11px"
+        },
+        {
+          "class": "scene-caption",
+          "size": "12px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "14px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "14px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "14px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "14px"
+        }
+      ]
+    },
+    {
+      "page": "model-risk/car.html",
+      "width": 320,
+      "headings": [
+        {
+          "tag": "H1",
+          "selector": "",
+          "parent": "",
+          "text": "Explorethe car analogy.",
+          "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+          "size": "36px",
+          "line": "40.68px"
+        },
+        {
+          "tag": "H2",
+          "selector": "",
+          "parent": "",
+          "text": "Start with the model. Then examine its use.",
+          "font": "Georgia, \"Times New Roman\", serif",
+          "size": "31px",
+          "line": "35.65px"
+        }
+      ],
+      "metadata": [
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "12px"
+        },
+        {
+          "class": "window-status",
+          "size": "10px"
+        },
+        {
+          "class": "scene-caption",
+          "size": "10px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "13px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "13px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "13px"
+        },
+        {
+          "class": "eyebrow",
+          "size": "13px"
+        }
+      ]
+    }
+  ],
+  "rendered_palettes": [
+    {
+      "page": "aeos/v2/index.html",
+      "theme": "light",
+      "tokens": {
+        "canvas": "#ffffff",
+        "ink": "#202a32",
+        "body": "#42515e",
+        "muted": "#566775",
+        "blue": "#21658c",
+        "blue-dark": "#174d6c",
+        "pale": "#edf4f8",
+        "soft": "#f4f7f9",
+        "line": "#d3dce3",
+        "accent-fill": "#21658c",
+        "accent-hover": "#174d6c",
+        "on-accent": "#ffffff"
+      }
+    },
+    {
+      "page": "aeos/v2/index.html",
+      "theme": "dark",
+      "tokens": {
+        "canvas": "#111a23",
+        "ink": "#eef4f8",
+        "body": "#c5d1dc",
+        "muted": "#a3b4c4",
+        "blue": "#87c8ed",
+        "blue-dark": "#b5def5",
+        "pale": "#1d3545",
+        "soft": "#182633",
+        "line": "#405367",
+        "accent-fill": "#24668a",
+        "accent-hover": "#2f769e",
+        "on-accent": "#ffffff"
+      }
+    },
+    {
+      "page": "model-risk/index.html",
+      "theme": "light",
+      "tokens": {
+        "canvas": "#ffffff",
+        "ink": "#202a32",
+        "body": "#42515e",
+        "muted": "#566775",
+        "blue": "#21658c",
+        "blue-dark": "#174d6c",
+        "pale": "#edf4f8",
+        "soft": "#f4f7f9",
+        "line": "#d3dce3",
+        "accent-fill": "#21658c",
+        "accent-hover": "#174d6c",
+        "on-accent": "#ffffff"
+      }
+    },
+    {
+      "page": "model-risk/index.html",
+      "theme": "dark",
+      "tokens": {
+        "canvas": "#111a23",
+        "ink": "#eef4f8",
+        "body": "#c5d1dc",
+        "muted": "#a3b4c4",
+        "blue": "#87c8ed",
+        "blue-dark": "#b5def5",
+        "pale": "#1d3545",
+        "soft": "#182633",
+        "line": "#405367",
+        "accent-fill": "#24668a",
+        "accent-hover": "#2f769e",
+        "on-accent": "#ffffff"
+      }
+    }
+  ],
+  "documentation_sha256": {
+    "DESIGN.md": "9912a38fb935ed2f0c02eb129b7b3120fa3750ced4aeddd2bd7af37915fa8d15",
+    "CLAUDE.md": "53c55d3c50e69d50737f7dc7f787ace39ade8cde94eb160b713e241b8c1ae277",
+    "docs/profile-white-proposal.md": "99e53cdec8eb7d80063691d6a1b16fd174592680490858432693152296db044f"
+  },
+  "preservation": "All tracked differences from baseline are the stable design-map pointer and existing delivery record. All sixteen inspected source files match baseline exactly; the design card/evidence are new. No page, stylesheet, script, profile content, runtime or deployment configuration changed.",
+  "validation_scope": "Semantic YAML/reference/source/color/size checks and CSS.supports plus local browser computed styles. No vendor-CLI specification-conformance, full-site regression, physical-device, WCAG certification or live-restyling claim.",
+  "browser_cleanup": {
+    "closed_target": "135E1C4A076DDF7A3599441CC35B582F",
+    "absence_verified": true
+  },
+  "publication": "Not attempted. Local completion commit only; publication or existing-site adoption requires separately scoped owner direction."
+}

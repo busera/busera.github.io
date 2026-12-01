@@ -22,6 +22,7 @@ They share a repository and deployment, not a content authority. A profile chang
 | White profile typography, palette and responsive rules | `assets/profile-white.css` |
 | Separate native review route and its noindex state | `profile-proposal.html` |
 | Current profile handoff, approvals, backup/restore pointers, checks and publication evidence | `docs/profile-white-proposal.md` and its linked `docs/evidence/` records |
+| Shared palette, font stacks and responsive type roles for future product websites; not permission to retrofit existing pages | `DESIGN.md` |
 | AEOS selected main, retained alternatives, assets and applicable checks | `aeos/README.md`, with variant detail in `aeos/studio/README.md` |
 | Executable profile and AEOS content contracts | `tests/` |
 | Historical source/served/offline snapshots and integrity manifests | `_backups/` and each backup's README/manifest |
