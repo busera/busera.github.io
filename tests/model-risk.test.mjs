@@ -44,7 +44,8 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'848aad6e234f26705523a41e1abddf24171cb93e');
+  assert.equal(manifest.source_commit,'bf4069448be42df182774104691222031838c5e4');
+  assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   for(const [file,record] of Object.entries(manifest.files)){
     const bytes=readFileSync(resolve(root,'model-risk',file));
     assert.equal(hash(bytes),record.sha256,file);

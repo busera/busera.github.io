@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "848aad6e234f26705523a41e1abddf24171cb93e",
+  "source_commit": "bf4069448be42df182774104691222031838c5e4",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Owner approved commit and publication; README.md owns deployment state.",
   "html_edits": {
@@ -302,8 +302,8 @@
     },
     "local-art.css": {
       "source": "previews/model-risk-local-art/styles.css",
-      "source_sha256": "aaee76790d9afba1b27d588ada7440690d809d148304dc6bb9be0bde3808698b",
-      "sha256": "aaee76790d9afba1b27d588ada7440690d809d148304dc6bb9be0bde3808698b"
+      "source_sha256": "831269b64feafa2939ea34a9bda737e3a436b94fd39431511fef00ff66b0ba6e",
+      "sha256": "831269b64feafa2939ea34a9bda737e3a436b94fd39431511fef00ff66b0ba6e"
     },
     "assets/generated-v1/adversarial.webp": {
       "source": "previews/model-risk-local-art/Assets/generated-v1/adversarial.webp",

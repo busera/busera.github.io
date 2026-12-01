@@ -1,5 +1,5 @@
 /* Local generated imagery; accepted palette/type/theme and 0.8 density are inherited. */
-.local-art-page .generated-art { display: block; object-fit: contain; flex-shrink: 0; }
+.local-art-page .generated-art { display: block; object-fit: contain; flex-shrink: 0; scale: .75; filter: saturate(.55); }
 .local-art-page .inference-flow { align-items: end; gap: 20px; margin-bottom: 20px; }
 .local-art-page .inference-art { width: 120px; max-width: 100%; height: 110px; }
 .local-art-page .inference-flow li:not(:last-child)::after { top: 45px; }

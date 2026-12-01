@@ -1,6 +1,12 @@
 # Model Risk
 
-## Current publication — local generated illustrations
+## Current refinement — smaller, quieter pictograms
+
+Owner requested smaller, less saturated pictograms on the same published page. Source `bf4069448be42df182774104691222031838c5e4` adds only image `scale: .75` and `filter: saturate(.55)` to the existing CSS rule. All27 generated-image instances display25% smaller, at55% saturation. Their layout boxes, text, controls, original image files and every other page remain unchanged. The existing80% document density is not reapplied. Direct PA for a one-rule native CSS refinement and pin/assertion updates; Pi/Codex overhead is not justified, OpenCode remains parked. No dependencies, inference, model acquisition or shared skill change.
+
+[Candidate](../docs/evidence/model-risk-pictogram-tone-2026-12-01/candidate.json) records the exact CSS replacement and retained resource hashes. Source checks cover1440/320 in light/dark, all27 image ratios/filter values, unchanged measured text geometry and no overflow; desktop/light and phone/dark captures retain recognizable labeled objects. Baseline `669a71e21410221b65c8d743d1a49eea7693dc9e` preserves the old CSS for rollback. Reuse unchanged content/controller/asset checks; publication stays on the same legacy `main:/` route under unchanged page authorization. Stop after exact-source live CSS and controls/fallback verification, documentation-only closure and clean synchronized Git. No additional owner code review recommended for this single display rule; optional live appearance check only. Publication verification pending.
+
+## Historical — local generated illustrations publication
 
 Owner approved the latest private design with "Ok lets commit and publish the last design proposal". The exact accepted `ai-car-explainer` checkpoint `848aad6e234f26705523a41e1abddf24171cb93e` is published at the existing https://busera.github.io/model-risk/ and car companion. Twelve selected local MOSS illustrations replace the rejected miniatures and the three cluttered figures; the shorter opening, nine risk categories, eighteen examples and native controls remain. The accepted uniform 80% rendering applies to these two pages, including phone/small-label scaling. Root profile, AEOS, AIRUM, shared DESIGN.md and the separate demo remain unchanged; their density work is preserved only on local branch `draft/site-density-2026-12-01` at checkpoint `11a12a9`.
 
