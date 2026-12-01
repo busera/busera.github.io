@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-12-01T13:39:47.812543+00:00",
+  "source_commit": "bf4069448be42df182774104691222031838c5e4",
+  "product_commit": "e87738445413718b209aedd9aba710b40f59c6a1",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46658214449,
+    "headSha": "e87738445413718b209aedd9aba710b40f59c6a1",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46658214449"
+  },
+  "pages_build": {
+    "commit": "e87738445413718b209aedd9aba710b40f59c6a1",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "live_resources": 38,
+  "unchanged_routes": {
+    "/": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2",
+    "/aeos/v2/": "51dd21e6ef1d2ffe3c4dc162010b7a705670d2c9c1de5df7223211d4fb33a723",
+    "/aeos/v2/reference.html": "9b60e94911c556964689fe01b12943b00374305ca2f969c99e15c8b2c77c4d26",
+    "/aeos/v2/document-map.html": "431161f530734ca447df9cf4dede41b4a37553509035fdb538e62fd0023bbc09",
+    "/airum/": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+  },
+  "runtime_delta": "Only local-art.css at runtime: image scale .75, saturation .55. No layout-box, image-source, HTML, controller, car or other-site changes.",
+  "source_geometry": {
+    "baseline": "851fd89da63b2af24fc1c26376193941e7820d63",
+    "delta": "Only one CSS rule adds scale .75 and saturation .55 to generated images. Layout boxes, labels, original images and controllers unchanged.",
+    "css_sha256": "831269b64feafa2939ea34a9bda737e3a436b94fd39431511fef00ff66b0ba6e",
+    "browser": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "images": 27,
+        "scale": 0.75,
+        "saturation": 0.55,
+        "image_ratio_verified": true,
+        "text_geometry_identical": true,
+        "page_overflow": false,
+        "root_zoom": "0.8"
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "images": 27,
+        "scale": 0.75,
+        "saturation": 0.55,
+        "image_ratio_verified": true,
+        "text_geometry_identical": true,
+        "page_overflow": false,
+        "root_zoom": "0.8"
+      },
+      {
+        "width": 320,
+        "theme": "light",
+        "images": 27,
+        "scale": 0.75,
+        "saturation": 0.55,
+        "image_ratio_verified": true,
+        "text_geometry_identical": true,
+        "page_overflow": false,
+        "root_zoom": "0.8"
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "images": 27,
+        "scale": 0.75,
+        "saturation": 0.55,
+        "image_ratio_verified": true,
+        "text_geometry_identical": true,
+        "page_overflow": false,
+        "root_zoom": "0.8"
+      }
+    ],
+    "scope_preserved": true,
+    "limits": [
+      "Chromium emulation, not Safari/physical-device qualification.",
+      "Image layout boxes intentionally unchanged; only image presentation is reduced."
+    ],
+    "publication_owner": "busera.github.io/model-risk/README.md"
+  },
+  "source_visual_review": {
+    "captures": [
+      "source-tone-1440-light.png",
+      "source-tone-320-dark.png"
+    ],
+    "observation": "Labeled illustrations remain recognizable at smaller size; no unintended clipping/overlap observed. Phone capture is the opening, not a full gallery inspection.",
+    "scope": "Parent observation, not physical-device or accessibility certification."
+  },
+  "browser": {
+    "images": {
+      "count": 27,
+      "correct": true,
+      "zoom": "0.8"
+    },
+    "keyboard_theme_reload": true,
+    "native_disclosure": true,
+    "car_round_trip_dark": true,
+    "profile_round_trip": true,
+    "reduced_motion": {
+      "motion": "off",
+      "animations": 0
+    },
+    "print": {
+      "examples": 18,
+      "filter": "saturate(0.55)"
+    },
+    "no_js": {
+      "theme": "light",
+      "controlsHidden": true,
+      "cards": 9,
+      "scale": "0.75",
+      "filter": "saturate(0.55)"
+    }
+  },
+  "cleanup": {
+    "closed": 1,
+    "remaining_task_pages": 0,
+    "unrelated": "untouched"
+  },
+  "tests": {
+    "pass": 4,
+    "fail": 0,
+    "transcript": "tests.tap"
+  },
+  "rollback_baseline": "669a71e21410221b65c8d743d1a49eea7693dc9e",
+  "limits": [
+    "Chromium emulation; Safari/physical-device qualification unclaimed.",
+    "Original image layout boxes retained, intentionally preserving text positions."
+  ],
+  "closure": "Documentation/evidence only; verify its run/build, candidate hashes, clean status and remote synchronization after this commit, not self-pinned."
+}

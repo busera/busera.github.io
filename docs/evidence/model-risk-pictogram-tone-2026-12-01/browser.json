@@ -1,0 +1,26 @@
+{
+  "images": {
+    "count": 27,
+    "correct": true,
+    "zoom": "0.8"
+  },
+  "keyboard_theme_reload": true,
+  "native_disclosure": true,
+  "car_round_trip_dark": true,
+  "profile_round_trip": true,
+  "reduced_motion": {
+    "motion": "off",
+    "animations": 0
+  },
+  "print": {
+    "examples": 18,
+    "filter": "saturate(0.55)"
+  },
+  "no_js": {
+    "theme": "light",
+    "controlsHidden": true,
+    "cards": 9,
+    "scale": "0.75",
+    "filter": "saturate(0.55)"
+  }
+}

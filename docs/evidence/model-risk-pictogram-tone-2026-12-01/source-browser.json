@@ -1,0 +1,46 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "images": 27,
+    "scale": 0.75,
+    "saturation": 0.55,
+    "image_ratio_verified": true,
+    "text_geometry_identical": true,
+    "page_overflow": false,
+    "root_zoom": "0.8"
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "images": 27,
+    "scale": 0.75,
+    "saturation": 0.55,
+    "image_ratio_verified": true,
+    "text_geometry_identical": true,
+    "page_overflow": false,
+    "root_zoom": "0.8"
+  },
+  {
+    "width": 320,
+    "theme": "light",
+    "images": 27,
+    "scale": 0.75,
+    "saturation": 0.55,
+    "image_ratio_verified": true,
+    "text_geometry_identical": true,
+    "page_overflow": false,
+    "root_zoom": "0.8"
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "images": 27,
+    "scale": 0.75,
+    "saturation": 0.55,
+    "image_ratio_verified": true,
+    "text_geometry_identical": true,
+    "page_overflow": false,
+    "root_zoom": "0.8"
+  }
+]

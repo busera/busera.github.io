@@ -1,0 +1,57 @@
+{
+  "baseline": "851fd89da63b2af24fc1c26376193941e7820d63",
+  "delta": "Only one CSS rule adds scale .75 and saturation .55 to generated images. Layout boxes, labels, original images and controllers unchanged.",
+  "css_sha256": "831269b64feafa2939ea34a9bda737e3a436b94fd39431511fef00ff66b0ba6e",
+  "browser": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "images": 27,
+      "scale": 0.75,
+      "saturation": 0.55,
+      "image_ratio_verified": true,
+      "text_geometry_identical": true,
+      "page_overflow": false,
+      "root_zoom": "0.8"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "images": 27,
+      "scale": 0.75,
+      "saturation": 0.55,
+      "image_ratio_verified": true,
+      "text_geometry_identical": true,
+      "page_overflow": false,
+      "root_zoom": "0.8"
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "images": 27,
+      "scale": 0.75,
+      "saturation": 0.55,
+      "image_ratio_verified": true,
+      "text_geometry_identical": true,
+      "page_overflow": false,
+      "root_zoom": "0.8"
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "images": 27,
+      "scale": 0.75,
+      "saturation": 0.55,
+      "image_ratio_verified": true,
+      "text_geometry_identical": true,
+      "page_overflow": false,
+      "root_zoom": "0.8"
+    }
+  ],
+  "scope_preserved": true,
+  "limits": [
+    "Chromium emulation, not Safari/physical-device qualification.",
+    "Image layout boxes intentionally unchanged; only image presentation is reduced."
+  ],
+  "publication_owner": "busera.github.io/model-risk/README.md"
+}
