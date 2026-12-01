@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'8ad12a7f3fac48d7d283c990f5a8596eced73ee1');
+  assert.equal(manifest.source_commit,'ae4387716fbc98db8088d1988ab13fbcf798a261');
   for(const [file,record] of Object.entries(manifest.files)){
     const bytes=readFileSync(resolve(root,'model-risk',file));
     assert.equal(hash(bytes),record.sha256,file);
@@ -70,6 +70,7 @@ test('Both packaged pages have working local resources, backlinks and model/car 
       const target=value.split('#')[0].split('?')[0];
       assert.ok(existsSync(resolve(root,'model-risk',target)),file+' '+value);
     }
+    assert.match(html,/<html lang="en" data-theme="light">/);
     assert.match(html,/class="portfolio-return" href="\.\.\/#ai-and-audit"/);
     assert.equal([...html.matchAll(/<h1\b/g)].length,1);
     assert.doesNotMatch(html,/\/Users\/|127\.0\.0\.1|localhost|<iframe/);

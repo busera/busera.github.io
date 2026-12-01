@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "8ad12a7f3fac48d7d283c990f5a8596eced73ee1",
+  "source_commit": "ae4387716fbc98db8088d1988ab13fbcf798a261",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Published; package-stage provenance is preserved here. Current publication state and verification are in README.md.",
   "html_edits": {
@@ -33,11 +33,6 @@
         "count": 1
       },
       {
-        "old": "src=\"../app.js\"",
-        "new": "src=\"app.js\"",
-        "count": 1
-      },
-      {
         "old": "<a href=\"#main\">",
         "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\">\u2190 Back to portfolio</a><a href=\"#main\">",
         "count": 1
@@ -67,13 +62,13 @@
     },
     "car.html": {
       "source": "three/car.html",
-      "source_sha256": "70176f85deb4f026bd7e08e5c8296048d0a6ff47f47ae0730feb024020c97451",
-      "sha256": "d3866952dc0a4af5c981c4110319dc9727a974e85f2e8b346d7f4ccfc136057c"
+      "source_sha256": "8c06de36a7aa01bf1efc8ad7345e966e1a7e55ea6cbd72edea9ccf16bb97edfc",
+      "sha256": "0c62985a8ba05c04adf85390ba9ef1c014ec72b2ae723467f2f9bbfd4fea48c9"
     },
     "index.html": {
       "source": "three/index.html",
-      "source_sha256": "866e657ebd7a26493840e663a88bd00e3b9e43db92a4bbe43aeedf226afaf8ea",
-      "sha256": "ffa31d42ae103742873d5d7c26a1970fb12efaa2700f18fb5bbaa4dfa62d4334"
+      "source_sha256": "385dd672fc05c41c8eb1c2d9814e1bb180277d2de2756b4cb8b0d00c81813f28",
+      "sha256": "b741863c11ca62607ef8d65e869919d36f7a15a795f1b27466e817faf68a6d13"
     },
     "model-focus.css": {
       "source": "three/model-focus.css",
@@ -97,8 +92,8 @@
     },
     "page-controls.js": {
       "source": "three/page-controls.js",
-      "source_sha256": "a8e9e190e4f6291b1cd2a5fdc6499524c3a1f527c86804e50a8503d9ae6086ff",
-      "sha256": "a8e9e190e4f6291b1cd2a5fdc6499524c3a1f527c86804e50a8503d9ae6086ff"
+      "source_sha256": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636",
+      "sha256": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636"
     },
     "readability.css": {
       "source": "three/readability.css",
@@ -149,6 +144,11 @@
       "source": "three/model-nuance.css",
       "source_sha256": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84",
       "sha256": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84"
+    },
+    "car-controls.js": {
+      "source": "three/car-controls.js",
+      "source_sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd",
+      "sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd"
     }
   },
   "reuse": "Accepted source layout/content/interaction evidence is reusable by byte identity except declared resource references and footer backlink. No source project is used at runtime."

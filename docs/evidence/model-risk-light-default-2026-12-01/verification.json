@@ -1,0 +1,17 @@
+{
+  "phase": "tested candidate; deployment/readback pending",
+  "source_tests": 33,
+  "site_tests": 13,
+  "unchanged": "Every tracked file outside declared package/test/README set is byte-identical to baseline.",
+  "baseline": "91bac87057660badfac47ab291a94c36221dcfc5",
+  "candidate": "candidate.json",
+  "snapshot_whitespace": "Exact before car HTML has native historical trailing spaces; preserved by baseline identity and excluded only from whitespace lint.",
+  "scope": [
+    "model-risk/README.md",
+    "model-risk/car.html",
+    "model-risk/index.html",
+    "model-risk/page-controls.js",
+    "model-risk/provenance.json",
+    "tests/model-risk.test.mjs"
+  ]
+}

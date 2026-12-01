@@ -1,0 +1,120 @@
+{
+  "source_commit": "ae4387716fbc98db8088d1988ab13fbcf798a261",
+  "resources": {
+    "model-risk/DEPENDENCIES.json": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9",
+    "model-risk/app.js": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce",
+    "model-risk/assets/reference.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "model-risk/assets/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "model-risk/car.html": "0c62985a8ba05c04adf85390ba9ef1c014ec72b2ae723467f2f9bbfd4fea48c9",
+    "model-risk/index.html": "b741863c11ca62607ef8d65e869919d36f7a15a795f1b27466e817faf68a6d13",
+    "model-risk/model-focus.css": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3",
+    "model-risk/model-graphs.css": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379",
+    "model-risk/model-risk-expansion.css": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d",
+    "model-risk/model-risks.css": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7",
+    "model-risk/page-controls.js": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636",
+    "model-risk/readability.css": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a",
+    "model-risk/scene.css": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db",
+    "model-risk/scene.js": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562",
+    "model-risk/styles.css": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f",
+    "model-risk/technical.css": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5",
+    "model-risk/vendor/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "model-risk/vendor/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "model-risk/vendor/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+    "model-risk/model-examples.js": "4667d39755e138068da0f84e78c6bc260b765694c8e94629c43a5b5a50634284",
+    "model-risk/model-nuance.css": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84",
+    "model-risk/car-controls.js": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd"
+  },
+  "changed_product": [
+    "index.html",
+    "car.html",
+    "page-controls.js",
+    "car-controls.js"
+  ],
+  "source_tests": 33,
+  "source_browser": [
+    {
+      "page": "/three/index.html",
+      "query": "",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/index.html",
+      "query": "?theme=dark",
+      "theme": "dark",
+      "background": "rgb(17, 26, 35)",
+      "osDark": true,
+      "pressed": "true"
+    },
+    {
+      "page": "/three/index.html",
+      "query": "?theme=light",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/index.html",
+      "query": "?theme=invalid",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/index.html",
+      "noJS": true,
+      "theme": "light",
+      "canvas": "#ffffff"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "?theme=dark",
+      "theme": "dark",
+      "background": "rgb(17, 26, 35)",
+      "osDark": true,
+      "pressed": "true"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "?theme=light",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/car.html",
+      "query": "?theme=invalid",
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "osDark": true,
+      "pressed": "false"
+    },
+    {
+      "page": "/three/car.html",
+      "noJS": true,
+      "theme": "light",
+      "canvas": "#ffffff"
+    },
+    {
+      "toggle_navigation": {
+        "page": "/three/car.html",
+        "theme": "dark",
+        "query": "dark"
+      }
+    }
+  ],
+  "previous_delivery": "91bac87057660badfac47ab291a94c36221dcfc5"
+}

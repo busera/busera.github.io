@@ -56,7 +56,7 @@
     motion.title = reducedMotion.matches ? 'Reduced motion follows your system preference' : 'Toggle animated transitions';
   }
   function syncTheme() {
-    const dark = selectedTheme ? selectedTheme === 'dark' : darkScheme.matches;
+    const dark = selectedTheme === 'dark';
     root.dataset.theme = dark ? 'dark' : 'light';
     theme.setAttribute('aria-pressed', String(dark));
     theme.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
