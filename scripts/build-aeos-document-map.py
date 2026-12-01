@@ -31,7 +31,7 @@ def render():
         cards.append(f'<li class="overview-node {node["class"]}" style="--x:{node["x"]:g}px;--y:{node["y"]:g}px;--w:{node["width"]:g}px;--h:{node["height"]:g}px"><a id="overview-{key}" data-overview-node="{key}" href="{node["href"]}"><span>{escape(node["kind"])}</span><strong>{escape(node["label"])}</strong></a></li>')
     theme_button = '<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/></svg></button>'
     return f'''<!DOCTYPE html>
-<html lang="en" class="reference-page map-page">
+<html lang="en" class="reference-page map-page" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -48,9 +48,11 @@ def render():
   <link rel="stylesheet" href="typography.css">
   <link rel="stylesheet" href="reference-navigation.css">
   <link rel="stylesheet" href="document-map.css">
+  <!-- PRODUCT-PRESENTATION --><link rel="stylesheet" href="../../assets/site-density.css"><link rel="stylesheet" href="../../assets/product-navigation.css"><!-- /PRODUCT-PRESENTATION -->
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <a class="portfolio-return" href="../../#ai-and-audit">← Back to portfolio</a>
   <header class="header ref-header">
     <a class="brand" href="index.html" aria-label="Back to the AEOS overview"><span class="mark">ae/</span><strong>AEOS</strong><span class="ref-edition">Document map</span></a>
     <nav aria-label="Page navigation"><a href="index.html">Overview</a><a href="reference.html">Full reference</a><a href="#relationships">Relationships</a></nav>

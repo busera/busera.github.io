@@ -1,0 +1,7 @@
+/* Portfolio return link, outside the existing sticky product navigation. */
+.portfolio-return { display: flex; align-items: center; min-height: 44px; width: min(1240px, calc(100% - 96px)); margin: 0 auto; color: var(--blue); font-size: 13px; text-decoration: none; }
+.portfolio-return:hover { text-decoration: underline; }
+.portfolio-return:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+@media (max-width: 1100px) { .portfolio-return { width: calc(100% - 64px); } }
+@media (max-width: 600px) { .portfolio-return { width: calc(100% - 40px); } }
+@media print { .portfolio-return { display: none; } }

@@ -4,6 +4,7 @@ import {readFileSync, existsSync} from 'node:fs';
 import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
+import {withoutProductPresentation} from './product-presentation-helpers.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const folder = 'previews/airum-product';
 const read = file => readFileSync(resolve(root, file), 'utf8');
@@ -67,10 +68,10 @@ test('Every tracked baseline file, including AEOS, profile and historical eviden
 
 test('Published AIRUM matches the reviewed visuals with resource relocation and the approved introduction menu link', () => {
   const expected = read('previews/airum-visuals/index.html').replaceAll('../../aeos/v2/', '../aeos/v2/').replace('../../images/favicon.ico', '../images/favicon.ico').replace('href="../../airum/airum.css"', 'href="airum.css"').replace('src="../../airum/script.js"', 'src="script.js"').replace('</nav>', '<a href="https://busera.github.io/AIRUM-public-demo/">AIRUM introduction</a></nav>');
-  assert.equal(read('airum/index.html'), expected);
+  assert.equal(withoutProductPresentation(read('airum/index.html')), expected);
   assert.match(read('airum/index.html'), /<h1 id="hero-title">Prepare your next <span>AI audit planning\.<\/span><\/h1>/);
   for (const name of ['airum.css', 'script.js']) assert.equal(read(`airum/${name}`), read(`${folder}/${name}`), name);
-  for (const [, ref] of read('airum/index.html').matchAll(/(?:href|src)="([^"]+)"/g)) {
+  for (const [, ref] of withoutProductPresentation(read('airum/index.html')).matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^https?:/.test(ref)) continue;
     const [file, fragment] = ref.split('#');
     const target = resolve(root, 'airum', file || 'index.html');

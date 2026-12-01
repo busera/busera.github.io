@@ -1,0 +1,39 @@
+{
+  "distinct_passing_contracts": 23,
+  "names": [
+    "Activation keeps the current origin and carries theme/search without an open redirect",
+    "All retired entry points open v2 without exposing any online archive",
+    "Canonical visuals equal the reviewed preview with relocation and the approved introduction menu link",
+    "Dedicated map and retained reference preserve the exact accepted identities and labelled relationships",
+    "Density reuses the established exact80% layer without a second font or layout scale",
+    "Document-map source still reproduces all fourteen documents and twenty relationships",
+    "Every actual connector meets source/target boundaries and avoids every card interior",
+    "Generated output is reproducible and palette/type/existing application controllers are frozen",
+    "Geometry check rejects the observed 17px endpoint-inside-card failure",
+    "Historical DESIGN adoption reconstructs exact prior content before the later map-navigation wave",
+    "Historical activation preserved shared palette, scripts, authored geometry and unrelated websites",
+    "Legacy deep links open the corresponding current reference section",
+    "Overview has a final primary reference CTA and compact four-part illustrative flow",
+    "Published AIRUM matches the reviewed visuals with resource relocation and the approved introduction menu link",
+    "Reference only replaces its large map; all original record bodies/startup/other diagrams stay byte-identical",
+    "The introduction menu link follows Explore further; its historical publication changed no other asset",
+    "Theme fallback alone changes; explicit URL selection and native controls stay intact",
+    "Three-page navigation has valid local resources/fragments, unique IDs and one H1 per page",
+    "Typography defines effective Model Risk roles and the approved small-text/navigation floors",
+    "aeos/v2/document-map.html adds exactly light default, one density layer and one portfolio backlink",
+    "aeos/v2/index.html adds exactly light default, one density layer and one portfolio backlink",
+    "aeos/v2/reference.html adds exactly light default, one density layer and one portfolio backlink",
+    "airum/index.html adds exactly light default, one density layer and one portfolio backlink"
+  ],
+  "trace": [
+    "initial-tests.tap",
+    "presentation-tests.tap",
+    "initial-airum-tests.tap",
+    "airum-tests.tap"
+  ],
+  "probe_corrections": [
+    "New backlink static check treated the root Jekyll route as a file; handle index.md and verify actual target live. No product fix.",
+    "Historical AIRUM menu-asset hash predated the AEOS document-map addition; pin that publication asset check to its actual21807ff commit. Current theme/default checked separately against9e7ad91."
+  ],
+  "omitted": "Unrelated all-site/historical baseline-freezer suite; no claim it is green."
+}

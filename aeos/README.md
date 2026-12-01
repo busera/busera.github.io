@@ -1,6 +1,12 @@
 # AEOS introduction website
 
-## Current publication — prominent reference entry and dedicated map
+## Current presentation update — density, portfolio return and light default
+
+Owner requested the established80% scale, a portfolio backlink and light default for AEOS V2, then commit/publication. Scope is the overview, reference and generated document-map page. Reuse the reviewed root-density layer from local checkpoint `11a12a9`, not its unrelated profile/demo changes. Add one top-of-page portfolio link per entry, outside the existing sticky header; keep all product copy, fourteen document identities/twenty relationships, palette, native controls and historical archives intact. Light applies even under a dark OS and without scripts; explicit dark/light URLs, toggle and linked reload continuity remain available. The shared active theme fallback also serves the named AIRUM introduction. No storage, network API, dependency, model or inference change.
+
+Direct PA for this bounded native presentation/default/backlink integration and focused contracts; Pi/Codex overhead is not justified, OpenCode remains parked. Clean recovery baseline: `9e7ad91683c1a2494a0094a458b5d1fb41e98f9e`. [Shared evidence](../docs/evidence/product-presentation-2026-12-01/) owns the four-page acceptance: exact content reconstruction, reproducible map, one80% layer, light under dark OS/no-JS, explicit theme round trips/reload, real portfolio returns and desktop/phone layout. Uniform scaling includes small labels/targets; it is not accessibility certification or exact browser-zoom emulation. Root profile, Model Risk and separately deployed AIRUM demo remain unchanged. Allow one diagnosed layout correction, then stop after exact-source Pages/live readback, documentation-only closure and clean synchronized Git. No additional owner code review recommended for the scoped presentation change; optional inspection is the top backlink and phone density. Publication verification pending.
+
+## Historical publication — prominent reference entry and dedicated map
 
 [Open the final reference section](https://busera.github.io/aeos/v2/#full-reference), [read the full reference](https://busera.github.io/aeos/v2/reference.html), or [explore the document map](https://busera.github.io/aeos/v2/document-map.html). The overview ends with a full-width four-part graphic and a primary reference button. The reference keeps its records/startup/smaller diagrams, while the complete map has its own wider page with correctly attached connectors, focus tracing, a relationship-list alternative and links back to each record. Existing map anchors remain at a compact reference entry with document shortcuts.
 

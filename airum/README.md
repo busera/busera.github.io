@@ -1,6 +1,12 @@
 # AIRUM website
 
-## Published introduction menu
+## Current presentation update — density, portfolio return and light default
+
+Owner requested the same80% scale, portfolio backlink and light default as AEOS V2, then commit/publication. Scope is https://busera.github.io/airum/, not the separately deployed demo. Product copy, diagrams, explorer/workflow controls and external demo destinations stay unchanged. One local density layer and a top portfolio link are added; the shared active theme fallback now defaults light under dark OS, including no-JS through the HTML attribute, while retaining explicit theme URLs and the toggle. No new dependencies, storage, API/model route or inference. Direct PA for a bounded native presentation/default/backlink integration; Pi/Codex overhead not justified, OpenCode parked. Recovery baseline: `9e7ad91683c1a2494a0094a458b5d1fb41e98f9e`.
+
+[Shared evidence](../docs/evidence/product-presentation-2026-12-01/) owns exact content preservation, scale/default/backlink checks and publication. Uniform scaling includes phone/small labels; no accessibility or exact Edge-zoom equivalence claim. Root profile, Model Risk and the demo remain unchanged. No additional owner code review recommended for this scoped presentation change; optional inspection is the opening on a phone. Publication verification pending.
+
+## Historical — introduction menu publication
 
 **AIRUM introduction** is live immediately after **Explore further** at **https://busera.github.io/airum/**. It reuses the existing introduction destination, `https://busera.github.io/AIRUM-public-demo/`, which redirects to `https://demo.airum.ai/`. Owner approved the addition and publication. Product commit `21807ffc228a67242e42b66b10a39e9fccc37aa3` changes one menu anchor; theme, scripts, diagrams, content and other sites are unchanged. Direct PA updated the affected parity assertions. [Menu verification](../docs/evidence/airum-menu-2026-11-29/verification.json) records eleven passing contracts, desktop/phone fit, inspected 320px capture, exact live resources and the keyboard destination/back journey. The baseline and exact prior source snapshot remain pinned in [before.json](../docs/evidence/airum-menu-2026-11-29/before.json). The closure is documentation/evidence only. No additional code review recommended; next action is to use the live menu. The page remains unlisted, not private.
 

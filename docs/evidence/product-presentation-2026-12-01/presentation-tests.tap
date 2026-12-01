@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: aeos/v2/index.html adds exactly light default, one density layer and one portfolio backlink
+ok 1 - aeos/v2/index.html adds exactly light default, one density layer and one portfolio backlink
+  ---
+  duration_ms: 14.072083
+  type: 'test'
+  ...
+# Subtest: aeos/v2/reference.html adds exactly light default, one density layer and one portfolio backlink
+ok 2 - aeos/v2/reference.html adds exactly light default, one density layer and one portfolio backlink
+  ---
+  duration_ms: 10.689791
+  type: 'test'
+  ...
+# Subtest: aeos/v2/document-map.html adds exactly light default, one density layer and one portfolio backlink
+ok 3 - aeos/v2/document-map.html adds exactly light default, one density layer and one portfolio backlink
+  ---
+  duration_ms: 12.50925
+  type: 'test'
+  ...
+# Subtest: airum/index.html adds exactly light default, one density layer and one portfolio backlink
+ok 4 - airum/index.html adds exactly light default, one density layer and one portfolio backlink
+  ---
+  duration_ms: 10.649625
+  type: 'test'
+  ...
+# Subtest: Theme fallback alone changes; explicit URL selection and native controls stay intact
+ok 5 - Theme fallback alone changes; explicit URL selection and native controls stay intact
+  ---
+  duration_ms: 18.848875
+  type: 'test'
+  ...
+# Subtest: Density reuses the established exact80% layer without a second font or layout scale
+ok 6 - Density reuses the established exact80% layer without a second font or layout scale
+  ---
+  duration_ms: 9.539709
+  type: 'test'
+  ...
+# Subtest: Document-map source still reproduces all fourteen documents and twenty relationships
+ok 7 - Document-map source still reproduces all fourteen documents and twenty relationships
+  ---
+  duration_ms: 49.861667
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 234.439583

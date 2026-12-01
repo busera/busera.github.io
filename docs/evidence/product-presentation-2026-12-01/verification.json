@@ -1,0 +1,145 @@
+{
+  "state": "local candidate verified; publication pending",
+  "trace_whitespace": "Preserve the native Node TAP failure trace initial-airum-tests.tap unchanged. Its two whitespace-only diagnostic lines are excluded from authored whitespace checks; product/source checks remain enabled.",
+  "baseline": "9e7ad91683c1a2494a0094a458b5d1fb41e98f9e",
+  "runtime_delta": [
+    "aeos/v2/index.html",
+    "aeos/v2/theme.js",
+    "aeos/v2/reference.html",
+    "aeos/v2/document-map.html",
+    "airum/index.html",
+    "assets/site-density.css",
+    "assets/product-navigation.css"
+  ],
+  "resource_count": 24,
+  "tests": {
+    "distinct_passing_contracts": 23,
+    "names": [
+      "Activation keeps the current origin and carries theme/search without an open redirect",
+      "All retired entry points open v2 without exposing any online archive",
+      "Canonical visuals equal the reviewed preview with relocation and the approved introduction menu link",
+      "Dedicated map and retained reference preserve the exact accepted identities and labelled relationships",
+      "Density reuses the established exact80% layer without a second font or layout scale",
+      "Document-map source still reproduces all fourteen documents and twenty relationships",
+      "Every actual connector meets source/target boundaries and avoids every card interior",
+      "Generated output is reproducible and palette/type/existing application controllers are frozen",
+      "Geometry check rejects the observed 17px endpoint-inside-card failure",
+      "Historical DESIGN adoption reconstructs exact prior content before the later map-navigation wave",
+      "Historical activation preserved shared palette, scripts, authored geometry and unrelated websites",
+      "Legacy deep links open the corresponding current reference section",
+      "Overview has a final primary reference CTA and compact four-part illustrative flow",
+      "Published AIRUM matches the reviewed visuals with resource relocation and the approved introduction menu link",
+      "Reference only replaces its large map; all original record bodies/startup/other diagrams stay byte-identical",
+      "The introduction menu link follows Explore further; its historical publication changed no other asset",
+      "Theme fallback alone changes; explicit URL selection and native controls stay intact",
+      "Three-page navigation has valid local resources/fragments, unique IDs and one H1 per page",
+      "Typography defines effective Model Risk roles and the approved small-text/navigation floors",
+      "aeos/v2/document-map.html adds exactly light default, one density layer and one portfolio backlink",
+      "aeos/v2/index.html adds exactly light default, one density layer and one portfolio backlink",
+      "aeos/v2/reference.html adds exactly light default, one density layer and one portfolio backlink",
+      "airum/index.html adds exactly light default, one density layer and one portfolio backlink"
+    ],
+    "trace": [
+      "initial-tests.tap",
+      "presentation-tests.tap",
+      "initial-airum-tests.tap",
+      "airum-tests.tap"
+    ],
+    "probe_corrections": [
+      "New backlink static check treated the root Jekyll route as a file; handle index.md and verify actual target live. No product fix.",
+      "Historical AIRUM menu-asset hash predated the AEOS document-map addition; pin that publication asset check to its actual21807ff commit. Current theme/default checked separately against9e7ad91."
+    ],
+    "omitted": "Unrelated all-site/historical baseline-freezer suite; no claim it is green."
+  },
+  "local_browser": {
+    "record": "local-browser.json",
+    "layout_states": 40,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "defaults_under_dark_os": [
+      {
+        "page": "aeos/v2/index.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "back": 1,
+        "scale": "0.8"
+      },
+      {
+        "page": "aeos/v2/reference.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "back": 1,
+        "scale": "0.8"
+      },
+      {
+        "page": "aeos/v2/document-map.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "back": 1,
+        "scale": "0.8"
+      },
+      {
+        "page": "airum/index.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "back": 1,
+        "scale": "0.8"
+      }
+    ],
+    "no_js": [
+      {
+        "page": "aeos/v2/index.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "toggleHidden": true,
+        "scale": "0.8",
+        "back": true
+      },
+      {
+        "page": "aeos/v2/reference.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "toggleHidden": true,
+        "scale": "0.8",
+        "back": true
+      },
+      {
+        "page": "aeos/v2/document-map.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "toggleHidden": true,
+        "scale": "0.8",
+        "back": true
+      },
+      {
+        "page": "airum/index.html",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "toggleHidden": true,
+        "scale": "0.8",
+        "back": true
+      }
+    ]
+  },
+  "visual_observations": {
+    "scope": "Parent observation of four named captures, not owner aesthetic acceptance or accessibility certification.",
+    "captures": {
+      "aeos-v2-index.html-1440-light.png": "Back to portfolio visible; no observed clipping or overlap in the changed opening.",
+      "airum-index.html-320-dark.png": "Back to portfolio visible; no observed clipping or overlap in the changed opening.",
+      "aeos-v2-index.html-320-dark.png": "Back to portfolio visible; no observed clipping or overlap in the changed opening.",
+      "airum-index.html-1440-light.png": "Back to portfolio visible; no observed clipping or overlap in the changed opening."
+    }
+  },
+  "limits": [
+    "Uniform scale includes phone/small labels and controls; owner-selected density, not accessibility certification or exact browser zoom.",
+    "Chromium emulation; Safari and physical devices not qualified.",
+    "Separately deployed AIRUM demo, root profile and Model Risk excluded.",
+    "No product copy, data, model, credential or deployment-binding change."
+  ],
+  "next_action": "Publish exact candidate through existing main:/ Pages binding, verify live hashes/journeys, then close with documentation-only commit."
+}

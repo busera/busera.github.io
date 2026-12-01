@@ -10,7 +10,7 @@
   let mode = readMode();
 
   function apply() {
-    const dark = mode === 'dark' || (mode === null && system.matches);
+    const dark = mode === 'dark';
     root.dataset.theme = dark ? 'dark' : 'light';
     document.querySelector('meta[name="theme-color"]').content = dark ? '#111a23' : '#ffffff';
     const button = document.getElementById('theme-toggle');
