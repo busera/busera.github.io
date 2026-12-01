@@ -1,0 +1,7 @@
+{
+  "contracts": 4,
+  "result": "PASS",
+  "unchanged_tracked_files": 927,
+  "exact_image_only_HTML_reconstruction": true,
+  "package_correction": "Full-file index write was refused as partially read; exact12 targeted URL patches reconciled the partial package. All39 resources subsequently hash-match. No inference repeated."
+}

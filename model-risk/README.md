@@ -1,6 +1,12 @@
 # Model Risk
 
-## Current refinement — starting overlap map
+## Current refinement: modern flat illustrations
+
+Owner accepted the three-concept sample and requested completing and publishing the full set. Source `2c51a9b240aff6333182794011815bd32332e1b1` replaces twelve selected images with flat blue-and-ink illustrations. Every word, example, anchor, layout rule, image-size/saturation treatment, theme/motion controller and the car remain unchanged. Direct PA for deterministic selection/packaging and focused contracts, with no new dependencies, model/API or shared configuration. Only selected WebPs and minimal provenance are promoted; originals remain preserved. Raw generations, prompts, native runtime records and model weights are not copied.
+
+[Candidate](../docs/evidence/model-risk-modern-art-2026-12-01/candidate.json) binds the source and retained resources. [Backup](../_backups/model-risk-modern-art-2026-12-01/manifest.json) preserves exact replaced package records at `1574fc9b31b2af3614b70ed1f4674b4154d2f55b`. Source checks cover ten contracts and ten actual-page width/theme states, with all27 uses of twelve images decoded. The prior layout, controls and car evidence is reused by unchanged bytes. Publication uses the existing legacy `main:/` route. No additional owner code review recommended for this asset-only revision; optional review is the updated map on a phone. Exact-source deployment/readback is pending. This supersedes older pending-modern-art statements below, not their historical evidence.
+
+## Historical: starting overlap map
 
 Owner requested the Where model risks overlap figure on top as a starting map, followed by commit/publication. Source `ec537dec99b68aa7bd26bba27c02fdc71de7fae5` moves the exact existing figure directly below the introduction and before the detailed risk cards. All map labels, artwork, nine links and the rest of the page remain unchanged; no CSS, controller, car or other-site change. Direct PA for a bounded native generator/order-contract and deterministic promotion; no new dependencies, model/API or inference. Modern-icon revision remains separate and pending, not included in this publication.
 

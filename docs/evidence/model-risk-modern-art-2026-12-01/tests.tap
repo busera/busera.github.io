@@ -1,0 +1,12 @@
+✔ Model Risk is one added sibling after AEOS/AIRUM; all prior profile content is preserved (195.146083ms)
+✔ New derived preview has current fingerprints and the Model Risk item without modifying prior previews (5.921334ms)
+✔ Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes (5.354084ms)
+✔ Both packaged pages have working local resources, backlinks and model/car links (2.0025ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 478.758709

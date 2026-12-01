@@ -1,8 +1,8 @@
 {
   "model": "OpenMOSS-Team/MOSS-Image-SFT BF16",
   "runtime": "mflux 0.24.0",
-  "processing": "Local generation; deterministic transparent WebP export.",
-  "source_commit": "848aad6e234f26705523a41e1abddf24171cb93e",
+  "processing": "Local MOSS generation, deterministic transparent WebP export, fixed two-blue-and-ink nearest-palette flattening with alpha unchanged.",
+  "source_commit": "2c51a9b240aff6333182794011815bd32332e1b1",
   "native_size": [
     512,
     512
@@ -16,65 +16,65 @@
   "rights": "Local model card declares Apache-2.0. No model weights distributed. Model licensing is not an output-rights warranty; original conceptual objects, no source photo, brand or third-party artwork copied.",
   "meaning": "Illustrative objects only. Labels, explanations and relationships are HTML, not generated evidence.",
   "files": {
-    "assets/generated-v1/adversarial.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/adversarial.webp",
-      "source_sha256": "a35c551f7af5536a539c55e4d7be0f17a8159641e3c7929e9684032173802d1b",
-      "sha256": "a35c551f7af5536a539c55e4d7be0f17a8159641e3c7929e9684032173802d1b"
+    "assets/generated-v2/adversarial-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/adversarial-flat.webp",
+      "source_sha256": "2a031e2265e9898acd42235697c03bc1511b54b443f02859f3f070473a3e6192",
+      "sha256": "2a031e2265e9898acd42235697c03bc1511b54b443f02859f3f070473a3e6192"
     },
-    "assets/generated-v1/build.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/build.webp",
-      "source_sha256": "f2f39e94a82836a015f8e463864087c65691ae03d6cf8420abf814bc7e98754b",
-      "sha256": "f2f39e94a82836a015f8e463864087c65691ae03d6cf8420abf814bc7e98754b"
+    "assets/generated-v2/build-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/build-flat.webp",
+      "source_sha256": "aa2cd02a76b350eed3d55e87f2210eb2abecc2b5a4d92df2de38180d82375b75",
+      "sha256": "aa2cd02a76b350eed3d55e87f2210eb2abecc2b5a4d92df2de38180d82375b75"
     },
-    "assets/generated-v1/harmful-assistance.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/harmful-assistance.webp",
-      "source_sha256": "82cb27fe3b931615c1487b4c0d5a2bbe04576965ac77448172163a2cbbe018b1",
-      "sha256": "82cb27fe3b931615c1487b4c0d5a2bbe04576965ac77448172163a2cbbe018b1"
+    "assets/generated-v2/harmful-assistance-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/harmful-assistance-flat.webp",
+      "source_sha256": "9ccec126c83a730cd3726f25e929b75edf1d5c88077b23035edf8e1b8dee3d8d",
+      "sha256": "9ccec126c83a730cd3726f25e929b75edf1d5c88077b23035edf8e1b8dee3d8d"
     },
-    "assets/generated-v1/input.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/input.webp",
-      "source_sha256": "f26d4d741844df2f4b7e0c44b406b3154b258e3f158df7d78288dd94167fd5ee",
-      "sha256": "f26d4d741844df2f4b7e0c44b406b3154b258e3f158df7d78288dd94167fd5ee"
+    "assets/generated-v2/input-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/input-flat.webp",
+      "source_sha256": "db3aedf712fa39d6fc4860ffdf836b383fc2d42f14f0c5c7ae46780020785bb3",
+      "sha256": "db3aedf712fa39d6fc4860ffdf836b383fc2d42f14f0c5c7ae46780020785bb3"
     },
-    "assets/generated-v1/memorization.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/memorization.webp",
-      "source_sha256": "e1fd32ee063fb14a4f30447720ba3ef94e28fbca1200dd2bfdba9aeca7330d70",
-      "sha256": "e1fd32ee063fb14a4f30447720ba3ef94e28fbca1200dd2bfdba9aeca7330d70"
+    "assets/generated-v2/memorization-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/memorization-v2-flat.webp",
+      "source_sha256": "ab7a72c8082d85fec6a4e9a5ef72b1069f71b7718fe4fd85828f90ef39187102",
+      "sha256": "ab7a72c8082d85fec6a4e9a5ef72b1069f71b7718fe4fd85828f90ef39187102"
     },
-    "assets/generated-v1/misalignment.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/misalignment.webp",
-      "source_sha256": "740da8eec200d02b07b64bdf98e10aed6a1d657e53653735457f22fbf5649d49",
-      "sha256": "740da8eec200d02b07b64bdf98e10aed6a1d657e53653735457f22fbf5649d49"
+    "assets/generated-v2/misalignment-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/misalignment-v2-flat.webp",
+      "source_sha256": "597a2443b088574b9eace541f629d9c428c8a3cb1f6bb32086d0773d0b4d086e",
+      "sha256": "597a2443b088574b9eace541f629d9c428c8a3cb1f6bb32086d0773d0b4d086e"
     },
-    "assets/generated-v1/model.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/model.webp",
-      "source_sha256": "720710f6cc2eaf4e76926e405e162cb56b2c05007d790be01b389a6d7077dea7",
-      "sha256": "720710f6cc2eaf4e76926e405e162cb56b2c05007d790be01b389a6d7077dea7"
+    "assets/generated-v2/model-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/model-flat.webp",
+      "source_sha256": "4957a54a1b3510578f3a7c301e65dd25c1f414a97ac8aaece15dfad415458ad6",
+      "sha256": "4957a54a1b3510578f3a7c301e65dd25c1f414a97ac8aaece15dfad415458ad6"
     },
-    "assets/generated-v1/modification.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/modification.webp",
-      "source_sha256": "12039085429caf57bfe60889dc08398a2d06c40ebd78d73b855a198aad579067",
-      "sha256": "12039085429caf57bfe60889dc08398a2d06c40ebd78d73b855a198aad579067"
+    "assets/generated-v2/modification-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/modification-flat.webp",
+      "source_sha256": "0a43a090434d8c5ecfa5cb78c8ed439ad87cbaa960d23bfa969d74f72d593112",
+      "sha256": "0a43a090434d8c5ecfa5cb78c8ed439ad87cbaa960d23bfa969d74f72d593112"
     },
-    "assets/generated-v1/output.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/output.webp",
-      "source_sha256": "61e29a9ad3c795e4938ac0c89726431eefb6af0c2c9f05d41a39ff9ed5ff20e8",
-      "sha256": "61e29a9ad3c795e4938ac0c89726431eefb6af0c2c9f05d41a39ff9ed5ff20e8"
+    "assets/generated-v2/output-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/output-v2-flat.webp",
+      "source_sha256": "5ab0b0bb5172ab9b66e825ee5e4c9e0a3dc9bef792f1a4fd2e8445be5c8066d0",
+      "sha256": "5ab0b0bb5172ab9b66e825ee5e4c9e0a3dc9bef792f1a4fd2e8445be5c8066d0"
     },
-    "assets/generated-v1/reliability-v2.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/reliability-v2.webp",
-      "source_sha256": "e734587003456e74bc643447778b9b57c32a415ed6c3425567a38857a9354dea",
-      "sha256": "e734587003456e74bc643447778b9b57c32a415ed6c3425567a38857a9354dea"
+    "assets/generated-v2/reliability-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/reliability-v2-flat.webp",
+      "source_sha256": "acabfed5e8beb1418c7cac375b8f437dbf689de832246f30d97bf350c45224ea",
+      "sha256": "acabfed5e8beb1418c7cac375b8f437dbf689de832246f30d97bf350c45224ea"
     },
-    "assets/generated-v1/software-v2.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/software-v2.webp",
-      "source_sha256": "effd731e1e52cb0aceb168c972c257007e8bfe5b770cd13ac303cb35dfd47e91",
-      "sha256": "effd731e1e52cb0aceb168c972c257007e8bfe5b770cd13ac303cb35dfd47e91"
+    "assets/generated-v2/software-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/software-flat.webp",
+      "source_sha256": "cfc4a54ee71e409529d6c5aebc48cae755ec247b8eca5d090284c88ff629f3b7",
+      "sha256": "cfc4a54ee71e409529d6c5aebc48cae755ec247b8eca5d090284c88ff629f3b7"
     },
-    "assets/generated-v1/tampering.webp": {
-      "source": "previews/model-risk-local-art/Assets/generated-v1/tampering.webp",
-      "source_sha256": "6ece28d8381cbb3602141596e78590b7840856fc4354ec89989dfa76639a9fee",
-      "sha256": "6ece28d8381cbb3602141596e78590b7840856fc4354ec89989dfa76639a9fee"
+    "assets/generated-v2/tampering-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/tampering-flat.webp",
+      "source_sha256": "86636e6084784ca2775f4c662fe9dd6358d88ae354547c6fd260f7274137fcb2",
+      "sha256": "86636e6084784ca2775f4c662fe9dd6358d88ae354547c6fd260f7274137fcb2"
     }
   }
 }

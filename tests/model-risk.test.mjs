@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'ec537dec99b68aa7bd26bba27c02fdc71de7fae5');
+  assert.equal(manifest.source_commit,'2c51a9b240aff6333182794011815bd32332e1b1');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -84,7 +84,8 @@ test('Both packaged pages have working local resources, backlinks and model/car 
   assert.equal([...main.matchAll(/<details class="model-risk"/g)].length,10); // nine risks plus upkeep in context
   assert.equal([...main.matchAll(/class="illustrated-risk-node"/g)].length,9);
   assert.equal([...main.matchAll(/<img class="[^"]*generated-art/g)].length,27);
-  const imagePaths=[...main.matchAll(/src="(assets\/generated-v1\/[^\"]+\.webp)"/g)].map(m=>m[1]);
+  const imagePaths=[...main.matchAll(/src="(assets\/generated-v2\/[^\"]+\.webp)"/g)].map(m=>m[1]);
+  assert.doesNotMatch(main,/src="assets\/generated-v1\//);
   assert.doesNotMatch(main,/src="Assets\//);
   assert.equal(new Set(imagePaths).size,12);
   for(const file of ['index.html','car.html']) assert.equal(read('model-risk/'+file).split('href="assets/site-density.css"').length-1,1);
