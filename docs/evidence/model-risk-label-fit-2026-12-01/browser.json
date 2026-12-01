@@ -1,0 +1,44 @@
+{
+  "label": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "height": 320,
+      "gap": "12px",
+      "padding": "24px 16px",
+      "captionLine": "24px",
+      "title": "The model",
+      "caption": "Learned behaviour<br>and model software"
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "height": 320,
+      "gap": "12px",
+      "padding": "24px 16px",
+      "captionLine": "24px",
+      "title": "The model",
+      "caption": "Learned behaviour<br>and model software"
+    }
+  ],
+  "inbound": "Portfolio backlink and actual profile entry verified before the selector probe failed.",
+  "keyboard_theme": "Native Enter changed light to dark.",
+  "probe_correction": "Theme decoration rewrites relative hrefs to absolute URLs; resumed link selection by resolved pathname, without changing product code.",
+  "journey": {
+    "path": "/model-risk/index.html",
+    "theme": "dark"
+  },
+  "native_disclosure": "Exact software summary toggled and restored.",
+  "no_js": {
+    "caption": "Learned behaviourand model software",
+    "hidden": true,
+    "height": 320
+  },
+  "reduced_motion": {
+    "scroll": "auto",
+    "disabled": true
+  },
+  "overrides_restored": true
+}

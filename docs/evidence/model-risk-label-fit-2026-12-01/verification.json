@@ -1,0 +1,97 @@
+{
+  "product_commit": "a991087fed535f0dd97cfb84dd2ba17dace032fa",
+  "source_commit": "48151b98e13afa517bace50acf73b326f1f7de8a",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46608143520,
+    "headSha": "a991087fed535f0dd97cfb84dd2ba17dace032fa",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46608143520"
+  },
+  "pages_build_commit": "a991087fed535f0dd97cfb84dd2ba17dace032fa",
+  "pages_build_status": "built",
+  "changed_runtime_files": [
+    "model-risk/model-risk-expansion.css"
+  ],
+  "css_sha256": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d",
+  "resources_verified": 19,
+  "pre_post_html_unchanged": [
+    "/",
+    "/model-risk/",
+    "/model-risk/car.html"
+  ],
+  "scope_preservation": {
+    "baseline": "cd32c46ac5763577c209ce9c3c4c8d2718d63055",
+    "prior_tracked_files_unchanged": 728,
+    "source_prior_tracked_files_unchanged": 226
+  },
+  "tests": {
+    "affected_source": 2,
+    "package": 4
+  },
+  "source_geometry_states": 10,
+  "live_browser": {
+    "label": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "overflow": false,
+        "height": 320,
+        "gap": "12px",
+        "padding": "24px 16px",
+        "captionLine": "24px",
+        "title": "The model",
+        "caption": "Learned behaviour<br>and model software"
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "overflow": false,
+        "height": 320,
+        "gap": "12px",
+        "padding": "24px 16px",
+        "captionLine": "24px",
+        "title": "The model",
+        "caption": "Learned behaviour<br>and model software"
+      }
+    ],
+    "inbound": "Portfolio backlink and actual profile entry verified before the selector probe failed.",
+    "keyboard_theme": "Native Enter changed light to dark.",
+    "probe_correction": "Theme decoration rewrites relative hrefs to absolute URLs; resumed link selection by resolved pathname, without changing product code.",
+    "journey": {
+      "path": "/model-risk/index.html",
+      "theme": "dark"
+    },
+    "native_disclosure": "Exact software summary toggled and restored.",
+    "no_js": {
+      "caption": "Learned behaviourand model software",
+      "hidden": true,
+      "height": 320
+    },
+    "reduced_motion": {
+      "scroll": "auto",
+      "disabled": true
+    },
+    "overrides_restored": true
+  },
+  "reuse": "The tested source CSS is byte-identical to the live package; HTML, all other styles, scripts, car and renderer are unchanged. Reuse prior full layout/renderer qualification rather than repeat it.",
+  "visual_review": {
+    "label-fit-light-1024.png": "Parent observed readable, contained title/caption with adequate spacing.",
+    "label-fit-dark-320.png": "Parent observed readable labels and aligned connector; no central clipping. Not owner aesthetic acceptance."
+  },
+  "captures_sha256": {
+    "label-fit-live-light-1440.png": "fdbbb7d0d0eb3a9f462be0e25d086203b9d081228583653450c623a6a2e2ca7a",
+    "label-fit-live-dark-320.png": "a437577eececcd5ce4c2f23a169d1bf038f26168f613474be0fc07d9714fce8a"
+  },
+  "limits": [
+    "Chromium/emulated widths, not Safari or physical-device qualification."
+  ],
+  "closure": "Documentation/evidence only; exact closure run, build commit, live identities and clean synchronized main are verified after this record commit, not self-pinned.",
+  "source_project": "ai-car-explainer",
+  "source_visual_evidence": "docs/evidence/three/label-fit/verification.json at source_commit",
+  "cleanup": {
+    "browser_target": "8BC8C79000DCCDDD15AFC9112827F243",
+    "absence_confirmed": true,
+    "note": "Initial Target.getTargetInfo returned browser scope, so nothing was closed. Reconciled the current URL against page targets; closed only the unique matching page and verified its absence. No task-owned server was started."
+  }
+}

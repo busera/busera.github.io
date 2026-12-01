@@ -1,6 +1,10 @@
 # Model Risk
 
-## Published and verified
+## Current centre-label spacing correction
+
+Published at https://busera.github.io/model-risk/#graph-weaknesses. The centre engine label has larger gaps, a text inset and more vertical room at narrower widths, without reducing font sizes or changing the wording. Source 48151b9 is promoted in product a991087; successful exact-source Pages run 46608143520 and the build API confirm deployment. Only model-risk-expansion.css changes at runtime; HTML, other graphs, car, shared theme and profile are unchanged. [Spacing verification](../docs/evidence/model-risk-label-fit-2026-12-01/verification.json) binds the source, live identities, ten source geometry states, focused tests and live controls/fallback checks. This closure changes only documentation/evidence; its deployment and clean synchronized Git are verified after the commit.
+
+## Historical — initial publication and verification
 
 **Website: https://busera.github.io/model-risk/**
 

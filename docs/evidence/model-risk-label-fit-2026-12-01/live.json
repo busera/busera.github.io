@@ -1,0 +1,38 @@
+{
+  "product_commit": "a991087fed535f0dd97cfb84dd2ba17dace032fa",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46608143520,
+    "headSha": "a991087fed535f0dd97cfb84dd2ba17dace032fa",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46608143520"
+  },
+  "build_commit": "a991087fed535f0dd97cfb84dd2ba17dace032fa",
+  "build_status": "built",
+  "resources": {
+    "DEPENDENCIES.json": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9",
+    "app.js": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce",
+    "assets/reference.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "assets/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "car.html": "d3866952dc0a4af5c981c4110319dc9727a974e85f2e8b346d7f4ccfc136057c",
+    "index.html": "22f8c6895b8fd71c4e154517a9a269c01de10ccbefaf4928db01ee4b794b9f2a",
+    "model-focus.css": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3",
+    "model-graphs.css": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379",
+    "model-risk-expansion.css": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d",
+    "model-risks.css": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7",
+    "page-controls.js": "a8e9e190e4f6291b1cd2a5fdc6499524c3a1f527c86804e50a8503d9ae6086ff",
+    "readability.css": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a",
+    "scene.css": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db",
+    "scene.js": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562",
+    "styles.css": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f",
+    "technical.css": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5",
+    "vendor/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "vendor/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "vendor/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+  },
+  "unchanged_live_routes": [
+    "/",
+    "/model-risk/",
+    "/model-risk/car.html"
+  ]
+}
