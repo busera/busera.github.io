@@ -1,0 +1,130 @@
+{
+  "product_commit": "ae3bb35dcc98a6f3d83e0379ca78f254693bf619",
+  "source_commit": "2c51a9b240aff6333182794011815bd32332e1b1",
+  "source_handoff_commit": "460cab40ec5b086528d0287337144dec07ec9fd7",
+  "source_handoff_state": "Documentation-only, clean, intentionally unpushed.",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46684171328,
+    "headSha": "ae3bb35dcc98a6f3d83e0379ca78f254693bf619",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46684171328"
+  },
+  "pages_build": {
+    "commit": "ae3bb35dcc98a6f3d83e0379ca78f254693bf619",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "resources": 39,
+  "unchanged_routes": 6,
+  "selected_images": 12,
+  "focused_contracts": 14,
+  "source_contracts": 10,
+  "package_contracts": 4,
+  "source_layout_states": 10,
+  "preservation": {
+    "contracts": 4,
+    "result": "PASS",
+    "unchanged_tracked_files": 927,
+    "exact_image_only_HTML_reconstruction": true,
+    "package_correction": "Full-file index write was refused as partially read; exact12 targeted URL patches reconciled the partial package. All39 resources subsequently hash-match. No inference repeated."
+  },
+  "live_browser": {
+    "inbound": {
+      "path": "/model-risk/",
+      "theme": "light",
+      "images": 27,
+      "modern": true
+    },
+    "probe_note": "First live layout probe ran before new CDN image loads completed; resumed at image decode, no product changes or repeated inbound journey. Bare-boolean reload assertion was a helper return-type mismatch; JSON-wrapped state confirms dark URL/theme/pressed after actual keyboard toggle and cache-bypassing reload. No replay.",
+    "layouts": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "images": 27,
+        "decoded": true,
+        "overflow": false,
+        "zoom": "0.8"
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "images": 27,
+        "decoded": true,
+        "overflow": false,
+        "zoom": "0.8"
+      }
+    ],
+    "keyboard_theme_reload": {
+      "theme": "dark",
+      "query": "dark",
+      "pressed": "true"
+    },
+    "native_disclosure": {
+      "open": true,
+      "examples": 2
+    },
+    "car_round_trip": [
+      {
+        "path": "/model-risk/car.html",
+        "theme": "dark"
+      },
+      {
+        "path": "/model-risk/index.html",
+        "theme": "dark"
+      }
+    ],
+    "portfolio_return": {
+      "path": "/",
+      "hash": "#ai-and-audit",
+      "target": true
+    },
+    "no_js": {
+      "theme": "light",
+      "background": "rgb(255, 255, 255)",
+      "toggleHidden": true,
+      "modern": true,
+      "images": 27,
+      "examples": 18,
+      "h1": true
+    },
+    "reduced_motion": {
+      "reduced": true,
+      "scroll": "auto",
+      "animations": 0
+    },
+    "print": {
+      "background": "rgb(255, 255, 255)",
+      "examples": 18
+    }
+  },
+  "cleanup": {
+    "restored": {
+      "toggleHidden": false,
+      "reduced": false,
+      "print": false
+    },
+    "preview_server": "None started for this wave; source inspected through file URLs.",
+    "generation_process": "proc_0856d24926d9 exited0; three corrective foreground runs exited0.",
+    "closed_task_targets": 1,
+    "remaining_task_targets": []
+  },
+  "review": {
+    "live-1440-light.png": "Changed live desktop map: no observed clipping/overlap, white matte or unintended icon text.",
+    "live-320-dark.png": "Changed live phone map: no observed clipping/overlap or white matte; ordinary viewport cropping."
+  },
+  "capture_sha256": {
+    "live-1440-light.png": "a6e88b90610101dc340a26ee66270b65021bdadc1e3f2f275c2dc53a458e12d3",
+    "live-320-dark.png": "a0d33eb07200fe14c0545a5c7f941000bf6159a8ea6b00052130dcce073098c6"
+  },
+  "reuse": "Unchanged CSS/type/controllers/car/content and native anchors retain previous evidence by exact source and package identity. Ten current source width/theme states and two live states check all27 new image uses.",
+  "limits": [
+    "Flat-paletted raster, not exact vector geometry.",
+    "Small edge roughness and tiny details remain.",
+    "Chromium emulation; no Safari/physical-device qualification.",
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Checked after its own deployment, not self-pinned; require documentation-only committed delta, successful exact closure run/build, repeated candidate and sibling hashes, clean synchronized main."
+}

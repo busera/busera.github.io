@@ -1,0 +1,69 @@
+{
+  "inbound": {
+    "path": "/model-risk/",
+    "theme": "light",
+    "images": 27,
+    "modern": true
+  },
+  "probe_note": "First live layout probe ran before new CDN image loads completed; resumed at image decode, no product changes or repeated inbound journey. Bare-boolean reload assertion was a helper return-type mismatch; JSON-wrapped state confirms dark URL/theme/pressed after actual keyboard toggle and cache-bypassing reload. No replay.",
+  "layouts": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "images": 27,
+      "decoded": true,
+      "overflow": false,
+      "zoom": "0.8"
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "images": 27,
+      "decoded": true,
+      "overflow": false,
+      "zoom": "0.8"
+    }
+  ],
+  "keyboard_theme_reload": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "native_disclosure": {
+    "open": true,
+    "examples": 2
+  },
+  "car_round_trip": [
+    {
+      "path": "/model-risk/car.html",
+      "theme": "dark"
+    },
+    {
+      "path": "/model-risk/index.html",
+      "theme": "dark"
+    }
+  ],
+  "portfolio_return": {
+    "path": "/",
+    "hash": "#ai-and-audit",
+    "target": true
+  },
+  "no_js": {
+    "theme": "light",
+    "background": "rgb(255, 255, 255)",
+    "toggleHidden": true,
+    "modern": true,
+    "images": 27,
+    "examples": 18,
+    "h1": true
+  },
+  "reduced_motion": {
+    "reduced": true,
+    "scroll": "auto",
+    "animations": 0
+  },
+  "print": {
+    "background": "rgb(255, 255, 255)",
+    "examples": 18
+  }
+}
