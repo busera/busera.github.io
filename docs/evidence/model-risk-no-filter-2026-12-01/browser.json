@@ -1,0 +1,50 @@
+{
+  "layouts": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "leftError": 0,
+      "rightError": 0,
+      "overflow": false,
+      "filter": false,
+      "filterScript": false,
+      "examples": 18,
+      "hidden": 0
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "leftError": 0,
+      "rightError": 0,
+      "overflow": false,
+      "filter": false,
+      "filterScript": false,
+      "examples": 18,
+      "hidden": 0
+    }
+  ],
+  "expanded": {
+    "key": true,
+    "cards": 9,
+    "examples": 18
+  },
+  "keyboard_theme_reload": true,
+  "car_round_trip": true,
+  "profile_round_trip": true,
+  "reduced_motion": {
+    "motion": "off",
+    "animations": 0,
+    "scroll": "auto"
+  },
+  "print": {
+    "examples": 18
+  },
+  "no_js": {
+    "theme": "light",
+    "controlsHidden": true,
+    "filter": false,
+    "examples": 18,
+    "visibleInCard": 2,
+    "canary": true
+  }
+}

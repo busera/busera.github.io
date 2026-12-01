@@ -1,0 +1,169 @@
+{
+  "timestamp": "2026-12-01T13:51:47.594659+00:00",
+  "source_commit": "2dbcd23ea3e3a31e663244d5f751337c21a1f311",
+  "product_commit": "53e4c437baf303ecc3b3cd6d0c8d57e6d68bc931",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 46660394302,
+    "headSha": "53e4c437baf303ecc3b3cd6d0c8d57e6d68bc931",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46660394302"
+  },
+  "build": {
+    "commit": "53e4c437baf303ecc3b3cd6d0c8d57e6d68bc931",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "runtime_delta": [
+    "model-risk/index.html",
+    "model-risk/local-art.css"
+  ],
+  "resources_verified": 38,
+  "unchanged_routes": {
+    "/": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2",
+    "/aeos/v2/": "51dd21e6ef1d2ffe3c4dc162010b7a705670d2c9c1de5df7223211d4fb33a723",
+    "/aeos/v2/reference.html": "9b60e94911c556964689fe01b12943b00374305ca2f969c99e15c8b2c77c4d26",
+    "/aeos/v2/document-map.html": "431161f530734ca447df9cf4dede41b4a37553509035fdb538e62fd0023bbc09",
+    "/airum/": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+  },
+  "source_browser": {
+    "layouts": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "overflow": false,
+        "leftError": 0,
+        "rightError": 0,
+        "borderTop": "1.25px",
+        "borderBottom": "1.25px",
+        "filter": false,
+        "filterScript": false,
+        "examples": 18,
+        "hiddenExamples": 0
+      },
+      {
+        "width": 1440,
+        "theme": "dark",
+        "overflow": false,
+        "leftError": 0,
+        "rightError": 0,
+        "borderTop": "1.25px",
+        "borderBottom": "1.25px",
+        "filter": false,
+        "filterScript": false,
+        "examples": 18,
+        "hiddenExamples": 0
+      },
+      {
+        "width": 320,
+        "theme": "light",
+        "overflow": false,
+        "leftError": 0,
+        "rightError": 0,
+        "borderTop": "1.25px",
+        "borderBottom": "1.25px",
+        "filter": false,
+        "filterScript": false,
+        "examples": 18,
+        "hiddenExamples": 0
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "overflow": false,
+        "leftError": 0,
+        "rightError": 0,
+        "borderTop": "1.25px",
+        "borderBottom": "1.25px",
+        "filter": false,
+        "filterScript": false,
+        "examples": 18,
+        "hiddenExamples": 0
+      }
+    ],
+    "native_disclosures": {
+      "key": true,
+      "card": true,
+      "visible": 2
+    },
+    "probe_correction": "Initial border assertion expected1px computed; zoom0.8 produces1.25px computed for the unchanged1px CSS border. Actual left/right alignment passed. Assert retained equal positive borders instead; no product correction."
+  },
+  "browser": {
+    "layouts": [
+      {
+        "width": 1440,
+        "theme": "light",
+        "leftError": 0,
+        "rightError": 0,
+        "overflow": false,
+        "filter": false,
+        "filterScript": false,
+        "examples": 18,
+        "hidden": 0
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "leftError": 0,
+        "rightError": 0,
+        "overflow": false,
+        "filter": false,
+        "filterScript": false,
+        "examples": 18,
+        "hidden": 0
+      }
+    ],
+    "expanded": {
+      "key": true,
+      "cards": 9,
+      "examples": 18
+    },
+    "keyboard_theme_reload": true,
+    "car_round_trip": true,
+    "profile_round_trip": true,
+    "reduced_motion": {
+      "motion": "off",
+      "animations": 0,
+      "scroll": "auto"
+    },
+    "print": {
+      "examples": 18
+    },
+    "no_js": {
+      "theme": "light",
+      "controlsHidden": true,
+      "filter": false,
+      "examples": 18,
+      "visibleInCard": 2,
+      "canary": true
+    }
+  },
+  "visual_review": {
+    "captures": [
+      "source-rules-1440-light.png",
+      "source-rules-320-dark.png"
+    ],
+    "observation": "Reading-key dividers align with card edges; filter buttons absent; no observed clipping/overlap. Ordinary viewport cropping only.",
+    "scope": "Parent observation, not owner aesthetic acceptance or physical-device certification."
+  },
+  "tests": {
+    "source_contracts": 8,
+    "package_contracts": 4,
+    "package_transcript": "tests.tap"
+  },
+  "cleanup": {
+    "closed": 1,
+    "remaining_task_pages": 0,
+    "unrelated": "untouched",
+    "emulation_overrides": "restored"
+  },
+  "limits": [
+    "Chromium emulation; Safari/physical-device qualification unclaimed."
+  ],
+  "upstream_annotations": [
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Documentation/evidence only, checked after its own deployment and not self-pinned."
+}
