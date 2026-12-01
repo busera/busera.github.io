@@ -1,0 +1,346 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "background": "radial-gradient(circle, rgba(33, 101, 140, 0.12) 0.8px, rgba(0, 0, 0, 0) 1px)",
+    "size": "24px 24px",
+    "overflow": false,
+    "text": [
+      {
+        "text": "UnderstandingAI model risks.",
+        "x": 144,
+        "y": 247.625,
+        "width": 526.921875,
+        "height": 115.90625
+      },
+      {
+        "text": "A model can be flawed, manipulated or wrong, even before its output is put to use.",
+        "x": 144,
+        "y": 385.921875,
+        "width": 428.734375,
+        "height": 55.40625
+      },
+      {
+        "text": "The application and its use shape what happens next.",
+        "x": 750.3125,
+        "y": 517.453125,
+        "width": 201.828125,
+        "height": 38.390625
+      },
+      {
+        "text": "Look insidethe model.",
+        "x": 417.28125,
+        "y": 810.03125,
+        "width": 498.578125,
+        "height": 82.5625
+      },
+      {
+        "text": "The model, its weaknessesand their consequences.",
+        "x": 144,
+        "y": 2034.015625,
+        "width": 610.828125,
+        "height": 82.5625
+      },
+      {
+        "text": "A good engine does not make every journey safe.",
+        "x": 144,
+        "y": 4038,
+        "width": 449.984375,
+        "height": 197.96875
+      },
+      {
+        "text": "What can limit or amplify harm?",
+        "x": 144,
+        "y": 4422.703125,
+        "width": 560,
+        "height": 41.28125
+      },
+      {
+        "text": "How context and use change the risks",
+        "x": 144,
+        "y": 5445.65625,
+        "width": 1152,
+        "height": 41.28125
+      },
+      {
+        "text": "Put it in perspective.",
+        "x": 144,
+        "y": 6123.0625,
+        "width": 1152,
+        "height": 41.28125
+      },
+      {
+        "text": "\u2190 Back to portfolio",
+        "x": 868.75,
+        "y": 6370.484375,
+        "width": 91.40625,
+        "height": 35.1875
+      },
+      {
+        "text": "Back to top \u2191",
+        "x": 1232.90625,
+        "y": 6370.484375,
+        "width": 63.09375,
+        "height": 35.1875
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "background": "radial-gradient(circle, rgba(135, 200, 237, 0.1) 0.8px, rgba(0, 0, 0, 0) 1px)",
+    "size": "24px 24px",
+    "overflow": false,
+    "text": [
+      {
+        "text": "UnderstandingAI model risks.",
+        "x": 144,
+        "y": 247.625,
+        "width": 526.921875,
+        "height": 115.90625
+      },
+      {
+        "text": "A model can be flawed, manipulated or wrong, even before its output is put to use.",
+        "x": 144,
+        "y": 385.921875,
+        "width": 428.734375,
+        "height": 55.40625
+      },
+      {
+        "text": "The application and its use shape what happens next.",
+        "x": 750.3125,
+        "y": 517.453125,
+        "width": 201.828125,
+        "height": 38.390625
+      },
+      {
+        "text": "Look insidethe model.",
+        "x": 417.28125,
+        "y": 810.03125,
+        "width": 498.578125,
+        "height": 82.5625
+      },
+      {
+        "text": "The model, its weaknessesand their consequences.",
+        "x": 144,
+        "y": 2034.015625,
+        "width": 610.828125,
+        "height": 82.5625
+      },
+      {
+        "text": "A good engine does not make every journey safe.",
+        "x": 144,
+        "y": 4038,
+        "width": 449.984375,
+        "height": 197.96875
+      },
+      {
+        "text": "What can limit or amplify harm?",
+        "x": 144,
+        "y": 4422.703125,
+        "width": 560,
+        "height": 41.28125
+      },
+      {
+        "text": "How context and use change the risks",
+        "x": 144,
+        "y": 5445.65625,
+        "width": 1152,
+        "height": 41.28125
+      },
+      {
+        "text": "Put it in perspective.",
+        "x": 144,
+        "y": 6123.0625,
+        "width": 1152,
+        "height": 41.28125
+      },
+      {
+        "text": "\u2190 Back to portfolio",
+        "x": 868.75,
+        "y": 6370.484375,
+        "width": 91.40625,
+        "height": 35.1875
+      },
+      {
+        "text": "Back to top \u2191",
+        "x": 1232.90625,
+        "y": 6370.484375,
+        "width": 63.09375,
+        "height": 35.1875
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "theme": "light",
+    "background": "radial-gradient(circle, rgba(33, 101, 140, 0.12) 0.8px, rgba(0, 0, 0, 0) 1px)",
+    "size": "24px 24px",
+    "overflow": false,
+    "text": [
+      {
+        "text": "UnderstandingAI model risks.",
+        "x": 16,
+        "y": 172.484375,
+        "width": 288,
+        "height": 73.5
+      },
+      {
+        "text": "A model can be flawed, manipulated or wrong, even before its output is put to use.",
+        "x": 16,
+        "y": 268.375,
+        "width": 288,
+        "height": 75.234375
+      },
+      {
+        "text": "The application and its use shape what happens next.",
+        "x": 33,
+        "y": 766.265625,
+        "width": 254,
+        "height": 35.84375
+      },
+      {
+        "text": "Look insidethe model.",
+        "x": 16,
+        "y": 1132.421875,
+        "width": 288,
+        "height": 34.046875
+      },
+      {
+        "text": "The model, its weaknessesand their consequences.",
+        "x": 16,
+        "y": 2751.734375,
+        "width": 288,
+        "height": 136.1875
+      },
+      {
+        "text": "A good engine does not make every journey safe.",
+        "x": 16,
+        "y": 5741.5,
+        "width": 288,
+        "height": 102.140625
+      },
+      {
+        "text": "What can limit or amplify harm?",
+        "x": 16,
+        "y": 6362.890625,
+        "width": 288,
+        "height": 68.09375
+      },
+      {
+        "text": "How context and use change the risks",
+        "x": 16,
+        "y": 8207.8125,
+        "width": 288,
+        "height": 68.09375
+      },
+      {
+        "text": "Put it in perspective.",
+        "x": 16,
+        "y": 9355.15625,
+        "width": 288,
+        "height": 34.046875
+      },
+      {
+        "text": "\u2190 Back to portfolio",
+        "x": 16,
+        "y": 9705.0625,
+        "width": 91.40625,
+        "height": 35.1875
+      },
+      {
+        "text": "Back to top \u2191",
+        "x": 240.90625,
+        "y": 9705.0625,
+        "width": 63.09375,
+        "height": 35.1875
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "background": "radial-gradient(circle, rgba(135, 200, 237, 0.1) 0.8px, rgba(0, 0, 0, 0) 1px)",
+    "size": "24px 24px",
+    "overflow": false,
+    "text": [
+      {
+        "text": "UnderstandingAI model risks.",
+        "x": 16,
+        "y": 172.484375,
+        "width": 288,
+        "height": 73.5
+      },
+      {
+        "text": "A model can be flawed, manipulated or wrong, even before its output is put to use.",
+        "x": 16,
+        "y": 268.375,
+        "width": 288,
+        "height": 75.234375
+      },
+      {
+        "text": "The application and its use shape what happens next.",
+        "x": 33,
+        "y": 766.265625,
+        "width": 254,
+        "height": 35.84375
+      },
+      {
+        "text": "Look insidethe model.",
+        "x": 16,
+        "y": 1132.421875,
+        "width": 288,
+        "height": 34.046875
+      },
+      {
+        "text": "The model, its weaknessesand their consequences.",
+        "x": 16,
+        "y": 2751.734375,
+        "width": 288,
+        "height": 136.1875
+      },
+      {
+        "text": "A good engine does not make every journey safe.",
+        "x": 16,
+        "y": 5741.5,
+        "width": 288,
+        "height": 102.140625
+      },
+      {
+        "text": "What can limit or amplify harm?",
+        "x": 16,
+        "y": 6362.890625,
+        "width": 288,
+        "height": 68.09375
+      },
+      {
+        "text": "How context and use change the risks",
+        "x": 16,
+        "y": 8207.8125,
+        "width": 288,
+        "height": 68.09375
+      },
+      {
+        "text": "Put it in perspective.",
+        "x": 16,
+        "y": 9355.15625,
+        "width": 288,
+        "height": 34.046875
+      },
+      {
+        "text": "\u2190 Back to portfolio",
+        "x": 16,
+        "y": 9705.0625,
+        "width": 91.40625,
+        "height": 35.1875
+      },
+      {
+        "text": "Back to top \u2191",
+        "x": 240.90625,
+        "y": 9705.0625,
+        "width": 63.09375,
+        "height": 35.1875
+      }
+    ]
+  }
+]

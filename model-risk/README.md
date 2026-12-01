@@ -1,6 +1,12 @@
 # Model Risk
 
-## Published V3
+## V3 background-dot refinement
+
+Owner requested a faint dotted background on the accepted V3. Source `5dddeed78d51be667242f1d2b6827bf0a3ae45ec` adds only two theme-specific dot colours and the 24px radial background rule. Dark mode remains dark; the existing print reset removes the dots. Content, layout, type, artwork, motion, scripts, previous edition, car, profile and other products are unchanged. Direct PA for this bounded CSS/test/pin activity; Pi/Codex overhead adds no benefit and OpenCode stays parked. Existing same-page publication authorization and legacy `main:/` Pages route are unchanged.
+
+[Candidate](../docs/evidence/model-risk-dots-2026-12-01/candidate.json) and [source verification](../docs/evidence/model-risk-dots-2026-12-01/source-verification.json) bind exact source/package CSS, nine source contracts, reproducible output and fourteen package/profile checks. Four local light/dark × desktop/phone states retain measured text geometry and have no horizontal overflow; print-from-dark clears the grid. Parent observations of the desktop/light and phone/dark captures find visible, unobtrusive dots without reading interference, not owner aesthetic acceptance. [Backup](../_backups/model-risk-dots-2026-12-01/manifest.json) preserves prior CSS at delivery checkpoint `58aa572a07c39a6ba88e1522370177d2f12dfa2c`. Publication readback follows the existing bounded route; reuse unchanged interaction and Safari-image evidence by artifact identity. No fresh full Safari/physical-device qualification is claimed. This repository owns publication; source remains local/unpushed.
+
+## Historical: initial V3 publication
 
 Owner explicitly requested integrating and publishing the reviewed `previews/model-risk-v3/index.html` from source checkpoint `e51d1d6934c10b03cd34ce4eedd55f4cc7698b48`. Direct PA for deterministic packaging and focused test adaptations; Pi/Codex coordination offers no benefit for exact static-file promotion, and OpenCode stays parked. Delivery recovery baseline is `1b17a7867caf01d9b1f24247a377f96962bfdd3f`. Existing legacy `main:/` Pages binding only; no dependencies, inference, credentials, workflow/settings, profile, car or other-product changes.
 

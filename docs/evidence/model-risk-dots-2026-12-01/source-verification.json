@@ -1,0 +1,24 @@
+{
+  "source_baseline": "a23db09e571b44f7868843562004978619aca769",
+  "delivery_baseline": "58aa572a07c39a6ba88e1522370177d2f12dfa2c",
+  "changed_source_files": [
+    "CONTINUE.md",
+    "README.md",
+    "previews/model-risk-v3/README.md",
+    "previews/model-risk-v3/styles.css",
+    "previews/model-risk-v3/test_v3.py",
+    "tasks/CAR-001.md"
+  ],
+  "unchanged_source_files": 616,
+  "css_sha256": "6a28d3f5c3226e2e70325d1cfe50fbafe798f9b2c230848b81e6264667e4d1b9",
+  "css_only_six_additions": true,
+  "source_contracts_passed": 9,
+  "build_reproducible": true,
+  "first_grid_regression": "Failed before CSS existed; passes after six CSS additions.",
+  "visual_observations": {
+    "light-desktop.png": "Faint visible dots, unobtrusive; text readable.",
+    "dark-phone.png": "Faint unobtrusive dots; text distinguishable; ordinary viewport cropping, not clipping."
+  },
+  "review_scope": "Parent observation, not owner aesthetic acceptance.",
+  "new_markdown_links_resolve": true
+}
