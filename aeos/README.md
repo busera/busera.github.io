@@ -1,6 +1,16 @@
 # AEOS introduction website
 
-## Current presentation update — density, portfolio return and light default
+## Current publication: V3 overview, full reference and document map
+
+[Open AEOS](https://busera.github.io/aeos/), [read the full reference](https://busera.github.io/aeos/v3/reference.html), or [explore the document map](https://busera.github.io/aeos/v3/document-map.html). V3 puts the product definition and benefits first, with an explainer graph, a four-stage engagement slideshow, capabilities and the established audit principles. Its detailed reference and map use matching presentation while retaining the existing document content and relationships. [V2 remains the previous edition](https://busera.github.io/aeos/v2/).
+
+Owner approved commit/publication and explicitly selected an isolated AEOS-only release, leaving the publisher's two earlier governance commits local. Direct PA promoted thirteen owned runtime files from source `70a6d82c05669dc4997bec23340ef1d9f56e2438`, without copying source governance, memory records, screenshots or dependency mirrors. Product `1b62d658d33e050563ee88ca25492e00a3b55fc4` passed Pages run `46991765361` and the exact built-commit check. Existing legacy Pages `main:/`, all V2 bytes, shared assets and unrelated websites stayed unchanged. The isolated `publish/aeos-v3` branch owns this delivery; the original local `main` was not merged, rebased or pushed.
+
+[Publication verification](../docs/evidence/aeos-v3-publication/verification.json) binds the source, tests, live resources, actual navigation/theme/fallback checks, inspected captures and cleanup. Fifteen focused contracts pass with the same one pre-existing V2 stylesheet-expectation failure and no new failures. All twenty-nine live resources match; seven unaffected routes match their prepublication hashes. The earlier expanded-state, five-width and contrast checks are reused by exact source identity. The source project owns future authoring; this delivery record owns publication state.
+
+Recommended owner review: open the first screen, try the engagement stages, then follow Full reference to the document map and back to a record. No additional code review is recommended for this bounded publication. Chromium checks are not physical-device/Safari acceptance or full accessibility certification. The retained noindex marker discourages indexing but the page is public and linked from the portfolio. A nonblocking platform Node-runtime warning remains out of scope. Next action: use the updated page. The documentation-only closure is checked after its own deployment, not self-pinned.
+
+## Historical presentation update — density, portfolio return and light default
 
 Owner requested the established80% scale, a portfolio backlink and light default for AEOS V2, then commit/publication. Scope is the overview, reference and generated document-map page. Reuse the reviewed root-density layer from local checkpoint `11a12a9`, not its unrelated profile/demo changes. Add one top-of-page portfolio link per entry, outside the existing sticky header; keep all product copy, fourteen document identities/twenty relationships, palette, native controls and historical archives intact. Light applies even under a dark OS and without scripts; explicit dark/light URLs, toggle and linked reload continuity remain available. The shared active theme fallback also serves the named AIRUM introduction. No storage, network API, dependency, model or inference change.
 

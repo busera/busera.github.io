@@ -1,0 +1,302 @@
+{
+  "timestamp": "2026-12-02T23:15:40.915193+00:00",
+  "product_commit": "1b62d658d33e050563ee88ca25492e00a3b55fc4",
+  "source_commit": "70a6d82c05669dc4997bec23340ef1d9f56e2438",
+  "deployment": {
+    "run_id": 46991765361,
+    "run": {
+      "conclusion": "success",
+      "headSha": "1b62d658d33e050563ee88ca25492e00a3b55fc4",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/46991765361"
+    },
+    "build": {
+      "url": "https://api.github.com/repos/busera/busera.github.io/pages/builds/1426046936",
+      "status": "built",
+      "error": {
+        "message": null
+      },
+      "pusher": {
+        "login": "busera",
+        "id": 20663020,
+        "node_id": "MDQ6VXNlcjIwNjYzMDIw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/20663020?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/busera",
+        "html_url": "https://github.com/busera",
+        "followers_url": "https://api.github.com/users/busera/followers",
+        "following_url": "https://api.github.com/users/busera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/busera/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/busera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/busera/subscriptions",
+        "organizations_url": "https://api.github.com/users/busera/orgs",
+        "repos_url": "https://api.github.com/users/busera/repos",
+        "events_url": "https://api.github.com/users/busera/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/busera/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "commit": "1b62d658d33e050563ee88ca25492e00a3b55fc4",
+      "duration": 42859,
+      "created_at": "2026-12-02T23:08:12Z",
+      "updated_at": "2026-12-02T23:08:54Z"
+    }
+  },
+  "runtime_files": 13,
+  "resources_matching": 29,
+  "unchanged_live_routes": 7,
+  "preserved_tracked_files": 990,
+  "focused_tests": {
+    "tests": 16,
+    "pass": 15,
+    "fail": 1,
+    "new_failures": 0,
+    "preexisting_failures": [
+      "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+    ],
+    "fixture_correction": "Principle contract uses shipped data-core-principle, not invented id; product unchanged."
+  },
+  "live_layout_states": [
+    {
+      "path": "/aeos/v3/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "badFragments": [],
+      "toggleHeight": 44
+    },
+    {
+      "path": "/aeos/v3/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "badFragments": [],
+      "toggleHeight": 44
+    },
+    {
+      "path": "/aeos/v3/reference.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "badFragments": [],
+      "toggleHeight": 44
+    },
+    {
+      "path": "/aeos/v3/reference.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "badFragments": [],
+      "toggleHeight": 44
+    },
+    {
+      "path": "/aeos/v3/document-map.html",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "badFragments": [],
+      "toggleHeight": 44
+    },
+    {
+      "path": "/aeos/v3/document-map.html",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "h1": 1,
+      "robots": "noindex, nofollow",
+      "badFragments": [],
+      "toggleHeight": 44
+    }
+  ],
+  "live_browser": {
+    "inbound_journey": {
+      "url": "https://busera.github.io/aeos/v3/",
+      "theme": "light",
+      "h1": "Plan, execute and reportaudit engagements faster."
+    },
+    "reuse": "Source candidate equals the reviewed V3 HTML/CSS/JS byte-for-byte; earlier five-width/expanded-state/contrast evidence stands by identity.",
+    "slides": [
+      {
+        "visible": [
+          "stage-plan"
+        ],
+        "selected": "tab-plan"
+      },
+      {
+        "visible": [
+          "stage-execute"
+        ],
+        "selected": "tab-execute"
+      },
+      {
+        "visible": [
+          "stage-document"
+        ],
+        "selected": "tab-document"
+      },
+      {
+        "visible": [
+          "stage-report"
+        ],
+        "selected": "tab-report"
+      }
+    ],
+    "keyboard_theme": {
+      "theme": "dark",
+      "pressed": "true",
+      "query": "dark"
+    },
+    "native_disclosure": "opened and closed by its summary",
+    "reference": {
+      "path": "/aeos/v3/reference.html",
+      "theme": "dark",
+      "query": "dark"
+    },
+    "map": {
+      "path": "/aeos/v3/document-map.html",
+      "theme": "dark"
+    },
+    "map_to_record": {
+      "path": "/aeos/v3/reference.html",
+      "hash": "#doc-ewp",
+      "theme": "dark",
+      "open": true
+    },
+    "cache_bypassing_reload": {
+      "theme": "dark",
+      "open": true,
+      "hash": "#doc-ewp"
+    },
+    "overview_return": {
+      "path": "/aeos/v3/index.html",
+      "theme": "dark"
+    }
+  },
+  "fallbacks": {
+    "no_js_entry": {
+      "path": "/aeos/v3/",
+      "enhanced": false,
+      "themeToggleHidden": true,
+      "stages": [
+        "stage-plan",
+        "stage-execute",
+        "stage-document",
+        "stage-report"
+      ],
+      "graphVisible": true,
+      "canary": "Plan, execute and reportaudit engagements faster."
+    },
+    "no_js_reference.html": {
+      "path": "/aeos/v3/reference.html",
+      "h1": "The working model behind your audit engagement.",
+      "theme": "light",
+      "toggleHidden": true,
+      "overflow": false,
+      "mainVisible": true
+    },
+    "no_js_document-map.html": {
+      "path": "/aeos/v3/document-map.html",
+      "h1": "Follow the records behind each result.",
+      "theme": "light",
+      "toggleHidden": true,
+      "overflow": false,
+      "mainVisible": true
+    },
+    "reduced_motion": {
+      "reduce": true,
+      "disabled": true,
+      "scroll": "auto"
+    },
+    "motion_probe_note": "First immediate read preceded the preference-change listener (disabled=false); subsequent stable read passed with no product change.",
+    "print": {
+      "print": true,
+      "stages": [
+        "stage-plan",
+        "stage-execute",
+        "stage-document",
+        "stage-report"
+      ],
+      "graphVisible": true
+    },
+    "legacy_entry_and_restored_overrides": {
+      "path": "/aeos/v3/reference.html",
+      "hash": "#controls",
+      "theme": "dark",
+      "target": true,
+      "reduce": false,
+      "print": false,
+      "toggleHidden": false
+    },
+    "portfolio_return": {
+      "path": "/",
+      "hash": "#ai-and-audit",
+      "title": "\ud83d\udc34 Andr\u00e9 Buser | AI governance, risk and independent assurance.",
+      "contentPresent": true
+    },
+    "portfolio_probe_note": "The first name canary failed on accented Andr\u00e9 in the unchanged portfolio. Accent-normalized canary passed on the already-completed return; no page changed and no journey replayed.",
+    "task_browser_target": "b1c77476-8fbc-4749-95a7-e4a669aba0b4"
+  },
+  "captures": {
+    "overview-1440-dark.png": {
+      "sha256": "bcc291cf7ccad921709e59d984a9bc4414ad6b2a962ba769fabefe404c3e28c6",
+      "observation": "Parent inspected for clipping, overlap and readability; no clear defect. Ordinary viewport cropping is not a defect."
+    },
+    "overview-320-light.png": {
+      "sha256": "0fb7f29992be57c59b638bb1e59be51f186ec6cb096844c2b3a0e39fa02a0235",
+      "observation": "Parent inspected for clipping, overlap and readability; no clear defect. Ordinary viewport cropping is not a defect."
+    },
+    "reference-320-light.png": {
+      "sha256": "9b9fbf573b4ce25ae2432beb4601dab04a973ba67f526a7785880747531ae869",
+      "observation": "Parent inspected for clipping, overlap and readability; no clear defect. Ordinary viewport cropping is not a defect."
+    }
+  },
+  "cleanup": {
+    "closed_target": "3091C1179D6C8C26659D343D4EF1817A",
+    "close_result": {
+      "success": true
+    },
+    "identity_note": "getTargetInfo returned an adapter UUID not present in the real target list; resolved the single task-owned exact final URL before closing. No unrelated target closed.",
+    "target_absence_confirmed": true,
+    "preview": {
+      "process": "proc_c590168063eb",
+      "pid": 68735,
+      "port": 8883,
+      "process_terminated": true,
+      "listener_absent": true
+    }
+  },
+  "reuse": {
+    "reviewed_design_commit": "9dacb806ef0fc9312c1c9b8b561bd81856426f42",
+    "identity": "All seven V3 presentation files equal the reviewed source commit; source five-width/expanded-record/diagram/contrast results remain applicable. New live checks verify promotion, routing and interactions."
+  },
+  "limits": [
+    "One pre-existing V2 stylesheet expectation failure; no whole-suite green claim.",
+    "Chromium emulation is not physical-device/Safari acceptance or full accessibility certification.",
+    "Retained noindex marker discourages indexing but the page is public and linked from the portfolio."
+  ],
+  "platform_annotations": [
+    {
+      "check": "build",
+      "level": "warning",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    }
+  ],
+  "preserved_whitespace": {
+    "aeos/v3/document-map.html:29": "Exact reviewed generated markup.",
+    "docs/evidence/aeos-v3-publication/baseline-tests.txt": "Exact original baseline test output.",
+    "docs/evidence/aeos-v3-publication/tests.tap": "Exact focused test output."
+  },
+  "closure": "Checked after its own deployment, not self-pinned; only README/evidence changes after product commit.",
+  "isolated_delivery": "Only AEOS publication commits are pushed. The original publisher main and its two earlier governance commits remain local and untouched."
+}

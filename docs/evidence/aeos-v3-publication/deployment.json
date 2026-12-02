@@ -1,0 +1,41 @@
+{
+  "run_id": 46991765361,
+  "run": {
+    "conclusion": "success",
+    "headSha": "1b62d658d33e050563ee88ca25492e00a3b55fc4",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/46991765361"
+  },
+  "build": {
+    "url": "https://api.github.com/repos/busera/busera.github.io/pages/builds/1426046936",
+    "status": "built",
+    "error": {
+      "message": null
+    },
+    "pusher": {
+      "login": "busera",
+      "id": 20663020,
+      "node_id": "MDQ6VXNlcjIwNjYzMDIw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20663020?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/busera",
+      "html_url": "https://github.com/busera",
+      "followers_url": "https://api.github.com/users/busera/followers",
+      "following_url": "https://api.github.com/users/busera/following{/other_user}",
+      "gists_url": "https://api.github.com/users/busera/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/busera/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/busera/subscriptions",
+      "organizations_url": "https://api.github.com/users/busera/orgs",
+      "repos_url": "https://api.github.com/users/busera/repos",
+      "events_url": "https://api.github.com/users/busera/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/busera/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "commit": "1b62d658d33e050563ee88ca25492e00a3b55fc4",
+    "duration": 42859,
+    "created_at": "2026-12-02T23:08:12Z",
+    "updated_at": "2026-12-02T23:08:54Z"
+  }
+}

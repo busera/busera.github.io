@@ -1,0 +1,64 @@
+{
+  "inbound_journey": {
+    "url": "https://busera.github.io/aeos/v3/",
+    "theme": "light",
+    "h1": "Plan, execute and reportaudit engagements faster."
+  },
+  "reuse": "Source candidate equals the reviewed V3 HTML/CSS/JS byte-for-byte; earlier five-width/expanded-state/contrast evidence stands by identity.",
+  "slides": [
+    {
+      "visible": [
+        "stage-plan"
+      ],
+      "selected": "tab-plan"
+    },
+    {
+      "visible": [
+        "stage-execute"
+      ],
+      "selected": "tab-execute"
+    },
+    {
+      "visible": [
+        "stage-document"
+      ],
+      "selected": "tab-document"
+    },
+    {
+      "visible": [
+        "stage-report"
+      ],
+      "selected": "tab-report"
+    }
+  ],
+  "keyboard_theme": {
+    "theme": "dark",
+    "pressed": "true",
+    "query": "dark"
+  },
+  "native_disclosure": "opened and closed by its summary",
+  "reference": {
+    "path": "/aeos/v3/reference.html",
+    "theme": "dark",
+    "query": "dark"
+  },
+  "map": {
+    "path": "/aeos/v3/document-map.html",
+    "theme": "dark"
+  },
+  "map_to_record": {
+    "path": "/aeos/v3/reference.html",
+    "hash": "#doc-ewp",
+    "theme": "dark",
+    "open": true
+  },
+  "cache_bypassing_reload": {
+    "theme": "dark",
+    "open": true,
+    "hash": "#doc-ewp"
+  },
+  "overview_return": {
+    "path": "/aeos/v3/index.html",
+    "theme": "dark"
+  }
+}

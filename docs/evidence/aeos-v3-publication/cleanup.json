@@ -1,0 +1,15 @@
+{
+  "closed_target": "3091C1179D6C8C26659D343D4EF1817A",
+  "close_result": {
+    "success": true
+  },
+  "identity_note": "getTargetInfo returned an adapter UUID not present in the real target list; resolved the single task-owned exact final URL before closing. No unrelated target closed.",
+  "target_absence_confirmed": true,
+  "preview": {
+    "process": "proc_c590168063eb",
+    "pid": 68735,
+    "port": 8883,
+    "process_terminated": true,
+    "listener_absent": true
+  }
+}
