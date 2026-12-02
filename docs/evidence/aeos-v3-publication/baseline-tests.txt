@@ -1,0 +1,52 @@
+✔ Historical DESIGN adoption reconstructs exact prior content before the later map-navigation wave (49.943084ms)
+✔ Typography defines effective Model Risk roles and the approved small-text/navigation floors (0.522416ms)
+✔ Historical activation preserved shared palette, scripts, authored geometry and unrelated websites (316.84825ms)
+✔ All retired entry points open v2 without exposing any online archive (11.039291ms)
+✔ Activation keeps the current origin and carries theme/search without an open redirect (2.116917ms)
+✔ Legacy deep links open the corresponding current reference section (2.004708ms)
+✔ Archived reference preserves the prior draft with only declared publication amendments (2.537542ms)
+✔ V2 is the active AEOS destination while prior profile content stays unchanged (32.782167ms)
+✖ AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references (1.096709ms)
+✔ V2 retains principles first, capabilities and the document-flow disclosures (0.415792ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 9
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 494.833
+
+✖ failing tests:
+
+test at tests/aeos-v2.test.mjs:38:1
+✖ AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references (1.096709ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      'styles.css',
+      'reference.css',
+      'document-flow.css',
+      'document-trees.css',
+  ...
+      'reference-navigation.css',
+  +   '../../assets/site-density.css',
+  +   '../../assets/product-navigation.css'
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/busera/Developer/busera.github.io-aeos-v3-release/tests/aeos-v2.test.mjs:40:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'styles.css', 'reference.css', 'document-flow.css', 'document-trees.css', 'document-overview.css', 'startup-flow.css', 'theme.css', 'typography.css', 'reference-navigation.css', '../../assets/site-density.css', '../../assets/product-navigation.css' ],
+    expected: [ 'styles.css', 'reference.css', 'document-flow.css', 'document-trees.css', 'document-overview.css', 'startup-flow.css', 'theme.css', 'typography.css', 'reference-navigation.css' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

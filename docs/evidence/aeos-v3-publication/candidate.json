@@ -1,0 +1,63 @@
+{
+  "source_project": "aeos-website",
+  "source_commit": "70a6d82c05669dc4997bec23340ef1d9f56e2438",
+  "reviewed_design_commit": "9dacb806ef0fc9312c1c9b8b561bd81856426f42",
+  "publisher_base": "fc2b22cafefab9b988fe5fbfee7b7907021fdad3",
+  "runtime_hashes": {
+    "aeos/activate-v3.js": "fdce98663b3ca44aa81cf072a38ca3fd6d769394933057ad2904e87a058ad5d0",
+    "aeos/v3/document-map.html": "8985ae83fa52c0b85c97c7160ede2d80f9d0e70a5e7090e6f9578e459d72d004",
+    "aeos/v3/explainer.css": "4aeafc012f24f460831281ad892f1f2b6f3231b6b8e027e111ce15e36fe6dbb2",
+    "aeos/v3/index.html": "8475dba1f6946f8ef25a93b488ad3d70700e083269c653c7040f2bf09de0cec8",
+    "aeos/v3/reference.css": "e41b307da105130d00bdd2e43643abefbe6c6c99507dcd9b390835172048920d",
+    "aeos/v3/reference.html": "d0604b5431efde4b978baa8a292ce565db2c67b0c50028671e8f7c2152ac1b5a",
+    "aeos/v3/script.js": "32fd42e577ff23e304c43d26a89a7087863098b5e4199504e077ea1be155bb87",
+    "aeos/v3/styles.css": "9dac282497b2d2cc0185c4ec5e743152fb195e60a52b29b8bcfc115e1f052658",
+    "aeos/index.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/original.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/studio/index.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/studio/initial.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/studio/white.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2"
+  },
+  "all_resource_hashes": {
+    "aeos/studio/white.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/activate-v3.js": "fdce98663b3ca44aa81cf072a38ca3fd6d769394933057ad2904e87a058ad5d0",
+    "aeos/studio/initial.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/studio/index.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/original.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/index.html": "8f69730b5b1a8c84e5f4ebc9aa033d0e6c01b55006faa28a67b0944bb17d9cc2",
+    "aeos/v3/styles.css": "9dac282497b2d2cc0185c4ec5e743152fb195e60a52b29b8bcfc115e1f052658",
+    "aeos/v3/script.js": "32fd42e577ff23e304c43d26a89a7087863098b5e4199504e077ea1be155bb87",
+    "aeos/v3/reference.html": "d0604b5431efde4b978baa8a292ce565db2c67b0c50028671e8f7c2152ac1b5a",
+    "aeos/v3/reference.css": "e41b307da105130d00bdd2e43643abefbe6c6c99507dcd9b390835172048920d",
+    "assets/product-navigation.css": "6ffb6417242800b1b5807198cb2c3e2d1eaee5a1f80675bdb5397ecb5c5fc22a",
+    "assets/site-density.css": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25",
+    "aeos/v2/reference-navigation.css": "dc1c0cd7cd59a9563ec5d251a4c7b96a0085a9ee5e47ea75b636372339e1da60",
+    "aeos/v2/typography.css": "f110e5d5f2e7b80c3357f2ca41631576a7e6c462ddc6ca04e9693e326a0ce311",
+    "aeos/v2/theme.css": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+    "aeos/v2/document-flow.js": "d495a05dfee82818cd5f04438acb6bb3f474a5d189635680830b1ee2d14d736f",
+    "aeos/v2/reference-script.js": "8507d6aa98c377984f47e11b0983643bae94a38b3861a4429d7c4817296c524b",
+    "aeos/v2/startup-flow.css": "ccf6d960cef100e5dbdb6a38b874b794c40ff124b8a56cdbddfabd712c011217",
+    "aeos/v2/document-overview.css": "2044cda06babb240659cfaf22a7ca567c50e4fc65551bb4eee3714ca58eda887",
+    "aeos/v2/document-trees.css": "5c6df17850e0c888f9ea18e2bdfbc947be6494cb71788eb4108752f750212273",
+    "aeos/v2/document-flow.css": "168d2a3665db0388058d3ede6d66eaf377a5035fd58a9fe0cbe1b6401d872a39",
+    "aeos/v2/reference.css": "fe7d6caa6a56d343838eedd268030b35cb38da79c912b12a88315ba025b347c5",
+    "aeos/v2/styles.css": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+    "aeos/v2/theme.js": "a2f5dbb3261a0c0e76ced275dde604c8dd2f95ef7f640aacc0983ebb207db6d9",
+    "images/favicon.ico": "8832edc15bdb4a1bcb105d4ccce1223ece389b20527f8eed246c917ddf69f79c",
+    "aeos/v3/index.html": "8475dba1f6946f8ef25a93b488ad3d70700e083269c653c7040f2bf09de0cec8",
+    "aeos/v3/explainer.css": "4aeafc012f24f460831281ad892f1f2b6f3231b6b8e027e111ce15e36fe6dbb2",
+    "aeos/v3/document-map.html": "8985ae83fa52c0b85c97c7160ede2d80f9d0e70a5e7090e6f9578e459d72d004",
+    "aeos/v2/document-map.css": "160abc1609a130cbb17c84c973c978a62591eb96aff5d66ef5fd36a540161e5c"
+  },
+  "not_promoted": [
+    "source governance and memory records",
+    "source screenshots and historical draft evidence",
+    "map source JSON/generators",
+    "readonly dependency mirrors"
+  ],
+  "known_preserved_whitespace": {
+    "aeos/v3/document-map.html:29": "Whitespace-only line in exact reviewed generated source; not reformatted during publication"
+  },
+  "approval": "Owner commit/publish plus explicit AEOS-only isolated-release choice",
+  "deployment": "Existing legacy Pages main:/; release branch HEAD pushed to main without history rewrite"
+}

@@ -40,12 +40,12 @@ test('Historical activation preserved shared palette, scripts, authored geometry
   for(const name of ['_config.yml','index.md','assets/profile-white.css','model-risk/index.html','model-risk/car.html','model-risk/model-risk-expansion.css']) assert.equal(atActivation(name),before(name),name);
 });
 
-test('All retired entry points open v2 without exposing any online archive',()=>{
+test('All compatibility entry points open V3 without exposing any online archive',()=>{
   for(const file of retired) {
     const html=read(file);
-    assert.match(html,/<link rel="canonical" href="https:\/\/busera.github.io\/aeos\/v2\/">/);
-    assert.match(html,/<meta http-equiv="refresh" content="0;url=\/aeos\/v2\/">/);
-    assert.match(html,/<script src="\/aeos\/activate-v2.js"><\/script>/);
+    assert.match(html,/<link rel="canonical" href="https:\/\/busera.github.io\/aeos\/v3\/">/);
+    assert.match(html,/<meta http-equiv="refresh" content="0;url=\/aeos\/v3\/">/);
+    assert.match(html,/<script src="\/aeos\/activate-v3.js"><\/script>/);
     assert.doesNotMatch(html,/<img|diagram-dialog|studio-edition|href="[^"]*archive/i);
   }
   assert.ok(read('.gitignore').includes('/_archive/aeos-legacy-2026-12-01/'));
@@ -55,14 +55,14 @@ test('All retired entry points open v2 without exposing any online archive',()=>
 function redirect(path,search='',hash='') {
   let result;
   const location={href:'https://busera.github.io'+path+search+hash,search,hash,replace:value=>{result=new URL(value);}};
-  vm.runInNewContext(read('aeos/activate-v2.js'),{location,URL,Set,Object});
+  vm.runInNewContext(read('aeos/activate-v3.js'),{location,URL,Set,Object});
   return result;
 }
 test('Activation keeps the current origin and carries theme/search without an open redirect',()=>{
   for(const path of ['/aeos/',...retired.map(p=>'/'+p)]) {
     const result=redirect(path,'?theme=dark&next=https%3A%2F%2Fexample.invalid','#main');
     assert.equal(result.origin,'https://busera.github.io');
-    assert.equal(result.pathname,'/aeos/v2/');
+    assert.equal(result.pathname,'/aeos/v3/');
     assert.equal(result.searchParams.get('theme'),'dark');
     assert.equal(result.hash,'#main');
   }
@@ -70,9 +70,9 @@ test('Activation keeps the current origin and carries theme/search without an op
 test('Legacy deep links open the corresponding current reference section',()=>{
   for(const [old,target] of [['setup','setup'],['support-step-2','support-step-2'],['overview-title','what-it-is'],['diagram-dialog-guardrails','controls'],['relationship-summary','evidence-graph']]) {
     const result=redirect('/aeos/','?theme=dark','#'+old);
-    assert.equal(result.pathname,'/aeos/v2/reference.html');
+    assert.equal(result.pathname,'/aeos/v3/reference.html');
     assert.equal(result.hash,'#'+target);
-    assert.ok(read('aeos/v2/reference.html').includes('id="'+target+'"'));
+    assert.ok(read('aeos/v3/reference.html').includes('id="'+target+'"'));
   }
   assert.equal(redirect('/aeos/','','#%').hash,'#%');
 });

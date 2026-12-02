@@ -24,11 +24,11 @@ test('Archived reference preserves the prior draft with only declared publicatio
   assert.equal(hash(restored), draft.product_sha256['aeos/index.html']);
 });
 
-test('V2 is the active AEOS destination while prior profile content stays unchanged', () => {
+test('V3 is active, V2 remains available and prior profile content stays unchanged', () => {
   assert.match(page, /<meta name="robots" content="noindex, nofollow">/);
   for (const file of ['aeos/index.html','aeos/studio/white.html']) {
-    assert.match(read(file), /url=\/aeos\/v2\//);
-    assert.match(read(file), /activate-v2\.js/);
+    assert.match(read(file), /url=\/aeos\/v3\//);
+    assert.match(read(file), /activate-v3\.js/);
   }
   for (const file of ['_config.yml','index.md','_layouts/profile-white.html']) {
     assert.equal(read(file),execFileSync('git',['show','f97e66600846e4402aa7a7e9013d6c2cc2713045:'+file],{cwd:root,encoding:'utf8'}));

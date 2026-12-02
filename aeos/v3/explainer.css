@@ -1,0 +1,72 @@
+/* Additive, static explainer. Every selector belongs to this figure only. */
+.aeos-explainer { display: grid; grid-template-columns: .65fr 1.65fr; gap: 65px; align-items: center; padding-block: 70px; border-block: 1px solid var(--line); margin-block: 24px 40px; }
+.explainer-heading h2 { font-size: 38px; }
+.explainer-heading > p:last-child { font-size: 18px; margin-top: 23px; }
+.explainer-figure { margin: 0; min-width: 0; }
+.explainer-group-label, .explainer-support-label { text-align: center; color: var(--muted); font: 11px/1.6 var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.explainer-group-label { margin-bottom: 20px; }
+.explainer-ingredients { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; list-style: none; padding: 0; margin: 0 0 50px; position: relative; }
+.explainer-ingredients > li { position: relative; border: 1px solid var(--line); border-radius: 5px; background: var(--soft); padding: 22px 18px; }
+.ingredient-symbol { font: 23px/1.2 var(--mono); color: var(--blue); display: block; margin-bottom: 15px; }
+.explainer-ingredients strong { font-size: 17px; line-height: 1.35; display: block; font-weight: 600; }
+.explainer-ingredients p { font-size: 14px; margin-top: 10px; }
+/* Three independent ingredients converge. These lines do not connect peers in sequence. */
+.explainer-ingredients > li::after { content: ''; position: absolute; width: 1px; height: 25px; background: var(--blue); bottom: -26px; left: 50%; }
+.explainer-ingredients::after { content: ''; position: absolute; height: 1px; background: var(--blue); bottom: -25px; left: calc((100% - 36px) / 6); right: calc((100% - 36px) / 6); }
+.explainer-core { position: relative; border: 1px solid var(--blue); border-radius: 5px; background: var(--pale); padding: 22px 25px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 20px; text-align: center; }
+.explainer-core::before { content: ''; position: absolute; top: -25px; left: 50%; width: 1px; height: 24px; background: var(--blue); }
+.core-mark { font-size: 43px; letter-spacing: -4px; color: var(--blue); }
+.explainer-core h3 { font-size: 31px; letter-spacing: .02em; }
+.explainer-core p { font-size: 16px; }
+.core-detail { width: 100%; font: 11px/1.8 var(--mono); color: var(--muted); margin-top: 7px; }
+.explainer-support-label { padding-block: 18px; position: relative; }
+.explainer-outcomes { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; margin: 12px 0 0; padding: 0; position: relative; }
+.explainer-outcomes::before { content: ''; position: absolute; top: -14px; left: calc((100% - 45px) / 8); right: calc((100% - 45px) / 8); height: 1px; background: var(--line); }
+.explainer-outcomes > li { position: relative; border: 1px solid var(--line); border-radius: 4px; padding: 16px 13px; }
+.explainer-outcomes > li::before { content: ''; position: absolute; height: 13px; width: 1px; left: 50%; top: -14px; background: var(--line); }
+.explainer-outcomes > li > span { display: block; font: 10px var(--mono); color: var(--blue); margin-bottom: 10px; }
+.explainer-outcomes strong { font-size: 18px; display: block; font-weight: 600; }
+.explainer-outcomes p { font-size: 13px; margin-top: 7px; }
+.explainer-human { border-left: 3px solid var(--blue); background: var(--soft); padding: 16px 20px; margin-top: 24px; }
+.human-label { display: block; color: var(--blue); font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+.explainer-human p { font-size: 15px; }
+.explainer-figure figcaption { font-size: 11px; line-height: 1.7; color: var(--muted); margin-top: 15px; }
+@media (max-width: 1100px) {
+  .aeos-explainer { grid-template-columns: 1fr; gap: 35px; }
+  .explainer-heading { max-width: 650px; margin-inline: auto; text-align: center; }
+  .explainer-heading h2 br { display: none; }
+  .explainer-figure { width: 100%; max-width: 940px; margin-inline: auto; }
+}
+@media (max-width: 600px) {
+  .aeos-explainer { padding-block: 45px; margin-block: 10px 20px; }
+  .explainer-heading h2 { font-size: 31px; }
+  .explainer-heading > p:last-child { font-size: 17px; }
+  .explainer-ingredients { grid-template-columns: 1fr; gap: 10px; padding: 14px; border: 1px solid var(--line); border-radius: 5px; background: var(--soft); margin-bottom: 45px; }
+  .explainer-ingredients > li { padding: 16px; background: var(--canvas); display: grid; grid-template-columns: 28px 1fr; gap: 0 15px; }
+  .ingredient-symbol { grid-row: span 2; font-size: 21px; margin: 0; }
+  .explainer-ingredients strong { font-size: 18px; }
+  .explainer-ingredients p { grid-column: 2; margin-top: 6px; font-size: 15px; }
+  .explainer-ingredients::after, .explainer-ingredients > li::after { display: none; }
+  .explainer-core::before { content: 'Together ↓'; top: -33px; width: auto; height: auto; transform: translateX(-50%); background: none; color: var(--blue); font: 12px/1.6 var(--mono); white-space: nowrap; }
+  .explainer-core { padding: 20px 15px; gap: 8px 16px; }
+  .explainer-core h3 { font-size: 28px; }
+  .explainer-core p { font-size: 15px; }
+  .core-detail { font-size: 11px; }
+  .explainer-support-label { font-size: 10px; padding-block: 20px 12px; }
+  .explainer-outcomes { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 0; }
+  .explainer-outcomes::before, .explainer-outcomes > li::before { display: none; }
+  .explainer-outcomes > li { padding: 18px 14px; }
+  .explainer-outcomes strong { font-size: 19px; }
+  .explainer-outcomes p { font-size: 15px; }
+  .explainer-human { padding: 15px; }
+  .explainer-human p { font-size: 16px; }
+  .explainer-figure figcaption { font-size: 12px; }
+}
+@media print {
+  .aeos-explainer { display: block; padding-block: 25px; break-before: page; }
+  .explainer-heading { max-width: none; margin-bottom: 25px; }
+  .explainer-heading h2 { font-size: 23pt; }
+  .explainer-figure { break-inside: avoid; }
+  .explainer-ingredients { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .explainer-outcomes { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
