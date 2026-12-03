@@ -1,0 +1,45 @@
+{
+  "states": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "scrollWidth": 1440,
+      "removed": true,
+      "footerLinks": [
+        {
+          "text": "\u2190 Back to portfolio",
+          "href": "https://busera.github.io/?theme=light#ai-and-audit",
+          "visible": true
+        },
+        {
+          "text": "Back to top \u2191",
+          "href": "https://busera.github.io/model-risk/#main",
+          "visible": true
+        }
+      ],
+      "upperCarLinks": 1
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "scrollWidth": 320,
+      "removed": true,
+      "footerLinks": [
+        {
+          "text": "\u2190 Back to portfolio",
+          "href": "https://busera.github.io/?theme=dark#ai-and-audit",
+          "visible": true
+        },
+        {
+          "text": "Back to top \u2191",
+          "href": "https://busera.github.io/model-risk/?theme=dark#main",
+          "visible": true
+        }
+      ],
+      "upperCarLinks": 1
+    }
+  ],
+  "backToTop": true,
+  "portfolioURL": "https://busera.github.io/?theme=dark#ai-and-audit",
+  "profileEntryReturnsToModelRisk": true
+}

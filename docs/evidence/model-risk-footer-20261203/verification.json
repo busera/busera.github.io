@@ -1,0 +1,81 @@
+{
+  "product_commit": "f78caf5fe32ea5cf8324135f2517b10f1e0c888d",
+  "source_commit": "e1a9182f96116b629e65c8e9ac75022274c111fa",
+  "source_handoff_commit": "6c3ebc6dd4b59dd2fce2b06948c79fb90246aecc",
+  "publication_url": "https://busera.github.io/model-risk/",
+  "scope": "Published HTML removes exactly the closing invitation; existing portfolio footer, upper car link and all other HTML stay byte-identical. Source preview has the equivalent footer return.",
+  "deployment": {
+    "product_commit": "f78caf5fe32ea5cf8324135f2517b10f1e0c888d",
+    "run": {
+      "conclusion": "success",
+      "databaseId": 47063079485,
+      "headSha": "f78caf5fe32ea5cf8324135f2517b10f1e0c888d",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47063079485"
+    },
+    "build": {
+      "url": "https://api.github.com/repos/busera/busera.github.io/pages/builds/1427185884",
+      "status": "built",
+      "error": {
+        "message": null
+      },
+      "pusher": {
+        "login": "busera",
+        "id": 20663020,
+        "node_id": "MDQ6VXNlcjIwNjYzMDIw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/20663020?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/busera",
+        "html_url": "https://github.com/busera",
+        "followers_url": "https://api.github.com/users/busera/followers",
+        "following_url": "https://api.github.com/users/busera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/busera/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/busera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/busera/subscriptions",
+        "organizations_url": "https://api.github.com/users/busera/orgs",
+        "repos_url": "https://api.github.com/users/busera/repos",
+        "events_url": "https://api.github.com/users/busera/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/busera/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "commit": "f78caf5fe32ea5cf8324135f2517b10f1e0c888d",
+      "duration": 42412,
+      "created_at": "2026-12-03T08:03:08Z",
+      "updated_at": "2026-12-03T08:03:50Z"
+    }
+  },
+  "checks": {
+    "source_tests": 10,
+    "package_profile_tests": 15,
+    "source_footer_states": 4,
+    "live_footer_states": 2,
+    "live_resource_files": 58,
+    "unchanged_sibling_routes": 8,
+    "back_to_top": true,
+    "portfolio_navigation": "https://busera.github.io/?theme=dark#ai-and-audit",
+    "profile_return": true
+  },
+  "records": [
+    "candidate.json",
+    "tests.json",
+    "tests.tap",
+    "deployment.json",
+    "live.json",
+    "browser.json",
+    "cleanup.json"
+  ],
+  "reuse": "All styles, scripts, artwork, preserved V3/car and unchanged runtime checks retained by exact identity. No repeat full matrix, editorial chain or inference.",
+  "visual_review": {
+    "source_captures": [
+      "ai-car-explainer:docs/evidence/v4-footer-20261203/footer-1440-light.png",
+      "ai-car-explainer:docs/evidence/v4-footer-20261203/footer-320-dark.png"
+    ],
+    "live_capture": "live-footer-320-dark.png",
+    "finding": "Both footer links readable and contained; no closing car/V3 invitation or observed internal collision.",
+    "scope": "Parent Chromium viewport observation, not physical-device/Safari qualification"
+  },
+  "operator_note": "An attempted whole-HTML regeneration was stopped by partial-read protection and did not modify HTML. Exact closing lines were then read and patched. Package mapping preserves the already-existing portfolio footer once instead of adding a duplicate. Final reconstruction and all focused tests pass.",
+  "closure": "Documentation-only closure is checked after its own deployment, not self-pinned."
+}
