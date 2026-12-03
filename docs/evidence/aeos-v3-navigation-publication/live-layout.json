@@ -1,0 +1,164 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "h1": 1,
+    "overflow": false,
+    "previousLinks": [],
+    "defaultOpen": true,
+    "visiblePrinciples": 7,
+    "badFragments": [],
+    "footerLinks": [
+      {
+        "text": "ae/AEOS",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=light#main"
+      },
+      {
+        "text": "Portfolio",
+        "href": "https://busera.github.io/#ai-and-audit"
+      }
+    ],
+    "nativeCollapseReopen": true,
+    "page": "index.html"
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "h1": 1,
+    "overflow": false,
+    "previousLinks": [],
+    "defaultOpen": true,
+    "visiblePrinciples": 7,
+    "badFragments": [],
+    "footerLinks": [
+      {
+        "text": "ae/AEOS",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=dark#main"
+      },
+      {
+        "text": "Portfolio",
+        "href": "https://busera.github.io/#ai-and-audit"
+      }
+    ],
+    "nativeCollapseReopen": true,
+    "page": "index.html"
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "h1": 1,
+    "overflow": false,
+    "previousLinks": [],
+    "defaultOpen": true,
+    "visiblePrinciples": 7,
+    "badFragments": [],
+    "footerLinks": [
+      {
+        "text": "ae/AEOS",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=light"
+      },
+      {
+        "text": "Overview",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=light"
+      },
+      {
+        "text": "Full reference",
+        "href": "https://busera.github.io/aeos/v3/reference.html?theme=light"
+      },
+      {
+        "text": "Portfolio",
+        "href": "https://busera.github.io/#ai-and-audit"
+      }
+    ],
+    "nativeCollapseReopen": true,
+    "page": "reference.html"
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "h1": 1,
+    "overflow": false,
+    "previousLinks": [],
+    "defaultOpen": true,
+    "visiblePrinciples": 7,
+    "badFragments": [],
+    "footerLinks": [
+      {
+        "text": "ae/AEOS",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=dark"
+      },
+      {
+        "text": "Overview",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=dark"
+      },
+      {
+        "text": "Full reference",
+        "href": "https://busera.github.io/aeos/v3/reference.html?theme=dark"
+      },
+      {
+        "text": "Portfolio",
+        "href": "https://busera.github.io/#ai-and-audit"
+      }
+    ],
+    "nativeCollapseReopen": true,
+    "page": "reference.html"
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "h1": 1,
+    "overflow": false,
+    "previousLinks": [],
+    "defaultOpen": null,
+    "visiblePrinciples": 0,
+    "badFragments": [],
+    "footerLinks": [
+      {
+        "text": "ae/AEOS",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=light"
+      },
+      {
+        "text": "Overview",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=light"
+      },
+      {
+        "text": "Full reference",
+        "href": "https://busera.github.io/aeos/v3/reference.html?theme=light"
+      },
+      {
+        "text": "Portfolio",
+        "href": "https://busera.github.io/#ai-and-audit"
+      }
+    ],
+    "page": "document-map.html"
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "h1": 1,
+    "overflow": false,
+    "previousLinks": [],
+    "defaultOpen": null,
+    "visiblePrinciples": 0,
+    "badFragments": [],
+    "footerLinks": [
+      {
+        "text": "ae/AEOS",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=dark"
+      },
+      {
+        "text": "Overview",
+        "href": "https://busera.github.io/aeos/v3/index.html?theme=dark"
+      },
+      {
+        "text": "Full reference",
+        "href": "https://busera.github.io/aeos/v3/reference.html?theme=dark"
+      },
+      {
+        "text": "Portfolio",
+        "href": "https://busera.github.io/#ai-and-audit"
+      }
+    ],
+    "page": "document-map.html"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "source_commit": "c1b33d5ec1fd0fe86d22a07a78b7e1277e48df82",
+  "product_commit": "268c3033bf9347af4550467a3264dc64c7df3785",
+  "publisher_base": "3f4eadd200c69c32ef5a8bde96471857f2afd8d3",
+  "publication_branch": "publish/aeos-v3",
+  "binding": "legacy Pages main:/",
+  "deployment": {
+    "product_commit": "268c3033bf9347af4550467a3264dc64c7df3785",
+    "run": {
+      "conclusion": "success",
+      "databaseId": 47070303281,
+      "headSha": "268c3033bf9347af4550467a3264dc64c7df3785",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47070303281"
+    },
+    "pages_build": {
+      "commit": "268c3033bf9347af4550467a3264dc64c7df3785",
+      "status": "built",
+      "error": {
+        "message": null
+      },
+      "updated_at": "2026-12-03T08:51:49Z"
+    }
+  },
+  "promoted_files": [
+    "aeos/v3/index.html",
+    "aeos/v3/reference.html"
+  ],
+  "live_resources": 29,
+  "unaffected_routes": 7,
+  "live_states": 6,
+  "active_pages": 3,
+  "previous_edition_links_remaining": 0,
+  "principles_initially_expanded_on": [
+    "index.html",
+    "reference.html"
+  ],
+  "native_toggles_passed": true,
+  "focused_tests": {
+    "tests": 19,
+    "pass": 18,
+    "fail": 1,
+    "failing_tests": [
+      "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+    ]
+  },
+  "test_context": "Full focused run 18 pass/1 known V2 failure. A later disjoint Model Risk product/closure changed only the preservation baseline; the unchanged AEOS candidate was retained and the preservation test was rechecked successfully at the final base.",
+  "preservation_recheck": "preservation-after-base.tap",
+  "reused_source_evidence": [
+    {
+      "path": "docs/v3/default-open/browser.json",
+      "sha256": "5b912f3d52abce536529eb4c953c35c6552043abd3e3eceb8cb0a7d6bc417edd"
+    },
+    {
+      "path": "docs/v3/default-open/static.json",
+      "sha256": "35ae9ffd58430c33de98fff52135f45af8fb8b9444064957dc9d1ba687910af6"
+    },
+    {
+      "path": "docs/v3/navigation-cleanup/source.json",
+      "sha256": "f8262572d64b950dc2430f1a4af229e74f7fb95e744611b3e8cdcf8f97227db8"
+    }
+  ],
+  "live_journey": "live-journey.json",
+  "inspected_captures": [
+    "live-footer-320-dark.png"
+  ],
+  "cleanup": {
+    "preview_listener": false,
+    "port": 8883,
+    "browser": "Isolated test tab returned to about:blank; managed browser retained; not claimed closed.",
+    "overrides_restored": true
+  },
+  "recovery": "Push guard stopped before staging when the remote advanced. Fast-forward preserved all prepared AEOS/test/evidence bytes. The actual final Model Risk closure tip was reconciled and pinned; no force push, remote rewrite or runtime re-authoring.",
+  "limits": [
+    "One unchanged pre-existing V2 stylesheet assertion; no full-suite green claim.",
+    "Chromium emulation is not physical-device/Safari or full accessibility certification.",
+    "Website publication is not AEOS product acceptance.",
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Checked after its own deployment, not self-pinned."
+}

@@ -1,0 +1,74 @@
+{
+  "inbound": {
+    "path": "/aeos/v3/",
+    "open": true,
+    "status": "A1 \u00b7 Plan"
+  },
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "slides": [
+    {
+      "status": "A1 \u00b7 Plan",
+      "visible": [
+        "stage-plan"
+      ]
+    },
+    {
+      "status": "A2 \u00b7 Execute",
+      "visible": [
+        "stage-execute"
+      ]
+    },
+    {
+      "status": "A3 \u00b7 Document",
+      "visible": [
+        "stage-document"
+      ]
+    },
+    {
+      "status": "A4 \u00b7 Report",
+      "visible": [
+        "stage-report"
+      ]
+    }
+  ],
+  "reference": {
+    "path": "/aeos/v3/reference.html",
+    "theme": "dark",
+    "open": true
+  },
+  "map_to_record": {
+    "path": "/aeos/v3/reference.html",
+    "hash": "#doc-ewp",
+    "theme": "dark",
+    "recordOpen": true
+  },
+  "linked_theme_reload": true,
+  "portfolio_return": true,
+  "no_js": [
+    {
+      "open": true,
+      "visible": 7,
+      "themeHidden": true,
+      "canary": true,
+      "page": "index.html"
+    },
+    {
+      "open": true,
+      "visible": 7,
+      "themeHidden": true,
+      "canary": true,
+      "page": "reference.html"
+    }
+  ],
+  "reduced_motion": {
+    "reduce": true,
+    "disabled": true,
+    "scroll": "auto"
+  },
+  "print_stages": 4,
+  "overrides_restored": true
+}

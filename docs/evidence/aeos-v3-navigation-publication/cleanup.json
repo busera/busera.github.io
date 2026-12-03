@@ -1,0 +1,6 @@
+{
+  "preview_listener": false,
+  "port": 8883,
+  "browser": "Isolated test tab returned to about:blank; managed browser retained; not claimed closed.",
+  "overrides_restored": true
+}

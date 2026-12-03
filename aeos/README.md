@@ -1,6 +1,14 @@
 # AEOS introduction website
 
-## Current publication: consistent page-local numbering
+## Current publication: clean navigation and expanded principles
+
+[Open AEOS](https://busera.github.io/aeos/), [Full Reference](https://busera.github.io/aeos/v3/reference.html), or [document map](https://busera.github.io/aeos/v3/document-map.html). No active page advertises a Previous edition link. The overview's sole remaining footer navigation is Portfolio; older edition URLs remain intact. The seven supporting principles start expanded on both the overview and reference, with native collapse/reopen retained.
+
+Owner approved removing the links, commit and publication, including the preceding accepted default-open change. Exactly two HTML files from source `c1b33d5ec1fd0fe86d22a07a78b7e1277e48df82` were promoted. Product `268c3033bf9347af4550467a3264dc64c7df3785` passed exact Pages run `47070303281`, built-commit verification and live readback. The isolated release preserved the concurrent published Model Risk update at base `3f4eadd200c69c32ef5a8bde96471857f2afd8d3` and the original publisher's two unpublished local commits. [Delivery verification](../docs/evidence/aeos-v3-navigation-publication/README.md) owns exact hashes, tests, live behavior, reused source evidence and limits.
+
+Recommended optional review: the overview footer and initially expanded principles on both pages. No further owner code review recommended for this bounded native presentation change. The public/noindex status, legacy Pages main:/ binding, V2, shared assets and AEOS product behavior are unchanged. Next action: use the updated pages. The documentation-only closure is checked after its own deployment, not self-pinned.
+
+## Historical publication: consistent page-local numbering
 
 [Open AEOS](https://busera.github.io/aeos/), [Full Reference](https://busera.github.io/aeos/v3/reference.html), or [document map](https://busera.github.io/aeos/v3/document-map.html). All three active pages use A/B/C for main sections, A1/A2 for subsections and A1.1 for actual nested steps. Labels restart per page; decorative ordinal sequences are removed. Tabs, dynamic walkthrough status and inherited CSS counters agree with that hierarchy. Document identifiers, relationships, deep links and previous editions remain unchanged.
 
