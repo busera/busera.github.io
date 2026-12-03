@@ -1,0 +1,15 @@
+{
+  "closed": [
+    {
+      "targetId": "08CBCD819AD797B94AE34500BAD11DA9",
+      "url": "https://busera.github.io/model-risk/?theme=dark",
+      "result": {
+        "success": true
+      }
+    }
+  ],
+  "owned_targets_absent_after_close": true,
+  "emulation": "Restored",
+  "preview_server": "None launched for V4; no server or watchdog to retire.",
+  "scope": "Only exact task-owned Model Risk verification targets; unrelated tabs untouched."
+}

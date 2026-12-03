@@ -1,0 +1,149 @@
+{
+  "product_commit": "e757f9d20ba4528e9f3e426259d43a7ca0ae9aa8",
+  "source_commit": "92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e",
+  "source_handoff_commit": "fd5d25e1b9b19a5377af976fdf3d4b636ade2bcf",
+  "publication_url": "https://busera.github.io/model-risk/",
+  "deployment": {
+    "product_commit": "e757f9d20ba4528e9f3e426259d43a7ca0ae9aa8",
+    "run": {
+      "conclusion": "success",
+      "databaseId": 47060711655,
+      "headSha": "e757f9d20ba4528e9f3e426259d43a7ca0ae9aa8",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47060711655"
+    },
+    "build": {
+      "url": "https://api.github.com/repos/busera/busera.github.io/pages/builds/1427147499",
+      "status": "built",
+      "error": {
+        "message": null
+      },
+      "pusher": {
+        "login": "busera",
+        "id": 20663020,
+        "node_id": "MDQ6VXNlcjIwNjYzMDIw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/20663020?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/busera",
+        "html_url": "https://github.com/busera",
+        "followers_url": "https://api.github.com/users/busera/followers",
+        "following_url": "https://api.github.com/users/busera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/busera/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/busera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/busera/subscriptions",
+        "organizations_url": "https://api.github.com/users/busera/orgs",
+        "repos_url": "https://api.github.com/users/busera/repos",
+        "events_url": "https://api.github.com/users/busera/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/busera/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "commit": "e757f9d20ba4528e9f3e426259d43a7ca0ae9aa8",
+      "duration": 39025,
+      "created_at": "2026-12-03T07:46:30Z",
+      "updated_at": "2026-12-03T07:47:09Z"
+    }
+  },
+  "checks": {
+    "source_contracts": 9,
+    "package_profile_tests": 15,
+    "live_resource_files": 58,
+    "unchanged_live_routes": 8,
+    "preserved_baseline_files": 1070,
+    "source_layout_states_reused": 10,
+    "live_journey_states": 8,
+    "native_risk_and_image": true,
+    "keyboard_theme_and_reload": true,
+    "chapter_C": {
+      "hash": "#use-context",
+      "current": "#use-context"
+    },
+    "print": {
+      "risks": 9,
+      "examples": 18,
+      "graphs": 6,
+      "comparisons": 4,
+      "definition": true,
+      "canvas": "rgb(255, 255, 255)"
+    },
+    "noJS": {
+      "definition": true,
+      "enhanced": false,
+      "comparisons": 4,
+      "images": true,
+      "theme": "light",
+      "canvas": "rgb(245, 242, 234)",
+      "scrollWidth": 320,
+      "removed": true,
+      "nativePointerDisclosure": true
+    },
+    "reduced_motion": {
+      "off": true,
+      "disabled": true,
+      "animations": 0
+    },
+    "backup_manifest_unserved_status": 404
+  },
+  "records": [
+    "candidate.json",
+    "release-baseline.json",
+    "source-verification.json",
+    "tests.json",
+    "tests-final.tap",
+    "deployment.json",
+    "live.json",
+    "browser.json",
+    "browser-cleanup.json"
+  ],
+  "reuse": {
+    "source_html": "Explicit reverse transformations reconstruct the frozen accepted source exactly",
+    "source_css_and_motion": "Byte-identical to frozen V4. No repeated full matrix or model calls.",
+    "prior_V3_and_car": "Preserved bytes and live hashes; no renderer requalification"
+  },
+  "visual_review": {
+    "captures": [
+      "live-opening-light-desktop.png",
+      "live-risk-dark-phone.png"
+    ],
+    "finding": "Warm-paper/blue opening and dark-phone expanded risk have no observed internal clipping/collision. Number references fit; viewport cutoff is normal.",
+    "scope": "Parent observation of Chromium viewport emulation, not physical-device/Safari qualification"
+  },
+  "history_preservation": {
+    "publisher_branch": "publish/model-risk-v4-20261203",
+    "original_local_main": "01b579a0eee8786beee75be53f249598158f17e9",
+    "excluded_commits": [
+      "82a107a386e3b61db544d511ead0322fa7fd8386",
+      "01b579a0eee8786beee75be53f249598158f17e9"
+    ],
+    "original_checkout": "Clean, HEAD unchanged; both excluded from origin/main"
+  },
+  "snapshot_whitespace": "The immutable initial failed test-output log has two spaces-only lines. Whitespace check excludes only tests.tap; source/product bytes and snapshots are not reformatted.",
+  "probe_corrections": [
+    "New fixture initially used --bg instead of actual --canvas. Only fixture changed; final15 contracts pass.",
+    "An immediate source chapter-current query preceded scroll-event delivery; settled observation passed.",
+    "Initial live print graph selector was nonexistent; actual .graph-detail counts six visible bodies. No product change."
+  ],
+  "cleanup": {
+    "closed": [
+      {
+        "targetId": "08CBCD819AD797B94AE34500BAD11DA9",
+        "url": "https://busera.github.io/model-risk/?theme=dark",
+        "result": {
+          "success": true
+        }
+      }
+    ],
+    "owned_targets_absent_after_close": true,
+    "emulation": "Restored",
+    "preview_server": "None launched for V4; no server or watchdog to retire.",
+    "scope": "Only exact task-owned Model Risk verification targets; unrelated tabs untouched."
+  },
+  "limits": [
+    "No Safari/physical-device or full accessibility certification",
+    "Editorial review is not external fact certification",
+    "Fine detail of small phone hero drawings remains less legible than selected-topic art",
+    "Source is local/unpushed; unrelated Finder .DS_Store files remain untouched"
+  ],
+  "closure": "Documentation-only closure is checked after its own deployment, not self-pinned."
+}

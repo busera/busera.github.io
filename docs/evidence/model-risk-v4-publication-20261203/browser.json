@@ -1,0 +1,141 @@
+{
+  "journey": [
+    "https://busera.github.io/model-risk/car.html?theme=dark#explore",
+    "https://busera.github.io/model-risk/v3.html?theme=dark",
+    "https://busera.github.io/?theme=dark#ai-and-audit"
+  ],
+  "states": [
+    {
+      "url": "https://busera.github.io/model-risk/",
+      "theme": "light",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "live-default-desktop"
+    },
+    {
+      "url": "https://busera.github.io/model-risk/?theme=dark",
+      "theme": "dark",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "keyboard-theme-and-reload"
+    },
+    {
+      "url": "https://busera.github.io/model-risk/car.html?theme=dark#explore",
+      "theme": "dark",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "car-round-trip-out"
+    },
+    {
+      "url": "https://busera.github.io/model-risk/index.html?theme=dark#main",
+      "theme": "dark",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "car-round-trip-back"
+    },
+    {
+      "url": "https://busera.github.io/model-risk/v3.html?theme=dark",
+      "theme": "dark",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "preserved-V3"
+    },
+    {
+      "url": "https://busera.github.io/model-risk/index.html?theme=dark#main",
+      "theme": "dark",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "return-to-V4"
+    },
+    {
+      "url": "https://busera.github.io/?theme=dark#ai-and-audit",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "portfolio-backlink"
+    },
+    {
+      "url": "https://busera.github.io/model-risk/",
+      "theme": "light",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": true,
+      "h1": 1,
+      "errors": [],
+      "label": "profile-entry-to-V4"
+    }
+  ],
+  "nativeRiskAndImage": true,
+  "keyboardThemeAndReload": true,
+  "chapterCLink": true,
+  "chapterCHighlight": {
+    "hash": "#use-context",
+    "current": "#use-context"
+  },
+  "darkPhone": {
+    "width": 320,
+    "scrollWidth": 320,
+    "canvas": "rgb(36, 39, 37)",
+    "images": true,
+    "theme": "dark",
+    "riskLabels": [
+      "A.1",
+      "A.2",
+      "A.3",
+      "A.4",
+      "A.5",
+      "A.6",
+      "A.7",
+      "A.8",
+      "A.9"
+    ],
+    "errors": []
+  },
+  "reducedMotion": {
+    "off": true,
+    "disabled": true,
+    "animations": 0
+  },
+  "print": {
+    "risks": 9,
+    "examples": 18,
+    "graphs": 6,
+    "comparisons": 4,
+    "definition": true,
+    "canvas": "rgb(255, 255, 255)"
+  },
+  "noJS": {
+    "definition": true,
+    "enhanced": false,
+    "comparisons": 4,
+    "images": true,
+    "theme": "light",
+    "canvas": "rgb(245, 242, 234)",
+    "scrollWidth": 320,
+    "removed": true,
+    "nativePointerDisclosure": true
+  },
+  "probeNotes": [
+    "The first live print graph counter used a nonexistent .graph-disclosure-body class and read zero. Actual authored .graph-detail bodies all six visible from closed disclosures under print. Evidence selector corrected, no product change."
+  ]
+}
