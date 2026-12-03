@@ -1,0 +1,70 @@
+{
+  "states": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "scrollWidth": 1440,
+      "lefts": [
+        144,
+        144,
+        144
+      ],
+      "tops": [
+        264.28125,
+        294.015625,
+        392.578125
+      ],
+      "bottoms": [
+        279.625,
+        376.578125,
+        437.421875
+      ],
+      "overflow": 0,
+      "grid": "330px 1035px",
+      "children": [
+        {
+          "x": 0,
+          "width": 264
+        },
+        {
+          "x": 324,
+          "width": 828
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "scrollWidth": 320,
+      "lefts": [
+        16,
+        16,
+        16
+      ],
+      "tops": [
+        336.7604675292969,
+        366.4948425292969,
+        416.5417175292969
+      ],
+      "bottoms": [
+        352.1042175292969,
+        400.5417175292969,
+        506.2292175292969
+      ],
+      "overflow": 0,
+      "grid": "360px",
+      "children": [
+        {
+          "x": 0,
+          "width": 288
+        },
+        {
+          "x": 0,
+          "width": 288
+        }
+      ]
+    }
+  ],
+  "nativeRiskDisclosure": true,
+  "portfolioURL": "https://busera.github.io/?theme=dark#ai-and-audit"
+}

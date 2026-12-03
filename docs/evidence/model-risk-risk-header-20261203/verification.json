@@ -1,0 +1,81 @@
+{
+  "product_commit": "a3096caeb9a07b2d1741a75e259317d3c1a47dde",
+  "source_commit": "4985e175b90d69593742bbefbd6add95ecdf7f82",
+  "baseline": "ecac78a65310f755ca581c04e2c158739c88ecfa",
+  "scope": "Three scoped CSS rules align risk-section eyebrow/title/explanation. Runtime delta v4.css only; HTML/copy/sizes/line breaks, lower card/list grid and other runtime files unchanged.",
+  "deployment": {
+    "product_commit": "a3096caeb9a07b2d1741a75e259317d3c1a47dde",
+    "run": {
+      "conclusion": "success",
+      "databaseId": 47069445776,
+      "headSha": "a3096caeb9a07b2d1741a75e259317d3c1a47dde",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47069445776"
+    },
+    "build": {
+      "url": "https://api.github.com/repos/busera/busera.github.io/pages/builds/1427284376",
+      "status": "built",
+      "error": {
+        "message": null
+      },
+      "pusher": {
+        "login": "busera",
+        "id": 20663020,
+        "node_id": "MDQ6VXNlcjIwNjYzMDIw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/20663020?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/busera",
+        "html_url": "https://github.com/busera",
+        "followers_url": "https://api.github.com/users/busera/followers",
+        "following_url": "https://api.github.com/users/busera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/busera/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/busera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/busera/subscriptions",
+        "organizations_url": "https://api.github.com/users/busera/orgs",
+        "repos_url": "https://api.github.com/users/busera/repos",
+        "events_url": "https://api.github.com/users/busera/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/busera/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "commit": "a3096caeb9a07b2d1741a75e259317d3c1a47dde",
+      "duration": 42761,
+      "created_at": "2026-12-03T08:45:34Z",
+      "updated_at": "2026-12-03T08:46:16Z"
+    }
+  },
+  "checks": {
+    "source_tests": 12,
+    "package_profile_tests": 15,
+    "source_layout_states": 6,
+    "live_layout_states": 2,
+    "lower_grid": "Pre/post relative positions/widths and column definitions equal at source three widths/both themes and live desktop/phone.",
+    "native_risk_disclosure": true,
+    "portfolio_navigation": "https://busera.github.io/?theme=dark#ai-and-audit",
+    "live_resource_files": 58,
+    "unchanged_sibling_routes": 8
+  },
+  "records": [
+    "candidate.json",
+    "baseline.json",
+    "tests.json",
+    "tests.tap",
+    "deployment.json",
+    "live.json",
+    "browser.json",
+    "cleanup.json"
+  ],
+  "reuse": "Exact source/package CSS; unchanged scripts/art/other sections and prior controls/fallback evidence reused by identity. No broader site sweep or inference.",
+  "visual_review": {
+    "source_captures": [
+      "ai-car-explainer:docs/evidence/v4-risk-header-20261203/risk-header-1440-light.png",
+      "ai-car-explainer:docs/evidence/v4-risk-header-20261203/risk-header-320-dark.png"
+    ],
+    "live_capture": "live-risk-header-1440-light.png",
+    "finding": "Eyebrow/title/explanation form one aligned header, clearly separated from the model-card/risk list. No observed internal clipping/collision.",
+    "scope": "Parent Chromium viewport observation, not physical-device/Safari qualification"
+  },
+  "pending_content": "Terminology note and proposed definition clarification not included.",
+  "closure": "Documentation-only closure is checked after its own deployment, not self-pinned."
+}

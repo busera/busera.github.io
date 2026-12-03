@@ -1,0 +1,13 @@
+{
+  "closed": [
+    {
+      "targetId": "14A5E819A9C95D0A4757C1F251855513",
+      "result": {
+        "success": true
+      }
+    }
+  ],
+  "owned_targets_absent": true,
+  "emulation": "Restored",
+  "server": "None launched"
+}
