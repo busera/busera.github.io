@@ -1,0 +1,83 @@
+{
+  "product_commit": "693d941944c76eb27040b7064156cd4e1a4f8fb9",
+  "source_commit": "6e55b6815b04125eb06f4ff997b643ed90b6c96e",
+  "source_handoff_commit": "f9ac4ede25d8167148a1dd0f29b78bca948e4601",
+  "publisher_baseline": "5ea3d4cc80e1c234b76c6d46217df7e6e47108ee",
+  "scope": "Shared white/slate palette plus12 recolored original SVGs; no shape/layout/type/copy/script/other-edition changes.",
+  "deployment": {
+    "run": {
+      "conclusion": "success",
+      "databaseId": 47072050631,
+      "headSha": "693d941944c76eb27040b7064156cd4e1a4f8fb9",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47072050631"
+    },
+    "build_commit": "693d941944c76eb27040b7064156cd4e1a4f8fb9",
+    "status": "built"
+  },
+  "source": {
+    "focused_tests": 13,
+    "generated_outputs": 15,
+    "layout_states": 6,
+    "print": {
+      "canvas": "rgb(255, 255, 255)",
+      "risks": 9,
+      "examples": 18,
+      "graphs": 6,
+      "comparisons": 4
+    },
+    "noJS": {
+      "canvas": "rgb(255, 255, 255)",
+      "risks": 9,
+      "images": 18,
+      "comparisons": 4,
+      "scrollWidth": 320
+    },
+    "reducedMotion": {
+      "matches": true,
+      "motion": "off"
+    },
+    "contrast": {
+      "light": {
+        "body": 7.35,
+        "muted": 5.26,
+        "primary": 5.72,
+        "button": 6.35
+      },
+      "dark": {
+        "body": 8.21,
+        "muted": 6.0,
+        "primary": 6.99,
+        "button": 6.28
+      }
+    },
+    "identity": "Reversing only SVG color values and theme-color metadata restores previous HTML byte-for-byte;12 drawing geometries and scripts unchanged.",
+    "evidence": "ai-car-explainer:docs/evidence/v4-white-20261203/"
+  },
+  "package": {
+    "tests": {
+      "tests": 15,
+      "pass": 15,
+      "fail": 0
+    },
+    "matching_live_resources": 58,
+    "unchanged_sibling_routes": 8,
+    "live_states": 2,
+    "native_disclosure": true,
+    "portfolio_return": "https://busera.github.io/?theme=dark#ai-and-audit"
+  },
+  "visual_review": "Parent inspected source white-desktop/dark-phone risk and live white-desktop captures: retained pictograms are coherent; no observed internal clipping/collision. Fine phone hero detail remains a known limit.",
+  "reuse": "Exact source/package CSS/SVG bytes and reversible path edits; unchanged motion/controllers/type/layout/content/earlier editions reuse prior evidence by identity.",
+  "records": [
+    "candidate.json",
+    "baseline.json",
+    "tests.json",
+    "tests.tap",
+    "deployment.json",
+    "live.json",
+    "browser.json",
+    "cleanup.json"
+  ],
+  "limits": "Chromium viewport checks, not Safari/physical-device qualification, accessibility certification or comprehension testing. No new dependencies, inference, telemetry or settings.",
+  "closure": "Documentation-only closure is checked after its own deployment, not self-pinned."
+}

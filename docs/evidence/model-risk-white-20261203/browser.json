@@ -1,0 +1,22 @@
+{
+  "states": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "blue": "#21658c",
+      "scrollWidth": 1440,
+      "images": 18
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "canvas": "rgb(17, 26, 35)",
+      "blue": "#87c8ed",
+      "scrollWidth": 320,
+      "images": 18
+    }
+  ],
+  "nativeRiskDisclosure": true,
+  "portfolioURL": "https://busera.github.io/?theme=dark#ai-and-audit"
+}
