@@ -1,0 +1,10 @@
+{
+  "tests": 16,
+  "pass": 15,
+  "fail": 1,
+  "new_failures": 0,
+  "preexisting_failures": [
+    "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+  ],
+  "baseline_record": "docs/evidence/aeos-v3-publication/tests.json"
+}

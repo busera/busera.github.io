@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = path => readFileSync(resolve(root, path), 'utf8');
-const candidate = JSON.parse(read('docs/evidence/aeos-v3-publication/candidate.json'));
+const candidate = JSON.parse(read('docs/evidence/aeos-v3-clarity-value-publication/candidate.json'));
 const baseline = JSON.parse(read('docs/evidence/aeos-v3-publication/baseline.json'));
 const digest = path => createHash('sha256').update(readFileSync(resolve(root, path))).digest('hex');
 const ids = html => [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
@@ -19,7 +19,7 @@ function redirect(fragment) {
   return result;
 }
 
-test('The thirteen promoted runtime files and all resources match the exact source candidate', () => {
+test('The thirteen current runtime files and all resources match the exact source candidate', () => {
   assert.equal(Object.keys(candidate.runtime_hashes).length, 13);
   for (const [path, hash] of Object.entries(candidate.all_resource_hashes)) assert.equal(digest(path), hash, path);
   assert.deepEqual(readdirSync(resolve(root, 'aeos/v3')).sort(), ['document-map.html', 'explainer.css', 'index.html', 'reference.css', 'reference.html', 'script.js', 'styles.css']);

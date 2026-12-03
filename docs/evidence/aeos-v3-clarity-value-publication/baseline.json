@@ -1,0 +1,41 @@
+{
+  "publisher_base": "a4488ffd46517ae59b984058f0b2a21b5189cda0",
+  "routes": {
+    "/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/",
+      "sha256": "fc569f1b3e5ea628509ebe50d2b72cf3e943921eace38f17358c5a39e5102df2"
+    },
+    "/model-risk/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/",
+      "sha256": "0ee6032af50153ec162335e666ce9faf712f97105f9dd951aa000154e6796b45"
+    },
+    "/model-risk/car.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/model-risk/car.html",
+      "sha256": "9d810d98fdbb9d756e7757a273000b43bf06dce74dd8a5e61469d82ef2790ef6"
+    },
+    "/airum/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/airum/",
+      "sha256": "e06e442c44c1c43b70bc335630590f463803223de6ac0c06cb29a5f5d9b1f6a9"
+    },
+    "/aeos/v2/": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v2/",
+      "sha256": "48929fedffb59ee31009ca6060ed4887848ffd3f151894fa360cd7cb85c4fe24"
+    },
+    "/aeos/v3/reference.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v3/reference.html",
+      "sha256": "d0604b5431efde4b978baa8a292ce565db2c67b0c50028671e8f7c2152ac1b5a"
+    },
+    "/aeos/v3/document-map.html": {
+      "status": 200,
+      "resolved_url": "https://busera.github.io/aeos/v3/document-map.html",
+      "sha256": "8985ae83fa52c0b85c97c7160ede2d80f9d0e70a5e7090e6f9578e459d72d004"
+    }
+  },
+  "previous_index_sha256": "8475dba1f6946f8ef25a93b488ad3d70700e083269c653c7040f2bf09de0cec8"
+}
