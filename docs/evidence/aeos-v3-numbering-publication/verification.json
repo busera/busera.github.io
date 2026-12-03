@@ -1,0 +1,119 @@
+{
+  "source_commit": "8ec95f06e564e87f16e6d08fcc9efdeec71f7b04",
+  "product_commit": "42b1c1cab2c3bcceb5bbe78c13a41741e4f0d23e",
+  "publisher_base": "4a58c4c624b28e661b8e87d2ebdf8c73c62500d8",
+  "publication_branch": "publish/aeos-v3",
+  "pages_source": "legacy main:/",
+  "deployment": {
+    "product_commit": "42b1c1cab2c3bcceb5bbe78c13a41741e4f0d23e",
+    "run": {
+      "conclusion": "success",
+      "databaseId": 47064692891,
+      "headSha": "42b1c1cab2c3bcceb5bbe78c13a41741e4f0d23e",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47064692891"
+    },
+    "pages_build": {
+      "commit": "42b1c1cab2c3bcceb5bbe78c13a41741e4f0d23e",
+      "status": "built",
+      "error": {
+        "message": null
+      },
+      "created_at": "2026-12-03T08:14:04Z",
+      "updated_at": "2026-12-03T08:14:49Z"
+    }
+  },
+  "promoted_files": [
+    "aeos/v3/index.html",
+    "aeos/v3/reference.html",
+    "aeos/v3/document-map.html",
+    "aeos/v3/script.js",
+    "aeos/v3/reference.css"
+  ],
+  "live_resource_count": 29,
+  "unaffected_route_count": 7,
+  "focused_tests": {
+    "tests": 19,
+    "pass": 18,
+    "fail": 1,
+    "failing_tests": [
+      "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+    ],
+    "baseline_before_promotion": {
+      "tests": 19,
+      "pass": 17,
+      "fail": 2,
+      "note": "One unchanged V2 stylesheet assertion; one obsolete preservation baseline after the separately published Model Risk updates."
+    }
+  },
+  "live_layout_states": 6,
+  "live_page_count": 3,
+  "actual_journey": [
+    "portfolio \u2192 AEOS",
+    "keyboard theme toggle",
+    "all four matching walkthrough statuses",
+    "Full Reference \u2192 map \u2192 EWP record \u2192 overview",
+    "cache-bypassing linked-theme reload",
+    "portfolio return"
+  ],
+  "fallbacks": {
+    "no_js_pages": 3,
+    "reduced_motion": {
+      "reduce": true,
+      "playDisabled": true,
+      "scroll": "auto"
+    },
+    "print_stages": 4,
+    "restored": {
+      "print": false,
+      "reduce": false,
+      "enhanced": true,
+      "themeVisible": true
+    }
+  },
+  "reused_source_evidence": [
+    {
+      "path_in_source": "docs/v3/numbering/static.json",
+      "source_commit": "8ec95f06e564e87f16e6d08fcc9efdeec71f7b04",
+      "sha256": "62222abc336f0ad60c04e2929289bd2826489beb34bf72052a014c054801e10c"
+    },
+    {
+      "path_in_source": "docs/v3/numbering/browser-layout.json",
+      "source_commit": "8ec95f06e564e87f16e6d08fcc9efdeec71f7b04",
+      "sha256": "c825f2bab154ad57355948698d42443547a7ebf840c72af1aa05dbf5134b89e0"
+    },
+    {
+      "path_in_source": "docs/v3/numbering/interactions.json",
+      "source_commit": "8ec95f06e564e87f16e6d08fcc9efdeec71f7b04",
+      "sha256": "95ef96f9c1054799edfd0f304a5f56291dfb8ca2f22137bb50a79df06b59cd03"
+    },
+    {
+      "path_in_source": "docs/v3/numbering/fallback-print.json",
+      "source_commit": "8ec95f06e564e87f16e6d08fcc9efdeec71f7b04",
+      "sha256": "91cf4b06578ebf6b173356efcf3e6837800c4f032a05a908bdb014c494ad36bf"
+    }
+  ],
+  "reused_source_layout_states": 12,
+  "inspected_captures": [
+    "live-overview-1440-light.png",
+    "live-startup-320-dark.png"
+  ],
+  "cleanup": {
+    "preview_session": "proc_fc39b984505b",
+    "termination": "process_manage confirmed killed",
+    "port": 8883,
+    "listener_after_stop": false,
+    "browser": "Isolated live-verification tab returned to about:blank; managed browser retained. No claim that the tab was closed. The source-stage CDP transport exposed no closable page target."
+  },
+  "probe_corrections": [
+    "Initial read preceded the media-query change listener. Subsequent read of the same visible page confirmed the disabled playback state. No product change or fallback replay."
+  ],
+  "limits": [
+    "One unchanged pre-existing V2 stylesheet assertion fails; no clean full-suite claim.",
+    "Chromium emulation is not physical-device/Safari acceptance or full accessibility certification.",
+    "Website publication does not establish AEOS product behavior or measured benefits.",
+    "Browser verification tab returned to about:blank, not claimed closed.",
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Checked after its own deployment, not self-pinned; exact closure SHA belongs to the Git/run/build APIs."
+}

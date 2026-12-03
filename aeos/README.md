@@ -1,6 +1,14 @@
 # AEOS introduction website
 
-## Current publication: reviewed copy across all three active pages
+## Current publication: consistent page-local numbering
+
+[Open AEOS](https://busera.github.io/aeos/), [Full Reference](https://busera.github.io/aeos/v3/reference.html), or [document map](https://busera.github.io/aeos/v3/document-map.html). All three active pages use A/B/C for main sections, A1/A2 for subsections and A1.1 for actual nested steps. Labels restart per page; decorative ordinal sequences are removed. Tabs, dynamic walkthrough status and inherited CSS counters agree with that hierarchy. Document identifiers, relationships, deep links and previous editions remain unchanged.
+
+Owner approved “commit and publish” of source `8ec95f06e564e87f16e6d08fcc9efdeec71f7b04`. Exactly five runtime files were promoted through isolated `publish/aeos-v3`, based on the already-published Model Risk tip `4a58c4c624b28e661b8e87d2ebdf8c73c62500d8`. Product `42b1c1cab2c3bcceb5bbe78c13a41741e4f0d23e` passed exact Pages run `47064692891`, built-commit verification and live readback. The existing legacy `main:/` binding and two original unpublished governance commits are preserved. [Delivery verification](../docs/evidence/aeos-v3-numbering-publication/README.md) owns source identity, focused tests, reused layout evidence, live controls and limits.
+
+Recommended owner review: the overview's walkthrough/principles, then the reference lifecycle and nested audit-setup labels. No additional owner code review recommended for exact promotion of this accepted presentation-only source. The site remains public; noindex is not access control. No AEOS product behavior, measured benefit or physical-device/accessibility certification is claimed. Next action: use the updated pages. The documentation-only closure is checked after its own deployment, not self-pinned.
+
+## Historical publication: reviewed copy across all three active pages
 
 [Open AEOS](https://busera.github.io/aeos/), [Full Reference](https://busera.github.io/aeos/v3/reference.html), or [document map](https://busera.github.io/aeos/v3/document-map.html). The overview explains AEOS's reusable audit method and practical contribution before discussing alternative tools. The reference explains evidence, principles and responsibility more directly, with the named HTML dashboard consistently qualified as planned. The map clarifies supplied inputs and auditor adoption. Real audit controls, approved headline, all document identities and relationships remain.
 

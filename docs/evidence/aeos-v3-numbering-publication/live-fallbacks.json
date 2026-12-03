@@ -1,0 +1,31 @@
+{
+  "no_js": {
+    "pages": [
+      "index.html",
+      "reference.html",
+      "document-map.html"
+    ],
+    "result": "All three page assertions passed before the subsequent immediate motion-state assertion. Scripts disabled on full navigations, theme control hidden, AEOS canary present; all four overview stages readable and all nine reference counters correct."
+  },
+  "reduced_motion": {
+    "reduce": true,
+    "playDisabled": true,
+    "scroll": "auto"
+  },
+  "probe_correction": "Initial read preceded the media-query change listener. Subsequent read of the same visible page confirmed the disabled playback state. No product change or fallback replay.",
+  "print": {
+    "print": true,
+    "stages": [
+      "stage-plan",
+      "stage-execute",
+      "stage-document",
+      "stage-report"
+    ]
+  },
+  "restored": {
+    "print": false,
+    "reduce": false,
+    "enhanced": true,
+    "themeVisible": true
+  }
+}

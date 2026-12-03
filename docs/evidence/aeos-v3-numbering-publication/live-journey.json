@@ -1,0 +1,81 @@
+{
+  "profile_to_aeos": {
+    "url": "https://busera.github.io/aeos/v3/",
+    "path": "/aeos/v3/",
+    "title": "\ud83d\udc34 AEOS | Plan, test, document and report audit engagements",
+    "status": "A1 \u00b7 Plan"
+  },
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "slides": [
+    {
+      "status": "A1 \u00b7 Plan",
+      "selected": "tab-plan",
+      "visible": [
+        "stage-plan"
+      ]
+    },
+    {
+      "status": "A2 \u00b7 Execute",
+      "selected": "tab-execute",
+      "visible": [
+        "stage-execute"
+      ]
+    },
+    {
+      "status": "A3 \u00b7 Document",
+      "selected": "tab-document",
+      "visible": [
+        "stage-document"
+      ]
+    },
+    {
+      "status": "A4 \u00b7 Report",
+      "selected": "tab-report",
+      "visible": [
+        "stage-report"
+      ]
+    }
+  ],
+  "reference": {
+    "path": "/aeos/v3/reference.html",
+    "theme": "dark",
+    "query": "dark",
+    "counters": [
+      "\"A1\"",
+      "\"A2\"",
+      "\"A3\"",
+      "\"B1\"",
+      "\"B2\"",
+      "\"B3\"",
+      "\"B4\"",
+      "\"B5\"",
+      "\"B6\""
+    ]
+  },
+  "native_disclosure": "Opened and closed the A4 group through its summary; exact open-control set checked.",
+  "map": {
+    "path": "/aeos/v3/document-map.html",
+    "theme": "dark",
+    "heading": "A / AEOS starts with the available Engagement Work Program."
+  },
+  "map_to_record": {
+    "path": "/aeos/v3/reference.html",
+    "hash": "#doc-ewp",
+    "theme": "dark",
+    "open": true
+  },
+  "overview_reload": {
+    "path": "/aeos/v3/index.html",
+    "theme": "dark",
+    "query": "dark"
+  },
+  "portfolio_return": {
+    "path": "/",
+    "hash": "#ai-and-audit",
+    "title": "\ud83d\udc34 Andr\u00e9 Buser | AI governance, risk and independent assurance."
+  }
+}

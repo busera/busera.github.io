@@ -1,0 +1,11 @@
+# AEOS numbering publication
+
+Owner approved commit and publication of the accepted five-file numbering update. Source `8ec95f06e564e87f16e6d08fcc9efdeec71f7b04` was promoted exactly, without source governance, generators, captures or dependency mirrors. Publication uses isolated `publish/aeos-v3` and the existing legacy Pages `main:/` route, preserving the original publisher’s two unpublished commits and the newer Model Risk publication.
+
+Product `42b1c1cab2c3bcceb5bbe78c13a41741e4f0d23e` passed Pages run `47064692891`, the exact built-commit check and live readback. [Consolidated verification](verification.json) binds the [candidate](candidate.json), [deployment](deployment.json), [live hashes](live.json), [six layout states](live-layout.json), [actual user journey](live-journey.json), [fallbacks](live-fallbacks.json), [focused tests](tests.json), [platform annotations](platform-annotations.json) and [cleanup](cleanup.json).
+
+All 29 resources match; seven unaffected routes retain their fresh baselines. All three pages use the expected local hierarchy. The accepted twelve-state source matrix and earlier inspected captures are reused by exact artifact identity. Two targeted live captures were inspected. Native keyboard theme, four tab/status pairs, linked theme/reload, disclosure, map-to-record and portfolio round trips passed. No-JS, reduced motion and print checks passed, with media/script overrides restored. The local review server is stopped and port 8883 has no listener. The test tab is blank; no tab-closure claim is made.
+
+Focused tests: 18 pass and one unchanged V2 stylesheet assertion fails. The pre-promotion baseline had two failures because the original preservation fixture also predated four separately published Model Risk commits; the same 990-path preservation boundary is now pinned to the current deployed base. No product test was relaxed. No full-suite, physical-device, accessibility or AEOS product qualification is claimed. The nonblocking hosted-action Node-runtime warning is recorded, not repaired.
+
+Recommended owner review: the overview walkthrough/principles and the reference lifecycle/setup labels. No further source change is needed. Next action: use the updated pages. The documentation-only closure is checked after its own deployment, not self-pinned.

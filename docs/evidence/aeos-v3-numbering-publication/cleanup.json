@@ -1,0 +1,7 @@
+{
+  "preview_session": "proc_fc39b984505b",
+  "termination": "process_manage confirmed killed",
+  "port": 8883,
+  "listener_after_stop": false,
+  "browser": "Isolated live-verification tab returned to about:blank; managed browser retained. No claim that the tab was closed. The source-stage CDP transport exposed no closable page target."
+}
