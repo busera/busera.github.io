@@ -7,8 +7,8 @@ import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = path => readFileSync(resolve(root, path), 'utf8');
-const candidate = JSON.parse(read('docs/evidence/aeos-v3-numbering-publication/candidate.json'));
-const baseline = JSON.parse(read('docs/evidence/aeos-v3-numbering-publication/baseline.json'));
+const candidate = JSON.parse(read('docs/evidence/aeos-v3-navigation-publication/candidate.json'));
+const baseline = JSON.parse(read('docs/evidence/aeos-v3-navigation-publication/baseline.json'));
 const digest = path => createHash('sha256').update(readFileSync(resolve(root, path))).digest('hex');
 const ids = html => [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 function redirect(fragment) {
@@ -35,6 +35,8 @@ test('All V3 pages have one H1, unique IDs and resolving same-page and local lin
     assert.equal((html.match(/<h1\b/g) || []).length, 1, name);
     assert.equal(new Set(pageIds).size, pageIds.length, name);
     assert.match(html, /noindex, nofollow/);
+    assert.doesNotMatch(html, /previous\s+edition/i);
+    if (name !== 'document-map.html') assert.match(html, /data-supporting-principles open>/);
     for (const [, ref] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
       if (/^(?:https?:|mailto:|data:)/.test(ref)) continue;
       if (ref.startsWith('#')) { assert.ok(pageIds.includes(ref.slice(1)), name + ref); continue; }
@@ -72,7 +74,7 @@ test('The overview retains the definition, four stages and the matching referenc
   for (const principle of ['grounding', 'simplicity', 'explainability']) assert.ok(html.includes('data-core-principle="' + principle + '"'));
   assert.match(html, /href="reference.html"/);
   assert.match(html, /href="document-map.html"/);
-  assert.match(html, /href="\.\.\/v2\/index.html"/);
+  assert.doesNotMatch(html, /href="\.\.\/v2\/index.html"/);
   assert.doesNotMatch(html, /not a live application|proof of product release|not a measured benchmark/);
 });
 

@@ -1,0 +1,197 @@
+TAP version 13
+# Subtest: Historical DESIGN adoption reconstructs exact prior content before the later map-navigation wave
+ok 1 - Historical DESIGN adoption reconstructs exact prior content before the later map-navigation wave
+  ---
+  duration_ms: 45.708167
+  type: 'test'
+  ...
+# Subtest: Typography defines effective Model Risk roles and the approved small-text/navigation floors
+ok 2 - Typography defines effective Model Risk roles and the approved small-text/navigation floors
+  ---
+  duration_ms: 0.278958
+  type: 'test'
+  ...
+# Subtest: Historical activation preserved shared palette, scripts, authored geometry and unrelated websites
+ok 3 - Historical activation preserved shared palette, scripts, authored geometry and unrelated websites
+  ---
+  duration_ms: 282.304292
+  type: 'test'
+  ...
+# Subtest: All compatibility entry points open V3 without exposing any online archive
+ok 4 - All compatibility entry points open V3 without exposing any online archive
+  ---
+  duration_ms: 8.097708
+  type: 'test'
+  ...
+# Subtest: Activation keeps the current origin and carries theme/search without an open redirect
+ok 5 - Activation keeps the current origin and carries theme/search without an open redirect
+  ---
+  duration_ms: 1.780709
+  type: 'test'
+  ...
+# Subtest: Legacy deep links open the corresponding current reference section
+ok 6 - Legacy deep links open the corresponding current reference section
+  ---
+  duration_ms: 1.707625
+  type: 'test'
+  ...
+# Subtest: Published main preserves the accepted white edition except for removed comparison chrome
+ok 7 - Published main preserves the accepted white edition except for removed comparison chrome
+  ---
+  duration_ms: 1.37325
+  type: 'test'
+  ...
+# Subtest: Published and all retained versions have valid local resources and fragments
+ok 8 - Published and all retained versions have valid local resources and fragments
+  ---
+  duration_ms: 86.387958
+  type: 'test'
+  ...
+# Subtest: Main and companion have matching image sources and figure captions
+ok 9 - Main and companion have matching image sources and figure captions
+  ---
+  duration_ms: 0.556416
+  type: 'test'
+  ...
+# Subtest: Archived reference preserves the prior draft with only declared publication amendments
+ok 10 - Archived reference preserves the prior draft with only declared publication amendments
+  ---
+  duration_ms: 1.296667
+  type: 'test'
+  ...
+# Subtest: V3 is active, V2 remains available and prior profile content stays unchanged
+ok 11 - V3 is active, V2 remains available and prior profile content stays unchanged
+  ---
+  duration_ms: 34.210458
+  type: 'test'
+  ...
+# Subtest: AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references
+not ok 12 - AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references
+  ---
+  duration_ms: 1.06825
+  type: 'test'
+  location: '/Users/busera/Developer/busera.github.io-aeos-v3-release/tests/aeos-v2.test.mjs:38:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    ... Skipped lines
+
+      [
+        'styles.css',
+        'reference.css',
+        'document-flow.css',
+        'document-trees.css',
+    ...
+        'reference-navigation.css',
+    +   '../../assets/site-density.css',
+    +   '../../assets/product-navigation.css'
+      ]
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 'styles.css'
+    1: 'reference.css'
+    2: 'document-flow.css'
+    3: 'document-trees.css'
+    4: 'document-overview.css'
+    5: 'startup-flow.css'
+    6: 'theme.css'
+    7: 'typography.css'
+    8: 'reference-navigation.css'
+  actual:
+    0: 'styles.css'
+    1: 'reference.css'
+    2: 'document-flow.css'
+    3: 'document-trees.css'
+    4: 'document-overview.css'
+    5: 'startup-flow.css'
+    6: 'theme.css'
+    7: 'typography.css'
+    8: 'reference-navigation.css'
+    9: '../../assets/site-density.css'
+    10: '../../assets/product-navigation.css'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/busera/Developer/busera.github.io-aeos-v3-release/tests/aeos-v2.test.mjs:40:10)
+    Test.runInAsyncScope (node:async_hooks:226:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+  ...
+# Subtest: V2 retains principles first, capabilities and the document-flow disclosures
+ok 13 - V2 retains principles first, capabilities and the document-flow disclosures
+  ---
+  duration_ms: 0.455292
+  type: 'test'
+  ...
+# Subtest: The thirteen current runtime files and all resources match the exact source candidate
+ok 14 - The thirteen current runtime files and all resources match the exact source candidate
+  ---
+  duration_ms: 2.609833
+  type: 'test'
+  ...
+# Subtest: Every baseline file outside the publication boundary remains byte-identical
+not ok 15 - Every baseline file outside the publication boundary remains byte-identical
+  ---
+  duration_ms: 43.578375
+  type: 'test'
+  location: '/Users/busera/Developer/busera.github.io-aeos-v3-release/tests/aeos-v3.test.mjs:28:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    model-risk/README.md
+    + actual - expected
+
+    + 'fea33b9df1a87281c66cb2e225db0ed2eec80789408fa60073e34bc92b0fbd41'
+    - '37046ab1c2d305b8e0376281299cba6f55a4de307c7e0c5acdbf891c9f6c93d6'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: '37046ab1c2d305b8e0376281299cba6f55a4de307c7e0c5acdbf891c9f6c93d6'
+  actual: 'fea33b9df1a87281c66cb2e225db0ed2eec80789408fa60073e34bc92b0fbd41'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/busera/Developer/busera.github.io-aeos-v3-release/tests/aeos-v3.test.mjs:29:85)
+    Test.runInAsyncScope (node:async_hooks:226:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+  ...
+# Subtest: All V3 pages have one H1, unique IDs and resolving same-page and local links
+ok 16 - All V3 pages have one H1, unique IDs and resolving same-page and local links
+  ---
+  duration_ms: 4.586584
+  type: 'test'
+  ...
+# Subtest: Current and legacy landing aliases preserve origin, search and meaningful V3 destinations
+ok 17 - Current and legacy landing aliases preserve origin, search and meaningful V3 destinations
+  ---
+  duration_ms: 3.536291
+  type: 'test'
+  ...
+# Subtest: The overview retains the definition, four stages and the matching reference suite
+ok 18 - The overview retains the definition, four stages and the matching reference suite
+  ---
+  duration_ms: 0.324
+  type: 'test'
+  ...
+# Subtest: The matching reference retains all fourteen document identities and twenty relationships
+ok 19 - The matching reference retains all fourteen document identities and twenty relationships
+  ---
+  duration_ms: 0.318875
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 17
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 452.979125
