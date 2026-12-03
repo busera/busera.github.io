@@ -1,0 +1,101 @@
+{
+  "task_browser_target": "1C8B44F82CB3652CA605CC74598B16BB",
+  "inbound_and_desktop": {
+    "path": "/aeos/v3/",
+    "theme": "light",
+    "order": [
+      "hero wrap",
+      "walkthrough",
+      "why-aeos",
+      "aeos-explainer"
+    ],
+    "inputOutput": "Give your agent a work program and authorized evidence. It drafts procedures, performs the testing you approve and writes workpapers with links to the evidence. You review the results and use them in your report.",
+    "overflow": false,
+    "h1": 1,
+    "rows": 5
+  },
+  "four_slides": "selectable",
+  "native_faq": "opened and closed using its summary",
+  "keyboard_theme": {
+    "theme": "dark",
+    "query": "dark",
+    "pressed": "true"
+  },
+  "reference_map_record_reload": "exact record stays open; dark theme retained",
+  "overview_return": "passed",
+  "phone_comparison": {
+    "width": 320,
+    "theme": "dark",
+    "hash": "#why-aeos",
+    "overflow": false,
+    "rows": [
+      {
+        "id": "instructions",
+        "labels": [
+          "With separate prompts",
+          "With AEOS"
+        ],
+        "clipped": []
+      },
+      {
+        "id": "evidence",
+        "labels": [
+          "With separate prompts",
+          "With AEOS"
+        ],
+        "clipped": []
+      },
+      {
+        "id": "papers",
+        "labels": [
+          "With separate prompts",
+          "With AEOS"
+        ],
+        "clipped": []
+      },
+      {
+        "id": "review",
+        "labels": [
+          "With separate prompts",
+          "With AEOS"
+        ],
+        "clipped": []
+      },
+      {
+        "id": "reporting",
+        "labels": [
+          "With separate prompts",
+          "With AEOS"
+        ],
+        "clipped": []
+      }
+    ],
+    "badFragments": []
+  },
+  "no_js": {
+    "enhanced": false,
+    "toggleHidden": true,
+    "canary": true,
+    "visibleRows": 5,
+    "visibleStages": 4
+  },
+  "scripts_restored": true,
+  "reduced_motion": {
+    "reduce": true,
+    "scroll": "auto",
+    "playDisabled": true
+  },
+  "print_comparison": {
+    "print": true,
+    "rows": 5
+  },
+  "media_overrides_restored": true,
+  "portfolio_return_and_restored_overrides": {
+    "path": "/",
+    "hash": "#ai-and-audit",
+    "title": "\ud83d\udc34 Andr\u00e9 Buser | AI governance, risk and independent assurance.",
+    "nameCanary": true,
+    "reducedMotion": false,
+    "print": false
+  }
+}

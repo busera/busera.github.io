@@ -1,0 +1,17 @@
+{
+  "target": "1C8B44F82CB3652CA605CC74598B16BB",
+  "close_result": {
+    "success": true
+  },
+  "target_absence_confirmed": true,
+  "scope": "Only the exact tab created for this publication check; unrelated browser pages untouched.",
+  "local_preview_targets_closed": [],
+  "local_preview_target_absence_confirmed": true,
+  "preview": {
+    "process": "proc_40f680f2a648",
+    "pid": 72875,
+    "termination": "process tool confirmed killed",
+    "port": 8883,
+    "listener_absent": true
+  }
+}

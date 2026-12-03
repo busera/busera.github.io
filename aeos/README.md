@@ -1,6 +1,14 @@
 # AEOS introduction website
 
-## Current publication: V3 overview, full reference and document map
+## Current publication: clearer opening and AEOS added value
+
+[Open AEOS](https://busera.github.io/aeos/) or [go to the comparison](https://busera.github.io/aeos/v3/#why-aeos). The opening now explains the input, approved agent work and outputs for review. The engagement example follows immediately. A five-row comparison explains what an auditor must specify and coordinate with separate prompts, and what AEOS's audit instructions, evidence records, paper templates, review and reporting already define. The FAQ acknowledges Cowork's file/tool capability and building a similar setup, without claiming better AI models or a new integration.
+
+Owner approved publication of WEB-003 and WEB-004 from source `6b4602052149941a6453171e85b1c1eda47a96aa`. Only `aeos/v3/index.html` was promoted. Product `de969fd831a5669f039bb0579988f4021c7c9270` passed exact Pages run `47047452919` and built-commit verification. [The delivery record](../docs/evidence/aeos-v3-clarity-value-publication/README.md) links the consolidated verification. Existing full reference/map, V2, scripts/styles, shared assets and unrelated sites remain unchanged. The two earlier publisher governance commits remain local; `publish/aeos-v3` is still the delivery branch for the unchanged legacy `main:/` binding.
+
+Recommended owner review: the opening/example and new comparison on a phone. No additional code review recommended for this bounded publication. The retained noindex marker is not access control; this is a public page linked from the portfolio. No measured comprehension, efficiency, model-superiority or product-assurance claim is introduced. Next action: use the updated page. The documentation-only closure is checked after its own deployment, not self-pinned.
+
+## Historical publication: V3 overview, full reference and document map
 
 [Open AEOS](https://busera.github.io/aeos/), [read the full reference](https://busera.github.io/aeos/v3/reference.html), or [explore the document map](https://busera.github.io/aeos/v3/document-map.html). V3 puts the product definition and benefits first, with an explainer graph, a four-stage engagement slideshow, capabilities and the established audit principles. Its detailed reference and map use matching presentation while retaining the existing document content and relationships. [V2 remains the previous edition](https://busera.github.io/aeos/v2/).
 

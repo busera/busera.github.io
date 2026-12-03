@@ -1,0 +1,217 @@
+{
+  "timestamp": "2026-12-03T06:13:31.268454+00:00",
+  "source_commit": "6b4602052149941a6453171e85b1c1eda47a96aa",
+  "product_commit": "de969fd831a5669f039bb0579988f4021c7c9270",
+  "promoted_files": [
+    "aeos/v3/index.html"
+  ],
+  "deployment": {
+    "product_commit": "de969fd831a5669f039bb0579988f4021c7c9270",
+    "run_id": 47047452919,
+    "run": {
+      "conclusion": "success",
+      "headSha": "de969fd831a5669f039bb0579988f4021c7c9270",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47047452919"
+    },
+    "build": {
+      "url": "https://api.github.com/repos/busera/busera.github.io/pages/builds/1426920592",
+      "status": "built",
+      "error": {
+        "message": null
+      },
+      "pusher": {
+        "login": "busera",
+        "id": 20663020,
+        "node_id": "MDQ6VXNlcjIwNjYzMDIw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/20663020?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/busera",
+        "html_url": "https://github.com/busera",
+        "followers_url": "https://api.github.com/users/busera/followers",
+        "following_url": "https://api.github.com/users/busera/following{/other_user}",
+        "gists_url": "https://api.github.com/users/busera/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/busera/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/busera/subscriptions",
+        "organizations_url": "https://api.github.com/users/busera/orgs",
+        "repos_url": "https://api.github.com/users/busera/repos",
+        "events_url": "https://api.github.com/users/busera/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/busera/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "commit": "de969fd831a5669f039bb0579988f4021c7c9270",
+      "duration": 55397,
+      "created_at": "2026-12-03T06:06:01Z",
+      "updated_at": "2026-12-03T06:06:56Z"
+    }
+  },
+  "resource_hashes_matching": 29,
+  "unaffected_live_routes_matching": 7,
+  "tests": {
+    "tests": 16,
+    "pass": 15,
+    "fail": 1,
+    "new_failures": 0,
+    "preexisting_failures": [
+      "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+    ],
+    "baseline_record": "docs/evidence/aeos-v3-publication/tests.json"
+  },
+  "browser": {
+    "task_browser_target": "1C8B44F82CB3652CA605CC74598B16BB",
+    "inbound_and_desktop": {
+      "path": "/aeos/v3/",
+      "theme": "light",
+      "order": [
+        "hero wrap",
+        "walkthrough",
+        "why-aeos",
+        "aeos-explainer"
+      ],
+      "inputOutput": "Give your agent a work program and authorized evidence. It drafts procedures, performs the testing you approve and writes workpapers with links to the evidence. You review the results and use them in your report.",
+      "overflow": false,
+      "h1": 1,
+      "rows": 5
+    },
+    "four_slides": "selectable",
+    "native_faq": "opened and closed using its summary",
+    "keyboard_theme": {
+      "theme": "dark",
+      "query": "dark",
+      "pressed": "true"
+    },
+    "reference_map_record_reload": "exact record stays open; dark theme retained",
+    "overview_return": "passed",
+    "phone_comparison": {
+      "width": 320,
+      "theme": "dark",
+      "hash": "#why-aeos",
+      "overflow": false,
+      "rows": [
+        {
+          "id": "instructions",
+          "labels": [
+            "With separate prompts",
+            "With AEOS"
+          ],
+          "clipped": []
+        },
+        {
+          "id": "evidence",
+          "labels": [
+            "With separate prompts",
+            "With AEOS"
+          ],
+          "clipped": []
+        },
+        {
+          "id": "papers",
+          "labels": [
+            "With separate prompts",
+            "With AEOS"
+          ],
+          "clipped": []
+        },
+        {
+          "id": "review",
+          "labels": [
+            "With separate prompts",
+            "With AEOS"
+          ],
+          "clipped": []
+        },
+        {
+          "id": "reporting",
+          "labels": [
+            "With separate prompts",
+            "With AEOS"
+          ],
+          "clipped": []
+        }
+      ],
+      "badFragments": []
+    },
+    "no_js": {
+      "enhanced": false,
+      "toggleHidden": true,
+      "canary": true,
+      "visibleRows": 5,
+      "visibleStages": 4
+    },
+    "scripts_restored": true,
+    "reduced_motion": {
+      "reduce": true,
+      "scroll": "auto",
+      "playDisabled": true
+    },
+    "print_comparison": {
+      "print": true,
+      "rows": 5
+    },
+    "media_overrides_restored": true,
+    "portfolio_return_and_restored_overrides": {
+      "path": "/",
+      "hash": "#ai-and-audit",
+      "title": "\ud83d\udc34 Andr\u00e9 Buser | AI governance, risk and independent assurance.",
+      "nameCanary": true,
+      "reducedMotion": false,
+      "print": false
+    }
+  },
+  "captures": {
+    "opening-live-1440-light.png": {
+      "sha256": "fafe84d695a4595130e44ad79f582db6ae7428c0afe01066e569ff8d4c67504b",
+      "observation": "Parent inspected the changed region for readable text, clipping and overlap; no defect. Ordinary viewport cropping is not a defect."
+    },
+    "comparison-live-320-dark.png": {
+      "sha256": "94636a1a55167162623f20c78a98da65099c3ea2e753d683ba3af46b0b527719",
+      "observation": "Parent inspected the changed region for readable text, clipping and overlap; no defect. Ordinary viewport cropping is not a defect."
+    }
+  },
+  "reused_source_evidence": {
+    "clarity": {
+      "baseline": "5753b216d5487dab1d7dee5d5a6de471eb637262",
+      "source_receipt": "aeos-website/docs/v3/clarity/verification.json",
+      "identity": "Unchanged stylesheet/scripts/reference qualification and accepted source layout/copy reused; current promoted HTML matches accepted source 6b46020."
+    },
+    "value": {
+      "baseline": "ebb2acbc2de95253b2c95132fe06b49d7f0201f2",
+      "source_receipt": "aeos-website/docs/v3/value/verification.json",
+      "identity": "Unchanged stylesheet/scripts/reference qualification and accepted source layout/copy reused; current promoted HTML matches accepted source 6b46020."
+    }
+  },
+  "cleanup": {
+    "target": "1C8B44F82CB3652CA605CC74598B16BB",
+    "close_result": {
+      "success": true
+    },
+    "target_absence_confirmed": true,
+    "scope": "Only the exact tab created for this publication check; unrelated browser pages untouched.",
+    "local_preview_targets_closed": [],
+    "local_preview_target_absence_confirmed": true,
+    "preview": {
+      "process": "proc_40f680f2a648",
+      "pid": 72875,
+      "termination": "process tool confirmed killed",
+      "port": 8883,
+      "listener_absent": true
+    }
+  },
+  "annotations": [
+    {
+      "check": "build",
+      "level": "warning",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    }
+  ],
+  "limits": [
+    "One unchanged pre-existing V2 stylesheet assertion; no whole-suite green claim.",
+    "Chromium emulation is not physical-device/Safari acceptance or full accessibility certification.",
+    "Noindex is not access control; this is a public page.",
+    "No measured reader-comprehension, efficiency, model-superiority or private-product assurance claim."
+  ],
+  "isolated_route": "publish/aeos-v3; existing legacy main:/; two original publisher governance commits remain local.",
+  "closure": "Checked after its own deployment, not self-pinned; only README/evidence changes after product commit."
+}
