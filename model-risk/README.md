@@ -1,6 +1,12 @@
 # Model Risk
 
-## V4 risk-section header alignment
+## V4 shared white theme
+
+Owner requests the common white-background appearance and retains the pictograms with adaptation if necessary. Source `6e55b6815b04125eb06f4ff997b643ed90b6c96e` copies this repository's [shared palette](../DESIGN.md): white/slate-blue light mode and slate/light-blue dark mode. All twelve original SVGs/eighteen displayed instances retain their shapes and use neutral white/blue washes. Typography, density, layout, copy, scripts and earlier editions remain unchanged. Direct PA for deterministic source/test/promotion activity; Pi/Codex overhead not justified, OpenCode parked. Existing isolated publishing branch and `main:/` route only; same-page approval reused, no dependencies, inference or settings changes. Source commits stay unpushed; content additions remain separate.
+
+[Candidate](../docs/evidence/model-risk-white-20261203/candidate.json) binds the source and exact package. [Backup](../_backups/model-risk-white-20261203/manifest.json) preserves replaced files at refreshed remote baseline `5ea3d4c`, including the newer unrelated AEOS publication. Thirteen source contracts and six viewport/theme states pass, including eighteen decoded images, inspected desktop/light and phone/dark captures, print/no-JS/reduced-motion fallback and colour-only reconstruction. Shared token-pair contrast is checked, not whole-site accessibility certification; no new Safari/physical-device qualification. Package/deployment/live checks are recorded alongside the candidate; publication is not claimed before exact-source readback.
+
+## Historical: V4 risk-section header alignment
 
 Owner reported the section eyebrow, “Look inside the model” title and explanation staggered across three columns. Source `4985e175b90d69593742bbefbd6add95ecdf7f82` stacks only those elements on one left edge through three scoped CSS rules. HTML/wording, type sizes/line breaks, the lower model-card/risk-list grid, scripts, artwork and all other sections remain unchanged. Direct PA for this bounded CSS/test/promotion activity; Pi/Codex overhead not justified and OpenCode parked. Existing isolated publishing branch and `main:/` route only; no dependencies, inference or settings changes. Source commits remain unpushed and content additions stay separate.
 

@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'4985e175b90d69593742bbefbd6add95ecdf7f82');
+  assert.equal(manifest.source_commit,'6e55b6815b04125eb06f4ff997b643ed90b6c96e');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -188,8 +188,13 @@ test('V4 main has reviewed introduction, coherent references and no retired trac
     if(/^(?:data:|https?:|#)/.test(value)) continue;
     assert.ok(existsSync(resolve(root,'model-risk',value.split('#')[0].split('?')[0])),value);
   }
-  assert.match(read('model-risk/v4.css'),/--canvas: #f5f2ea/);
-  assert.match(read('model-risk/v4.css'),/--canvas: #242725/);
+  const theme=read('model-risk/v4.css').split("/* V4's authored layer.")[1];
+  assert.match(theme,/--canvas: #ffffff/);
+  assert.match(theme,/--canvas: #111a23/);
+  assert.match(theme,/--blue: #21658c/);
+  assert.match(theme,/--blue: #87c8ed/);
+  assert.doesNotMatch(theme,/#f5f2ea|#242725|#315c79/);
+  assert.match(html,/name="theme-color" content="#ffffff"/);
   assert.match(read('model-risk/v4.css'),/\.definition-copy \{ max-width: 76ch; \}/);
   assert.doesNotMatch(read('model-risk/v4.css'),/\.definition \{ display: grid/);
   assert.match(read('model-risk/v4.css'),/\.risk-chapter > \.section-top \{ display: block; \}/);

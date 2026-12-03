@@ -446,29 +446,29 @@ summary::-webkit-details-marker { display: none; }
 
 /* V4's authored layer. The builder retains the unchanged V3 layout foundation. */
 :root {
-  --canvas: #f5f2ea;
-  --ink: #292b28;
-  --body: #4b4d48;
-  --muted: #65675e;
-  --blue: #315c79;
-  --blue-hover: #23465f;
-  --pale: #dce5e8;
-  --soft: #eee9dd;
-  --line: #d4cfc2;
-  --fill: #315c79;
+  --canvas: #ffffff;
+  --ink: #202a32;
+  --body: #42515e;
+  --muted: #566775;
+  --blue: #21658c;
+  --blue-hover: #174d6c;
+  --pale: #edf4f8;
+  --soft: #f4f7f9;
+  --line: #d3dce3;
+  --fill: #21658c;
   --grid-dot: transparent;
 }
 :root[data-theme="dark"] {
-  --canvas: #242725;
-  --ink: #f5f2ea;
-  --body: #dbd8cf;
-  --muted: #b7b9af;
-  --blue: #a7c7da;
-  --blue-hover: #d2e5ef;
-  --pale: #374c54;
-  --soft: #2d3331;
-  --line: #51594f;
-  --fill: #315c79;
+  --canvas: #111a23;
+  --ink: #eef4f8;
+  --body: #c5d1dc;
+  --muted: #a3b4c4;
+  --blue: #87c8ed;
+  --blue-hover: #b5def5;
+  --pale: #1d3545;
+  --soft: #182633;
+  --line: #405367;
+  --fill: #24668a;
   --grid-dot: transparent;
 }
 body { background-image: none; }
@@ -552,10 +552,10 @@ h2, .graph-heading h3, .model-sourcing h3 { letter-spacing: -.035em; }
 .scenario-panel { border-color: var(--line); border-radius: 8px; }
 .scenario-controls button { min-height: 75px; }
 .page-footer .brand { font-size: 19px; }
-/* Opaque paper inside each drawing keeps its pencil lines readable on charcoal. */
-:root[data-theme="dark"] img { background: #f5f2ea; border-radius: 6px; }
+/* Neutral grounds keep the retained pencil lines readable on the dark canvas. */
+:root[data-theme="dark"] img { background: #f4f7f9; border-radius: 6px; }
 :root[data-theme="dark"] .model-frame img { border-radius: 45% 45% 8px 8px; }
-:root[data-theme="dark"] .primary:hover { background: #3b6d8d; }
+:root[data-theme="dark"] .primary:hover { background: #2f769e; }
 .risk-chapter > .section-top { display: block; }
 .risk-chapter > .section-top h2 { margin: 18px 0 20px; }
 .risk-chapter > .section-top .section-deck { max-width: 62ch; }
@@ -614,12 +614,13 @@ h2, .graph-heading h3, .model-sourcing h3 { letter-spacing: -.035em; }
 @media print {
   :root, :root[data-theme="dark"] {
     --canvas: #fff;
-    --ink: #292b28;
-    --body: #4b4d48;
-    --muted: #65675e;
-    --blue: #315c79;
-    --soft: #f5f2ea;
-    --line: #d4cfc2;
+    --ink: #202a32;
+    --body: #42515e;
+    --muted: #566775;
+    --blue: #21658c;
+    --pale: #edf4f8;
+    --soft: #f4f7f9;
+    --line: #d3dce3;
   }
   .definition { display: block; padding-block: 25px; }
   .definition h2 { margin-bottom: 20px; }
