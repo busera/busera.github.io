@@ -1,0 +1,14 @@
+{
+  "tests": 19,
+  "pass": 18,
+  "fail": 1,
+  "failing_tests": [
+    "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+  ],
+  "baseline_before_promotion": {
+    "tests": 19,
+    "pass": 17,
+    "fail": 2,
+    "note": "One unchanged V2 stylesheet assertion; one obsolete preservation baseline after the separately published Model Risk updates."
+  }
+}

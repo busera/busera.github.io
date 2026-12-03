@@ -61,7 +61,7 @@
         tabs[i].setAttribute('aria-selected', String(i === current));
         tabs[i].tabIndex = i === current ? 0 : -1;
       });
-      status.textContent = `0${current + 1} / 04 · ${labels[current]}`;
+      status.textContent = `${tabs[current].querySelector('span').textContent} · ${labels[current]}`;
       if (focus) tabs[current].focus();
     }
 

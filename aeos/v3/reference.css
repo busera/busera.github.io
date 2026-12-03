@@ -31,6 +31,8 @@
 .v3-reference .split-heading h2 { font: 500 clamp(31px, 3vw, 43px)/1.2 var(--sans); letter-spacing: -.035em; }
 .v3-reference .split-heading > p { font-size: 18px; line-height: 1.7; }
 .v3-reference .support-beats h3 { font-size: 25px; }
+.v3-reference .support-beats > li[data-number]::before { content: attr(data-number); }
+.v3-reference .startup-number { width: max-content; min-width: 32px; padding-inline: 8px; border-radius: 4px; }
 .v3-reference .support-beats p { font-size: 17px; line-height: 1.75; }
 .v3-reference #principles .support-beats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 35px; }
 .v3-reference #principles .section-note { font-size: 15px; }
