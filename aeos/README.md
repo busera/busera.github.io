@@ -1,6 +1,14 @@
 # AEOS introduction website
 
-## Current publication: clearer opening and AEOS added value
+## Current publication: reviewed copy across all three active pages
+
+[Open AEOS](https://busera.github.io/aeos/), [Full Reference](https://busera.github.io/aeos/v3/reference.html), or [document map](https://busera.github.io/aeos/v3/document-map.html). The overview explains AEOS's reusable audit method and practical contribution before discussing alternative tools. The reference explains evidence, principles and responsibility more directly, with the named HTML dashboard consistently qualified as planned. The map clarifies supplied inputs and auditor adoption. Real audit controls, approved headline, all document identities and relationships remain.
+
+Owner approved website integration, commit and publication of the WEB-005 proposal through WEB-006. Three HTML pages from source `fffbe373bca89eb2a4f9a4fc4a43299bbba5312f` were promoted. Product `efb028a00a4e822fa070a9b625b5ae82b4c8985f` passed exact Pages run `47058940427` and built-commit verification. [The delivery record](../docs/evidence/aeos-v3-editorial-publication/README.md) links source/test/live/cleanup evidence and limits. Existing layout, CSS/JS, V2, shared assets and unrelated sites are unchanged. The two original publisher governance commits remain local; isolated `publish/aeos-v3` and legacy main:/ remain the publication route.
+
+Recommended owner review: the opening/comparison on a phone, then the reference principles/tools and map instructions. No additional code review recommended for this copy-only change. The page remains public with noindex, not access control; no measured comprehension, savings or product qualification is claimed. Next action: use the updated pages. The documentation-only closure is checked after its own deployment, not self-pinned.
+
+## Historical publication: clearer opening and AEOS added value
 
 [Open AEOS](https://busera.github.io/aeos/) or [go to the comparison](https://busera.github.io/aeos/v3/#why-aeos). The opening now explains the input, approved agent work and outputs for review. The engagement example follows immediately. A five-row comparison explains what an auditor must specify and coordinate with separate prompts, and what AEOS's audit instructions, evidence records, paper templates, review and reporting already define. The FAQ acknowledges Cowork's file/tool capability and building a similar setup, without claiming better AI models or a new integration.
 

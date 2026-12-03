@@ -1,0 +1,48 @@
+{
+  "print": {
+    "stages": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "graph": true
+  },
+  "reduced_motion": {
+    "reduce": true,
+    "scroll": "auto",
+    "disabled": true
+  },
+  "no_js": [
+    {
+      "path": "/aeos/v3/",
+      "canary": true,
+      "toggleHidden": true,
+      "overflow": false,
+      "enhanced": false,
+      "stages": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "path": "/aeos/v3/reference.html",
+      "canary": true,
+      "toggleHidden": true,
+      "overflow": false,
+      "enhanced": false,
+      "stages": []
+    },
+    {
+      "path": "/aeos/v3/document-map.html",
+      "canary": true,
+      "toggleHidden": true,
+      "overflow": false,
+      "enhanced": false,
+      "stages": []
+    }
+  ],
+  "overrides_restored": true
+}

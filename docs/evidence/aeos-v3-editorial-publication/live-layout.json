@@ -1,0 +1,50 @@
+[
+  {
+    "path": "/aeos/v3/",
+    "width": 1440,
+    "theme": "dark",
+    "h1": 1,
+    "overflow": false,
+    "bad": []
+  },
+  {
+    "path": "/aeos/v3/",
+    "width": 320,
+    "theme": "light",
+    "h1": 1,
+    "overflow": false,
+    "bad": []
+  },
+  {
+    "path": "/aeos/v3/reference.html",
+    "width": 1440,
+    "theme": "dark",
+    "h1": 1,
+    "overflow": false,
+    "bad": []
+  },
+  {
+    "path": "/aeos/v3/reference.html",
+    "width": 320,
+    "theme": "light",
+    "h1": 1,
+    "overflow": false,
+    "bad": []
+  },
+  {
+    "path": "/aeos/v3/document-map.html",
+    "width": 1440,
+    "theme": "dark",
+    "h1": 1,
+    "overflow": false,
+    "bad": []
+  },
+  {
+    "path": "/aeos/v3/document-map.html",
+    "width": 320,
+    "theme": "light",
+    "h1": 1,
+    "overflow": false,
+    "bad": []
+  }
+]

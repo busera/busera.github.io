@@ -1,0 +1,12 @@
+{
+  "closed": [
+    {
+      "id": "AA6EDDBE4461E67767509CFB9023B197",
+      "close": {
+        "success": true
+      }
+    }
+  ],
+  "absence_verified": true,
+  "scope": "Named isolated task session only; managed browser and unrelated tabs preserved"
+}

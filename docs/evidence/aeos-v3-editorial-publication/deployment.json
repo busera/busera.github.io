@@ -1,0 +1,17 @@
+{
+  "product_commit": "efb028a00a4e822fa070a9b625b5ae82b4c8985f",
+  "run_id": 47058940427,
+  "run": {
+    "conclusion": "success",
+    "headSha": "efb028a00a4e822fa070a9b625b5ae82b4c8985f",
+    "status": "completed",
+    "url": "https://github.com/busera/busera.github.io/actions/runs/47058940427"
+  },
+  "build": {
+    "commit": "efb028a00a4e822fa070a9b625b5ae82b4c8985f",
+    "error": {
+      "message": null
+    },
+    "status": "built"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "inbound": "Actual portfolio AEOS link opened V3; approved copy present",
+  "four_slides": "All four aria-selected assertions passed",
+  "native_disclosure": "Summary clicks opened and closed the FAQ",
+  "keyboard_theme": "Native Enter events set dark theme, dark query and aria-pressed true",
+  "reference_map_record_reload": "Actual reference/map/EWP clicks opened exact record in dark theme; cache-bypassing reload retained record and theme",
+  "overview_return": {
+    "path": "/aeos/v3/index.html",
+    "theme": "dark",
+    "query": "dark"
+  },
+  "probe_limit": "Initial return assertion expected directory URL only; actual valid index.html alias caused probe failure after preceding assertions passed. No product change or journey replay.",
+  "portfolio_return": "passed"
+}

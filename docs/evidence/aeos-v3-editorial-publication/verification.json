@@ -1,0 +1,186 @@
+{
+  "timestamp": "2026-12-03T07:39:56.821580+00:00",
+  "source_commit": "fffbe373bca89eb2a4f9a4fc4a43299bbba5312f",
+  "product_commit": "efb028a00a4e822fa070a9b625b5ae82b4c8985f",
+  "promoted_files": [
+    "aeos/v3/index.html",
+    "aeos/v3/reference.html",
+    "aeos/v3/document-map.html"
+  ],
+  "deployment": {
+    "product_commit": "efb028a00a4e822fa070a9b625b5ae82b4c8985f",
+    "run_id": 47058940427,
+    "run": {
+      "conclusion": "success",
+      "headSha": "efb028a00a4e822fa070a9b625b5ae82b4c8985f",
+      "status": "completed",
+      "url": "https://github.com/busera/busera.github.io/actions/runs/47058940427"
+    },
+    "build": {
+      "commit": "efb028a00a4e822fa070a9b625b5ae82b4c8985f",
+      "error": {
+        "message": null
+      },
+      "status": "built"
+    }
+  },
+  "resource_hashes_matching": 29,
+  "unaffected_live_routes_matching": 7,
+  "tests": {
+    "tests": 19,
+    "pass": 18,
+    "fail": 1,
+    "new_failures": 0,
+    "preexisting_failures": [
+      "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+    ],
+    "route": "Direct PA, bounded one-line candidate fixture pointer; no extra builder or unrelated test repair"
+  },
+  "browser": {
+    "journey": {
+      "inbound": "Actual portfolio AEOS link opened V3; approved copy present",
+      "four_slides": "All four aria-selected assertions passed",
+      "native_disclosure": "Summary clicks opened and closed the FAQ",
+      "keyboard_theme": "Native Enter events set dark theme, dark query and aria-pressed true",
+      "reference_map_record_reload": "Actual reference/map/EWP clicks opened exact record in dark theme; cache-bypassing reload retained record and theme",
+      "overview_return": {
+        "path": "/aeos/v3/index.html",
+        "theme": "dark",
+        "query": "dark"
+      },
+      "probe_limit": "Initial return assertion expected directory URL only; actual valid index.html alias caused probe failure after preceding assertions passed. No product change or journey replay.",
+      "portfolio_return": "passed"
+    },
+    "layout": [
+      {
+        "path": "/aeos/v3/",
+        "width": 1440,
+        "theme": "dark",
+        "h1": 1,
+        "overflow": false,
+        "bad": []
+      },
+      {
+        "path": "/aeos/v3/",
+        "width": 320,
+        "theme": "light",
+        "h1": 1,
+        "overflow": false,
+        "bad": []
+      },
+      {
+        "path": "/aeos/v3/reference.html",
+        "width": 1440,
+        "theme": "dark",
+        "h1": 1,
+        "overflow": false,
+        "bad": []
+      },
+      {
+        "path": "/aeos/v3/reference.html",
+        "width": 320,
+        "theme": "light",
+        "h1": 1,
+        "overflow": false,
+        "bad": []
+      },
+      {
+        "path": "/aeos/v3/document-map.html",
+        "width": 1440,
+        "theme": "dark",
+        "h1": 1,
+        "overflow": false,
+        "bad": []
+      },
+      {
+        "path": "/aeos/v3/document-map.html",
+        "width": 320,
+        "theme": "light",
+        "h1": 1,
+        "overflow": false,
+        "bad": []
+      }
+    ],
+    "fallbacks": {
+      "print": {
+        "stages": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "graph": true
+      },
+      "reduced_motion": {
+        "reduce": true,
+        "scroll": "auto",
+        "disabled": true
+      },
+      "no_js": [
+        {
+          "path": "/aeos/v3/",
+          "canary": true,
+          "toggleHidden": true,
+          "overflow": false,
+          "enhanced": false,
+          "stages": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "path": "/aeos/v3/reference.html",
+          "canary": true,
+          "toggleHidden": true,
+          "overflow": false,
+          "enhanced": false,
+          "stages": []
+        },
+        {
+          "path": "/aeos/v3/document-map.html",
+          "canary": true,
+          "toggleHidden": true,
+          "overflow": false,
+          "enhanced": false,
+          "stages": []
+        }
+      ],
+      "overrides_restored": true
+    },
+    "source_preview": "12 states with changed-region captures in source docs/v3/editorial",
+    "vision": "Source desktop/mobile opening, comparison and principles inspected; final live mobile opening inspected; no clipping/overlap found"
+  },
+  "cleanup": {
+    "preview_process": "proc_ab78667c5df2",
+    "preview_pid": 85575,
+    "termination_confirmed": true,
+    "port": 8883,
+    "listener_absent": true,
+    "browser": {
+      "closed": [
+        {
+          "id": "AA6EDDBE4461E67767509CFB9023B197",
+          "close": {
+            "success": true
+          }
+        }
+      ],
+      "absence_verified": true,
+      "scope": "Named isolated task session only; managed browser and unrelated tabs preserved"
+    }
+  },
+  "reused_evidence": "Unchanged CSS/JS and graph geometry; earlier contrast/expanded states",
+  "limits": [
+    {
+      "check": "build",
+      "level": "warning",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    },
+    {
+      "message": "Text/browser checks do not prove product capability, measured savings, comprehension, physical-device/Safari or full accessibility acceptance."
+    }
+  ],
+  "closure": "Checked after its own deployment, not self-pinned; exact closure SHA/run resolved from Git and Pages"
+}

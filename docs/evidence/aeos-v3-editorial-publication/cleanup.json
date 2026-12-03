@@ -1,0 +1,19 @@
+{
+  "preview_process": "proc_ab78667c5df2",
+  "preview_pid": 85575,
+  "termination_confirmed": true,
+  "port": 8883,
+  "listener_absent": true,
+  "browser": {
+    "closed": [
+      {
+        "id": "AA6EDDBE4461E67767509CFB9023B197",
+        "close": {
+          "success": true
+        }
+      }
+    ],
+    "absence_verified": true,
+    "scope": "Named isolated task session only; managed browser and unrelated tabs preserved"
+  }
+}
