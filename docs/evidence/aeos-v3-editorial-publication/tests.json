@@ -1,0 +1,10 @@
+{
+  "tests": 19,
+  "pass": 18,
+  "fail": 1,
+  "new_failures": 0,
+  "preexisting_failures": [
+    "AEOS reference retains the reviewed white/blue stylesheet chain, unique IDs and local references"
+  ],
+  "route": "Direct PA, bounded one-line candidate fixture pointer; no extra builder or unrelated test repair"
+}

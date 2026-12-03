@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = path => readFileSync(resolve(root, path), 'utf8');
-const candidate = JSON.parse(read('docs/evidence/aeos-v3-clarity-value-publication/candidate.json'));
+const candidate = JSON.parse(read('docs/evidence/aeos-v3-editorial-publication/candidate.json'));
 const baseline = JSON.parse(read('docs/evidence/aeos-v3-publication/baseline.json'));
 const digest = path => createHash('sha256').update(readFileSync(resolve(root, path))).digest('hex');
 const ids = html => [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);

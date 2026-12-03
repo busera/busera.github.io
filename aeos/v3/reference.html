@@ -40,8 +40,8 @@
         <p class="product-label">AI-Augmented Engagement Operating System</p>
         <p class="ref-description">Full reference</p>
         <h1 id="hero-title">The working model behind<br> <em>your audit engagement.</em></h1>
-        <p class="hero-copy">AEOS is an opinionated agent harness setup for technically oriented Internal Auditors. It brings agents, audit methods and connected working records together to help you plan, test, document and report more efficiently.</p>
-        <p>Explore the principles, methods, tools and records behind planning, testing, documentation and reporting.</p>
+        <p class="hero-copy">AEOS provides audit instructions, agent roles, methods and paper templates for engagement work in GitHub Copilot and VS Code. Planning, testing, workpapers, review and reporting use the same engagement records. You approve the work and make the audit decisions.</p>
+        <p>AEOS is an opinionated agent harness setup for technically oriented Internal Auditors. Here, the harness is the instructions, tools and review checkpoints around the agent. The sections below explain how to use the method, what each record contains and what the tools require.</p>
         <div class="actions">
           <a class="button primary" href="#principles">Explore the principles</a>
           <a class="button secondary" href="#support">Explore the capabilities</a>
@@ -66,7 +66,7 @@
             <span class="boundary-arrow" aria-hidden="true">→</span>
             <div><span>The auditor</span><strong>Challenges, decides and takes responsibility</strong></div>
           </div>
-          <p>Keep the work connected and the professional decisions with the auditor.</p>
+          <p>The papers retain the work and the basis for the auditor's decisions.</p>
         </div>
       </aside>
     </section>
@@ -76,25 +76,25 @@
     <section class="section-wide support-section" id="principles" aria-labelledby="principles-title">
       <div class="split-heading">
         <div><p class="kicker">The principles come first</p><h2 id="principles-title">Three core foundations.</h2></div>
-        <p>Grounding, auditor-facing simplicity and explainability guide AEOS. Seven supporting principles carry these foundations through the engagement workflow. The feature links below connect each principle to the workflow it guides.</p>
+        <p>Grounding, auditor-facing simplicity and explainability guide AEOS. Seven supporting principles carry these foundations through the engagement workflow.</p>
       </div>
       <ol class="support-beats">
-        <li data-core-principle="grounding"><h3>Grounding, accuracy and honest uncertainty</h3><p>Base factual claims on authorized evidence and work actually performed. Cite the exact source and keep facts, inference and professional judgment distinct. State gaps and uncertainty beside the result, then recommend a supported next step.</p><p class="section-note" data-feature-support="grounding"><strong>Supporting features.</strong> <a href="#support-step-2">Source registration and procedure source-use maps</a> bind claims to exact versions and inspected portions. Recorded reading coverage and <a href="#support-step-3">test papers</a> distinguish available evidence, performed work and material limits.</p></li>
-        <li data-core-principle="simplicity"><h3>Auditor-facing simplicity</h3><p>Keep the auditor's workflow understandable, usable and maintainable. Use the simplest coherent approach that meets the audit need and preserves evidence and review controls. Additional tools stay optional unless a real requirement justifies them.</p><p class="section-note" data-feature-support="simplicity"><strong>Supporting features.</strong> <a href="#support-step-1">Workspace previews and optional-feature selection</a> make setup choices explicit. <a href="#setup">Linked Markdown records</a> give each fact one authoritative home to find and maintain.</p></li>
-        <li data-core-principle="explainability"><h3>Explainability</h3><p>Make the evidence, method, testing and attributed decision rationale behind each result reviewable. Explain the material limits and the exact revision being assessed.</p><p class="section-note" data-feature-support="explainability"><strong>Supporting features.</strong> <a href="#support-step-3">Test papers and nearby "What this means" interpretations</a> retain the method, actual result and supported meaning. <a href="#support-step-4">Workpapers</a> and review records connect the conclusion to that retained basis.</p></li>
+        <li data-core-principle="grounding"><h3>Grounding, accuracy and honest uncertainty</h3><p>Base factual claims on authorized evidence and work actually performed. Cite the exact source. Distinguish observed facts, the agent's inferences and the auditor's professional judgment. State gaps and uncertainty beside the result, then recommend a next step the evidence can support.</p><p class="section-note" data-feature-support="grounding"><a href="#support-step-2">Register each source and map its exact version and inspected portions</a> to the procedure using it. Record reading coverage in the engagement records and actual testing in the <a href="#support-step-3">test paper</a>. These records must distinguish evidence that is available from work that was performed, including material limits.</p></li>
+        <li data-core-principle="simplicity"><h3>Auditor-facing simplicity</h3><p>Keep the working records understandable and maintainable. Use the simplest approach that meets the audit need without removing evidence or review controls. Add tools only when the engagement needs them.</p><p class="section-note" data-feature-support="simplicity"><a href="#support-step-1">Preview the workspace and choose optional features</a> before setup. Keep each fact in one authoritative <a href="#setup">Markdown record</a> and link to it from other papers, rather than maintain competing copies.</p></li>
+        <li data-core-principle="explainability"><h3>Explainability</h3><p>A reviewer must be able to identify the evidence, method and testing behind a result, who made the audit decision, and why. Include material limits and the exact revision reviewed.</p><p class="section-note" data-feature-support="explainability">The <a href="#support-step-3">test paper records the method and actual result</a>. A nearby "What this means" explanation states what the result supports. The <a href="#support-step-4">workpaper</a> explains the conclusion and links to the supporting testing; the review record identifies the draft examined.</p></li>
       </ol>
       <details class="contract-disclosure" id="controls" data-supporting-principles>
         <summary><span><span class="kicker">Seven supporting principles</span><strong>How the foundations guide daily work.</strong></span><span class="summary-action">Read more</span></summary>
         <div class="contract-content">
           <p>Audit calls for proportionate judgment. The agent and auditor should discuss the basis, alternatives and limits, agree when another follow-up adds value, and retain that decision.</p>
           <dl class="disclosure-list">
-            <div data-supporting-principle="auditor-led"><dt>Auditor-led, actively assisted</dt><dd>The auditor retains scope, professional judgment, reliance, sign-off and communication. The agent interprets evidence, recommends next steps and performs feasible approved work.<p class="section-note" data-feature-support="auditor-led"><strong>Supporting features.</strong> <a href="#support-step-5">Separate Fieldwork and Review roles</a>, task-specific checkpoints and Q&amp;A support approved execution while keeping professional decisions with the auditor.</p></dd></div>
-            <div data-supporting-principle="flexible-methods"><dt>Flexible methods, consistent discipline</dt><dd>Adapt methods and papers to the audit or Advisory question. Keep evidence, access and review discipline consistent, with proportionate professional judgment.<p class="section-note" data-feature-support="flexible-methods"><strong>Supporting features.</strong> <a href="#methods">Question-led methods</a> and <a href="#support-step-4">conditional paper forms</a> let Audit and Advisory use suitable procedures and records under consistent evidence, access and review requirements.</p></dd></div>
-            <div data-supporting-principle="connected-work"><dt>Connected engagement work</dt><dd>Connect planning, evidence, testing, papers, review and reporting. Reconcile authorized changes through the affected records and make unfinished updates visible.<p class="section-note" data-feature-support="connected-work"><strong>Supporting features.</strong> <a href="#evidence-graph">Shared source identities and linked papers</a> make dependencies traceable. The <a href="#support-step-6">Testing Scope Matrix</a> connects procedure scope and paper results to reporting.</p></dd></div>
-            <div data-supporting-principle="durable-records"><dt>Durable records with clear authority</dt><dd>Retain important work and decisions in readable records with one authoritative home. Use dashboards, indexes, graphs and memory to navigate those records.<p class="section-note" data-feature-support="durable-records"><strong>Supporting features.</strong> <a href="#setup">Markdown records and explicit paper ownership</a> retain results and decisions in human-readable files. Derived dashboards, graphs and optional memory link back to those records.</p></dd></div>
-            <div data-supporting-principle="evidence-boundaries"><dt>Preserve evidence and respect boundaries</dt><dd>Keep native evidence unchanged and distinguish it from conversions and summaries. Read and process material within the approved task and access boundaries. Action authority remains with the authorized user.<p class="section-note" data-feature-support="evidence-boundaries"><strong>Supporting features.</strong> <a href="#support-step-2">Native originals and separate intake derivatives</a> preserve source identity. The <a href="#requirements">processing contract</a>, scoped task and approval checkpoints define permitted reading, processing and changes.</p></dd></div>
-            <div data-supporting-principle="visible-progress"><dt>Make progress and limitations visible</dt><dd>Show what is planned, received, read, performed, reviewed and decided. Keep material gaps, limitations and the next unresolved action beside the result.<p class="section-note" data-feature-support="visible-progress"><strong>Supporting features.</strong> <a href="#support-step-6">The reporting matrix and derived reporting views</a> retain scoped and untested work, separate stage results and material limits at an explicit revision and reporting cut-off.</p></dd></div>
-            <div data-supporting-principle="controlled-continuity"><dt>Continuity with controlled change</dt><dd>Resume from current records and retained decisions. Preserve the exact prior reviewed basis when inputs or outputs change, and reassess affected judgments. Review applies to the exact revision examined.<p class="section-note" data-feature-support="controlled-continuity"><strong>Supporting features.</strong> <a href="#review-flow">Retained reviewed revisions and controlled corrections</a>, source-change reconciliation and explicit close/resume context keep the current task and prior review basis identifiable.</p></dd></div>
+            <div data-supporting-principle="auditor-led"><dt>Auditor-led, actively assisted</dt><dd>The auditor owns the scope, professional judgment, reliance, sign-off and communication. The agent interprets evidence, recommends next steps and performs feasible approved work.<p class="section-note" data-feature-support="auditor-led"><a href="#support-step-5">Separate Fieldwork and Review roles</a>, task checkpoints and Q&amp;A support this division of responsibility.</p></dd></div>
+            <div data-supporting-principle="flexible-methods"><dt>Flexible methods, consistent discipline</dt><dd>Adapt the method and papers to the Audit or Advisory question. Keep the same evidence, access and review requirements.<p class="section-note" data-feature-support="flexible-methods"><a href="#methods">Question-led methods</a> and <a href="#support-step-4">conditional paper forms</a> let you choose the records the task needs, using proportionate professional judgment.</p></dd></div>
+            <div data-supporting-principle="connected-work"><dt>Connected engagement work</dt><dd>Link planning, sources, tests, papers, review and reporting. When an authorized change affects other records, reconcile them or mark the updates as unfinished.<p class="section-note" data-feature-support="connected-work">Use the same <a href="#evidence-graph">source identity wherever a source is used</a>. The <a href="#support-step-6">Testing Scope Matrix</a> relates procedure scope and paper results to reporting.</p></dd></div>
+            <div data-supporting-principle="durable-records"><dt>Durable records with clear authority</dt><dd>Keep important work and decisions in readable Markdown records, each with a defined owner and one authoritative home.<p class="section-note" data-feature-support="durable-records">Dashboards, indexes, graphs and optional memory help find <a href="#setup">those records</a>; they do not replace them.</p></dd></div>
+            <div data-supporting-principle="evidence-boundaries"><dt>Preserve evidence and respect boundaries</dt><dd>Keep native evidence unchanged and distinguish it from conversions and summaries. Read, process and change material only within the approved task, access and processing boundaries.<p class="section-note" data-feature-support="evidence-boundaries"><a href="#support-step-2">Keep originals separate from intake derivatives</a>. The scoped task, <a href="#requirements">processing contract</a> and approval checkpoints define permitted actions; authority remains with the authorized user.</p></dd></div>
+            <div data-supporting-principle="visible-progress"><dt>Make progress and limitations visible</dt><dd>Show what is planned, received, read, performed, reviewed and decided. Keep material gaps and the next unresolved action beside the result.<p class="section-note" data-feature-support="visible-progress"><a href="#support-step-6">Reporting</a> must retain scoped and untested work, separate design and operating results, source revisions and the reporting cut-off.</p></dd></div>
+            <div data-supporting-principle="controlled-continuity"><dt>Continuity with controlled change</dt><dd>Resume from current records and recorded decisions. Preserve the exact previously reviewed revision when a source or output changes, then reassess affected judgments.<p class="section-note" data-feature-support="controlled-continuity">Reconcile source changes and record the context needed to close or resume the work. <a href="#review-flow">A review applies to the revision examined</a>, not automatically to later changes.</p></dd></div>
           </dl>
         </div>
       </details>
@@ -102,7 +102,7 @@
 
     <section class="section-wide support-section" id="support" aria-labelledby="support-title">
       <div class="split-heading">
-        <div><p class="kicker">Across the engagement</p><h2 id="support-title">An engagement workflow, beyond the next prompt.</h2></div>
+        <div><p class="kicker">Across the engagement</p><h2 id="support-title">From work program to reviewed reporting.</h2></div>
         <p>Start with an available Engagement Work Program (EWP), then connect performed work to reviewable outputs. Work with the program's context and structure rather than demanding one compulsory machine schema.</p>
       </div>
       <ol class="support-beats">
@@ -111,7 +111,7 @@
         <li id="support-step-3"><h3>Perform the work, then explain it</h3><p>Use approved criteria and procedures for design assessment, operating-effectiveness testing or Advisory analysis. Keep detailed steps, item results, calculations and evidence locations in test papers. Put a nearby <strong>What this means</strong> explanation beside substantive analyses, including mixed or inconclusive results.</p></li>
         <li id="support-step-4"><h3>Make workpapers readable</h3><p>Lead with the result, scope and material limits. Link the supporting test papers instead of duplicating their detail. The source-draft collection has fourteen conditional forms, including Audit and Advisory workpapers, test papers, source-use maps, review notes and walkthrough minutes. Create only the papers the task needs.</p></li>
         <li id="support-step-5"><h3>Give review its own role</h3><p>The Fieldwork agent prepares the work. The Review agent challenges the selected draft and records separate findings without rewriting it or performing missing tests. Apply authorized corrections, check the revised basis and return the professional decision to the auditor.</p></li>
-        <li id="support-step-6"><h3>Carry the result into reporting</h3><p>Use the engagement Markdown Testing Scope Matrix as the shared reporting basis for HTML dashboards and PowerPoint (PPTX) presentations. Keep distinct design and operating positions, untested scope, source revisions and the reporting cut-off visible. At final engagement closure, all relevant test papers (TPs) and workpapers (WPs) can also be converted to Word (DOCX).</p></li>
+        <li id="support-step-6"><h3>Carry the result into reporting</h3><p>Use the engagement's Markdown Testing Scope Matrix as the reporting basis. The core workflow includes reviewed weekly PowerPoint (PPTX) presentations; an HTML engagement dashboard is on the roadmap. Keep design and operating results separate, and retain untested scope, source revisions and the reporting cut-off. At final engagement closure, all relevant test papers (TPs) and workpapers (WPs) can also be converted to Word (DOCX).</p></li>
       </ol>
       <p class="section-note">Audit and Advisory retain distinct questions, methods and outputs. Connect the records while keeping those responsibilities clear.</p>
     </section>
@@ -344,7 +344,7 @@
 <div class="doc-tree-current" data-tree-current="weekly"><span class="sr-only">Selected document: </span><strong>Weekly interim report</strong></div>
 </div></details>
                 <details class="doc-record" name="aeos-document" id="doc-dashboard" data-flow-node="dashboard" data-flow-neighbours="matrix">
-<summary><span class="doc-kind">Roadmap / HTML</span><strong>Engagement dashboard</strong><span class="doc-note">A combined view with distinct TOD and TOE positions.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
+<summary><span class="doc-kind">Roadmap / HTML</span><strong>Engagement dashboard</strong><span class="doc-note">A planned combined view with distinct TOD and TOE positions.</span><span class="doc-expand" aria-hidden="true">+</span></summary>
 <div class="doc-links doc-tree" role="group" aria-label="Document relationships for Engagement dashboard">
 <ul class="doc-tree-parents" aria-label="Input documents">
 <li class="doc-input"><a href="#doc-matrix">Testing Scope Matrix</a><span class="sr-only">shared reporting basis</span></li>
@@ -369,7 +369,7 @@
           <li><span class="lifecycle-index">02</span><div><h3>Read and map the basis</h3><p>Reconcile the central source register with the procedure's source-use register. Inspect the relevant authorized document and retain exact locators, source versions and material reading limits.</p></div></li>
           <li><span class="lifecycle-index">03</span><div><h3>Test and document</h3><p>Record actual work in the test paper. Keep Test of Design and Test of Operating Effectiveness workpapers separate during fieldwork. Explain what each result means for the question tested.</p></div></li>
           <li><span class="lifecycle-index">04</span><div><h3>Challenge and correct</h3><p>Review the exact draft. Retain separate review findings and the prior review basis. Amend within approval, verify the correction and keep unresolved qualifications visible.</p></div></li>
-          <li><span class="lifecycle-index">05</span><div><h3>Report from the same records</h3><p>Reconcile the reporting matrix to the actual papers. Prepare HTML dashboards and PPTX presentations from the selected matrix revision and reporting cut-off. A later authorized combined workpaper retains distinct design and operating conclusions. The auditor signs off separately.</p></div></li>
+          <li><span class="lifecycle-index">05</span><div><h3>Report from the same records</h3><p>Reconcile the reporting matrix to the actual papers. Prepare PPTX reporting from the selected matrix revision and reporting cut-off. The planned HTML engagement dashboard would use the same reporting basis. A later authorized combined workpaper retains distinct design and operating conclusions. The auditor signs off separately.</p></div></li>
         </ol>
       </div>
       <p class="section-note" id="lifecycle">The flow is iterative. New evidence may change a test, paper or report. AEOS is designed to identify affected work rather than silently transfer an old assessment to a new basis.</p>
@@ -389,7 +389,7 @@
 
     <section class="section-wide work-section" id="methods" aria-labelledby="methods-title">
       <div class="split-heading">
-        <div><p class="kicker">Methods behind the workspace</p><h2 id="methods-title">Flexible audit work. Consistent evidence discipline.</h2></div>
+        <div><p class="kicker">Methods behind the workspace</p><h2 id="methods-title">Choose the method for the audit question.</h2></div>
         <p>The method should fit the engagement. Agents interpret varied inputs through task guidance and skills. Deterministic helpers support structure, provenance and safe saving. The auditor owns evidence judgments.</p>
       </div>
       <table class="component-table lifecycle-table">
@@ -408,7 +408,7 @@
 
     <section class="section-wide setup-section" id="setup" aria-labelledby="setup-title">
       <div class="split-heading">
-        <div><p class="kicker">The tools have a job</p><h2 id="setup-title">An engagement you can open, read and maintain.</h2></div>
+        <div><p class="kicker">The tools have a job</p><h2 id="setup-title">The tools and working files.</h2></div>
         <p>The working environment pairs Visual Studio Code and GitHub Copilot with an Obsidian vault over the same files. Markdown holds the working records. Native source documents remain linked, unchanged originals. The product coordinates that shared-file workflow.</p>
       </div>
       <table class="component-table">
@@ -421,14 +421,14 @@
           <tr><th scope="row">Skills, prompts &amp; masters</th><td data-label="Purpose">Define task methods, expected inputs, output conventions and checkpoints. Conditional masters provide a starting form.</td><td data-label="Scope">Reusable instructions and source-draft templates, completed with the actual procedure work.</td></tr>
           <tr><th scope="row">Python helpers + AnyDoc</th><td data-label="Purpose">Preview workspace setup, maintain source registration and prepare selected document derivatives through local intake.</td><td data-label="Scope">The setup/intake path uses Python. Use AnyDoc only through an enabled and approved conversion route. Local PDF intake is text-only and stops when OCR is required.</td></tr>
           <tr><th scope="row">Mermaid</th><td data-label="Purpose">Describe document relationships and useful process flows as readable diagram source.</td><td data-label="Scope">A Mermaid-capable viewer renders the graph to explain document and process relationships.</td></tr>
-          <tr><th scope="row">Reporting &amp; closure formats</th><td data-label="Purpose">Use the Markdown matrix for HTML dashboards and PowerPoint (PPTX) presentations. Convert relevant test papers and workpapers to Word (DOCX) for final engagement closure.</td><td data-label="Scope">Reporting formats and optional closure outputs. Retain exact source revisions, reporting cut-off, untested work and material limits.</td></tr>
+          <tr><th scope="row">Reporting &amp; closure formats</th><td data-label="Purpose">Use the Markdown matrix for reviewed weekly PowerPoint (PPTX) reporting. An HTML engagement dashboard is planned. Convert relevant test papers and workpapers to Word (DOCX) for final engagement closure.</td><td data-label="Scope">Retain exact source revisions, reporting cut-off, untested work and material limits in reporting and optional closure outputs.</td></tr>
         </tbody>
       </table>
 
       <details class="contract-disclosure" id="requirements" open>
         <summary><span><span class="kicker">The AI operating contract</span><strong>Choose the processing boundary before the model.</strong></span><span class="summary-action">Read contract</span></summary>
         <div class="contract-content">
-          <p>The selected provider determines where inference runs. Hosted models send selected content to their provider. A local model requires an actually local, approved route with the capabilities the task needs. Qualify the exact model, host and document format for the selected workflow.</p>
+          <p>The selected provider determines where inference runs. Hosted models send selected content to their provider. A local model requires an actually local, approved route with the capabilities the task needs. Before using the workflow, qualify the exact model, host and document format. The auditor must still review whether the work meets the evidence and reporting requirements.</p>
           <dl class="disclosure-list">
             <div><dt>Data permission</dt><dd>Approve the provider and use case for the evidence involved. Use restricted material only within its approved processing boundary.</dd></div>
             <div><dt>Model capability</dt><dd>Require sufficient context, faithful source mapping, structured output and the file/tool operations needed by the selected workflow.</dd></div>
@@ -442,7 +442,7 @@
 
     <section class="section-wide support-section" id="roadmap" aria-labelledby="roadmap-title">
       <div class="split-heading">
-        <div><p class="kicker">Core workflow and roadmap</p><h2 id="roadmap-title">A coherent core. Extend it for the engagement.</h2></div>
+        <div><p class="kicker">Core workflow and roadmap</p><h2 id="roadmap-title">Core workflow and planned extensions.</h2></div>
         <p>Keep the local engagement workflow coherent. The roadmap extends navigation, continuity and presentation while preserving authoritative files and explicit prerequisites.</p>
       </div>
       <div class="scope-grid">
