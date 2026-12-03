@@ -1,0 +1,9 @@
+{
+  "command": "node --test --test-reporter=tap tests/profile-proposal.test.mjs tests/model-risk.test.mjs",
+  "exit_code": 0,
+  "tests": 15,
+  "pass": 15,
+  "fail": 0,
+  "record": "tests-final.tap",
+  "initial_probe": "tests.tap retains one incorrect new fixture assertion, --bg rather than existing --canvas. Product bytes unchanged. Direct PA for this bounded literal fixture correction; no builder dispatch needed."
+}

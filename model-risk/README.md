@@ -1,6 +1,14 @@
 # Model Risk
 
-## V3 background-dot refinement
+## V4 warm-paper and ink-blue edition
+
+Owner accepted the beige/blue design and explicitly requested dark-mode care, editorial review, commit and publication. Source `92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e` supplies twelve original SVG sketches, a qualified introduction, ten reviewed prose edits and consistent A/B/C, A.1–A.9, B.1/B.2 and C.1–C.4 references. The opening caption/replay row and its retired player are removed; the illustration and other finite effects remain. Light remains default, dark mode uses charcoal/pale blue, and all nine risks/eighteen examples/four comparisons remain.
+
+This publication is owned by isolated branch `publish/model-risk-v4-20261203`, based on current remote main, not the original checkout's unrelated unpublished governance commits. It preserves the newer AEOS publication and its closure. Direct PA handled deterministic packaging/tests; Pi/Codex overhead adds no benefit and OpenCode remains parked. Source commits remain local/unpushed. No inference, dependencies, telemetry, shared settings or Pages workflow/binding changes. The legacy `main:/` route is unchanged.
+
+The exact V4 stylesheet/motion/art are copied with reversible HTML path/title/backlink transforms. Prior V3 main is retained as [the previous edition](v3.html); the older [previous main](previous.html), car, original styles/controllers and other websites remain unchanged. [Candidate](../docs/evidence/model-risk-v4-publication-20261203/candidate.json) and [refreshed baseline](../docs/evidence/model-risk-v4-publication-20261203/release-baseline.json) bind identities; [backup](../_backups/model-risk-v4-20261203/manifest.json) preserves replaced source records. Native editorial review was Green; this is fidelity review, not external fact certification. Source checks cover nine contracts, ten viewport/theme states and actual reading/navigation/print/no-JS, reused by exact artifact identity. Safari/physical-device qualification is not claimed. Exact-source deployment/live readback are pending. The site remains publicly accessible and linked from the profile; noindex is not access control.
+
+## Historical: V3 background-dot refinement
 
 Owner requested a faint dotted background on the accepted V3. Source `5dddeed78d51be667242f1d2b6827bf0a3ae45ec` adds only two theme-specific dot colours and the 24px radial background rule. Dark mode remains dark; the existing print reset removes the dots. Content, layout, type, artwork, motion, scripts, previous edition, car, profile and other products are unchanged. Direct PA for this bounded CSS/test/pin activity; Pi/Codex overhead adds no benefit and OpenCode stays parked. Existing same-page publication authorization and legacy `main:/` Pages route are unchanged.
 

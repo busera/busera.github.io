@@ -1,0 +1,68 @@
+{
+  "source_commit": "92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e",
+  "method": "Original authored SVG paths, irregular graphite-style outlines, sparse hatching and blue washes; no image-model inference.",
+  "references": "Two owner-supplied visual references informed style only; no reference image or third-party artwork copied.",
+  "meaning": "Illustrative objects; labels and explanations are HTML, not generated evidence.",
+  "files": {
+    "assets/sketch-v4/adversarial.svg": {
+      "source": "previews/model-risk-v4/Assets/adversarial.svg",
+      "source_sha256": "92f42ec056abbad13a71d373e13bab540f2779ba4383a657abf66145851fb79b",
+      "sha256": "92f42ec056abbad13a71d373e13bab540f2779ba4383a657abf66145851fb79b"
+    },
+    "assets/sketch-v4/build.svg": {
+      "source": "previews/model-risk-v4/Assets/build.svg",
+      "source_sha256": "165cb0de425b8ba3a7ef40c624684a4ec7ed891371c0adfa06c4cbb2c51f126f",
+      "sha256": "165cb0de425b8ba3a7ef40c624684a4ec7ed891371c0adfa06c4cbb2c51f126f"
+    },
+    "assets/sketch-v4/harmful-assistance.svg": {
+      "source": "previews/model-risk-v4/Assets/harmful-assistance.svg",
+      "source_sha256": "08e76d566cb3c6a63deb3b3396c634e8cf1154bfe516968b2e561b8475e18b3d",
+      "sha256": "08e76d566cb3c6a63deb3b3396c634e8cf1154bfe516968b2e561b8475e18b3d"
+    },
+    "assets/sketch-v4/input.svg": {
+      "source": "previews/model-risk-v4/Assets/input.svg",
+      "source_sha256": "e46d8b701576935a93c7095e6e0f24cf9750b8f520cc5db0de6dc5a51793707c",
+      "sha256": "e46d8b701576935a93c7095e6e0f24cf9750b8f520cc5db0de6dc5a51793707c"
+    },
+    "assets/sketch-v4/memorization.svg": {
+      "source": "previews/model-risk-v4/Assets/memorization.svg",
+      "source_sha256": "2c209c46ee73f82413d091b4c3140cd0ec92a281e7b2bf45707e9c9fe5def8bb",
+      "sha256": "2c209c46ee73f82413d091b4c3140cd0ec92a281e7b2bf45707e9c9fe5def8bb"
+    },
+    "assets/sketch-v4/misalignment.svg": {
+      "source": "previews/model-risk-v4/Assets/misalignment.svg",
+      "source_sha256": "3ef8271938ab44c9f72ac468873a058124914dccfe423d64cba148849876956e",
+      "sha256": "3ef8271938ab44c9f72ac468873a058124914dccfe423d64cba148849876956e"
+    },
+    "assets/sketch-v4/model.svg": {
+      "source": "previews/model-risk-v4/Assets/model.svg",
+      "source_sha256": "7e53cbae90f215caa1a3901dba1e18c788ce3b86beb3d71124215489065b7e56",
+      "sha256": "7e53cbae90f215caa1a3901dba1e18c788ce3b86beb3d71124215489065b7e56"
+    },
+    "assets/sketch-v4/modification.svg": {
+      "source": "previews/model-risk-v4/Assets/modification.svg",
+      "source_sha256": "ed47958a90f5698f7752cb26b16898ef51f092d5d8c0699a81f3b208d474311e",
+      "sha256": "ed47958a90f5698f7752cb26b16898ef51f092d5d8c0699a81f3b208d474311e"
+    },
+    "assets/sketch-v4/output.svg": {
+      "source": "previews/model-risk-v4/Assets/output.svg",
+      "source_sha256": "063cf450be91d2f8a07bc3ec8f873c35446ac74bff6047b84b4e8f58c2607017",
+      "sha256": "063cf450be91d2f8a07bc3ec8f873c35446ac74bff6047b84b4e8f58c2607017"
+    },
+    "assets/sketch-v4/reliability.svg": {
+      "source": "previews/model-risk-v4/Assets/reliability.svg",
+      "source_sha256": "27632fd4724e2278d74cbefd8619b3102185f94ad4a9c9a52fa89001e89cf5ba",
+      "sha256": "27632fd4724e2278d74cbefd8619b3102185f94ad4a9c9a52fa89001e89cf5ba"
+    },
+    "assets/sketch-v4/software.svg": {
+      "source": "previews/model-risk-v4/Assets/software.svg",
+      "source_sha256": "e142f1b1509c2e6e0367daf1e4138b35a66c43fe4f0577e05a96e2ccd4d5de7f",
+      "sha256": "e142f1b1509c2e6e0367daf1e4138b35a66c43fe4f0577e05a96e2ccd4d5de7f"
+    },
+    "assets/sketch-v4/tampering.svg": {
+      "source": "previews/model-risk-v4/Assets/tampering.svg",
+      "source_sha256": "d94f19ae4de1a93aa510a74bc45d4601b604a2b77ff7c07f450087b97d62f8b5",
+      "sha256": "d94f19ae4de1a93aa510a74bc45d4601b604a2b77ff7c07f450087b97d62f8b5"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source_commit": "92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e",
+  "source_record": "ai-car-explainer@92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e:docs/evidence/v4-update-20261203/verification.json",
+  "source_checks": {
+    "focused_source_contracts": 9,
+    "generated_outputs": 15,
+    "layout_states": 10,
+    "javascript_syntax": "pass",
+    "diff_whitespace": "pass",
+    "original_V4_reconstruction": "Exact SHA-256 after reversing declared edition edits and introduction",
+    "preserved_source_paths": [
+      "previews/model-risk-v3/",
+      "three/",
+      "previews/model-risk-v4/Assets/",
+      "previews/model-risk-v4/illustrations.py"
+    ]
+  },
+  "browser_evidence_sha256": "5ca60c731b35f13e2ef788bd5ec6941d9e93c1f306c67dff5b005305132fad68",
+  "source_css_equals_package": true,
+  "source_motion_equals_package": true,
+  "preserved_baseline_files": 1070,
+  "existing_tracked_delta": [
+    "model-risk/README.md",
+    "model-risk/index.html",
+    "model-risk/provenance.json",
+    "tests/model-risk.test.mjs"
+  ],
+  "source_visual_observation": {
+    "captures": [
+      "definition-light-desktop.png",
+      "numbering-light-desktop.png",
+      "definition-dark-phone.png"
+    ],
+    "finding": "No observed internal clipping/collision. Cropped preceding/following content is normal viewport cropping.",
+    "scope": "Parent observation, not physical-device/Safari qualification"
+  },
+  "source_scope": "No source-project documents, editorial role files, reference images, inference runtime or private workspaces copied into the runtime package."
+}

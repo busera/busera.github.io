@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'5dddeed78d51be667242f1d2b6827bf0a3ae45ec');
+  assert.equal(manifest.source_commit,'92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -116,8 +116,8 @@ test('Preserved previous main and car keep their resources, content and links',(
   assert.match(read('model-risk/car.html'),/href="index.html#model-risks"/);
 });
 
-test('V3 main retains the accepted composition, embedded art and native reading',()=>{
-  const html=read('model-risk/index.html');
+test('Preserved V3 retains the accepted composition, embedded art and native reading',()=>{
+  const html=read('model-risk/v3.html');
   assert.match(html,/<html lang="en" data-theme="light" data-motion="off">/);
   assert.match(html,/class="trace-figure"/);
   assert.match(html,/id="trace-replay"/);
@@ -147,4 +147,46 @@ test('V3 main retains the accepted composition, embedded art and native reading'
   assert.match(read('model-risk/v3.css'),/zoom: 0.8/);
   assert.match(read('model-risk/v3-motion.js'),/animation.cancel\(\)/);
   assert.doesNotMatch(html,/loading="lazy"|Local V3 study|Under the hood · V3|\/Users\/|localhost|\.\.\/\.\.\/three\/|<iframe/);
+});
+
+test('V4 main has reviewed introduction, coherent references and no retired trace row',()=>{
+  const html=read('model-risk/index.html');
+  assert.match(html,/<html lang="en" data-theme="light" data-motion="off">/);
+  assert.match(html,/href="v4.css"/);
+  assert.match(html,/src="v4-motion.js"/);
+  assert.match(html,/class="portfolio-return" href="\.\.\/#ai-and-audit" data-theme-link/);
+  assert.match(html,/href="v3.html"/);
+  assert.match(html,/Compare the previous edition/);
+  assert.match(html,/href="car.html#explore"/);
+  assert.equal([...html.matchAll(/<h1\b/g)].length,1);
+  assert.equal([...html.matchAll(/<details class="map-risk"/g)].length,9);
+  assert.equal([...html.matchAll(/data-model-example=/g)].length,18);
+  assert.equal([...html.matchAll(/data-panel-scenario=/g)].length,4);
+  assert.ok(html.indexOf('id="model-risk-definition"')<html.indexOf('class="chapter-map'));
+  assert.match(html,/LLMs are machine-learning models too/);
+  assert.match(html,/ordinary errors or bias can occur during intended use without one/);
+  assert.match(html,/Its executable and supply-chain risks are distinct from learned behaviour/);
+  assert.match(html,/current model and its use with the tested configuration/);
+  assert.match(html,/stale evaluations may no longer establish it/);
+  assert.deepEqual([...html.matchAll(/class="risk-number"[^>]*>([^<]+)/g)].map(m=>m[1]),Array.from({length:9},(_,i)=>'A.'+(i+1)));
+  assert.deepEqual([...html.matchAll(/class="graph-index"[^>]*>([^<]+)/g)].map(m=>m[1]),['B.1','B.2']);
+  assert.deepEqual([...html.matchAll(/<p class="eyebrow">Example ([^<]+)/g)].map(m=>m[1]),['C.1','C.2','C.3','C.4']);
+  assert.match(html,/href="#use-context"><span>C<\/span>/);
+  assert.doesNotMatch(html,/Trace an answer|id="trace-replay"|id="trace-status"|class="trace-bottom"|Local V4 study|Under the hood · V4|\/Users\/|localhost|\.\.\/\.\.\/three\/|<iframe/);
+  const art=new Set(Object.entries(manifest.files).filter(([p])=>p.startsWith('assets/sketch-v4/')).map(([,r])=>r.sha256));
+  assert.equal(art.size,12);
+  const images=[...html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(m=>m[1]);
+  assert.equal(images.length,18);
+  for(const image of images){
+    assert.ok(image.startsWith('data:image/svg+xml;base64,'));
+    assert.ok(art.has(hash(Buffer.from(image.split(',')[1],'base64'))));
+  }
+  for(const [,value] of html.matchAll(/(?:src|href)="([^"]+)"/g)){
+    if(/^(?:data:|https?:|#)/.test(value)) continue;
+    assert.ok(existsSync(resolve(root,'model-risk',value.split('#')[0].split('?')[0])),value);
+  }
+  assert.match(read('model-risk/v4.css'),/--canvas: #f5f2ea/);
+  assert.match(read('model-risk/v4.css'),/--canvas: #242725/);
+  assert.doesNotMatch(read('model-risk/v4-motion.js'),/trace-replay|trace-status|playTrace/);
+  assert.equal(read('model-risk/v3.html'),execFileSync('git',['show','20d6d7e32b159c443cedddaca0b7658165f1f1e0:model-risk/index.html'],{cwd:root,encoding:'utf8'}));
 });
