@@ -1,6 +1,12 @@
 # Model Risk
 
-## V4 closing-links cleanup
+## V4 definition alignment
+
+Owner's screenshot showed the definition heading disconnected from a far-right text column. Source `defe3f659820bb25d0a8f730b56f974c5ab79863` replaces only that grid with a single left-aligned reading block, body below heading and76ch maximum measure. HTML/wording,18/19px paragraph sizes, palette, other layout, scripts, artwork and earlier editions remain unchanged. The accepted terminology note and proposed definition clarification are not part of this layout fix.
+
+Direct PA for this bounded CSS/test/promotion activity; Pi/Codex overhead not justified and OpenCode parked. Existing isolated publishing branch and `main:/` route only. The branch fast-forwarded to remote `ee058539510f590dbe58347b8b15bd064ac480ca`, preserving the newer AEOS numbering publication/closure and excluding the original checkout's unpublished governance commits. [Candidate](../docs/evidence/model-risk-alignment-20261203/candidate.json) binds exact source/package CSS; [backup](../_backups/model-risk-alignment-20261203/manifest.json) preserves replaced records. Eleven source contracts and six measured light/dark width states pass, including print and inspected desktop/phone captures. Unchanged runtime/interaction evidence is reused by identity. No dependencies, inference or settings changes; source commits remain unpushed. This wave checks exact deployment/live CSS and layout; no new Safari/physical-device qualification.
+
+## Historical: V4 closing-links cleanup
 
 Owner requested removing the closing “Another way to see it / Put it in perspective” block and its car/V3 links while retaining a portfolio return. Source `e1a9182f96116b629e65c8e9ac75022274c111fa` removes that invitation and gives the local preview its footer portfolio link. The published page already had that link: its footer remains byte-identical, with exactly one Back to portfolio and Back to top. The upper car link, all content, styles, scripts, artwork, preserved editions and other websites remain unchanged. Direct PA for this bounded generator/HTML/test/promotion activity; Pi/Codex overhead not justified, OpenCode parked. Existing isolated publishing branch and `main:/` route only; no new dependencies, inference or settings.
 

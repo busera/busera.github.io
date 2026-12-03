@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "e1a9182f96116b629e65c8e9ac75022274c111fa",
+  "source_commit": "defe3f659820bb25d0a8f730b56f974c5ab79863",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Owner approved Model Risk-only commit/publication; README.md owns deployment state.",
   "html_edits": {
@@ -466,8 +466,8 @@
     },
     "v4.css": {
       "source": "previews/model-risk-v4/styles.css",
-      "source_sha256": "3623dc2abf433038261911284badc4206bacd5a2d48853a3314573000dffa9c1",
-      "sha256": "3623dc2abf433038261911284badc4206bacd5a2d48853a3314573000dffa9c1"
+      "source_sha256": "93b3ddc8a1b152cb7cc46a51b70869ea7971987e9f48d7e3359e7cc165705539",
+      "sha256": "93b3ddc8a1b152cb7cc46a51b70869ea7971987e9f48d7e3359e7cc165705539"
     },
     "v4-motion.js": {
       "source": "previews/model-risk-v4/motion.js",

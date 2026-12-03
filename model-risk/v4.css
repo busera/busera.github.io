@@ -556,9 +556,9 @@ h2, .graph-heading h3, .model-sourcing h3 { letter-spacing: -.035em; }
 :root[data-theme="dark"] img { background: #f5f2ea; border-radius: 6px; }
 :root[data-theme="dark"] .model-frame img { border-radius: 45% 45% 8px 8px; }
 :root[data-theme="dark"] .primary:hover { background: #3b6d8d; }
-.definition { display: grid; grid-template-columns: .8fr 1.4fr; gap: 24px 70px; padding-block: 10px 85px; }
-.definition > .eyebrow { grid-column: 1 / -1; }
-.definition h2 { margin: 0; }
+.definition { padding-block: 10px 85px; }
+.definition h2 { margin: 18px 0 28px; }
+.definition-copy { max-width: 76ch; }
 .definition-copy p { font-size: 19px; }
 .risk-number { font-size: 15px; white-space: nowrap; }
 .graph-index { font-size: 17px; }
@@ -579,7 +579,7 @@ h2, .graph-heading h3, .model-sourcing h3 { letter-spacing: -.035em; }
   .variant-node summary > img { width: 120px; height: 115px; }
 }
 @media (max-width: 600px) {
-  .definition { grid-template-columns: 1fr; gap: 20px; padding-block: 0 55px; }
+  .definition { padding-block: 0 55px; }
   .definition-copy p { font-size: 18px; }
   .risk-number { font-size: 14px; }
   .header .brand { font-size: 19px; }
