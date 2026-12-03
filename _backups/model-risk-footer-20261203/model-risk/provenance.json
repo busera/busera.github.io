@@ -1,0 +1,549 @@
+{
+  "source_project": "ai-car-explainer",
+  "source_commit": "92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e",
+  "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
+  "publication": "Owner approved Model Risk-only commit/publication; README.md owns deployment state.",
+  "html_edits": {
+    "car.html": [
+      {
+        "old": "=\"../assets/reference.css\"",
+        "new": "=\"assets/reference.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../assets/site-density.css\"",
+        "new": "=\"assets/site-density.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../assets/theme.css\"",
+        "new": "=\"assets/theme.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../styles.css\"",
+        "new": "=\"styles.css\"",
+        "count": 1
+      },
+      {
+        "old": "<a href=\"#main\">",
+        "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\">\u2190 Back to portfolio</a><a href=\"#main\">",
+        "count": 1
+      }
+    ],
+    "previous.html": [
+      {
+        "old": "=\"styles.css\"",
+        "new": "=\"local-art.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../assets/reference.css\"",
+        "new": "=\"assets/reference.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../assets/site-density.css\"",
+        "new": "=\"assets/site-density.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../assets/theme.css\"",
+        "new": "=\"assets/theme.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/../styles.css\"",
+        "new": "=\"styles.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/car.html#explore\"",
+        "new": "=\"car.html#explore\"",
+        "count": 2
+      },
+      {
+        "old": "=\"../../three/model-focus.css\"",
+        "new": "=\"model-focus.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-graphs.css\"",
+        "new": "=\"model-graphs.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-nuance.css\"",
+        "new": "=\"model-nuance.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-risk-expansion.css\"",
+        "new": "=\"model-risk-expansion.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/model-risks.css\"",
+        "new": "=\"model-risks.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/page-controls.js\"",
+        "new": "=\"page-controls.js\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/readability.css\"",
+        "new": "=\"readability.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../../three/technical.css\"",
+        "new": "=\"technical.css\"",
+        "count": 1
+      },
+      {
+        "old": "=\"../model-risk-visual/styles.css\"",
+        "new": "=\"visual-first.css\"",
+        "count": 1
+      },
+      {
+        "old": "<a href=\"#main\">",
+        "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\">\u2190 Back to portfolio</a><a href=\"#main\">",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/adversarial-flat.webp\"",
+        "new": "=\"assets/generated-v2/adversarial-flat.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/build-flat.webp\"",
+        "new": "=\"assets/generated-v2/build-flat.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/harmful-assistance-flat.webp\"",
+        "new": "=\"assets/generated-v2/harmful-assistance-flat.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/input-flat.webp\"",
+        "new": "=\"assets/generated-v2/input-flat.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v2/memorization-v2-flat.webp\"",
+        "new": "=\"assets/generated-v2/memorization-v2-flat.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/misalignment-v2-flat.webp\"",
+        "new": "=\"assets/generated-v2/misalignment-v2-flat.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/model-flat.webp\"",
+        "new": "=\"assets/generated-v2/model-flat.webp\"",
+        "count": 4
+      },
+      {
+        "old": "=\"Assets/generated-v2/modification-flat.webp\"",
+        "new": "=\"assets/generated-v2/modification-flat.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v2/output-v2-flat.webp\"",
+        "new": "=\"assets/generated-v2/output-v2-flat.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/reliability-v2-flat.webp\"",
+        "new": "=\"assets/generated-v2/reliability-v2-flat.webp\"",
+        "count": 2
+      },
+      {
+        "old": "=\"Assets/generated-v2/software-flat.webp\"",
+        "new": "=\"assets/generated-v2/software-flat.webp\"",
+        "count": 1
+      },
+      {
+        "old": "=\"Assets/generated-v2/tampering-flat.webp\"",
+        "new": "=\"assets/generated-v2/tampering-flat.webp\"",
+        "count": 1
+      }
+    ],
+    "index.html": [
+      {
+        "old": "href=\"styles.css\"",
+        "new": "href=\"v4.css\"",
+        "count": 1
+      },
+      {
+        "old": "src=\"motion.js\"",
+        "new": "src=\"v4-motion.js\"",
+        "count": 1
+      },
+      {
+        "old": "src=\"../../three/page-controls.js\"",
+        "new": "src=\"page-controls.js\"",
+        "count": 1
+      },
+      {
+        "old": "href=\"../../three/car.html#explore\"",
+        "new": "href=\"car.html#explore\"",
+        "count": 2
+      },
+      {
+        "old": "href=\"../model-risk-v3/index.html\"",
+        "new": "href=\"v3.html\"",
+        "count": 1
+      },
+      {
+        "old": "Compare the V3 edition",
+        "new": "Compare the previous edition",
+        "count": 1
+      },
+      {
+        "old": "Model risk | Under the hood \u00b7 V4",
+        "new": "Understanding AI model risks | Under the hood",
+        "count": 1
+      },
+      {
+        "old": "Model risk \u00b7 Local V4 study",
+        "new": "Model risk",
+        "count": 1
+      },
+      {
+        "old": "<a href=\"#main\">",
+        "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\" data-theme-link>\u2190 Back to portfolio</a><a href=\"#main\">",
+        "count": 1
+      }
+    ],
+    "v3.html": [
+      {
+        "old": "href=\"styles.css\"",
+        "new": "href=\"v3.css\"",
+        "count": 1
+      },
+      {
+        "old": "src=\"motion.js\"",
+        "new": "src=\"v3-motion.js\"",
+        "count": 1
+      },
+      {
+        "old": "src=\"../../three/page-controls.js\"",
+        "new": "src=\"page-controls.js\"",
+        "count": 1
+      },
+      {
+        "old": "href=\"../../three/car.html#explore\"",
+        "new": "href=\"car.html#explore\"",
+        "count": 2
+      },
+      {
+        "old": "href=\"../model-risk-local-art/index.html\"",
+        "new": "href=\"previous.html\"",
+        "count": 1
+      },
+      {
+        "old": "Compare the current edition \u2197",
+        "new": "Compare the previous edition \u2197",
+        "count": 1
+      },
+      {
+        "old": "Model risk | Under the hood \u00b7 V3",
+        "new": "Understanding AI model risks | Under the hood",
+        "count": 1
+      },
+      {
+        "old": "Model risk \u00b7 Local V3 study",
+        "new": "Model risk",
+        "count": 1
+      },
+      {
+        "old": "<a href=\"#main\">",
+        "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\" data-theme-link>\u2190 Back to portfolio</a><a href=\"#main\">",
+        "count": 1
+      }
+    ]
+  },
+  "files": {
+    "DEPENDENCIES.json": {
+      "source": "three/DEPENDENCIES.json",
+      "source_sha256": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9",
+      "sha256": "9ad2107920c80ea2b1cef9c199262d2a8a2ddd8b5e1984fa3e3ff07f23bb05f9"
+    },
+    "app.js": {
+      "source": "app.js",
+      "source_sha256": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce",
+      "sha256": "a5b9f4cc50d369c89879587f949d59756efb151a13bc21fed6e758e65f7ea0ce"
+    },
+    "assets/reference.css": {
+      "source": "assets/reference.css",
+      "source_sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059",
+      "sha256": "de807c0229abf53752d1a1ee631725f67eeb19385fc88b1947beec5c87d2f059"
+    },
+    "assets/theme.css": {
+      "source": "assets/theme.css",
+      "source_sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997",
+      "sha256": "d5b7533e716b38489c24b58628228881c3f043ff4bd2598006c1782081438997"
+    },
+    "car.html": {
+      "source": "three/car.html",
+      "source_sha256": "0e522c9a12f874f1495d8257764b498853d32a883d7094448c9f5ec750cba929",
+      "sha256": "9d810d98fdbb9d756e7757a273000b43bf06dce74dd8a5e61469d82ef2790ef6"
+    },
+    "model-focus.css": {
+      "source": "three/model-focus.css",
+      "source_sha256": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3",
+      "sha256": "90a6eea1da055dcce5a3f17cdfe6df3e2f64c8d895a2932d0d9b06e8a5b5a5f3"
+    },
+    "model-graphs.css": {
+      "source": "three/model-graphs.css",
+      "source_sha256": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379",
+      "sha256": "bccda718ece20991119ca807b2ee8d4e283b19078ca100a04a94c61dc51d1379"
+    },
+    "model-risk-expansion.css": {
+      "source": "three/model-risk-expansion.css",
+      "source_sha256": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d",
+      "sha256": "cbc8d261869210f143d9ad7ed2e158d3d79ea0eeb2b72eb489d576ae00fa932d"
+    },
+    "model-risks.css": {
+      "source": "three/model-risks.css",
+      "source_sha256": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7",
+      "sha256": "14fd40110e2d85ef53d2920f0d4e0d2137c8002bad1dfa702ca70c8544bf3cc7"
+    },
+    "page-controls.js": {
+      "source": "three/page-controls.js",
+      "source_sha256": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636",
+      "sha256": "1dd6911f8d37400d10820023072ef9499e2b0e4633ef3ac63aec799a480d9636"
+    },
+    "readability.css": {
+      "source": "three/readability.css",
+      "source_sha256": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a",
+      "sha256": "0912ed029914d5a94d6bb439ede2949139aa622b9d7ebb09d1f3acfde75fd78a"
+    },
+    "scene.css": {
+      "source": "three/scene.css",
+      "source_sha256": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db",
+      "sha256": "128718e90fd970424d1394bf34b8a5805633e2d94dd03b10e1f4e5750536d8db"
+    },
+    "scene.js": {
+      "source": "three/scene.js",
+      "source_sha256": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562",
+      "sha256": "8de2bcd6dd146918e6bf7d26149a6ea46373f78b1cf4934efb0ff290849b8562"
+    },
+    "styles.css": {
+      "source": "styles.css",
+      "source_sha256": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f",
+      "sha256": "de43a8af38bdf8b8a5c5c2680ec6ff7a0955e316d1a3ad032ccbb48a98a6b20f"
+    },
+    "technical.css": {
+      "source": "three/technical.css",
+      "source_sha256": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5",
+      "sha256": "d0771e720c2b93026ab24ed8393e22b7ae613b0c10ad4e4704580ca846d21ee5"
+    },
+    "vendor/LICENSE": {
+      "source": "three/vendor/LICENSE",
+      "source_sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "vendor/three.core.js": {
+      "source": "three/vendor/three.core.js",
+      "source_sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    "vendor/three.module.js": {
+      "source": "three/vendor/three.module.js",
+      "source_sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    "model-examples.js": {
+      "source": "three/model-examples.js",
+      "source_sha256": "4667d39755e138068da0f84e78c6bc260b765694c8e94629c43a5b5a50634284",
+      "sha256": "4667d39755e138068da0f84e78c6bc260b765694c8e94629c43a5b5a50634284"
+    },
+    "model-nuance.css": {
+      "source": "three/model-nuance.css",
+      "source_sha256": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84",
+      "sha256": "84547eed6241e0be418bd5ae3cc2ba200c7871d0dfedc1ff40a18eb75d8c4c84"
+    },
+    "car-controls.js": {
+      "source": "three/car-controls.js",
+      "source_sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd",
+      "sha256": "a278bd3a7a2f92fd18b62e09271dd8f8ed51bc7609cfc8e0af76a4dc5d0aafbd"
+    },
+    "assets/site-density.css": {
+      "source": "assets/site-density.css",
+      "source_sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25",
+      "sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25"
+    },
+    "visual-first.css": {
+      "source": "previews/model-risk-visual/styles.css",
+      "source_sha256": "c206943814df774dbd2be070b65fecff5fdc55748131f396febc8bf24af687bc",
+      "sha256": "c206943814df774dbd2be070b65fecff5fdc55748131f396febc8bf24af687bc"
+    },
+    "local-art.css": {
+      "source": "previews/model-risk-local-art/styles.css",
+      "source_sha256": "709a4fb31af2beab0b628f6a4b6ead05f967179a69ba8c1880dc9eec1594dc1e",
+      "sha256": "709a4fb31af2beab0b628f6a4b6ead05f967179a69ba8c1880dc9eec1594dc1e"
+    },
+    "assets/generated-v2/adversarial-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/adversarial-flat.webp",
+      "source_sha256": "2a031e2265e9898acd42235697c03bc1511b54b443f02859f3f070473a3e6192",
+      "sha256": "2a031e2265e9898acd42235697c03bc1511b54b443f02859f3f070473a3e6192"
+    },
+    "assets/generated-v2/build-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/build-flat.webp",
+      "source_sha256": "aa2cd02a76b350eed3d55e87f2210eb2abecc2b5a4d92df2de38180d82375b75",
+      "sha256": "aa2cd02a76b350eed3d55e87f2210eb2abecc2b5a4d92df2de38180d82375b75"
+    },
+    "assets/generated-v2/harmful-assistance-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/harmful-assistance-flat.webp",
+      "source_sha256": "9ccec126c83a730cd3726f25e929b75edf1d5c88077b23035edf8e1b8dee3d8d",
+      "sha256": "9ccec126c83a730cd3726f25e929b75edf1d5c88077b23035edf8e1b8dee3d8d"
+    },
+    "assets/generated-v2/input-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/input-flat.webp",
+      "source_sha256": "db3aedf712fa39d6fc4860ffdf836b383fc2d42f14f0c5c7ae46780020785bb3",
+      "sha256": "db3aedf712fa39d6fc4860ffdf836b383fc2d42f14f0c5c7ae46780020785bb3"
+    },
+    "assets/generated-v2/memorization-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/memorization-v2-flat.webp",
+      "source_sha256": "ab7a72c8082d85fec6a4e9a5ef72b1069f71b7718fe4fd85828f90ef39187102",
+      "sha256": "ab7a72c8082d85fec6a4e9a5ef72b1069f71b7718fe4fd85828f90ef39187102"
+    },
+    "assets/generated-v2/misalignment-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/misalignment-v2-flat.webp",
+      "source_sha256": "597a2443b088574b9eace541f629d9c428c8a3cb1f6bb32086d0773d0b4d086e",
+      "sha256": "597a2443b088574b9eace541f629d9c428c8a3cb1f6bb32086d0773d0b4d086e"
+    },
+    "assets/generated-v2/model-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/model-flat.webp",
+      "source_sha256": "4957a54a1b3510578f3a7c301e65dd25c1f414a97ac8aaece15dfad415458ad6",
+      "sha256": "4957a54a1b3510578f3a7c301e65dd25c1f414a97ac8aaece15dfad415458ad6"
+    },
+    "assets/generated-v2/modification-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/modification-flat.webp",
+      "source_sha256": "0a43a090434d8c5ecfa5cb78c8ed439ad87cbaa960d23bfa969d74f72d593112",
+      "sha256": "0a43a090434d8c5ecfa5cb78c8ed439ad87cbaa960d23bfa969d74f72d593112"
+    },
+    "assets/generated-v2/output-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/output-v2-flat.webp",
+      "source_sha256": "5ab0b0bb5172ab9b66e825ee5e4c9e0a3dc9bef792f1a4fd2e8445be5c8066d0",
+      "sha256": "5ab0b0bb5172ab9b66e825ee5e4c9e0a3dc9bef792f1a4fd2e8445be5c8066d0"
+    },
+    "assets/generated-v2/reliability-v2-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/reliability-v2-flat.webp",
+      "source_sha256": "acabfed5e8beb1418c7cac375b8f437dbf689de832246f30d97bf350c45224ea",
+      "sha256": "acabfed5e8beb1418c7cac375b8f437dbf689de832246f30d97bf350c45224ea"
+    },
+    "assets/generated-v2/software-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/software-flat.webp",
+      "source_sha256": "cfc4a54ee71e409529d6c5aebc48cae755ec247b8eca5d090284c88ff629f3b7",
+      "sha256": "cfc4a54ee71e409529d6c5aebc48cae755ec247b8eca5d090284c88ff629f3b7"
+    },
+    "assets/generated-v2/tampering-flat.webp": {
+      "source": "previews/model-risk-local-art/Assets/generated-v2/tampering-flat.webp",
+      "source_sha256": "86636e6084784ca2775f4c662fe9dd6358d88ae354547c6fd260f7274137fcb2",
+      "sha256": "86636e6084784ca2775f4c662fe9dd6358d88ae354547c6fd260f7274137fcb2"
+    },
+    "previous.html": {
+      "source": "previews/model-risk-local-art/index.html",
+      "source_sha256": "75ba7b01b32fcb1a65f9158c31e11e41397be142f65a16df6c8cd35f7f3ef71c",
+      "sha256": "363bdd031bb8c9dd67c43091fd4b9836aff40d3a707abb4d7576b24230e56c16"
+    },
+    "index.html": {
+      "source": "previews/model-risk-v4/index.html",
+      "source_sha256": "507040d8b67853dea5c93334d572b13ff6b8861a99ec1687a24cd0cd22df709e",
+      "sha256": "bb849a6b46ed3baa746f706e740222657ae00b36242f8581f86e3e4db5cdac53"
+    },
+    "v3.css": {
+      "source": "previews/model-risk-v3/styles.css",
+      "source_sha256": "6a28d3f5c3226e2e70325d1cfe50fbafe798f9b2c230848b81e6264667e4d1b9",
+      "sha256": "6a28d3f5c3226e2e70325d1cfe50fbafe798f9b2c230848b81e6264667e4d1b9"
+    },
+    "v3-motion.js": {
+      "source": "previews/model-risk-v3/motion.js",
+      "source_sha256": "bdd893ba61ac45bc37a78b668e13d64066efde838ddab5e8a91af9b857727549",
+      "sha256": "bdd893ba61ac45bc37a78b668e13d64066efde838ddab5e8a91af9b857727549"
+    },
+    "v3.html": {
+      "source": "previews/model-risk-v3/index.html",
+      "source_sha256": "0013c4ea0487db7f900407ca4cb9b896c431142de678f32eb1b47d91149e602d",
+      "sha256": "0ee6032af50153ec162335e666ce9faf712f97105f9dd951aa000154e6796b45"
+    },
+    "v4.css": {
+      "source": "previews/model-risk-v4/styles.css",
+      "source_sha256": "3623dc2abf433038261911284badc4206bacd5a2d48853a3314573000dffa9c1",
+      "sha256": "3623dc2abf433038261911284badc4206bacd5a2d48853a3314573000dffa9c1"
+    },
+    "v4-motion.js": {
+      "source": "previews/model-risk-v4/motion.js",
+      "source_sha256": "e9f7c05c41068b84c7f13386b837579aa25d7f9f628b8eaa829a020b6ab5c716",
+      "sha256": "e9f7c05c41068b84c7f13386b837579aa25d7f9f628b8eaa829a020b6ab5c716"
+    },
+    "assets/sketch-v4/adversarial.svg": {
+      "source": "previews/model-risk-v4/Assets/adversarial.svg",
+      "source_sha256": "92f42ec056abbad13a71d373e13bab540f2779ba4383a657abf66145851fb79b",
+      "sha256": "92f42ec056abbad13a71d373e13bab540f2779ba4383a657abf66145851fb79b"
+    },
+    "assets/sketch-v4/build.svg": {
+      "source": "previews/model-risk-v4/Assets/build.svg",
+      "source_sha256": "165cb0de425b8ba3a7ef40c624684a4ec7ed891371c0adfa06c4cbb2c51f126f",
+      "sha256": "165cb0de425b8ba3a7ef40c624684a4ec7ed891371c0adfa06c4cbb2c51f126f"
+    },
+    "assets/sketch-v4/harmful-assistance.svg": {
+      "source": "previews/model-risk-v4/Assets/harmful-assistance.svg",
+      "source_sha256": "08e76d566cb3c6a63deb3b3396c634e8cf1154bfe516968b2e561b8475e18b3d",
+      "sha256": "08e76d566cb3c6a63deb3b3396c634e8cf1154bfe516968b2e561b8475e18b3d"
+    },
+    "assets/sketch-v4/input.svg": {
+      "source": "previews/model-risk-v4/Assets/input.svg",
+      "source_sha256": "e46d8b701576935a93c7095e6e0f24cf9750b8f520cc5db0de6dc5a51793707c",
+      "sha256": "e46d8b701576935a93c7095e6e0f24cf9750b8f520cc5db0de6dc5a51793707c"
+    },
+    "assets/sketch-v4/memorization.svg": {
+      "source": "previews/model-risk-v4/Assets/memorization.svg",
+      "source_sha256": "2c209c46ee73f82413d091b4c3140cd0ec92a281e7b2bf45707e9c9fe5def8bb",
+      "sha256": "2c209c46ee73f82413d091b4c3140cd0ec92a281e7b2bf45707e9c9fe5def8bb"
+    },
+    "assets/sketch-v4/misalignment.svg": {
+      "source": "previews/model-risk-v4/Assets/misalignment.svg",
+      "source_sha256": "3ef8271938ab44c9f72ac468873a058124914dccfe423d64cba148849876956e",
+      "sha256": "3ef8271938ab44c9f72ac468873a058124914dccfe423d64cba148849876956e"
+    },
+    "assets/sketch-v4/model.svg": {
+      "source": "previews/model-risk-v4/Assets/model.svg",
+      "source_sha256": "7e53cbae90f215caa1a3901dba1e18c788ce3b86beb3d71124215489065b7e56",
+      "sha256": "7e53cbae90f215caa1a3901dba1e18c788ce3b86beb3d71124215489065b7e56"
+    },
+    "assets/sketch-v4/modification.svg": {
+      "source": "previews/model-risk-v4/Assets/modification.svg",
+      "source_sha256": "ed47958a90f5698f7752cb26b16898ef51f092d5d8c0699a81f3b208d474311e",
+      "sha256": "ed47958a90f5698f7752cb26b16898ef51f092d5d8c0699a81f3b208d474311e"
+    },
+    "assets/sketch-v4/output.svg": {
+      "source": "previews/model-risk-v4/Assets/output.svg",
+      "source_sha256": "063cf450be91d2f8a07bc3ec8f873c35446ac74bff6047b84b4e8f58c2607017",
+      "sha256": "063cf450be91d2f8a07bc3ec8f873c35446ac74bff6047b84b4e8f58c2607017"
+    },
+    "assets/sketch-v4/reliability.svg": {
+      "source": "previews/model-risk-v4/Assets/reliability.svg",
+      "source_sha256": "27632fd4724e2278d74cbefd8619b3102185f94ad4a9c9a52fa89001e89cf5ba",
+      "sha256": "27632fd4724e2278d74cbefd8619b3102185f94ad4a9c9a52fa89001e89cf5ba"
+    },
+    "assets/sketch-v4/software.svg": {
+      "source": "previews/model-risk-v4/Assets/software.svg",
+      "source_sha256": "e142f1b1509c2e6e0367daf1e4138b35a66c43fe4f0577e05a96e2ccd4d5de7f",
+      "sha256": "e142f1b1509c2e6e0367daf1e4138b35a66c43fe4f0577e05a96e2ccd4d5de7f"
+    },
+    "assets/sketch-v4/tampering.svg": {
+      "source": "previews/model-risk-v4/Assets/tampering.svg",
+      "source_sha256": "d94f19ae4de1a93aa510a74bc45d4601b604a2b77ff7c07f450087b97d62f8b5",
+      "sha256": "d94f19ae4de1a93aa510a74bc45d4601b604a2b77ff7c07f450087b97d62f8b5"
+    }
+  },
+  "reuse": "Exact frozen V4 CSS/motion/art with reversible HTML relocation. V3, previous main, car, shared controller and all older resources retained."
+}

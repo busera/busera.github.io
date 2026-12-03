@@ -1,0 +1,6 @@
+{
+  "command": "node --test --test-reporter=tap tests/profile-proposal.test.mjs tests/model-risk.test.mjs",
+  "tests": 15,
+  "pass": 15,
+  "fail": 0
+}

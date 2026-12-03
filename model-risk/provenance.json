@@ -1,6 +1,6 @@
 {
   "source_project": "ai-car-explainer",
-  "source_commit": "92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e",
+  "source_commit": "e1a9182f96116b629e65c8e9ac75022274c111fa",
   "profile_baseline": "c72978c7eb6ce128d0438cba32e625d41b10f1c3",
   "publication": "Owner approved Model Risk-only commit/publication; README.md owns deployment state.",
   "html_edits": {
@@ -192,16 +192,6 @@
       {
         "old": "href=\"../../three/car.html#explore\"",
         "new": "href=\"car.html#explore\"",
-        "count": 2
-      },
-      {
-        "old": "href=\"../model-risk-v3/index.html\"",
-        "new": "href=\"v3.html\"",
-        "count": 1
-      },
-      {
-        "old": "Compare the V3 edition",
-        "new": "Compare the previous edition",
         "count": 1
       },
       {
@@ -215,8 +205,8 @@
         "count": 1
       },
       {
-        "old": "<a href=\"#main\">",
-        "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\" data-theme-link>\u2190 Back to portfolio</a><a href=\"#main\">",
+        "old": "<a href=\"https://busera.github.io/#ai-and-audit\" data-theme-link>\u2190 Back to portfolio</a>",
+        "new": "<a class=\"portfolio-return\" href=\"../#ai-and-audit\" data-theme-link>\u2190 Back to portfolio</a>",
         "count": 1
       }
     ],
@@ -456,8 +446,8 @@
     },
     "index.html": {
       "source": "previews/model-risk-v4/index.html",
-      "source_sha256": "507040d8b67853dea5c93334d572b13ff6b8861a99ec1687a24cd0cd22df709e",
-      "sha256": "bb849a6b46ed3baa746f706e740222657ae00b36242f8581f86e3e4db5cdac53"
+      "source_sha256": "cc6abfc272ffb1f9abf20a514fbcd64ff145853131c8665dad12e646a0ddec2e",
+      "sha256": "18665d0da532c747e4c24560ee0f5b04901375e8bc383f687714245bcff7147c"
     },
     "v3.css": {
       "source": "previews/model-risk-v3/styles.css",

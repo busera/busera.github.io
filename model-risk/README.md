@@ -1,6 +1,12 @@
 # Model Risk
 
-## V4 warm-paper and ink-blue edition
+## V4 closing-links cleanup
+
+Owner requested removing the closing “Another way to see it / Put it in perspective” block and its car/V3 links while retaining a portfolio return. Source `e1a9182f96116b629e65c8e9ac75022274c111fa` removes that invitation and gives the local preview its footer portfolio link. The published page already had that link: its footer remains byte-identical, with exactly one Back to portfolio and Back to top. The upper car link, all content, styles, scripts, artwork, preserved editions and other websites remain unchanged. Direct PA for this bounded generator/HTML/test/promotion activity; Pi/Codex overhead not justified, OpenCode parked. Existing isolated publishing branch and `main:/` route only; no new dependencies, inference or settings.
+
+[Candidate](../docs/evidence/model-risk-footer-20261203/candidate.json) binds the exact closing-section-only published HTML delta; [backup](../_backups/model-risk-footer-20261203/manifest.json) preserves replaced records at `48bab0f`. Ten source contracts, four source footer viewport/theme states and fifteen package/profile contracts pass. Original layout/runtime evidence is reused by unchanged bytes. Source commits remain unpushed. Exact deployment and live footer navigation are checked in this wave; no new Safari/physical-device qualification.
+
+## Historical: V4 warm-paper and ink-blue edition
 
 Owner accepted the beige/blue design and explicitly requested dark-mode care, editorial review, commit and publication. Source `92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e` supplies twelve original SVG sketches, a qualified introduction, ten reviewed prose edits and consistent A/B/C, A.1–A.9, B.1/B.2 and C.1–C.4 references. The opening caption/replay row and its retired player are removed; the illustration and other finite effects remain. Light remains default, dark mode uses charcoal/pale blue, and all nine risks/eighteen examples/four comparisons remain.
 

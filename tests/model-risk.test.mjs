@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'92c118aebddaf0ea60f7a9a1d696d6adffdc9b4e');
+  assert.equal(manifest.source_commit,'e1a9182f96116b629e65c8e9ac75022274c111fa');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -155,8 +155,11 @@ test('V4 main has reviewed introduction, coherent references and no retired trac
   assert.match(html,/href="v4.css"/);
   assert.match(html,/src="v4-motion.js"/);
   assert.match(html,/class="portfolio-return" href="\.\.\/#ai-and-audit" data-theme-link/);
-  assert.match(html,/href="v3.html"/);
-  assert.match(html,/Compare the previous edition/);
+  assert.doesNotMatch(html,/class="car-outro|Another way to see it|Put it in perspective|Compare the (?:V3|previous) edition/);
+  const footer=html.slice(html.indexOf('<footer'));
+  assert.equal([...footer.matchAll(/Back to portfolio/g)].length,1);
+  assert.match(footer,/class="portfolio-return" href="\.\.\/#ai-and-audit" data-theme-link/);
+  assert.match(footer,/href="#main">Back to top/);
   assert.match(html,/href="car.html#explore"/);
   assert.equal([...html.matchAll(/<h1\b/g)].length,1);
   assert.equal([...html.matchAll(/<details class="map-risk"/g)].length,9);
