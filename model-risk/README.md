@@ -1,6 +1,12 @@
 # Model Risk
 
-## V4 definition alignment
+## V4 risk-section header alignment
+
+Owner reported the section eyebrow, “Look inside the model” title and explanation staggered across three columns. Source `4985e175b90d69593742bbefbd6add95ecdf7f82` stacks only those elements on one left edge through three scoped CSS rules. HTML/wording, type sizes/line breaks, the lower model-card/risk-list grid, scripts, artwork and all other sections remain unchanged. Direct PA for this bounded CSS/test/promotion activity; Pi/Codex overhead not justified and OpenCode parked. Existing isolated publishing branch and `main:/` route only; no dependencies, inference or settings changes. Source commits remain unpushed and content additions stay separate.
+
+[Candidate](../docs/evidence/model-risk-risk-header-20261203/candidate.json) binds exact source/package CSS; [backup](../_backups/model-risk-risk-header-20261203/manifest.json) preserves replaced records at `ecac78a`. Twelve source contracts and six light/dark width states pass, including unchanged lower-grid geometry, native disclosure and inspected desktop/phone captures. Reuse unchanged runtime/control evidence by identity. This wave checks exact deployment and live header alignment; no new Safari/physical-device qualification.
+
+## Historical: V4 definition alignment
 
 Owner's screenshot showed the definition heading disconnected from a far-right text column. Source `defe3f659820bb25d0a8f730b56f974c5ab79863` replaces only that grid with a single left-aligned reading block, body below heading and76ch maximum measure. HTML/wording,18/19px paragraph sizes, palette, other layout, scripts, artwork and earlier editions remain unchanged. The accepted terminology note and proposed definition clarification are not part of this layout fix.
 

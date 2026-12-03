@@ -556,6 +556,9 @@ h2, .graph-heading h3, .model-sourcing h3 { letter-spacing: -.035em; }
 :root[data-theme="dark"] img { background: #f5f2ea; border-radius: 6px; }
 :root[data-theme="dark"] .model-frame img { border-radius: 45% 45% 8px 8px; }
 :root[data-theme="dark"] .primary:hover { background: #3b6d8d; }
+.risk-chapter > .section-top { display: block; }
+.risk-chapter > .section-top h2 { margin: 18px 0 20px; }
+.risk-chapter > .section-top .section-deck { max-width: 62ch; }
 .definition { padding-block: 10px 85px; }
 .definition h2 { margin: 18px 0 28px; }
 .definition-copy { max-width: 76ch; }

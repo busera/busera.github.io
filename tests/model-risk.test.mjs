@@ -44,7 +44,7 @@ test('New derived preview has current fingerprints and the Model Risk item witho
 });
 
 test('Packaged artifacts reconstruct the accepted explainer with only explicit path/backlink changes',()=>{
-  assert.equal(manifest.source_commit,'defe3f659820bb25d0a8f730b56f974c5ab79863');
+  assert.equal(manifest.source_commit,'4985e175b90d69593742bbefbd6add95ecdf7f82');
   assert.match(read('model-risk/local-art.css'),/scale: \.75; filter: saturate\(\.55\)/);
   assert.match(read('model-risk/local-art.css'),/\.local-art-page \.visual-reading-key \{ width: 100%; max-width: none; \}/);
   for(const [file,record] of Object.entries(manifest.files)){
@@ -192,6 +192,7 @@ test('V4 main has reviewed introduction, coherent references and no retired trac
   assert.match(read('model-risk/v4.css'),/--canvas: #242725/);
   assert.match(read('model-risk/v4.css'),/\.definition-copy \{ max-width: 76ch; \}/);
   assert.doesNotMatch(read('model-risk/v4.css'),/\.definition \{ display: grid/);
+  assert.match(read('model-risk/v4.css'),/\.risk-chapter > \.section-top \{ display: block; \}/);
   assert.doesNotMatch(read('model-risk/v4-motion.js'),/trace-replay|trace-status|playTrace/);
   assert.equal(read('model-risk/v3.html'),execFileSync('git',['show','20d6d7e32b159c443cedddaca0b7658165f1f1e0:model-risk/index.html'],{cwd:root,encoding:'utf8'}));
 });
